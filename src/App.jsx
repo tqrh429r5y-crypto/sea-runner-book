@@ -2850,6 +2850,7 @@ function HomePage() {
 "sameAs": [
       "https://www.instagram.com/searunner_laspezia/",
       "https://www.tiktok.com/@searunner.5terre",
+      "https://www.tripadvisor.it/Attraction_Review-g187824-d23569863-Reviews-Sea_Runner_5_Terre_Boat_Tours-La_Spezia_Province_of_La_Spezia_Liguria.html",
       "https://www.tripadvisor.it/AttractionProductReview-g187824-d25176464-Cinque_Terre_and_Portovenere_Private_Boat_Tour_from_La_Spezia-La_Spezia_Province_o.html",
       "https://www.google.com/maps/search/?api=1&query=Sea%20Runner%205%20Terre%20Boat%20Tours&query_place_id=ChIJfeTlhgX91BIRivaPPRJpeuo"
     ]
