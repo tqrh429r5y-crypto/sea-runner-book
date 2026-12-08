@@ -3397,6 +3397,146 @@ function BoatPage() {
 }
 
 
+// ============ PAGINA PER I CROCIERISTI (route /shore-excursion, /it/shore-excursion, /fr/shore-excursion) ============
+// pagina breve per chi arriva a La Spezia in crociera (lavoro 6.13): incontro vicino al terminal (~7 minuti a piedi),
+// rientro al porto con largo anticipo, quali tour stanno nei tempi della nave. Testi in src/i18n (chiavi 'cruise.*').
+// Regole di scrittura del 18/11: niente prezzi, niente elenco del non incluso, "possibilità di scendere a terra".
+// ⚠️ è una pagina già pronta (prerender): se si cambia l'indirizzo aggiornare anche scripts/prerender.mjs,
+// vercel.json, public/sitemap.xml e public/llms.txt.
+const CRUISE_TOUR_IDS = ['half-day-choice', 'cinque-terre', 'golfo-poeti', 'custom'];
+
+function CruisePage() {
+  const { t, p, tr, lang } = useLang();
+  const tourText = t('cruise.tourText');
+  const steps = t('cruise.steps');
+  const included = t('cruise.included');
+  const tours = CRUISE_TOUR_IDS.map(id => initialTours.find(x => x.id === id)).filter(Boolean).map(tr);
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Sea Runner", "item": lang === 'en' ? SITE_URL : absUrl('/', lang) },
+      { "@type": "ListItem", "position": 2, "name": t('cruise.breadcrumb'), "item": absUrl('/shore-excursion', lang) }
+    ]
+  };
+  const specs = [
+    { Icon: MapPin, v: t('cruise.specWalkValue'), l: t('cruise.specWalkLabel'), n: t('cruise.specWalkNote') },
+    { Icon: Users, v: t('cruise.specGuestsValue'), l: t('cruise.specGuestsLabel'), n: t('cruise.specGuestsNote') },
+    { Icon: Anchor, v: t('cruise.specBackValue'), l: t('cruise.specBackLabel'), n: t('cruise.specBackNote') },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-white" style={{ fontFamily: 'Georgia, serif' }}>
+      <SEOMetadata
+        title={t('cruise.seoTitle')}
+        description={t('cruise.seoDescription')}
+        path="/shore-excursion"
+        image={`${SITE_URL}/cinque-terre.webp`}
+      />
+      <Helmet>
+        <script type="application/ld+json">
+          {JSON.stringify(breadcrumbSchema)}
+        </script>
+      </Helmet>
+      <SharedNav />
+
+      {/* APERTURA: titolo, due righe e foto */}
+      <section className="max-w-5xl mx-auto px-4 pt-10 sm:pt-16 pb-8 sm:pb-10">
+        <div className="text-center mb-8 sm:mb-10">
+          <p className="text-amber-400 text-[10px] sm:text-xs tracking-[0.4em] mb-3 sm:mb-4">{t('cruise.kicker')}</p>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl mb-4 leading-tight">{t('cruise.title')}</h1>
+          <div className="w-20 sm:w-24 h-px bg-amber-400 mx-auto mb-5 sm:mb-6"></div>
+          <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed px-2">{t('cruise.intro')}</p>
+        </div>
+        <img
+          src="/cinque-terre-1000.webp"
+          srcSet="/cinque-terre-1000.webp 1000w, /cinque-terre.webp 1877w"
+          sizes="(min-width: 1024px) 1000px, 100vw"
+          alt={t('cruise.imageAlt')}
+          className="w-full aspect-[16/9] object-cover border border-slate-800"
+          loading="eager"
+        />
+      </section>
+
+      {/* 3 CARD: a piedi dal terminal · ospiti · rientro */}
+      <section className="max-w-5xl mx-auto px-4 mb-12 sm:mb-16">
+        <div className="grid grid-cols-3 gap-2 sm:gap-4">
+          {specs.map(({ Icon, v, l, n }) => (
+            <div key={l} className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
+              <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
+              <p className="text-lg sm:text-2xl mb-1 leading-tight">{v}</p>
+              <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{l}</p>
+              <p className="text-[8px] sm:text-[10px] text-slate-400 tracking-wider mt-1 sm:mt-2">{n}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* COME FUNZIONA: 4 passi */}
+      <section className="max-w-4xl mx-auto px-4 mb-12 sm:mb-16">
+        <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('cruise.howKicker')}</p>
+        <h2 className="text-xl sm:text-2xl mb-6">{t('cruise.howTitle')}</h2>
+        <ol className="space-y-4">
+          {steps.map((s, i) => (
+            <li key={i} className="flex gap-4">
+              <span className="flex-shrink-0 w-8 h-8 border border-amber-400 text-amber-400 flex items-center justify-center text-sm">{i + 1}</span>
+              <p className="text-slate-300 leading-relaxed pt-1">{s}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      {/* QUALE TOUR: card con link alle pagine dei tour */}
+      <section className="max-w-5xl mx-auto px-4 mb-12 sm:mb-16 pt-10 sm:pt-12 border-t border-slate-800">
+        <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('cruise.toursKicker')}</p>
+        <h2 className="text-xl sm:text-2xl mb-6">{t('cruise.toursTitle')}</h2>
+        <div className="grid sm:grid-cols-2 gap-4">
+          {tours.map(tour => (
+            <Link key={tour.id} to={p(`/booking/${tour.slug}`)}
+              className="group bg-slate-900 border border-slate-800 hover:border-amber-400 transition flex flex-col">
+              <img src={tour.cardImageSmall} alt={`${tour.imageTitle || tour.name}${t('tour.altSuffix')}`}
+                className="w-full aspect-[16/9] object-cover" loading="lazy" />
+              <div className="p-5 flex flex-col flex-1">
+                <h3 className="text-lg sm:text-xl mb-1">{tour.name}</h3>
+                <p className="text-amber-400/80 text-[10px] sm:text-xs tracking-[0.2em] uppercase mb-3">{tour.duration}</p>
+                <p className="text-slate-300 text-sm leading-relaxed mb-4 flex-1">{tourText[tour.id]}</p>
+                <span className="text-xs tracking-[0.2em] text-amber-400 group-hover:text-amber-300">{t('cruise.tourButton')}</span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* SEMPRE INCLUSO */}
+      <section className="max-w-4xl mx-auto px-4 mb-12 sm:mb-16">
+        <p className="text-amber-400 text-xs tracking-[0.3em] mb-4">{t('cruise.includedKicker')}</p>
+        <ul className="space-y-3">
+          {included.map((s, i) => (
+            <li key={i} className="flex gap-3 text-slate-300 leading-relaxed">
+              <Check className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5" />
+              <span>{s}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* CTA */}
+      <section className="max-w-4xl mx-auto px-4 mb-16">
+        <div className="text-center border-t border-slate-800 pt-12">
+          <p className="text-slate-400 mb-6">{t('cruise.ctaText')}</p>
+          <Link to={p('/booking')} className="inline-block bg-amber-400 text-slate-950 px-8 py-4 tracking-[0.3em] text-sm hover:bg-amber-300 transition">
+            {t('cruise.ctaButton')}
+          </Link>
+        </div>
+      </section>
+
+      <SharedFooter />
+      <WhatsAppFloatingButton message={t('cruise.whatsapp')} />
+    </div>
+  );
+}
+
+
 // ============ FOOTER CONDIVISO ============
 // telefono e Instagram del footer, cliccabili (usato da entrambi i footer: prenotazione e resto del sito)
 // link nel piè di pagina: i 6 tour, la barca, le FAQ, email, WhatsApp e recensioni Google (analisi del 16/11, B9)
@@ -3415,6 +3555,8 @@ function FooterLinks() {
       </p>
       <p>
         <Link to={p('/boat')} className={cls}>{t('nav.boat').toUpperCase()}</Link>
+        <span aria-hidden="true"> · </span>
+        <Link to={p('/shore-excursion')} className={cls}>{t('footer.cruise')}</Link>
         <span aria-hidden="true"> · </span>
         <Link to={p('/#faq')} className={cls}>{t('footer.faq')}</Link>
         <span aria-hidden="true"> · </span>
@@ -3883,6 +4025,7 @@ function AppRoutes({ helmetContext } = {}) {
             <React.Fragment key={code}>
               <Route path={pre || '/'} element={<HomePage />} />
               <Route path={`${pre}/boat`} element={<BoatPage />} />
+              <Route path={`${pre}/shore-excursion`} element={<CruisePage />} />
               <Route path={`${pre}/booking`} element={<BookingApp />} />
               <Route path={`${pre}/booking/thank-you`} element={<BookingApp />} />
               <Route path={`${pre}/booking/:slug`} element={<BookingApp />} />
