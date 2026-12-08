@@ -14,9 +14,9 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = resolve(root, 'dist');
 const ssrDir = resolve(root, 'dist-ssr');
 
-// pagine da preparare: le stesse 27 della sitemap (9 per lingua)
+// pagine da preparare: le stesse 30 della sitemap (10 per lingua)
 const SLUGS = ['cinque-terre', 'golfo-dei-poeti', 'portofino', 'half-day', 'sunset', 'tailored'];
-const BASE = ['/', '/boat', '/booking', ...SLUGS.map(s => `/booking/${s}`)];
+const BASE = ['/', '/boat', '/shore-excursion', '/booking', ...SLUGS.map(s => `/booking/${s}`)];
 const PREFIXES = ['', '/it', '/fr'];
 const ROUTES = PREFIXES.flatMap(pre => BASE.map(p => (pre ? (p === '/' ? pre : pre + p) : p)));
 

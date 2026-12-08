@@ -87,6 +87,23 @@
     </image:image>
   </url>
 
+  <!-- PAGINA CROCIERISTI -->
+  <url>
+    <loc>https://searunner.it/shore-excursion</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://searunner.it/it/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://searunner.it/fr/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/shore-excursion"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://searunner.it/cinque-terre.webp</image:loc>
+      <image:title>Private boat excursion from La Spezia cruise port</image:title>
+      <image:caption>Sea Runner private boat along the Cinque Terre, shore excursion from La Spezia</image:caption>
+    </image:image>
+  </url>
+
   <!-- BOOKING / REQUEST QUOTE (scelta tour) -->
   <url>
     <loc>https://searunner.it/booking</loc>
@@ -273,6 +290,23 @@
     </image:image>
   </url>
 
+  <!-- PAGINA CROCIERISTI -->
+  <url>
+    <loc>https://searunner.it/it/shore-excursion</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://searunner.it/it/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://searunner.it/fr/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/shore-excursion"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://searunner.it/cinque-terre.webp</image:loc>
+      <image:title>Private boat excursion from La Spezia cruise port</image:title>
+      <image:caption>Sea Runner private boat along the Cinque Terre, shore excursion from La Spezia</image:caption>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://searunner.it/it/booking</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/booking"/>
@@ -455,6 +489,23 @@
       <image:loc>https://searunner.it/plani.webp</image:loc>
       <image:title>Cap Camarat 9.0 WA layout plan</image:title>
       <image:caption>Official Cap Camarat 9.0 WA boat layout from Jeanneau</image:caption>
+    </image:image>
+  </url>
+
+  <!-- PAGINA CROCIERISTI -->
+  <url>
+    <loc>https://searunner.it/fr/shore-excursion</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://searunner.it/it/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://searunner.it/fr/shore-excursion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/shore-excursion"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://searunner.it/cinque-terre.webp</image:loc>
+      <image:title>Private boat excursion from La Spezia cruise port</image:title>
+      <image:caption>Sea Runner private boat along the Cinque Terre, shore excursion from La Spezia</image:caption>
     </image:image>
   </url>
 
