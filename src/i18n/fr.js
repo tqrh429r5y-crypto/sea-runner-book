@@ -34,8 +34,8 @@ const fr = {
   'tour.toAgree': 'À convenir',
 
   // --- prenotazione: SEO e dati per Google ---
-  'booking.seoTitle': 'Devis gratuit — Excursions privées en bateau au départ de La Spezia',
-  'booking.seoDescription': "Demandez un devis gratuit pour une excursion en bateau entièrement privée aux Cinque Terre, à Portofino ou dans le Golfe des Poètes. Le capitaine Marco vous répond sous 24 heures, aucun paiement à l'avance.",
+  'booking.seoTitle': "Devis gratuit — Excursions privées en bateau, La Spezia",
+  'booking.seoDescription': "Demandez un devis gratuit pour une excursion privée en bateau aux Cinque Terre, à Portofino ou dans le Golfe des Poètes. Réponse sous 24 heures.",
   'booking.seoTitleTour': (tour) => `Excursion privée en bateau ${tour.seoName}`,
   'booking.seoDescriptionTour': (tour) => `${tour.shortDesc} Devis gratuit, réponse sous 24 heures.`,
   'booking.h1': 'Excursions privées en bateau au départ de La Spezia',
@@ -230,8 +230,8 @@ const fr = {
   'social.text': "Couchers de soleil, criques cachées et coulisses de nos journées en mer. Suivez-nous pour ne pas manquer la prochaine sortie.",
 
   // --- home ---
-  'home.seoTitle': 'Excursions privées en bateau Cinque Terre, Portofino et La Spezia',
-  'home.seoDescription': 'Excursions privées en bateau le long de la Riviera italienne avec le capitaine Marco et Paola. Cinque Terre, Portofino, Golfe des Poètes : bateau rien que pour vous, itinéraire sur mesure. Départs de La Spezia.',
+  'home.seoTitle': "Excursions privées en bateau, Cinque Terre et Portofino",
+  'home.seoDescription': "Excursions privées en bateau depuis La Spezia avec le capitaine Marco et Paola : Cinque Terre, Portofino, Golfe des Poètes. Jusqu’à 8 personnes.",
   'home.schemaDescription': 'Excursions privées en bateau au départ de La Spezia le long de la Riviera italienne. Cinque Terre, Portofino, Portovenere et le Golfe des Poètes à bord de notre Cap Camarat 9.0 WA primé, avec le capitaine Marco et Paola : bateau entièrement privatisé, jamais partagé. Départs de Porto Mirabello.',
   'home.heroKicker': 'LA SPEZIA · RIVIERA ITALIENNE',
   'home.heroTitle': 'Excursions privées en bateau sur la',
@@ -261,8 +261,8 @@ const fr = {
   'home.contactText': 'Une question avant de réserver ? Nous vous répondons nous-mêmes, Marco et Paola, au plus vite.',
 
   // --- pagina della barca ---
-  'boat.seoTitle': "Le bateau — Jeanneau Cap Camarat 9.0 WA pour excursions privées",
-  'boat.seoDescription': 'Découvrez le Cap Camarat 9.0 WA de Sea Runner : silence grâce au solaire, navigation douce, bimini extensible, toilettes à bord. Le bateau primé de nos excursions privées aux Cinque Terre et à Portofino.',
+  'boat.seoTitle': "Notre bateau privé : Jeanneau Cap Camarat 9.0 WA",
+  'boat.seoDescription': "Sea Runner II, notre Jeanneau Cap Camarat 9.0 WA : bimini, toilettes avec douche, panneaux solaires. Le bateau de nos excursions privées depuis La Spezia.",
   'boat.breadcrumb': 'Le bateau',
   'boat.kicker': 'LE BATEAU',
   'boat.awards': "Bateau de l'année · plusieurs fois primé",

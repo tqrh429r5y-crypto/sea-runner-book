@@ -36,7 +36,7 @@ const en = {
 
   // --- prenotazione: SEO e dati per Google ---
   'booking.seoTitle': 'Request a Free Quote — Private Boat Tours from La Spezia',
-  'booking.seoDescription': 'Request a free quote for a fully private boat tour to Cinque Terre, Portofino or Golfo dei Poeti. Captain Marco replies within 24 hours — no payment required upfront.',
+  'booking.seoDescription': "Request a free quote for a private boat tour to the Cinque Terre, Portofino or the Golfo dei Poeti. Reply within 24 hours, no payment upfront.",
   'booking.seoTitleTour': (tour) => ({"cinque-terre": "Cinque Terre Private Boat Tour from La Spezia", "golfo-poeti": "Golfo dei Poeti Private Boat Tour — Portovenere & Lerici", "portofino": "Portofino Private Boat Tour from La Spezia", "half-day-choice": "Half-Day Private Boat Tour from La Spezia", "sunset": "Sunset Boat Tour — Cinque Terre & Gulf of Poets", "custom": "Tailored Private Boat Tour — Italian Riviera"})[tour.id] || `${tour.name} Private Boat Tour from La Spezia`,
   'booking.seoDescriptionTour': (tour) => `${tour.shortDesc} Free quote, reply within 24 hours.`,
   'booking.h1': 'Private boat tours from La Spezia',
@@ -232,7 +232,7 @@ const en = {
 
   // --- home ---
   'home.seoTitle': 'Private Boat Tours Cinque Terre, Portofino & La Spezia',
-  'home.seoDescription': 'Exclusive private boat tours along the Italian Riviera with Captain Marco and Paola. Cinque Terre, Portofino, Golfo dei Poeti — fully private, fully tailored. Departures from La Spezia.',
+  'home.seoDescription': "Private boat tours from La Spezia with Captain Marco and Paola: Cinque Terre, Portofino, Golfo dei Poeti. Only your group on board, up to 8 guests.",
   'home.schemaDescription': 'Private boat tours from La Spezia along the Italian Riviera. Discover Cinque Terre, Portofino, Portovenere and the Golfo dei Poeti aboard our award-winning Cap Camarat 9.0 WA with Captain Marco and Paola — fully private charter, never shared. Departures from Porto Mirabello.',
   'home.heroKicker': 'LA SPEZIA · ITALIAN RIVIERA',
   'home.heroTitle': 'Private boat tours along the',
@@ -263,7 +263,7 @@ const en = {
 
   // --- pagina della barca ---
   'boat.seoTitle': "The Boat — Jeanneau Cap Camarat 9.0 WA for Private Tours",
-  'boat.seoDescription': "Discover Sea Runner's Cap Camarat 9.0 WA: silent solar power, smooth cruising, extendable bimini, bathroom on board. The award-winning vessel of our Cinque Terre and Portofino private tours.",
+  'boat.seoDescription': "Sea Runner II, our Jeanneau Cap Camarat 9.0 WA: bimini for shade, bathroom with shower, solar panels. The boat of our private tours from La Spezia.",
   'boat.breadcrumb': 'The Boat',
   'boat.kicker': 'THE BOAT',
   'boat.awards': 'Best Boat of the Year · multiple awards',

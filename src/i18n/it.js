@@ -37,7 +37,7 @@ const it = {
 
   // --- prenotazione: SEO e dati per Google ---
   'booking.seoTitle': 'Preventivo gratuito — Tour privati in barca da La Spezia',
-  'booking.seoDescription': 'Richiedi un preventivo gratuito per un tour in barca completamente privato alle Cinque Terre, a Portofino o nel Golfo dei Poeti. Il capitano Marco risponde entro 24 ore, nessun pagamento anticipato.',
+  'booking.seoDescription': "Chiedi un preventivo gratuito per un tour privato in barca alle Cinque Terre, a Portofino o nel Golfo dei Poeti. Risposta entro 24 ore, nessun anticipo.",
   'booking.seoTitleTour': (tour) => `Giro in barca privato ${tour.seoName} da La Spezia`,
   'booking.seoDescriptionTour': (tour) => `${tour.shortDesc} Preventivo gratuito, risposta entro 24 ore.`,
   'booking.h1': 'Tour privati in barca da La Spezia',
@@ -233,7 +233,7 @@ const it = {
 
   // --- home ---
   'home.seoTitle': 'Tour privati in barca Cinque Terre, Portofino e La Spezia',
-  'home.seoDescription': 'Giri in barca privati lungo la Riviera Ligure con il capitano Marco e Paola. Cinque Terre, Portofino, Golfo dei Poeti: solo voi a bordo, itinerario su misura. Partenze da La Spezia.',
+  'home.seoDescription': "Tour privati in barca da La Spezia con il capitano Marco e Paola: Cinque Terre, Portofino, Golfo dei Poeti. Solo il vostro gruppo a bordo, fino a 8 ospiti.",
   'home.schemaDescription': 'Tour privati in barca da La Spezia lungo la Riviera Ligure. Cinque Terre, Portofino, Portovenere e il Golfo dei Poeti a bordo della pluripremiata Cap Camarat 9.0 WA con il capitano Marco e Paola: barca completamente privata, mai condivisa. Partenze da Porto Mirabello.',
   'home.heroKicker': 'LA SPEZIA · RIVIERA LIGURE',
   'home.heroTitle': 'Tour privati in barca lungo la',
@@ -264,7 +264,7 @@ const it = {
 
   // --- pagina della barca ---
   'boat.seoTitle': "La barca — Jeanneau Cap Camarat 9.0 WA per tour privati",
-  'boat.seoDescription': 'Scopri la Cap Camarat 9.0 WA di Sea Runner: silenziosa grazie ai pannelli solari, navigazione stabile, bimini estendibile, bagno a bordo. La barca pluripremiata dei nostri tour privati alle Cinque Terre e a Portofino.',
+  'boat.seoDescription': "Sea Runner II, la nostra Jeanneau Cap Camarat 9.0 WA: bimini per l'ombra, bagno con doccia, pannelli solari. La barca dei nostri tour privati da La Spezia.",
   'boat.breadcrumb': 'La barca',
   'boat.kicker': 'LA BARCA',
   'boat.awards': "Barca dell'anno · pluripremiata",
