@@ -286,7 +286,7 @@ function ItineraryTimeline({ itinerary, accentColor = '#d4a355', footnote = '' }
         })}
       </div>
       {footnote && (
-        <p className="text-center text-xs italic mt-6 px-4" style={{ color: accentColor, opacity: 0.7 }}>{footnote}</p>
+        <p className="text-center text-xs italic mt-6 px-4" style={{ color: accentColor, opacity: 0.85 }}>{footnote}</p>
       )}
     </div>
   );
@@ -2489,7 +2489,7 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
               <input type="checkbox" checked={privacyConsent} onChange={(e) => setPrivacyConsent(e.target.checked)}
                 className="mt-1 w-4 h-4 accent-amber-400 flex-shrink-0" />
               <span className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                {t('consent.privacy1')}<Link to={p('/privacy')} target="_blank" className="text-amber-400 hover:underline">{t('consent.privacyLink')}</Link>{t('consent.privacy2')}<span className="text-red-400">*</span>
+                {t('consent.privacy1')}<Link to={p('/privacy')} target="_blank" className="text-amber-400 underline underline-offset-2">{t('consent.privacyLink')}</Link>{t('consent.privacy2')}<span className="text-red-400">*</span>
               </span>
             </label>
 
@@ -2579,10 +2579,10 @@ function LanguageSwitcher({ className = '', large = false }) {
     <div className={`items-center ${large ? 'text-sm tracking-[0.2em]' : 'text-[10px] sm:text-[11px] tracking-[0.1em] sm:tracking-[0.2em]'} ${className}`} role="group" aria-label={t('nav.language')}>
       {LANG_CODES.map((code, i) => (
         <React.Fragment key={code}>
-          {i > 0 && <span className="text-slate-700" aria-hidden="true">|</span>}
+          {i > 0 && <span className="hidden sm:inline text-slate-700" aria-hidden="true">|</span>}
           <Link to={switchLangPath(base, search, hash, code)} hrefLang={LANGS[code].htmlLang} lang={LANGS[code].htmlLang}
             title={LANGS[code].name} aria-current={code === lang ? 'true' : undefined}
-            className={`${large ? 'px-3 py-2' : 'px-[3px] sm:px-1.5 py-2'} transition ${code === lang ? 'text-amber-400' : 'text-slate-400 hover:text-amber-400'}`}>
+            className={`${large ? 'px-3 py-2' : 'inline-block min-w-6 text-center sm:min-w-0 sm:px-1.5 py-2'} transition ${code === lang ? 'text-amber-400' : 'text-slate-400 hover:text-amber-400'}`}>
             {LANGS[code].label}
           </Link>
         </React.Fragment>
@@ -2778,7 +2778,7 @@ function SocialSection() {
                 <Icon />
               </span>
               <span className="text-xs tracking-[0.3em] uppercase text-white group-hover:text-amber-400 transition">{name}</span>
-              <span className="text-[11px] text-slate-500">{handle}</span>
+              <span className="text-[11px] text-slate-400">{handle}</span>
             </a>
           ))}
         </div>
@@ -3782,8 +3782,8 @@ function CookieBanner() {
       {/* su telefono: testo breve e spazio a destra (pr-24) per lasciare visibile il pulsante WhatsApp */}
       <div className="max-w-6xl mx-auto pl-4 pr-24 sm:px-4 py-3 sm:py-4 flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-6">
         <p className="text-slate-300 text-xs sm:text-sm leading-relaxed flex-1">
-          <span className="sm:hidden">{t('cookie.short')}<Link to={p('/privacy')} className="text-amber-400 hover:underline">{t('cookie.privacyLink')}</Link></span>
-          <span className="hidden sm:inline">{t('cookie.long1')}<Link to={p('/privacy')} className="text-amber-400 hover:underline">{t('cookie.privacyLink')}</Link>{t('cookie.long2')}</span>
+          <span className="sm:hidden">{t('cookie.short')}<Link to={p('/privacy')} className="text-amber-400 underline underline-offset-2">{t('cookie.privacyLink')}</Link></span>
+          <span className="hidden sm:inline">{t('cookie.long1')}<Link to={p('/privacy')} className="text-amber-400 underline underline-offset-2">{t('cookie.privacyLink')}</Link>{t('cookie.long2')}</span>
         </p>
         {/* i due pulsanti hanno lo stesso aspetto: rifiutare deve essere facile e visibile quanto accettare (Garante 2021) */}
         <div className="flex gap-2 flex-shrink-0 w-full sm:w-auto">
