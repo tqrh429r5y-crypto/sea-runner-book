@@ -261,7 +261,7 @@ const fr = {
   'home.contactText': 'Une question avant de réserver ? Nous vous répondons nous-mêmes, Marco et Paola, au plus vite.',
 
   // --- pagina della barca ---
-  'boat.seoTitle': "Notre bateau privé : Jeanneau Cap Camarat 9.0 WA",
+  'boat.seoTitle': "Notre bateau avec skipper : Jeanneau Cap Camarat 9.0 WA",
   'boat.seoDescription': "Sea Runner II, notre Jeanneau Cap Camarat 9.0 WA : bimini, toilettes avec douche, panneaux solaires. Le bateau de nos excursions privées depuis La Spezia.",
   'boat.breadcrumb': 'Le bateau',
   'boat.kicker': 'LE BATEAU',

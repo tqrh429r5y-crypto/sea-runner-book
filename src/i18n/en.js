@@ -262,7 +262,7 @@ const en = {
   'home.contactText': 'Questions before booking? They reply personally, as soon as possible.',
 
   // --- pagina della barca ---
-  'boat.seoTitle': "The Boat — Jeanneau Cap Camarat 9.0 WA for Private Tours",
+  'boat.seoTitle': "Our Boat with Skipper — Jeanneau Cap Camarat 9.0 WA",
   'boat.seoDescription': "Sea Runner II, our Jeanneau Cap Camarat 9.0 WA: bimini for shade, bathroom with shower, solar panels. The boat of our private tours from La Spezia.",
   'boat.breadcrumb': 'The Boat',
   'boat.kicker': 'THE BOAT',
