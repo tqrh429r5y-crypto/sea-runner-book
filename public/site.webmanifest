@@ -3,7 +3,7 @@
   "short_name": "Sea Runner",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#0a2540",
+  "background_color": "#ffffff",
   "theme_color": "#0a2540",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
