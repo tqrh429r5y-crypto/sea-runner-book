@@ -560,4 +560,32 @@
   </url>
 
 
+  <!-- CHI SIAMO -->
+  <url>
+    <loc>https://searunner.it/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://searunner.it/it/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://searunner.it/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/about"/>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searunner.it/it/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://searunner.it/it/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://searunner.it/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/about"/>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searunner.it/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://searunner.it/it/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://searunner.it/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/about"/>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

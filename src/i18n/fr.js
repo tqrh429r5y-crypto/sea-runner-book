@@ -42,6 +42,14 @@ const fr = {
   'schema.tripName': (name) => `${name} — Excursion privée en bateau`,
   'schema.touristType': 'Excursion privée en bateau',
   'schema.tours': 'Excursions',
+  'about.seoTitle': "Qui sommes-nous — Capitaine Marco et Paola",
+  'about.seoDescription': "Le capitaine Marco et Paola organisent les excursions privées en bateau Sea Runner au départ de La Spezia depuis 2021, à bord de leur Jeanneau Cap Camarat 9.0 WA.",
+  'about.kicker': "QUI SOMMES-NOUS",
+  'about.h1': "Marco et Paola",
+  'about.breadcrumb': "Qui sommes-nous",
+  'about.footer': "QUI SOMMES-NOUS",
+  'about.cta': "VOIR NOS EXCURSIONS",
+  'about.paragraphs': ["Nous sommes Marco et Paola. Depuis juin 2021, nous emmenons de petits groupes depuis La Spezia à la découverte des Cinque Terre, de Portovenere, du Golfe des Poètes et de Portofino par la mer.", "Marco est le capitaine : il a son permis bateau depuis plus de 30 ans et connaît chaque crique de cette côte. Paola s’occupe de vous à bord, en français, en italien ou en anglais.", "Notre bateau s’appelle Sea Runner II, un Jeanneau Cap Camarat 9.0 WA de 2021, avec toilettes, douche, bimini pour l’ombre et panneaux solaires. Un seul groupe à la fois, jusqu’à 8 personnes : jamais d’excursion partagée.", "Nous avons les autorisations pour naviguer et mouiller dans l’Aire marine protégée des Cinque Terre, et le bateau dispose de tout l’équipement de sécurité obligatoire, dont le système AIS.", "Nous partons de Porto Mirabello, au centre de La Spezia, et pouvons vous retrouver près du terminal de croisière, à Portovenere ou à Lerici."],
   'schema.offerNote': 'Prix pour le bateau entier (pas par personne), jusqu\u2019à 8 personnes, skipper et carburant inclus.',
 
   // --- prenotazione: passi ---

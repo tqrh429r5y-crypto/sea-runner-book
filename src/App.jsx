@@ -3261,6 +3261,58 @@ function BoatLayoutSection() {
 }
 
 
+// ============ ABOUTPAGE (route /about) — BOZZA dic 2026, non online ============
+// pagina "Chi siamo": persone vere, esperienza, autorizzazioni. Serve a Google e alle IA per fidarsi.
+function AboutPage() {
+  const { t, p, lang } = useLang();
+  const paragraphs = t('about.paragraphs');
+  const aboutSchema = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "url": absUrl('/about', lang),
+    "name": t('about.seoTitle'),
+    "about": { "@id": BUSINESS_ID },
+    "isPartOf": { "@id": WEBSITE_ID }
+  };
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Sea Runner", "item": lang === 'en' ? SITE_URL : absUrl('/', lang) },
+      { "@type": "ListItem", "position": 2, "name": t('about.breadcrumb'), "item": absUrl('/about', lang) }
+    ]
+  };
+  return (
+    <div className="min-h-screen bg-slate-950 text-white" style={{ fontFamily: 'Georgia, serif' }}>
+      <SEOMetadata title={t('about.seoTitle')} description={t('about.seoDescription')} path="/about" />
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(aboutSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
+      </Helmet>
+      <SharedNav />
+      <section className="max-w-3xl mx-auto px-4 pt-10 sm:pt-16 pb-12 sm:pb-16">
+        <div className="text-center mb-8 sm:mb-10">
+          <p className="text-amber-400 text-[10px] sm:text-xs tracking-[0.4em] mb-3 sm:mb-4">{t('about.kicker')}</p>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl mb-5">{t('about.h1')}</h1>
+          <div className="w-20 sm:w-24 h-px bg-amber-400 mx-auto"></div>
+        </div>
+        <img src="/boat-1-1000.webp" srcSet="/boat-1-1000.webp 1000w, /boat-1.webp 1737w" sizes="(min-width: 768px) 768px, 100vw"
+          alt="Sea Runner II, Jeanneau Cap Camarat 9.0 WA, Cinque Terre" width="1737" height="1158"
+          className="w-full h-auto mb-8 sm:mb-10 border border-slate-800" fetchpriority="high" />
+        <div className="space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed">
+          {Array.isArray(paragraphs) && paragraphs.map((txt, i) => <p key={i}>{txt}</p>)}
+        </div>
+        <div className="text-center mt-10">
+          <Link to={p('/booking')} className="inline-block border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-slate-950 px-8 py-3 text-xs tracking-[0.3em] transition">
+            {t('about.cta')}
+          </Link>
+        </div>
+      </section>
+      <SharedFooter />
+    </div>
+  );
+}
+
 // ============ BOATPAGE (route /boat) ============
 function BoatPage() {
   const { t, p, lang } = useLang();
@@ -3415,6 +3467,8 @@ function FooterLinks() {
       </p>
       <p>
         <Link to={p('/boat')} className={cls}>{t('nav.boat').toUpperCase()}</Link>
+        <span aria-hidden="true"> · </span>
+        <Link to={p('/about')} className={cls}>{t('about.footer')}</Link>
         <span aria-hidden="true"> · </span>
         <Link to={p('/#faq')} className={cls}>{t('footer.faq')}</Link>
         <span aria-hidden="true"> · </span>
@@ -3883,6 +3937,7 @@ function AppRoutes({ helmetContext } = {}) {
             <React.Fragment key={code}>
               <Route path={pre || '/'} element={<HomePage />} />
               <Route path={`${pre}/boat`} element={<BoatPage />} />
+              <Route path={`${pre}/about`} element={<AboutPage />} />
               <Route path={`${pre}/booking`} element={<BookingApp />} />
               <Route path={`${pre}/booking/thank-you`} element={<BookingApp />} />
               <Route path={`${pre}/booking/:slug`} element={<BookingApp />} />
