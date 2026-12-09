@@ -1848,7 +1848,7 @@ ${customerData.notes || 'No special requests'}
             {[t('steps.tour'), t('steps.date'), t('steps.details')].map((label, idx) => (
               <div key={label} className="flex items-center gap-2 flex-shrink-0">
                 <div className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] ${currentStep >= idx+1 ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-slate-500'}`}>{idx + 1}</div>
-                <span className={`text-[10px] tracking-widest ${currentStep >= idx+1 ? 'text-amber-400' : 'text-slate-500'}`}>{label}</span>
+                <span className={`text-[10px] tracking-widest ${currentStep >= idx+1 ? 'text-amber-400' : 'text-slate-400'}`}>{label}</span>
                 {idx < 2 && <div className="w-4 md:w-6 h-px bg-slate-700 ml-1 md:ml-2"></div>}
               </div>
             ))}
@@ -1872,7 +1872,7 @@ ${customerData.notes || 'No special requests'}
                 className="group block cursor-pointer bg-slate-900 hover:shadow-2xl hover:shadow-amber-400/10 transition overflow-hidden border border-slate-800 hover:border-amber-400">
                 <TourCardImage tour={tour} />
                 <div className="p-6">
-                  <div className="flex items-center gap-4 text-xs text-slate-500 mb-4 pb-4 border-b border-slate-800">
+                  <div className="flex items-center gap-4 text-xs text-slate-400 mb-4 pb-4 border-b border-slate-800">
                     <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {tour.duration}</span>
                     <span className="flex items-center gap-1"><Users className="w-3 h-3" /> 1-{tour.maxPeople}</span>
                   </div>
@@ -1880,11 +1880,11 @@ ${customerData.notes || 'No special requests'}
                   <div className="flex items-center justify-between gap-3">
                     {tour.isCustom ? (
                       <div>
-                        <p className="text-[10px] text-slate-500 tracking-widest">{t('card.price')}</p>
+                        <p className="text-[10px] text-slate-400 tracking-widest">{t('card.price')}</p>
                         <p className="text-lg text-amber-400">{t('card.onRequest')}</p>
                       </div>
                     ) : (
-                      <span className="text-[10px] text-slate-500 tracking-widest">{t('card.privateFlexible')}</span>
+                      <span className="text-[10px] text-slate-400 tracking-widest">{t('card.privateFlexible')}</span>
                     )}
                     <div className="border border-amber-400 text-amber-400 px-3 sm:px-4 py-2 text-[10px] sm:text-xs tracking-widest group-hover:bg-amber-400 group-hover:text-slate-950 transition whitespace-nowrap">
                       {t('card.checkPrice')}
@@ -2015,7 +2015,7 @@ ${customerData.notes || 'No special requests'}
               )}
               <div className="grid grid-cols-7 gap-1 mb-1">
                 {t('step2.weekdays').map((d, i) => (
-                  <div key={i} className="text-center text-[9px] tracking-widest text-slate-500 py-1">{d}</div>
+                  <div key={i} className="text-center text-[9px] tracking-widest text-slate-400 py-1">{d}</div>
                 ))}
               </div>
               <div className="grid grid-cols-7 gap-1">
@@ -2083,7 +2083,7 @@ ${customerData.notes || 'No special requests'}
               })()}
 
               <div className="mt-3 space-y-1">
-                <p className="text-[10px] text-slate-500 tracking-wider">{t('step2.crossedOut')}</p>
+                <p className="text-[10px] text-slate-400 tracking-wider">{t('step2.crossedOut')}</p>
                 {/* legenda "special price" tolta (ott 2026): il simbolo % resta sui giorni scontati, ma non si mostra in legenda */}
                 {/* indicatore sincronizzazione google calendar */}
                 <div className="flex items-center gap-2 pt-2 mt-2 border-t border-slate-800">
@@ -2162,7 +2162,7 @@ ${customerData.notes || 'No special requests'}
                   <button onClick={() => setNumPeople(Math.max(1, numPeople - 1))} className="w-12 h-12 border border-slate-700 text-white text-xl hover:border-amber-400 hover:text-amber-400 transition">−</button>
                   <div className="flex-1 text-center">
                     <div className="text-4xl text-white">{numPeople}</div>
-                    <div className="text-[10px] text-slate-500 tracking-wider">{t('step2.max')} {selectedTour.maxPeople}</div>
+                    <div className="text-[10px] text-slate-400 tracking-wider">{t('step2.max')} {selectedTour.maxPeople}</div>
                   </div>
                   <button onClick={() => setNumPeople(Math.min(selectedTour.maxPeople, numPeople + 1))} className="w-12 h-12 border border-slate-700 text-white text-xl hover:border-amber-400 hover:text-amber-400 transition">+</button>
                 </div>
@@ -2192,7 +2192,7 @@ ${customerData.notes || 'No special requests'}
                 <input type="text" value={customMeetingPoint} onChange={(e) => setCustomMeetingPoint(e.target.value)}
                   className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none text-sm"
                   placeholder={t('step2.otherPlaceholder')} />
-                <p className="text-[10px] text-slate-500 tracking-wider mt-2">{t('step2.feasibility')}</p>
+                <p className="text-[10px] text-slate-400 tracking-wider mt-2">{t('step2.feasibility')}</p>
               </div>
             )}
           </div>
@@ -2249,7 +2249,7 @@ ${customerData.notes || 'No special requests'}
                     <TourCardImage tour={ot} />
                     <div className="p-4">
                       <p className="text-white text-sm mb-1" style={{ fontFamily: 'Georgia, serif', fontWeight: 600 }}>{ot.name}</p>
-                      <p className="text-slate-500 text-[10px] tracking-widest mb-3">{ot.duration.toUpperCase()}</p>
+                      <p className="text-slate-400 text-[10px] tracking-widest mb-3">{ot.duration.toUpperCase()}</p>
                       <div className="inline-flex items-center gap-1 text-amber-400 text-[10px] tracking-widest group-hover:text-amber-300">
                         {t('step2.viewTour')}
                       </div>
@@ -2338,7 +2338,7 @@ ${customerData.notes || 'No special requests'}
               </label>
               {customerData.hasAllergies && (
                 <div className="mt-3">
-                  <label className="block text-[10px] text-slate-500 tracking-widest mb-2">{t('step3.allergiesLabel')}</label>
+                  <label className="block text-[10px] text-slate-400 tracking-widest mb-2">{t('step3.allergiesLabel')}</label>
                   <textarea value={customerData.allergiesDetails} onChange={(e) => setCustomerData({ ...customerData, allergiesDetails: e.target.value })}
                     className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none resize-none text-sm" rows="2"
                     placeholder={t('step3.allergiesPlaceholder')} />
@@ -2357,7 +2357,7 @@ ${customerData.notes || 'No special requests'}
               </label>
               {customerData.reducedMobility && (
                 <div className="mt-3">
-                  <label className="block text-[10px] text-slate-500 tracking-widest mb-2">{t('step3.mobilityLabel')}</label>
+                  <label className="block text-[10px] text-slate-400 tracking-widest mb-2">{t('step3.mobilityLabel')}</label>
                   <textarea value={customerData.mobilityDetails} onChange={(e) => setCustomerData({ ...customerData, mobilityDetails: e.target.value })}
                     className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none resize-none text-sm" rows="2"
                     placeholder={t('step3.mobilityPlaceholder')} />
@@ -2533,7 +2533,7 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
             <p className="text-[11px] text-slate-400 leading-relaxed">
               {t('step3.disclaimer')}
             </p>
-            <p className="text-[10px] text-slate-500 tracking-widest">{t('step3.signature')}</p>
+            <p className="text-[10px] text-slate-400 tracking-widest">{t('step3.signature')}</p>
           </div>
         </div>
       )}
@@ -2582,7 +2582,7 @@ function LanguageSwitcher({ className = '', large = false }) {
           {i > 0 && <span className="text-slate-700" aria-hidden="true">|</span>}
           <Link to={switchLangPath(base, search, hash, code)} hrefLang={LANGS[code].htmlLang} lang={LANGS[code].htmlLang}
             title={LANGS[code].name} aria-current={code === lang ? 'true' : undefined}
-            className={`${large ? 'px-3 py-2' : 'px-[3px] sm:px-1.5 py-2'} transition ${code === lang ? 'text-amber-400' : 'text-slate-500 hover:text-amber-400'}`}>
+            className={`${large ? 'px-3 py-2' : 'px-[3px] sm:px-1.5 py-2'} transition ${code === lang ? 'text-amber-400' : 'text-slate-400 hover:text-amber-400'}`}>
             {LANGS[code].label}
           </Link>
         </React.Fragment>
@@ -3033,7 +3033,7 @@ function HomePage() {
             ].map(p => (
               <a key={p.name} href={p.url} target="_blank" rel="noopener noreferrer"
                 className="bg-slate-900 border border-slate-800 p-6 text-center hover:border-amber-400 transition block group">
-                <p className="text-xs text-slate-500 tracking-[0.3em] mb-4">{p.name.toUpperCase()}</p>
+                <p className="text-xs text-slate-400 tracking-[0.3em] mb-4">{p.name.toUpperCase()}</p>
                 <div className="flex items-center justify-center gap-1 mb-3">
                   {[1,2,3,4,5].map(i => <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />)}
                 </div>
@@ -3062,7 +3062,7 @@ function HomePage() {
                   <p className="text-slate-400 text-sm mb-4 leading-relaxed">{tour.shortDesc}</p>
                   {/* riga info rapida (durata + guests) + CTA check price */}
                   <div className="flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-3 text-[10px] sm:text-xs text-slate-500 tracking-widest">
+                    <div className="flex items-center gap-3 text-[10px] sm:text-xs text-slate-400 tracking-widest">
                       <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {tour.duration.toUpperCase()}</span>
                       <span className="flex items-center gap-1"><Users className="w-3 h-3" /> 1-{tour.maxPeople}</span>
                     </div>
@@ -3223,7 +3223,7 @@ function BoatPhotoGallery() {
 
       {/* counter sotto la gallery se ci sono più foto */}
       {total > 1 && (
-        <p className="text-center text-[10px] text-slate-500 tracking-widest mt-3">{index + 1} / {total}</p>
+        <p className="text-center text-[10px] text-slate-400 tracking-widest mt-3">{index + 1} / {total}</p>
       )}
     </div>
   );
@@ -3255,7 +3255,7 @@ function BoatLayoutSection() {
             onError={() => setImgError(true)} />
         )}
       </div>
-      <p className="text-center text-[10px] text-slate-500 italic mt-3 tracking-wider">{t('boat.layoutCredit')}</p>
+      <p className="text-center text-[10px] text-slate-400 italic mt-3 tracking-wider">{t('boat.layoutCredit')}</p>
     </section>
   );
 }
@@ -3321,18 +3321,18 @@ function BoatPage() {
           <div className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
             <Users className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
             <p className="text-lg sm:text-2xl mb-1 leading-tight">{t('boat.specGuestsValue')}</p>
-            <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{t('boat.specGuestsLabel')}</p>
+            <p className="text-[9px] sm:text-xs text-slate-400 tracking-widest">{t('boat.specGuestsLabel')}</p>
             <p className="text-[8px] sm:text-[10px] text-slate-400 tracking-wider mt-1 sm:mt-2">{t('boat.specGuestsNote')}</p>
           </div>
           <div className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
             <Droplets className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
             <p className="text-lg sm:text-2xl mb-1 leading-tight">{t('boat.specBathValue')}</p>
-            <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{t('boat.specBathLabel')}</p>
+            <p className="text-[9px] sm:text-xs text-slate-400 tracking-widest">{t('boat.specBathLabel')}</p>
           </div>
           <div className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
             <Sun className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
             <p className="text-lg sm:text-2xl mb-1 leading-tight">{t('boat.specBiminiValue')}</p>
-            <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{t('boat.specBiminiLabel')}</p>
+            <p className="text-[9px] sm:text-xs text-slate-400 tracking-widest">{t('boat.specBiminiLabel')}</p>
           </div>
         </div>
       </section>
