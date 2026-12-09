@@ -42,6 +42,7 @@ const fr = {
   'schema.tripName': (name) => `${name} — Excursion privée en bateau`,
   'schema.touristType': 'Excursion privée en bateau',
   'schema.tours': 'Excursions',
+  'schema.offerNote': 'Prix pour le bateau entier (pas par personne), jusqu\u2019à 8 personnes, skipper et carburant inclus.',
 
   // --- prenotazione: passi ---
   'steps.tour': 'EXCURSION',

@@ -44,6 +44,7 @@ const it = {
   'schema.tripName': (name) => `${name} — Tour privato in barca`,
   'schema.touristType': 'Tour privato in barca',
   'schema.tours': 'Tour',
+  'schema.offerNote': 'Prezzo per la barca intera (non a persona), fino a 8 ospiti, skipper e carburante inclusi.',
 
   // --- prenotazione: passi ---
   'steps.tour': 'TOUR',

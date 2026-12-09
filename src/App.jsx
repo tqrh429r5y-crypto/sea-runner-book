@@ -24,6 +24,14 @@ const SITE_URL = 'https://searunner.it';
 // immagine principale usata come anteprima social (Open Graph). deve essere assoluta (URL completa).
 const SITE_OG_IMAGE = `${SITE_URL}/boat-2.webp`;
 const SITE_NAME = 'Sea Runner';
+// identificativi fissi dei dati per Google (@id): collegano tra loro attività, sito e tour di tutte le pagine,
+// così Google e gli assistenti AI capiscono che sono la stessa entità (dic 2026). NON cambiarli.
+const BUSINESS_ID = `${SITE_URL}/#business`;
+const WEBSITE_ID = `${SITE_URL}/#website`;
+// riferimento breve all'attività, usato come "fornitore" nei dati dei tour
+const BUSINESS_REF = { "@type": "TravelAgency", "@id": BUSINESS_ID, "name": "Sea Runner 5 Terre Boat Tours", "url": SITE_URL, "telephone": "+39 348 828 9438" };
+// slug dei tour nell'ordine del sito (per l'elenco dei tour nei dati per Google)
+const SCHEMA_TOUR_SLUGS = ['cinque-terre', 'portofino', 'golfo-dei-poeti', 'half-day', 'sunset', 'tailored'];
 
 // indirizzo completo di una pagina nella lingua indicata (es. '/boat', 'it' → https://searunner.it/it/boat)
 function absUrl(path, lang) {
@@ -308,6 +316,7 @@ function TourCardImage({ tour, large = false }) {
           className="w-full h-full"
           style={{ objectFit: 'cover', objectPosition: 'center' }}
           loading={large ? 'eager' : 'lazy'}
+          fetchpriority={large ? 'high' : undefined}
           onError={(e) => { e.target.style.display = 'none'; }}
         />
       </div>
@@ -518,7 +527,7 @@ function BookingApp() {
   const navigate = useNavigate();
   const { slug } = useParams(); // slug del tour dall'URL /booking/:slug (undefined su /booking)
   // lingua della pagina (/it/booking → italiano). t = testi, p = indirizzi con prefisso lingua, tr = testi del tour
-  const { lang, t, p, tr, locale, formLang } = useLang();
+  const { lang, t, p, tr, locale, formLang, htmlLang } = useLang();
   // percorso senza prefisso lingua (/it/booking/sunset → /booking/sunset)
   const bookingPath = stripLang(bookingLocation.pathname);
   // pagina di conferma con URL dedicato (/booking/thank-you), usata per il tracking conversioni Google Ads
@@ -1729,31 +1738,54 @@ ${customerData.notes || 'No special requests'}
   const tourTripSchema = selectedTour ? {
     "@context": "https://schema.org",
     "@type": "TouristTrip",
+    "@id": `${absUrl(`/booking/${selectedTour.slug}`, lang)}#trip`,
     "name": t('schema.tripName', lt.name),
+    "url": absUrl(`/booking/${selectedTour.slug}`, lang),
+    "inLanguage": htmlLang,
     "description": lt.longDesc,
     "image": selectedTour.cardImage ? `${SITE_URL}${selectedTour.cardImage}` : SITE_OG_IMAGE,
     "touristType": t('schema.touristType'),
-    "itinerary": lt.itinerary ? lt.itinerary.map((stop, i) => ({
-      "@type": "Place",
-      "name": stop.place,
-      "description": stop.note,
-      "position": i + 1
-    })) : undefined,
-    "provider": {
-      "@type": "TravelAgency",
-      "name": "Sea Runner 5 Terre Boat Tours",
-      "url": SITE_URL,
-      "telephone": "+39 348 828 9438"
-    },
+    // itinerario come elenco ordinato (forma consigliata da schema.org per TouristTrip)
+    "itinerary": lt.itinerary ? {
+      "@type": "ItemList",
+      "numberOfItems": lt.itinerary.length,
+      "itemListElement": lt.itinerary.map((stop, i) => ({
+        "@type": "ListItem",
+        "position": i + 1,
+        "item": { "@type": "Place", "name": stop.place, "description": stop.note }
+      }))
+    } : undefined,
+    "provider": BUSINESS_REF,
     // tour su misura (Tailored): prezzo su richiesta → nessuna offerta con prezzo
     "offers": selectedTour.isCustom ? undefined : {
       "@type": "Offer",
       "price": selectedTour.basePrice,
       "priceCurrency": "EUR",
+      // prezzo per la barca intera (non a persona), fino a 8 ospiti, IVA inclusa: solo per Google, invisibile
+      "description": t('schema.offerNote'),
+      "eligibleQuantity": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 8, "unitText": "guests" },
+      "priceSpecification": { "@type": "PriceSpecification", "price": selectedTour.basePrice, "priceCurrency": "EUR", "valueAddedTaxIncluded": true },
+      "seller": { "@id": BUSINESS_ID },
       "availability": "https://schema.org/InStock",
       "validFrom": new Date().toISOString().split('T')[0],
       "url": absUrl(`/booking/${selectedTour.slug}`, lang)
     }
+  } : null;
+
+  // pagina /booking senza tour: elenco dei 6 tour per Google e per le IA (dic 2026)
+  const toursListSchema = !selectedTour ? {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": t('schema.tours'),
+    "itemListElement": SCHEMA_TOUR_SLUGS.map((slug, i) => {
+      const tour = tours.find(x => x.slug === slug);
+      return {
+        "@type": "ListItem",
+        "position": i + 1,
+        "url": absUrl(`/booking/${slug}`, lang),
+        "name": tour ? tr(tour).name : slug
+      };
+    })
   } : null;
 
   // breadcrumb per il booking — appare solo se c'è un tour selezionato (deep link).
@@ -1783,6 +1815,13 @@ ${customerData.notes || 'No special requests'}
         <Helmet>
           <script type="application/ld+json">
             {JSON.stringify(tourTripSchema)}
+          </script>
+        </Helmet>
+      )}
+      {toursListSchema && (
+        <Helmet>
+          <script type="application/ld+json">
+            {JSON.stringify(toursListSchema)}
           </script>
         </Helmet>
       )}
@@ -2798,7 +2837,7 @@ function HomeVideoSection() {
 }
 // ============ HOMEPAGE (route /) ============
 function HomePage() {
-  const { t, p, tr } = useLang();
+  const { t, p, tr, lang, htmlLang } = useLang();
   // dati strutturati JSON-LD per Google: dichiarano "questa è un'attività turistica nautica
   // con sede in italia, ecco prezzi/contatti/zona/recensioni". questi dati permettono a google
   // di mostrare rich snippets (stelle, prezzo da, indirizzo) direttamente nei risultati di ricerca.
@@ -2809,12 +2848,14 @@ function HomePage() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "TravelAgency",
+    "@id": BUSINESS_ID,
     "name": "Sea Runner 5 Terre Boat Tours",
     "alternateName": "Sea Runner",
     "description": t('home.schemaDescription'),
     "url": SITE_URL,
-    "image": SITE_OG_IMAGE,
-    "logo": `${SITE_URL}/logo.webp`,
+    "image": [SITE_OG_IMAGE, `${SITE_URL}/boat-1.webp`, `${SITE_URL}/boat-3.webp`],
+    // logo quadrato (onde + scritta), più adatto a Google del logo orizzontale del sito
+    "logo": { "@type": "ImageObject", "url": `${SITE_URL}/logo-square.png`, "width": 512, "height": 512 },
     "telephone": "+39 348 828 9438",
     "email": "searunnerprenotazioni@gmail.com",
     "priceRange": "€€€",
@@ -2844,6 +2885,20 @@ function HomePage() {
     ],
     "hasMap": "https://www.google.com/maps/search/?api=1&query=Sea%20Runner%205%20Terre%20Boat%20Tours&query_place_id=ChIJfeTlhgX91BIRivaPPRJpeuo",
     "availableLanguage": ["Italian", "English", "French"],
+    // stessi orari del profilo Google (tutti i giorni 05:00–24:00)
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "05:00",
+      "closes": "23:59"
+    }],
+    "founder": { "@type": "Person", "name": "Marco Bulgheresi", "jobTitle": "Captain" },
+    "knowsAbout": ["Cinque Terre", "Portofino", "Portovenere", "Golfo dei Poeti", "Palmaria", "La Spezia cruise port", "Private boat tours"],
+    // i 6 tour, collegati alle loro pagine (stessi @id dei dati delle pagine dei tour)
+    "makesOffer": SCHEMA_TOUR_SLUGS.map(slug => ({
+      "@type": "Offer",
+      "itemOffered": { "@type": "TouristTrip", "@id": `${absUrl(`/booking/${slug}`, lang)}#trip`, "url": absUrl(`/booking/${slug}`, lang) }
+    })),
     // aggregateRating rimosso (ott 2026): google non mostra stelle per recensioni dichiarate dall'azienda stessa
     // sameAs: link a tutti i profili "esterni" della stessa azienda.
     // questo aiuta google a confermare che sito + google business + tripadvisor + instagram sono la stessa entità.
@@ -2854,6 +2909,18 @@ function HomePage() {
       "https://www.tripadvisor.it/AttractionProductReview-g187824-d25176464-Cinque_Terre_and_Portovenere_Private_Boat_Tour_from_La_Spezia-La_Spezia_Province_o.html",
       "https://www.google.com/maps/search/?api=1&query=Sea%20Runner%205%20Terre%20Boat%20Tours&query_place_id=ChIJfeTlhgX91BIRivaPPRJpeuo"
     ]
+  };
+
+  // nome del sito per Google (il nome che compare sopra il risultato): "Sea Runner" (dic 2026)
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": WEBSITE_ID,
+    "name": "Sea Runner",
+    "alternateName": ["Sea Runner 5 Terre Boat Tours", "searunner.it"],
+    "url": `${SITE_URL}/`,
+    "inLanguage": htmlLang,
+    "publisher": { "@id": BUSINESS_ID }
   };
 
   return (
@@ -2867,6 +2934,11 @@ function HomePage() {
         <script type="application/ld+json">
           {JSON.stringify(localBusinessSchema)}
         </script>
+        <script type="application/ld+json">
+          {JSON.stringify(websiteSchema)}
+        </script>
+        {/* la foto di sfondo in alto è il primo elemento grande: la chiediamo subito (più veloce) */}
+        <link rel="preload" as="image" href="/boat-2-hero.webp" fetchpriority="high" />
       </Helmet>
       <SharedNav />
 
@@ -2875,7 +2947,7 @@ function HomePage() {
         {/* background: foto sfocata della barca + gradiente blu per leggibilità */}
         <div className="absolute inset-0"
           style={{
-            backgroundImage: 'url(/boat-2.webp)',
+            backgroundImage: 'url(/boat-2-hero.webp)', // versione leggera: la foto è sfocata, a schermo non cambia nulla
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             filter: 'blur(8px) brightness(0.6)',
@@ -3107,7 +3179,8 @@ function BoatPhotoGallery() {
         <img src={photos[index].src} alt={alts[index] || photos[index].alt || photos[index].caption || t('boat.photoFallbackAlt', index + 1)}
           className="block w-auto h-auto max-w-full"
           style={{ maxHeight: 'min(60vh, 550px)' }}
-          loading="lazy"
+          loading={index === 0 ? 'eager' : 'lazy'}
+          fetchpriority={index === 0 ? 'high' : undefined}
           onError={(e) => { e.target.style.display = 'none'; }} />
 
         {photos[index].caption && (
@@ -3170,6 +3243,7 @@ function BoatLayoutSection() {
           </div>
         ) : (
           <img src="/plani.webp" alt={t('boat.layoutAlt')}
+            width="1414" height="970" loading="lazy"
             className="w-full h-auto"
             onError={() => setImgError(true)} />
         )}

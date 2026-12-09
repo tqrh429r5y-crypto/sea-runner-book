@@ -43,6 +43,7 @@ const en = {
   'schema.tripName': (name) => `${name} — Private Boat Tour`,
   'schema.touristType': 'Private boat tour',
   'schema.tours': 'Tours',
+  'schema.offerNote': 'Price for the whole private boat (not per person), up to 8 guests, skipper and fuel included.',
 
   // --- prenotazione: passi ---
   'steps.tour': 'TOUR',
