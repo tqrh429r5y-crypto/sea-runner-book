@@ -3087,7 +3087,8 @@ function HomePage() {
       <section className="border-t border-slate-800 py-14 sm:py-20 bg-slate-900/30">
         <div className="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
           <div className="aspect-[4/3] bg-slate-800 overflow-hidden relative" style={{ backgroundColor: '#0b3d7e' }}>
-            <img src="/boat-1.webp" alt={t('home.boatImageAlt')}
+            <img src="/boat-1.webp" srcSet="/boat-1-small.webp 1000w, /boat-1.webp 1737w"
+              sizes="(max-width: 768px) 100vw, 470px" alt={t('home.boatImageAlt')}
               className="w-full h-full"
               style={{ objectFit: 'cover', objectPosition: 'center' }}
               loading="lazy" />
@@ -3140,15 +3141,16 @@ function HomePage() {
 // ============ BOAT PHOTO GALLERY ============
 // gallery scorribile della barca. quando avremo le foto reali basta sostituire
 // l'array BOAT_PHOTOS con i path delle immagini su github (es. '/boat-1.webp')
+// small = versione leggera per telefono (il browser sceglie da solo con srcSet/sizes)
 // ordine pensato: apro con le 2 esterne più spettacolari (faro + vista dall'alto),
 // poi dettagli interni, poi chiudo con la foto "esperienza" del tavolo al tramonto
 const BOAT_PHOTOS = [
-  { src: '/boat-1.webp', alt: 'Sea Runner private boat at Tino island lighthouse, Cinque Terre' },
-  { src: '/boat-2.webp', alt: 'Cap Camarat 9.0 WA Sea Runner cruising the Italian Riviera' },
-  { src: '/boat-3.webp', alt: 'Sea Runner boat aerial view over the Golfo dei Poeti' },
-  { src: '/bathroom.webp', alt: 'Bathroom on board Sea Runner Cap Camarat 9.0 WA' },
-  { src: '/fridge.webp', alt: 'Solar-powered fridge on board Sea Runner private boat' },
-  { src: '/sunset-table.webp', alt: 'Sunset aperitivo at the table on Sea Runner private boat tour' },
+  { src: '/boat-1.webp', small: '/boat-1-small.webp 1000w, /boat-1.webp 1737w', sizes: '(max-width: 640px) 100vw, 830px', alt: 'Sea Runner private boat at Tino island lighthouse, Cinque Terre' },
+  { src: '/boat-2.webp', small: '/boat-2-small.webp 1000w, /boat-2.webp 1877w', sizes: '(max-width: 640px) 100vw, 830px', alt: 'Cap Camarat 9.0 WA Sea Runner cruising the Italian Riviera' },
+  { src: '/boat-3.webp', small: '/boat-3-small.webp 700w, /boat-3.webp 1319w', sizes: '(max-width: 640px) 60vw, 440px', alt: 'Sea Runner boat aerial view over the Golfo dei Poeti' },
+  { src: '/bathroom.webp', small: '/bathroom-small.webp 700w, /bathroom.webp 1155w', sizes: '(max-width: 640px) 60vw, 370px', alt: 'Bathroom on board Sea Runner Cap Camarat 9.0 WA' },
+  { src: '/fridge.webp', small: '/fridge-small.webp 700w, /fridge.webp 1155w', sizes: '(max-width: 640px) 60vw, 370px', alt: 'Solar-powered fridge on board Sea Runner private boat' },
+  { src: '/sunset-table.webp', small: '/sunset-table-small.webp 1000w, /sunset-table.webp 1920w', sizes: '(max-width: 640px) 100vw, 830px', alt: 'Sunset aperitivo at the table on Sea Runner private boat tour' },
 ];
 
 function BoatPhotoGallery() {
@@ -3180,7 +3182,8 @@ function BoatPhotoGallery() {
           max-height scala in base al device per evitare che foto verticali diventino giganti su mobile */}
       <div className="bg-slate-900 border border-slate-800 relative overflow-hidden flex items-center justify-center"
         style={{ maxHeight: 'min(60vh, 550px)', minHeight: '240px' }}>
-        <img src={photos[index].src} alt={alts[index] || photos[index].alt || photos[index].caption || t('boat.photoFallbackAlt', index + 1)}
+        <img src={photos[index].src} srcSet={photos[index].small} sizes={photos[index].small ? photos[index].sizes : undefined}
+          alt={alts[index] || photos[index].alt || photos[index].caption || t('boat.photoFallbackAlt', index + 1)}
           className="block w-auto h-auto max-w-full"
           style={{ maxHeight: 'min(60vh, 550px)' }}
           loading={index === 0 ? 'eager' : 'lazy'}
