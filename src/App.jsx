@@ -278,7 +278,7 @@ function ItineraryTimeline({ itinerary, accentColor = '#d4a355', footnote = '' }
               )}
               <div className="absolute w-4 h-4 rounded-full" style={{ left: '-38px', top: '4px', backgroundColor: accentColor }}></div>
               <div>
-                <h4 className="text-white text-sm sm:text-base leading-tight" style={{ fontFamily: 'Georgia, serif', fontWeight: 600 }}>{stop.place}</h4>
+                <h2 className="text-white text-sm sm:text-base leading-tight" style={{ fontFamily: 'Georgia, serif', fontWeight: 600 }}>{stop.place}</h2>
                 {stop.note && <p className="text-slate-400 text-[11px] sm:text-xs mt-0.5 sm:mt-1">{stop.note}</p>}
               </div>
             </div>
@@ -294,7 +294,11 @@ function ItineraryTimeline({ itinerary, accentColor = '#d4a355', footnote = '' }
 
 // ============ TOUR CARD IMAGE ============
 // testo alternativo (alt) delle foto dei tour: uguale al testo scritto nell'immagine + breve contesto (SEO)
-const tourImageAlt = (tour, lang = 'en') => tour.imageTitle ? `${tour.imageTitle}${translate(lang, 'tour.altSuffix')}` : tour.name;
+// dic 2026: in italiano e francese l'alt usa il titolo tradotto del tour (h1), così Google Immagini lo trova nella lingua giusta
+const tourImageAlt = (tour, lang = 'en') => {
+  if (lang !== 'en' && tour.h1) return `${tour.h1} – La Spezia`;
+  return tour.imageTitle ? `${tour.imageTitle}${translate(lang, 'tour.altSuffix')}` : tour.name;
+};
 
 function TourCardImage({ tour, large = false }) {
   const { lang } = useLang();
@@ -2226,7 +2230,7 @@ ${customerData.notes || 'No special requests'}
             <div className="mt-14 sm:mt-20 pt-10 border-t border-slate-800">
               <div className="text-center mb-8">
                 <p className="text-amber-400 text-[10px] sm:text-xs tracking-[0.4em] mb-3">{t('step2.changedMind')}</p>
-                <h3 className="text-xl sm:text-2xl text-white mb-2">{t('step2.otherTours')}</h3>
+                <h2 className="text-xl sm:text-2xl text-white mb-2">{t('step2.otherTours')}</h2>
                 <div className="w-12 h-px bg-amber-400/50 mx-auto"></div>
               </div>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -3233,7 +3237,7 @@ function BoatLayoutSection() {
     <section className="max-w-4xl mx-auto px-4 mb-16">
       <div className="text-center mb-8">
         <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('boat.layoutKicker')}</p>
-        <h3 className="text-2xl mb-2">{t('boat.layoutTitle')}</h3>
+        <h2 className="text-2xl mb-2">{t('boat.layoutTitle')}</h2>
         <div className="w-16 h-px bg-amber-400/50 mx-auto"></div>
       </div>
       <div className="bg-white p-6 md:p-10">
@@ -3336,7 +3340,7 @@ function BoatPage() {
           {/* silenzio */}
           <div>
             <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('boat.silenceKicker')}</p>
-            <h3 className="text-xl sm:text-2xl mb-3">{t('boat.silenceTitle')}</h3>
+            <h2 className="text-xl sm:text-2xl mb-3">{t('boat.silenceTitle')}</h2>
             <p className="text-slate-300 leading-relaxed">
               {t('boat.silenceText')}
             </p>
@@ -3345,7 +3349,7 @@ function BoatPage() {
           {/* comfort navigazione */}
           <div className="pt-7 sm:pt-10 border-t border-slate-800">
             <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('boat.cruisingKicker')}</p>
-            <h3 className="text-xl sm:text-2xl mb-3">{t('boat.cruisingTitle')}</h3>
+            <h2 className="text-xl sm:text-2xl mb-3">{t('boat.cruisingTitle')}</h2>
             <p className="text-slate-300 leading-relaxed">
               {t('boat.cruisingText')}
             </p>
@@ -3354,7 +3358,7 @@ function BoatPage() {
           {/* ombra */}
           <div className="pt-7 sm:pt-10 border-t border-slate-800">
             <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('boat.shadeKicker')}</p>
-            <h3 className="text-xl sm:text-2xl mb-3">{t('boat.shadeTitle')}</h3>
+            <h2 className="text-xl sm:text-2xl mb-3">{t('boat.shadeTitle')}</h2>
             <p className="text-slate-300 leading-relaxed">
               {t('boat.shadeText')}
             </p>
@@ -3363,7 +3367,7 @@ function BoatPage() {
           {/* comfort bordo */}
           <div className="pt-7 sm:pt-10 border-t border-slate-800">
             <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('boat.comfortKicker')}</p>
-            <h3 className="text-xl sm:text-2xl mb-3">{t('boat.comfortTitle')}</h3>
+            <h2 className="text-xl sm:text-2xl mb-3">{t('boat.comfortTitle')}</h2>
             <p className="text-slate-300 leading-relaxed">
               {t('boat.comfortText')}
             </p>
