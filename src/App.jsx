@@ -3296,7 +3296,7 @@ function AboutPage() {
           <h1 className="text-3xl sm:text-4xl md:text-5xl mb-5">{t('about.h1')}</h1>
           <div className="w-20 sm:w-24 h-px bg-amber-400 mx-auto"></div>
         </div>
-        <img src="/boat-1-1000.webp" srcSet="/boat-1-1000.webp 1000w, /boat-1.webp 1737w" sizes="(min-width: 768px) 768px, 100vw"
+        <img src="/boat-1-small.webp" srcSet="/boat-1-small.webp 1000w, /boat-1.webp 1737w" sizes="(min-width: 768px) 768px, 100vw"
           alt="Sea Runner II, Jeanneau Cap Camarat 9.0 WA, Cinque Terre" width="1737" height="1158"
           className="w-full h-auto mb-8 sm:mb-10 border border-slate-800" fetchpriority="high" />
         <div className="space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed">
