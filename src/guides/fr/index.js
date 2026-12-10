@@ -1,0 +1,8 @@
+// ============ ELENCO DELLE GUIDE IN FRANCESE (searunner.it/fr/guides) ============
+// Ogni guida tradotta è un file JSON in questa cartella, con lo stesso formato di quelle inglesi più:
+//   "slug": lo slug francese (es. "balade-en-bateau-portovenere") → indirizzo /fr/guides/<slug>
+//   "translationOf": lo slug della guida inglese di cui è la traduzione (serve per hreflang e per il selettore lingua)
+// Per pubblicarla: aggiungere qui UNA riga con lo slug francese, poi npm run guides:sync.
+// Finché l'elenco è vuoto non esiste nessuna pagina /fr/guides (e nessun link GUIDES nel piè di pagina francese).
+export default [
+];

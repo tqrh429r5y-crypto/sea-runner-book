@@ -16,3 +16,11 @@ export function render(url) {
   );
   return { html, helmet: helmetContext.helmet };
 }
+
+// indirizzi delle guide in tutte le lingue che ne hanno (/guides, /it/guide, /fr/guides + una pagina per guida):
+// il prerender li prepara tutti in automatico (presi dagli elenchi src/guides/<lingua>/index.js)
+import { GUIDE_LANGS, getGuides, guidePath } from './guides/index.js';
+export const GUIDE_ROUTES = GUIDE_LANGS.flatMap(lang => {
+  const list = getGuides(lang);
+  return list.length ? [guidePath(lang), ...list.map(g => guidePath(lang, g.slug))] : [];
+});

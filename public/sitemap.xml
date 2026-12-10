@@ -610,5 +610,144 @@
     </image:image>
   </url>
 
+  <!-- GUIDE (generato da: npm run guides:sync — non modificare a mano) -->
+  <url>
+    <loc>https://searunner.it/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/la-spezia-cruise-port-cinque-terre</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/la-spezia-cruise-port-cinque-terre"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/la-spezia-cruise-port-cinque-terre"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/vernazza.webp</image:loc>
+      <image:title>Vernazza seen from above: the harbour, the breakwater and the colourful houses of the Cinque Terre</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/portovenere-boat-tour</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/portovenere-boat-tour"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/portovenere-boat-tour"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/boat-1.webp</image:loc>
+      <image:title>Sea Runner, a private Cap Camarat 9.0 WA boat, below the cliffs and lighthouse of the Gulf of Poets</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/la-spezia-boat-tour</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/la-spezia-boat-tour"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/la-spezia-boat-tour"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/boat-3.webp</image:loc>
+      <image:title>Sea Runner private boat seen from above, with its sun pad and table, sailing on calm water</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-day-trip-from-tuscany</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-day-trip-from-tuscany"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-day-trip-from-tuscany"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/riomaggiore.webp</image:loc>
+      <image:title>Riomaggiore harbour with small fishing boats and colourful tower houses</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-without-crowds</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-without-crowds"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-without-crowds"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/hidden-cove.webp</image:loc>
+      <image:title>A narrow, quiet cove with clear water between green cliffs on the Ligurian coast</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-boat-or-train</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-boat-or-train"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-boat-or-train"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/cinque-terre-cliffs.webp</image:loc>
+      <image:title>Colourful houses on the cliffs of the Cinque Terre above clear turquoise water, seen from the sea</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/food-cinque-terre-la-spezia</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/food-cinque-terre-la-spezia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/food-cinque-terre-la-spezia"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/sunset-table.webp</image:loc>
+      <image:title>A couple sharing local food and wine at the table on board at sunset</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/sunset-boat-tour-la-spezia</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/sunset-boat-tour-la-spezia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/sunset-boat-tour-la-spezia"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/portovenere-sunset.webp</image:loc>
+      <image:title>Sunset over Portovenere and the church of San Pietro, seen from the wake of a boat</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/portofino-by-boat-from-la-spezia</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/portofino-by-boat-from-la-spezia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/portofino-by-boat-from-la-spezia"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/san-fruttuoso.webp</image:loc>
+      <image:title>San Fruttuoso: the Doria tower, the abbey and the small beach in their cove near Portofino</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/best-time-to-visit-cinque-terre</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/best-time-to-visit-cinque-terre"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/best-time-to-visit-cinque-terre"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/manarola.webp</image:loc>
+      <image:title>Manarola on its cliff above the sea, with bougainvillea in the foreground</image:title>
+    </image:image>
+  </url>
 
 </urlset>

@@ -2,6 +2,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { BrowserRouter, Routes, Route, Link, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { HelmetProvider, Helmet } from 'react-helmet-async';
 import { createClient } from '@supabase/supabase-js';
+import { GuidesIndexPage, GuidePage } from './guides/GuidePages.jsx';
+import { GUIDE_BASE, guidePath, parseGuidePath, getGuide, guideInLang, hasGuides } from './guides/index.js';
 import { useLang, LANGS, LANG_CODES, stripLang, localizePath, switchLangPath, translate } from './i18n/index.js';
 import { Calendar, Clock, Users, MapPin, Check, Wine, Utensils, Lock, LogOut, X, CheckCircle, XCircle, Globe, Sparkles, Info, Edit2, Save, Euro, Sunset, Sun, AlertCircle, Accessibility, RefreshCw, Menu, Anchor, Phone, Mail, Star, Droplets, Umbrella, ChevronLeft, ChevronRight, ChevronDown } from 'lucide-react';
 
@@ -32,10 +34,17 @@ function absUrl(path, lang) {
 
 // path = indirizzo SENZA prefisso di lingua ('/boat'): il prefisso (/it) lo aggiunge da solo.
 // hreflang: dice a Google quale versione mostrare in base alla lingua di chi cerca (x-default = inglese).
-function SEOMetadata({ title, description, image, imageWidth = 1877, imageHeight = 1251, path = '/', type = 'website' }) {
+// langs: lingue in cui la pagina esiste (default: tutte).
+// alternates: per le pagine con indirizzi diversi in ogni lingua (le guide hanno slug tradotti):
+//   elenco già pronto [{ hrefLang, href }] (con x-default) + canonical = indirizzo completo della pagina.
+function SEOMetadata({ title, description, image, imageWidth = 1877, imageHeight = 1251, path = '/', type = 'website', langs = LANG_CODES, alternates, canonical }) {
   const { lang, htmlLang, ogLocale } = useLang();
   const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
-  const fullUrl = absUrl(path, lang);
+  const fullUrl = canonical || absUrl(path, lang);
+  const altLinks = alternates || [
+    ...langs.map(code => ({ hrefLang: LANGS[code].htmlLang, href: absUrl(path, code) })),
+    { hrefLang: 'x-default', href: absUrl(path, 'en') },
+  ];
   const ogImage = image || SITE_OG_IMAGE;
   return (
     <Helmet>
@@ -61,10 +70,9 @@ function SEOMetadata({ title, description, image, imageWidth = 1877, imageHeight
       <meta property="og:locale" content={ogLocale} />
 
       {/* versioni nelle altre lingue */}
-      {LANG_CODES.map(code => (
-        <link key={code} rel="alternate" hrefLang={LANGS[code].htmlLang} href={absUrl(path, code)} />
+      {altLinks.map(a => (
+        <link key={a.hrefLang} rel="alternate" hrefLang={a.hrefLang} href={a.href} />
       ))}
-      <link rel="alternate" hrefLang="x-default" href={absUrl(path, 'en')} />
 
       {/* twitter card */}
       <meta name="twitter:card" content="summary_large_image" />
@@ -233,11 +241,12 @@ function whatsappLink(prefilledMessage = '') {
 }
 
 // bottone floating whatsapp visibile in tutte le pagine cliente
-function WhatsAppFloatingButton({ message }) {
+// compact: su telefono più piccolo e più vicino all'angolo (pagine di lettura: le guide), così copre meno testo
+function WhatsAppFloatingButton({ message, compact = false }) {
   const { t } = useLang();
   return (
     <a href={whatsappLink(message || t('wa.default'))} target="_blank" rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-[60] bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-lg hover:shadow-xl transition-all p-4 flex items-center justify-center group"
+      className={`fixed ${compact ? 'bottom-4 right-4 p-3 sm:bottom-6 sm:right-6 sm:p-4' : 'bottom-6 right-6 p-4'} z-[60] bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-lg hover:shadow-xl transition-all flex items-center justify-center group`}
       style={{ boxShadow: '0 4px 20px rgba(37, 211, 102, 0.4)' }}
       title={t('wa.title')}
       aria-label={t('wa.aria')}>
@@ -2532,12 +2541,21 @@ function LanguageSwitcher({ className = '', large = false }) {
   const { pathname, search, hash } = useLocation();
   // dalla pagina di conferma si torna alla scelta tour (la conferma non ha senso ricaricata)
   const base = stripLang(pathname) === '/booking/thank-you' ? p('/booking') : pathname;
+  // guide (indirizzi diversi per lingua): la stessa guida nell'altra lingua se tradotta,
+  // altrimenti l'elenco delle guide di quella lingua (se ne ha), altrimenti la home
+  const gp = parseGuidePath(pathname);
+  const guideTarget = (code) => {
+    const same = gp.slug ? guideInLang(getGuide(gp.lang, gp.slug), code) : null;
+    if (same) return guidePath(code, same.slug);
+    return hasGuides(code) ? guidePath(code) : localizePath('/', code);
+  };
+  const target = (code) => (gp ? guideTarget(code) : switchLangPath(base, search, hash, code));
   return (
     <div className={`items-center ${large ? 'text-sm tracking-[0.2em]' : 'text-[10px] sm:text-[11px] tracking-[0.1em] sm:tracking-[0.2em]'} ${className}`} role="group" aria-label={t('nav.language')}>
       {LANG_CODES.map((code, i) => (
         <React.Fragment key={code}>
           {i > 0 && <span className="text-slate-700" aria-hidden="true">|</span>}
-          <Link to={switchLangPath(base, search, hash, code)} hrefLang={LANGS[code].htmlLang} lang={LANGS[code].htmlLang}
+          <Link to={target(code)} hrefLang={LANGS[code].htmlLang} lang={LANGS[code].htmlLang}
             title={LANGS[code].name} aria-current={code === lang ? 'true' : undefined}
             className={`${large ? 'px-3 py-2' : 'px-[3px] sm:px-1.5 py-2'} transition ${code === lang ? 'text-amber-400' : 'text-slate-500 hover:text-amber-400'}`}>
             {LANGS[code].label}
@@ -3317,7 +3335,7 @@ function BoatPage() {
 
 
 // ============ PAGINA PER I CROCIERISTI (route /shore-excursion, /it/shore-excursion, /fr/shore-excursion) ============
-// pagina breve per chi arriva a La Spezia in crociera (lavoro 6.13): incontro vicino al terminal (~7 minuti a piedi),
+// pagina breve per chi arriva a La Spezia in crociera (lavoro 6.13): incontro vicino al terminal (~5 minuti a piedi),
 // rientro al porto con largo anticipo, quali tour stanno nei tempi della nave. Testi in src/i18n (chiavi 'cruise.*').
 // Regole di scrittura del 18/11: niente prezzi, niente elenco del non incluso, "possibilità di scendere a terra".
 // ⚠️ è una pagina già pronta (prerender): se si cambia l'indirizzo aggiornare anche scripts/prerender.mjs,
@@ -3460,7 +3478,7 @@ function CruisePage() {
 // telefono e Instagram del footer, cliccabili (usato da entrambi i footer: prenotazione e resto del sito)
 // link nel piè di pagina: i 6 tour, la barca, le FAQ, email, WhatsApp e recensioni Google (analisi del 16/11, B9)
 function FooterLinks() {
-  const { t, p, tr } = useLang();
+  const { t, p, tr, lang } = useLang();
   const cls = 'hover:text-amber-400 transition';
   return (
     <nav className="mt-5 text-[10px] text-slate-400 tracking-widest leading-loose" aria-label="Footer">
@@ -3477,6 +3495,8 @@ function FooterLinks() {
         <span aria-hidden="true"> · </span>
         <Link to={p('/shore-excursion')} className={cls}>{t('footer.cruise')}</Link>
         <span aria-hidden="true"> · </span>
+        {/* guide: link solo nelle lingue che hanno almeno una guida (src/guides/<lingua>/index.js) */}
+        {hasGuides(lang) && <><Link to={guidePath(lang)} className={cls}>{t('guides.footer')}</Link><span aria-hidden="true"> · </span></>}
         <Link to={p('/#faq')} className={cls}>{t('footer.faq')}</Link>
         <span aria-hidden="true"> · </span>
         <a href="mailto:searunnerprenotazioni@gmail.com" className={cls}>EMAIL</a>
@@ -3952,6 +3972,14 @@ function AppRoutes({ helmetContext } = {}) {
             </React.Fragment>
           );
         })}
+        {/* guide: /guides (en), /it/guide, /fr/guides — vedi src/guides/paths.js.
+            Una lingua senza guide mostra "pagina non trovata" (le pagine controllano da sole). */}
+        {LANG_CODES.filter(code => GUIDE_BASE[code]).map(code => (
+          <React.Fragment key={`guides-${code}`}>
+            <Route path={GUIDE_BASE[code]} element={<GuidesIndexPage />} />
+            <Route path={`${GUIDE_BASE[code]}/:slug`} element={<GuidePage />} />
+          </React.Fragment>
+        ))}
         {/* indirizzi inesistenti: pagina "non trovata" (prima mostravano la home) */}
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
@@ -3975,3 +4003,5 @@ export default function SeaRunnerApp() {
 // esportiamo i pezzi che servono all'entry di prerender (vedi src/main.jsx):
 // AppRoutes (l'app senza router) così l'entry di build può avvolgerla nello StaticRouter.
 export { AppRoutes };
+// usati dalle pagine delle guide (src/guides/GuidePages.jsx)
+export { SEOMetadata, SharedNav, SharedFooter, WhatsAppFloatingButton, WhatsAppIcon, whatsappLink, initialTours, tourImageAlt, NotFoundPage, SITE_URL, SITE_NAME };
