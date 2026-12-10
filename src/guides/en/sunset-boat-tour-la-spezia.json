@@ -1,0 +1,118 @@
+{
+  "slug": "sunset-boat-tour-la-spezia",
+  "category": "Experience guide",
+  "title": "Sunset in the Cinque Terre: Why It's Best Seen from a Boat",
+  "seoTitle": "Cinque Terre Sunset Boat Tour: When & Where to Go",
+  "metaDescription": "Where the sun sets over the Cinque Terre and Gulf of Poets, at what time each month, and what a private sunset cruise with aperitivo on board is really like.",
+  "excerpt": "Sunset times month by month, the best viewpoints on land and at sea, and what a private sunset boat tour with aperitivo on board is really like.",
+  "readMinutes": 7,
+  "updated": "2026-12-09",
+  "heroImage": "sunset",
+  "heroAlt": "Cinque Terre sunset boat tour: the coast near Portovenere in golden evening light, seen from a private boat",
+  "quickAnswer": "On the Cinque Terre coast the sun sets latest in late June, at about 21:08, and before 17:00 in late November and December. The west-facing cliffs of Palmaria, Portovenere and Tino catch the last light, best seen from the water. A private Cinque Terre sunset boat tour lasts about 3.5 hours, with an aperitivo and local wines on board.",
+  "keyFacts": [
+    { "label": "Latest sunset", "value": "About 21:08 (late June)" },
+    { "label": "Sunset tour", "value": "About 3.5 hours" },
+    { "label": "On board", "value": "Aperitivo and local wines" },
+    { "label": "Guests", "value": "Up to 8, your group only" }
+  ],
+  "intro": [
+    "From spring to autumn, the sun goes down over the open sea west of the Gulf of La Spezia, and the coast of the Cinque Terre (the “Five Lands”) turns amber and rose. It is one of the finest sights in Liguria, and one of the hardest to enjoy in peace from a crowded village terrace.",
+    "We are Captain Marco and Paola, and we run private sunset tours on this water. This guide explains when the sun sets each month, where to watch it from land and from the sea, and what a Cinque Terre sunset boat tour is really like, including what happens when the weather does not play along."
+  ],
+  "sections": [
+    {
+      "id": "sunset-times",
+      "h2": "What time is sunset in the Cinque Terre?",
+      "blocks": [
+        { "type": "p", "text": "It changes by more than four hours over the year. These are approximate times for La Spezia on the 21st of each month; the Cinque Terre villages are just up the coast, so the same times work for them." },
+        { "type": "table", "head": ["Month", "Sunset (21st, approx.)", "What it means for a boat tour"], "rows": [
+          ["January", "17:16", "Outside our boat season"],
+          ["February", "17:58", "Outside our boat season"],
+          ["March", "18:33", "Our season begins; clocks go forward at the end of the month"],
+          ["April", "20:12", "Longer evenings arrive with summer time"],
+          ["May", "20:47", "Start time set around the sunset"],
+          ["June", "**21:08**", "Latest sunsets of the year; the standard 17:30–21:00 timing fits"],
+          ["July", "20:57", "The standard 17:30–21:00 timing fits"],
+          ["August", "20:16", "Start time set around the sunset"],
+          ["September", "19:17", "Start time set around the sunset; sea still about 24 °C (75 °F)"],
+          ["October", "18:27", "About an hour earlier once the clocks go back late in the month"],
+          ["November", "16:49", "The end of our season"],
+          ["December", "16:45", "Outside our boat season"]
+        ] },
+        { "type": "p", "text": "Times include summer time, which ran from 29 March to 25 October in 2026. **Golden hour**, the warm, low light photographers wait for, is roughly the last hour before the sun touches the horizon." }
+      ]
+    },
+    {
+      "id": "where-to-watch",
+      "h2": "Where is the best place to watch the sunset in the Cinque Terre?",
+      "blocks": [
+        { "type": "p", "text": "The coast looks west and south-west over the open sea, so there is no shortage of sunset views. These are the best-known spots on land:" },
+        { "type": "list", "items": [
+          "**Riomaggiore**: the little marina and the area around the castle.",
+          "**Vernazza**: the view from the start of the coastal trail above the village, looking down on the harbour.",
+          "**Monterosso**: the Punta Mesco headland and the San Francesco statue on the Capuchin hill.",
+          "**Corniglia**: the Santa Maria terrace (Belvedere di Santa Maria), on a cliff about 100 m (330 ft) above the sea.",
+          "**Portovenere** (also written Porto Venere): the church of San Pietro and Byron's Grotto face the open sea to the west."
+        ] },
+        { "type": "p", "text": "The honest downside: the classic viewpoints are small, and after sunset most day visitors head for the station while the villages empty out. If you are not staying the night, check your train home before you settle in." },
+        { "type": "p", "text": "For dinner with a view, **Ristorante Belforte** in Vernazza, a restaurant we often recommend to guests, has terraces on the cliff below the Doria castle, and its reviews often mention the sunset. More ideas are in our guide to [food in the Cinque Terre and La Spezia](/guides/food-cinque-terre-la-spezia)." }
+      ]
+    },
+    {
+      "id": "what-is-it-like",
+      "h2": "What is a sunset boat tour like?",
+      "blocks": [
+        { "type": "p", "text": "From the water you see the whole sweep of the coast in the evening light: cliffs, terraces and villages together, not just the view from one terrace." },
+        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers, and no party-boat atmosphere. Our [sunset boat tour](/booking/sunset) lasts about 3.5 hours and follows one of two routes, chosen with you:" },
+        { "type": "list", "items": [
+          "**Cinque Terre at sunset.** Pick-up from the meeting point of your choice, Portovenere in the evening light, Riomaggiore with the sunset seen from the sea, then Manarola: aperitivo on board and final stop.",
+          "**Gulf of Poets at sunset.** Portovenere in the evening light, Palmaria as the sun goes down by the island, then Lerici: aperitivo with castle views."
+        ] },
+        { "type": "p", "text": "Paola serves an Italian aperitivo with an open bar of water, soft drinks, beer, local wines and Prosecco. Towels are on board, the bimini can shade the whole rear deck, and there is a bathroom with a fresh-water shower." },
+        { "type": "p", "text": "The ride back is often the quietest part of the evening, as the sky holds its colour after the sun has gone. This is the standard itinerary; it may vary with the weather and your preferences." },
+        { "type": "tourCta", "tourId": "sunset", "title": "See the sunset from the water", "text": "About 3.5 hours along the Cinque Terre or the Gulf of Poets, with an Italian aperitivo and local wines on board. Tell us your date and we will suggest the right start time." }
+      ]
+    },
+    {
+      "id": "timing-and-weather",
+      "h2": "When does a sunset tour start, and what if it's cloudy or windy?",
+      "blocks": [
+        { "type": "p", "text": "The standard sunset tour runs indicatively from **17:30 to 21:00**, which suits the long evenings of June and July. In the other months the start time is set around the sunset and always agreed with you." },
+        { "type": "p", "text": "Want more time on the water? The evening slot of our [half-day private boat tour](/booking/half-day) lasts four hours, indicatively 17:00–21:00, with an aperitivo on board and the possibility of a swim before the light goes." },
+        { "type": "p", "text": "**Clouds** are a gamble either way: a scattering can make the sky more dramatic, a solid grey layer hides the sun. Nobody can promise the colours, so we never do." },
+        { "type": "p", "text": "**Wind and sea** matter more. Captain Marco monitors the forecast very carefully and makes the final call. If conditions are not right, we reschedule to another date at your convenience or refund you in full: no penalty, no stress." },
+        { "type": "tip", "title": "Marco's tip", "text": "Book your sunset for early in your stay, not your last evening. If the forecast turns, there is still time to move it to another night." }
+      ]
+    },
+    {
+      "id": "best-months",
+      "h2": "What is the best month for a sunset cruise?",
+      "blocks": [
+        { "type": "p", "text": "**June and July** have the longest evenings, with the sun setting after 20:50 and warm air long after dark." },
+        { "type": "p", "text": "**September** is a strong alternative. The sea is still about 24 °C (75 °F), the sun sets around 19:15, and you are back on land in good time for dinner. For the full picture, see [the best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre), month by month." },
+        { "type": "p", "text": "If you are staying in Portovenere, start from there: it is our most popular departure point and one of the best places on the coast for evening light. Our [Portovenere boat tour guide](/guides/portovenere-boat-tour) covers the islands in detail." },
+        { "type": "tip", "title": "Marco's tip", "text": "In May and late September, bring a jumper or jacket. Once the sun goes, the air on the water cools quickly, and the ride back is the part you will want to enjoy." }
+      ]
+    },
+    {
+      "id": "special-occasions",
+      "h2": "Can you plan a proposal or anniversary on a sunset boat tour?",
+      "blocks": [
+        { "type": "p", "text": "Yes, and sunset is the moment most couples ask for. Because the boat is yours alone, there is no audience, only the people you choose to bring." },
+        { "type": "p", "text": "Proposals, honeymoons, anniversaries and birthdays are all occasions we plan for. Tell us in advance and we can arrange flowers, decorations, a cake or music, and a private moment at sunset. You are also welcome to bring your own champagne or a birthday cake: just let us know beforehand." },
+        { "type": "p", "text": "For a longer celebration, a different route or an unusual start time, our [tailored tour](/booking/tailored) lets you choose the destinations, the length and the pace." },
+        { "type": "tourCta", "tourId": "custom", "title": "Planning a proposal or an anniversary?", "text": "Tell us the date and the occasion, and Marco and Paola will plan the evening around it. Request a free quote: we reply within 24 hours." }
+      ]
+    }
+  ],
+  "faq": [
+    { "q": "What time is sunset in the Cinque Terre in summer?", "a": "In summer the sun sets in the Cinque Terre between about 20:15 and 21:10 local time. Around 21 June it sets at about 21:08, around 21 July at about 20:57 and around 21 August at about 20:16. By late September it is closer to 19:15, and once the clocks go back in late October it comes before 17:30." },
+    { "q": "Where is the best sunset in the Cinque Terre?", "a": "On land, popular spots are the marina and castle area in Riomaggiore, the start of the coastal trail above Vernazza, and Punta Mesco and the San Francesco statue in Monterosso. Nearby, the church of San Pietro in Portovenere faces the open sea to the west. From a boat you see the whole west-facing coast at once, including Palmaria's cliffs." },
+    { "q": "How long is a sunset boat tour?", "a": "Sea Runner's private sunset tour lasts about 3.5 hours, indicatively 17:30 to 21:00 in June and July, with the start set around the sunset in other months. It follows either the Cinque Terre (Portovenere, Riomaggiore, Manarola) or the Gulf of Poets (Portovenere, Palmaria, Lerici), with an Italian aperitivo and local wines on board." },
+    { "q": "Is a sunset boat tour worth it?", "a": "It is worth it if you want the sunset without crowded viewpoints or a shared party boat. On a private tour the boat carries your group only, up to 8 guests, which suits couples, families and celebrations. If you just want a quick look at the sky, a viewpoint in Riomaggiore or Portovenere is a fine alternative." },
+    { "q": "What happens if the weather is bad on a sunset tour?", "a": "Captain Marco monitors the forecast very carefully and makes the final call on the day. If wind or sea make the trip unsafe or unpleasant, Sea Runner reschedules to another date at your convenience or refunds you in full, with no penalty. Nobody can guarantee the colours of the sky, so the decision is about safety and comfort on the water." }
+  ],
+  "relatedTours": ["sunset", "half-day-choice", "custom"],
+  "relatedGuides": ["portovenere-boat-tour", "best-time-to-visit-cinque-terre", "food-cinque-terre-la-spezia"]
+}

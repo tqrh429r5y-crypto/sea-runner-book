@@ -134,6 +134,50 @@
       "destination": "/fr/booking/tailored/index.html"
     },
     {
+      "source": "/guides",
+      "destination": "/guides/index.html"
+    },
+    {
+      "source": "/guides/la-spezia-cruise-port-cinque-terre",
+      "destination": "/guides/la-spezia-cruise-port-cinque-terre/index.html"
+    },
+    {
+      "source": "/guides/portovenere-boat-tour",
+      "destination": "/guides/portovenere-boat-tour/index.html"
+    },
+    {
+      "source": "/guides/la-spezia-boat-tour",
+      "destination": "/guides/la-spezia-boat-tour/index.html"
+    },
+    {
+      "source": "/guides/cinque-terre-day-trip-from-tuscany",
+      "destination": "/guides/cinque-terre-day-trip-from-tuscany/index.html"
+    },
+    {
+      "source": "/guides/cinque-terre-without-crowds",
+      "destination": "/guides/cinque-terre-without-crowds/index.html"
+    },
+    {
+      "source": "/guides/cinque-terre-boat-or-train",
+      "destination": "/guides/cinque-terre-boat-or-train/index.html"
+    },
+    {
+      "source": "/guides/food-cinque-terre-la-spezia",
+      "destination": "/guides/food-cinque-terre-la-spezia/index.html"
+    },
+    {
+      "source": "/guides/sunset-boat-tour-la-spezia",
+      "destination": "/guides/sunset-boat-tour-la-spezia/index.html"
+    },
+    {
+      "source": "/guides/portofino-by-boat-from-la-spezia",
+      "destination": "/guides/portofino-by-boat-from-la-spezia/index.html"
+    },
+    {
+      "source": "/guides/best-time-to-visit-cinque-terre",
+      "destination": "/guides/best-time-to-visit-cinque-terre/index.html"
+    },
+    {
       "source": "/booking/:path*",
       "destination": "/shell.html"
     },
@@ -155,6 +199,10 @@
     },
     {
       "source": "/fr/privacy",
+      "destination": "/shell.html"
+    },
+    {
+      "source": "/guides/:path*",
       "destination": "/shell.html"
     }
   ],
