@@ -403,6 +403,15 @@ const it = {
   'guides.ctaPhotoCaption': 'Tour privati in barca · La Spezia',
   'guides.waIndex': 'Ciao! Stavo leggendo le vostre guide e vorrei un consiglio su un tour privato in barca.',
   'guides.waArticle': (title) => `Ciao! Ho letto la vostra guida "${title}" e vorrei informazioni su un tour privato in barca.`,
+  'guides.checkDates': 'Verifica date e preventivo',
+  'guides.checkDatesNote': 'Preventivo gratuito · risposta entro 24 ore · nessun pagamento per chiedere',
+  'guides.bookShort': 'Prenota',
+  'guides.bookBarAria': 'Prenota un tour privato in barca',
+  'guides.bookBarTour': (name) => `Tour privato · ${name}`,
+  'guides.askWhatsapp': 'Scrivici su WhatsApp',
+  'guides.jumpTo': 'Vai a',
+  'guides.bookCardKicker': 'Prenota questa giornata in mare',
+  'guides.included': 'Incluso',
 
   // ============ TOUR ============
   // Solo i testi. Prezzi, orari, colori e immagini restano quelli di initialTours (src/App.jsx).

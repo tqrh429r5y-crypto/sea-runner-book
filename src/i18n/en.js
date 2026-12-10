@@ -402,6 +402,15 @@ const en = {
   'guides.ctaPhotoCaption': 'Private boat tours · La Spezia',
   'guides.waIndex': "Hi! I was reading your guides and I'd like some advice on a private boat tour.",
   'guides.waArticle': (title) => `Hi! I read your guide "${title}" and I'd like information about a private boat tour.`,
+  'guides.checkDates': 'Check dates & request a quote',
+  'guides.checkDatesNote': 'Free quote · reply within 24 h · no payment to ask',
+  'guides.bookShort': 'Book',
+  'guides.bookBarAria': 'Book a private boat tour',
+  'guides.bookBarTour': (name) => `Private tour · ${name}`,
+  'guides.askWhatsapp': 'Ask on WhatsApp',
+  'guides.jumpTo': 'Jump to',
+  'guides.bookCardKicker': 'Book this day at sea',
+  'guides.included': 'Included',
 
   // ============ TOUR (solo correzioni di come il nome APPARE sul sito) ============
   // Il nome originale in initialTours ('Golfo dei poeti') resta quello usato nelle email e letto dal gestionale 2027:

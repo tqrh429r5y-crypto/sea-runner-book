@@ -3,140 +3,90 @@
   "translationOf": "palmaria-island-guide",
   "category": "Guida alla destinazione",
   "title": "Isola Palmaria in barca: calette, forti e Grotta Azzurra",
-  "seoTitle": "Isola Palmaria in barca: calette, bagni, Grotta Azzurra",
-  "metaDescription": "L'isola Palmaria davanti a Portovenere vista nel modo migliore: in barca privata. Calette raggiungibili solo dal mare, bagni, snorkeling, Tino e Tinetto.",
+  "seoTitle": "Isola Palmaria: calette, bagni e le tre isole",
+  "metaDescription": "L'isola Palmaria davanti a Portovenere vista dal mare, in barca privata: calette raggiungibili solo via mare, bagni, la Grotta Azzurra, il Tino e il Tinetto.",
   "excerpt": "L'isola Palmaria dal mare: calette senza sentiero da terra, cave di marmo e forti, la Grotta Azzurra, Tino e Tinetto, e una giornata di bagni in barca privata.",
-  "readMinutes": 6,
+  "readMinutes": 3,
   "updated": "2026-12-10",
   "heroImage": "golfo-poeti",
   "heroAlt": "L'isola Palmaria e Portovenere viste da una barca privata nel Golfo dei Poeti",
-  "quickAnswer": "La Palmaria è la più grande delle tre isole davanti a Portovenere: niente auto, niente ponti e acqua limpida tutto intorno. Il modo migliore per viverla è in barca privata: fate il bagno e snorkeling in calette senza sentiero da terra, vedete la Grotta Azzurra e proseguite verso Tino e Tinetto, con solo il vostro gruppo a bordo.",
+  "quickAnswer": "Palmaria è la più grande delle tre isole davanti a Portovenere, senza auto e con acqua limpida tutto intorno. Il modo migliore per viverla è in barca privata: fate il bagno e snorkeling in calette senza sentiero da terra, vedete la Grotta Azzurra e proseguite verso Tino e Tinetto. Le giornate estive vanno a ruba: chiedete presto il preventivo.",
   "keyFacts": [
     {
       "label": "Il modo migliore per vederla",
-      "value": "Dal mare, in barca privata"
+      "value": "In barca privata"
     },
     {
-      "label": "Punto più alto",
-      "value": "Circa 188 m"
-    },
-    {
-      "label": "Nei nostri percorsi",
+      "label": "Nei nostri tour",
       "value": "Golfo dei Poeti, Mezza giornata, Tramonto"
     },
     {
-      "label": "Patrimonio UNESCO dal",
-      "value": "1997"
+      "label": "A bordo",
+      "value": "Solo il vostro gruppo, fino a 8"
+    },
+    {
+      "label": "Partenza",
+      "value": "Portovenere, La Spezia, Lerici"
     }
   ],
   "intro": [
-    "La Palmaria è appena oltre uno stretto canale da Portovenere, così vicina che dal porto se ne vedono le case. Eppure, in mare, sembra un altro mondo: niente auto, antiche cave di marmo, forti nel bosco e acqua limpida in ogni direzione.",
-    "Siamo il Capitano Marco e Paola, e la Palmaria è una delle nostre soste per il bagno preferite. In questa guida vi raccontiamo cosa rende speciale l'isola, dov'è l'acqua più bella e perché il mare è il modo giusto per godersela. Per tutta la zona, la nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour) descrive i percorsi nel dettaglio."
+    "Palmaria è separata da Portovenere solo da uno stretto canale, eppure in mare sembra un altro mondo: cave di marmo, forti nel bosco e acqua limpida in ogni direzione. È una delle soste per il bagno preferite dal Capitano Marco e da Paola."
   ],
   "sections": [
     {
       "id": "why-visit-palmaria",
-      "h2": "Dov'è la Palmaria e perché visitarla?",
+      "h2": "Perché vale la pena visitare l'isola Palmaria?",
       "blocks": [
         {
           "type": "p",
-          "text": "La Palmaria è l'isola di fronte a Portovenere, all'estremità occidentale del Golfo della Spezia, e merita per l'acqua, le scogliere selvagge e la vista sul borgo. È la più grande di tre isole in fila, seguita dal Tino e dal piccolo Tinetto, e l'unica abitata."
-        },
-        {
-          "type": "p",
-          "text": "L'isola fa parte del sito Patrimonio Mondiale UNESCO \"Portovenere, Cinque Terre e le Isole (Palmaria, Tino e Tinetto)\", iscritto nel 1997. Le scogliere occidentali salgono fino a circa 188 m sul mare aperto, mentre il versante verso Portovenere è dolce, verde e punteggiato di case."
+          "text": "Per l'acqua, le scogliere selvagge e la vista su Portovenere. Palmaria è l'unica isola abitata di un piccolo arcipelago con il Tino e il minuscolo Tinetto, tutte parte del sito UNESCO di Portovenere, Cinque Terre e Isole. Le scogliere a ovest guardano il mare aperto; dalla barca vedete anche:"
         },
         {
           "type": "list",
           "items": [
-            "**Le cave di marmo portoro** del Pozzale, dove un tempo si tagliava la pietra nera e oro.",
-            "**La Fortezza Umberto I** e **il Forte Cavour**, due dei forti costruiti a difesa del golfo.",
-            "**La Grotta dei Colombi**, nota per i ritrovamenti preistorici.",
-            "**La Grotta Azzurra**, sul lato dell'isola che guarda il mare aperto."
+            "**Le cave di marmo portoro** al Pozzale, dove si estraeva la pietra nera e oro.",
+            "**La Fortezza Umberto I** e **il Forte Cavour**, costruiti per difendere il golfo.",
+            "**La Grotta Azzurra**, sul lato dell'isola rivolto al mare aperto."
           ]
         }
       ]
     },
     {
       "id": "how-to-see-palmaria",
-      "h2": "Qual è il modo migliore per visitare la Palmaria?",
+      "h2": "Come visitare l'isola Palmaria?",
       "blocks": [
         {
           "type": "p",
-          "text": "In barca, con noi. La Palmaria è un'isola che mostra il suo lato migliore al mare: scogliere, cave e calette si affacciano sulla riva, e l'acqua più limpida è lontana dai punti di sbarco. In stagione ci sono battelli di linea, ma vi lasciano semplicemente nei punti più affollati dell'isola."
+          "text": "In barca privata. Palmaria dà il meglio di sé verso il mare, e l'acqua più limpida è lontana dagli approdi. I battelli di linea vi lasciano nei punti più frequentati dell'isola, insieme a tutti gli altri."
         },
         {
           "type": "p",
-          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso. Nei nostri percorsi Golfo dei Poeti e Mezza giornata, la Palmaria è la sosta per bagno e snorkeling, con la Grotta Azzurra. Possiamo venirvi a prendere a Portovenere, a Porto Mirabello a La Spezia, a Lerici o a 5 minuti a piedi dal terminal crociere."
+          "text": "Sea Runner è un'azienda familiare di tour privati in barca con base a La Spezia: il Capitano Marco e Paola, fino a 8 ospiti, un solo gruppo. Nei tour Golfo dei Poeti e Mezza giornata, Palmaria è la sosta per bagno e snorkeling, con la Grotta Azzurra. Vi veniamo a prendere a Portovenere, a Porto Mirabello (2 posti auto gratuiti accanto alla barca), a Lerici o a 5 minuti a piedi dal terminal crociere."
         },
         {
-          "type": "tip",
-          "title": "Il consiglio di Marco",
-          "text": "Le calette sul lato più lontano della Palmaria, come Cala dello Schenello e Cala Fornace, non hanno sentieri da terra. In una mattina calma l'acqua lì è così limpida che dalla piattaforma di poppa si vedono gli scogli metri più sotto."
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Un bagno intorno a Palmaria",
+          "text": "La nostra mezza giornata di 4 ore si ferma a Palmaria per bagno e snorkeling, poi prosegue verso Lerici e Tellaro, con aperitivo italiano a bordo."
         }
       ]
     },
     {
       "id": "palmaria-swimming",
-      "h2": "Dove fare il bagno alla Palmaria?",
+      "h2": "Dove fare il bagno a Palmaria?",
       "blocks": [
         {
           "type": "p",
-          "text": "I bagni più belli si fanno nelle piccole calette raggiungibili solo dal mare. D'estate le spiagge di ciottoli dell'isola si riempiono; da una barca privata scegliete voi l'acqua più tranquilla della giornata."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Punto",
-            "Com'è",
-            "Da sapere"
-          ],
-          "rows": [
-            [
-              "Cala dello Schenello",
-              "Caletta piccola e selvaggia",
-              "Solo dal mare"
-            ],
-            [
-              "Cala Fornace",
-              "Caletta piccola e tranquilla",
-              "Solo dal mare"
-            ],
-            [
-              "Pozzale",
-              "Ciottoli levigati sotto le vecchie cave",
-              "Affollata in alta stagione"
-            ],
-            [
-              "Punta Secco",
-              "Ciottoli di fronte a Portovenere",
-              "Affollata in alta stagione"
-            ]
-          ]
+          "text": "Nelle piccole cale raggiungibili solo dal mare, come Cala dello Schenello e Cala Fornace. Le spiagge di ciottoli del Pozzale e di Punta Secco d'estate si riempiono; dalla barca privata scegliete l'acqua più tranquilla del giorno."
         },
         {
           "type": "p",
-          "text": "Attrezzatura da snorkeling, teli mare e bevande sono sempre a bordo, insieme a un bagno con doccia di acqua dolce per togliersi il sale. Per altri punti dove fare il bagno lungo la costa, leggete la nostra guida alle [spiagge più belle delle Cinque Terre in barca](/guides/cinque-terre-beaches-by-boat)."
+          "text": "Attrezzatura da snorkeling, teli mare e open bar sono sempre a bordo, con bagno e doccia di acqua dolce per togliervi il sale."
         },
         {
-          "type": "tourCta",
-          "tourId": "half-day-choice",
-          "title": "Un bagno intorno alla Palmaria",
-          "text": "La nostra mezza giornata di 4 ore nel Golfo dei Poeti si ferma alla Palmaria per bagno e snorkeling, poi prosegue verso Lerici e Tellaro, con aperitivo italiano a bordo."
-        }
-      ]
-    },
-    {
-      "id": "blue-grotto",
-      "h2": "Cos'è la Grotta Azzurra della Palmaria?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "La Grotta Azzurra è una grotta marina della Palmaria, sul lato dell'isola che guarda il mare. Non va confusa con la Grotta dei Colombi, la grotta con resti preistorici più in alto sulla scogliera."
-        },
-        {
-          "type": "p",
-          "text": "Nei nostri percorsi [Golfo dei Poeti](/booking/golfo-dei-poeti) e di [mezza giornata](/booking/half-day), la Palmaria è la sosta per bagno e snorkeling, con la Grotta Azzurra. Come ogni parte dell'itinerario, dipende dalle condizioni del mare quel giorno."
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Nelle mattine di calma, nelle calette sul lato opposto l'acqua è così limpida che dalla piattaforma da bagno vedete gli scogli diversi metri più giù."
         }
       ]
     },
@@ -146,59 +96,47 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sì, e il mare è l'unico modo per vederli davvero. Sul Tino si può sbarcare solo un paio di giorni l'anno, sul Tinetto mai: sono isole da ammirare dalla barca."
-        },
-        {
-          "type": "p",
-          "text": "Il **Tino**, a circa 500 m dalla Palmaria, è zona militare della Marina Militare: l'isola del faro e dell'antico monastero, con il faro di San Venerio e i resti di un monastero dell'XI secolo. Il **Tinetto**, poco più di mezzo ettaro, conserva i resti di un antico insediamento di eremiti. Nella giornata Golfo dei Poeti giriamo intorno alla più piccola delle tre isole."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "golfo-poeti",
-          "title": "Tutte e tre le isole in un giorno",
-          "text": "Il nostro tour del Golfo dei Poeti tocca Portovenere, Palmaria, Tino e Tinetto, poi San Terenzo, Lerici e Tellaro, con pranzo a bordo e attrezzatura da snorkeling pronta."
+          "text": "Sì, e solo dal mare si vedono davvero. **Il Tino**, l'isola del faro e dell'antico monastero, è zona militare della Marina aperta al pubblico solo un paio di giorni l'anno; **il Tinetto** non si può visitare. Nella giornata del Golfo dei Poeti giriamo intorno alla più piccola delle tre isole."
         }
       ]
     },
     {
       "id": "when-to-go",
-      "h2": "Qual è il periodo migliore per visitare la Palmaria?",
+      "h2": "Qual è il periodo migliore per andare a Palmaria?",
       "blocks": [
         {
           "type": "p",
-          "text": "Giugno e settembre sono i mesi ideali: il mare è caldo (circa 22,5 °C a giugno e 24 °C a settembre) e le calette sono più tranquille che ad agosto. La nostra stagione va da marzo a novembre."
+          "text": "Giugno e settembre sono ideali: mare caldo e calette più tranquille che ad agosto. La nostra stagione va da marzo a novembre. Al tramonto le scogliere di Palmaria prendono l'ultima luce: il nostro [tour al tramonto](/booking/sunset) passa dall'isola prima di un aperitivo con vista sul castello di Lerici. Leggete anche la nostra guida a [Lerici, San Terenzo e Tellaro](/guides/lerici-boat-tour)."
         },
         {
-          "type": "p",
-          "text": "A fine giornata le scogliere occidentali della Palmaria prendono l'ultimo sole. Il nostro [tour al tramonto](/booking/sunset) passa davanti all'isola mentre il sole scende, prima di un aperitivo con vista sul castello di Lerici. Altre idee nelle nostre guide a [Lerici, San Terenzo e Tellaro](/guides/lerici-boat-tour) e al [tramonto dal mare](/guides/sunset-boat-tour-la-spezia)."
-        },
-        {
-          "type": "p",
-          "text": "Una volta a terra, assaggiate i muscoli locali: tra Portovenere, la Palmaria e Lerici si allevano dal 1887."
+          "type": "tourCta",
+          "tourId": "golfo-poeti",
+          "title": "Tutte e tre le isole in un giorno",
+          "text": "Portovenere, Palmaria, Tino e Tinetto, poi San Terenzo, Lerici e Tellaro, con bagni, snorkeling e pranzo a bordo. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "Qual è il modo migliore per andare all'isola Palmaria?",
-      "a": "Una barca privata. La Palmaria è a una breve traversata da Portovenere, e in barca raggiungete calette senza sentiero da terra, fate il bagno e snorkeling in acqua limpida e vedete Grotta Azzurra, Tino e Tinetto nella stessa uscita. Sea Runner può venirvi a prendere a Portovenere, La Spezia o Lerici."
+      "q": "Come arrivare all'isola Palmaria?",
+      "a": "In barca privata. Così raggiungete calette senza sentiero da terra, fate il bagno e snorkeling in acqua limpida e vedete nella stessa uscita la Grotta Azzurra, il Tino e il Tinetto. Sea Runner può venirvi a prendere a Portovenere, a La Spezia o a Lerici."
     },
     {
-      "q": "Vale la pena visitare la Palmaria?",
-      "a": "Sì, soprattutto dal mare. La Palmaria ha acqua limpida, scogliere selvagge sul mare aperto, antiche cave di marmo, forti e calette tranquille. Fa parte dello stesso sito UNESCO di Portovenere e delle Cinque Terre, ed è la sosta per il bagno nei percorsi Golfo dei Poeti e Mezza giornata di Sea Runner."
+      "q": "Vale la pena andare a Palmaria?",
+      "a": "Sì, soprattutto dal mare. Palmaria ha acqua limpida, scogliere selvagge, antiche cave di marmo, forti e calette tranquille, ed è parte dello stesso sito UNESCO di Portovenere e delle Cinque Terre. È la sosta per il bagno dei nostri tour Golfo dei Poeti e Mezza giornata."
     },
     {
-      "q": "Ci sono spiagge di sabbia alla Palmaria?",
-      "a": "No. Le spiagge della Palmaria sono di ciottoli o di scogli, e le più conosciute d'estate si riempiono. I bagni più belli si fanno in piccole calette come Cala dello Schenello e Cala Fornace, che non hanno sentieri da terra e si raggiungono in barca."
+      "q": "A Palmaria ci sono spiagge di sabbia?",
+      "a": "No. Le spiagge di Palmaria sono di ciottoli o di scogli, e le più conosciute d'estate sono affollate. I bagni più belli si fanno in piccole cale come Cala dello Schenello e Cala Fornace, senza sentiero da terra e raggiungibili in barca."
     },
     {
-      "q": "Si vedono il Tino e il Tinetto durante un giro in barca?",
-      "a": "Sì. Il Tino, l'isola del faro e dell'antico monastero, è zona della Marina Militare con sbarco consentito solo un paio di giorni l'anno, e il Tinetto non si può visitare. Nella giornata Golfo dei Poeti di Sea Runner giriamo intorno al Tinetto e vediamo il Tino dall'acqua."
+      "q": "Si vedono il Tino e il Tinetto con un giro in barca?",
+      "a": "Sì. Il Tino è zona militare aperta solo un paio di giorni l'anno e il Tinetto non si può visitare, quindi entrambi si vedono meglio dall'acqua. Nella giornata Golfo dei Poeti di Sea Runner vediamo il Tino e giriamo intorno al Tinetto."
     },
     {
-      "q": "Si possono abbinare Palmaria e Portovenere in un giorno?",
-      "a": "Sì, facilmente, e la barca è il modo più semplice. I percorsi Golfo dei Poeti e Mezza giornata di Sea Runner iniziano da Portovenere, con possibilità di scendere a terra, poi si fermano alla Palmaria per bagno e snorkeling, con la Grotta Azzurra. Portovenere è anche uno dei nostri punti di partenza."
+      "q": "Si possono vedere Palmaria e Portovenere nello stesso giorno?",
+      "a": "Sì, e la barca è il modo più semplice. I tour Golfo dei Poeti e Mezza giornata iniziano da Portovenere, con possibilità di scendere a terra, poi si fermano a Palmaria per bagno e snorkeling. Richiedete un preventivo gratuito: rispondiamo entro 24 ore."
     }
   ],
   "relatedTours": [

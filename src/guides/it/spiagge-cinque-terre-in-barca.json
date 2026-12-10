@@ -4,20 +4,20 @@
   "category": "Guida al mare",
   "title": "Le spiagge più belle delle Cinque Terre, viste dalla barca",
   "seoTitle": "Spiagge più belle Cinque Terre: dove fare il bagno",
-  "metaDescription": "Alle Cinque Terre i bagni più belli si fanno in calette raggiungibili solo in barca. Spiagge dei borghi, snorkeling, temperatura del mare e giornata privata.",
-  "excerpt": "Dove fare il bagno alle Cinque Terre e nel Golfo dei Poeti: le spiagge affollate dei borghi, le calette raggiungibili solo dal mare, lo snorkeling migliore e quando l'acqua è calda.",
-  "readMinutes": 7,
+  "metaDescription": "Alle Cinque Terre il mare più bello è nelle calette raggiungibili solo in barca. Spiagge dei borghi, snorkeling, temperature del mare e bagni in privato.",
+  "excerpt": "Dove fare il bagno alle Cinque Terre e nel Golfo dei Poeti: le spiagge affollate dei borghi, le calette che si raggiungono solo dal mare, lo snorkeling e quando l'acqua è calda.",
+  "readMinutes": 3,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
   "heroAlt": "Acqua limpida lungo la costa delle Cinque Terre vista dal mare, con calette raggiungibili solo in barca",
-  "quickAnswer": "Alle Cinque Terre il bagno più bello si fa dalla barca. Le spiagge dei borghi sono piccole, quasi tutte di ciottoli e d'estate affollate, mentre l'acqua più limpida è in calette raggiungibili solo dal mare, come Canneto vicino a Riomaggiore e la costa selvaggia sotto Monesteroli. Una barca privata vi ci porta, con l'attrezzatura da snorkeling a bordo.",
+  "quickAnswer": "Alle Cinque Terre il bagno più bello si fa dalla barca. Le spiagge dei borghi sono di ciottoli e affollate d'estate, mentre l'acqua più limpida è nelle calette raggiungibili solo dal mare, come Canneto e la costa selvaggia sotto Monesteroli. La barca privata Sea Runner vi porta lì, con l'attrezzatura da snorkeling. Le date estive vanno via per prime.",
   "keyFacts": [
     {
       "label": "Spiagge di sabbia",
       "value": "Solo Monterosso e Vernazza"
     },
     {
-      "label": "I bagni più belli",
+      "label": "Bagni migliori",
       "value": "Calette raggiungibili solo dal mare"
     },
     {
@@ -25,13 +25,12 @@
       "value": "Circa 26 °C ad agosto"
     },
     {
-      "label": "Spiaggia di Guvano",
-      "value": "Chiusa, da terra e dal mare"
+      "label": "A bordo",
+      "value": "Snorkeling, teli, doccia"
     }
   ],
   "intro": [
-    "Le Cinque Terre non sono nate per le vacanze in spiaggia. I borghi poggiano sulla roccia e gran parte della costa scende dritta in un'acqua profonda e limpida. Proprio per questo qui il bagno è così bello, a patto di arrivarci dal mare.",
-    "Siamo il Capitano Marco e Paola, e scegliere la sosta per il bagno della giornata è una delle parti del nostro lavoro che amiamo di più. In questa guida trovate le spiagge dei borghi, le calette raggiungibili solo in barca, dove fare snorkeling, quando l'acqua è calda e le regole dell'Area Marina Protetta."
+    "I borghi delle Cinque Terre poggiano sulla roccia e quasi tutta la costa scende dritta in un'acqua profonda e trasparente. Per questo il mare qui è splendido, a patto di arrivarci dal mare."
   ],
   "sections": [
     {
@@ -40,21 +39,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Solo due. Monterosso ha l'unica spiaggia lunga di sabbia e ciottoli, Fegina, e Vernazza ha una piccola spiaggia di sabbia vicino alla chiesa di Santa Margherita. Altrove si fa il bagno da ciottoli, sassi grandi o scogli."
-        },
-        {
-          "type": "p",
-          "text": "A luglio e agosto entrambe sono affollate, e Fegina è in gran parte occupata da stabilimenti attrezzati. Dalla barca evitate la corsa all'asciugamano e vi tuffate direttamente dalla piattaforma in un'acqua limpida e profonda."
-        }
-      ]
-    },
-    {
-      "id": "best-beach-each-village",
-      "h2": "Qual è la spiaggia migliore in ciascuno dei cinque borghi?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Monterosso è la migliore per prendere il sole, Riomaggiore e Manarola hanno l'acqua più bella per tuffarsi dagli scogli. Ecco come si confrontano, da nord a sud."
+          "text": "Solo due: Fegina a Monterosso, in gran parte occupata dagli stabilimenti, e una piccola spiaggia di sabbia a Vernazza. Altrove si fa il bagno da ciottoli, sassi o scogli, e ogni spiaggia di paese è piena a mezzogiorno, proprio quando avreste voglia di stare in acqua."
         },
         {
           "type": "table",
@@ -67,7 +52,7 @@
             [
               "Monterosso",
               "Fegina",
-              "Sabbia e ciottoli, soprattutto stabilimenti; molto affollata d'estate"
+              "Sabbia e ciottoli, quasi tutta stabilimenti; molto affollata"
             ],
             [
               "Vernazza",
@@ -77,23 +62,19 @@
             [
               "Corniglia",
               "Marina di Corniglia",
-              "Scogli raggiungibili con una lunga scalinata in discesa"
+              "Scogli raggiungibili con una lunga scalinata"
             ],
             [
               "Manarola",
               "Gli scogli del porticciolo",
-              "Niente spiaggia; acqua limpida per nuotatori sicuri"
+              "Nessuna spiaggia; acqua limpida per nuotatori sicuri"
             ],
             [
               "Riomaggiore",
               "Spiaggia di Riomaggiore",
-              "Sassi grandi, niente bagnino; pericolosa con mare mosso"
+              "Grossi sassi; pericolosa con mare mosso"
             ]
           ]
-        },
-        {
-          "type": "p",
-          "text": "I borghi sono al massimo dell'affollamento a mezzogiorno, proprio quando vorreste essere in acqua. La nostra guida alle [Cinque Terre senza folla](/guides/cinque-terre-without-crowds) spiega perché il mare è la soluzione."
         }
       ]
     },
@@ -103,154 +84,70 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La più conosciuta è Canneto, vicino a Riomaggiore, raggiungibile solo dal mare. Lungo la costa selvaggia tra Portovenere e Riomaggiore, e intorno alla Palmaria, ci sono altri punti per il bagno che a piedi sono semplicemente irraggiungibili."
+          "text": "I bagni più belli a piedi sono semplicemente irraggiungibili:"
         },
         {
           "type": "list",
           "items": [
-            "**Canneto** (Riomaggiore): tra Punta Castagna e Punta del Cavo, con una cascata d'acqua dolce che cade sulla spiaggia. Solo dal mare.",
-            "**Monesteroli e Campiglia** (costa di Tramonti): sotto un borgo abbandonato che dall'alto si raggiunge con oltre 1.200 gradini tra i vigneti a terrazze. Nella nostra giornata alle Cinque Terre è la prima sosta per il bagno.",
-            "**Cala dello Schenello e Cala Fornace** (Palmaria): due piccole calette senza sentiero da terra. Leggete la nostra [guida all'isola Palmaria](/guides/palmaria-island-guide)."
+            "**Canneto** (Riomaggiore): una caletta con una cascata d'acqua dolce che cade sulla spiaggia. Solo dal mare.",
+            "**Monesteroli e Campiglia**: la costa selvaggia sotto un borgo abbandonato, a oltre 1.200 gradini da sopra. Nella nostra giornata alle Cinque Terre è la prima sosta per il bagno.",
+            "**Cala dello Schenello e Cala Fornace** (Palmaria): piccole cale senza sentiero da terra. Leggete la nostra [guida all'isola Palmaria](/guides/palmaria-island-guide)."
           ]
         },
         {
           "type": "p",
-          "text": "**La spiaggia di Guvano è chiusa.** Si trova tra Corniglia e Vernazza, l'accesso da terra è chiuso dal 2016 e lo sbarco dal mare è vietato per il rischio di frane. Ve la mostriamo dall'acqua."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso. Abbiamo tutte le autorizzazioni ufficiali per navigare e ancorare nell'Area Marina Protetta delle Cinque Terre, e scegliamo ogni sosta per il bagno il giorno stesso, in base al mare."
+          "text": "**La spiaggia di Guvano è chiusa**, da terra e dal mare, per rischio frane: ve la mostriamo dall'acqua."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "Il bagno dove la folla non arriva",
-          "text": "La nostra giornata intera alle Cinque Terre inizia con un bagno sulla costa di Tramonti, aggiunge lo snorkeling a Manarola e passa davanti a tutti e cinque i borghi, con pranzo a bordo. Attrezzatura da snorkeling e teli mare vi aspettano."
+          "title": "Fate il bagno dove la folla non arriva",
+          "text": "La nostra giornata alle Cinque Terre comincia con un bagno sulla costa selvaggia, prosegue con lo snorkeling a Manarola e tocca tutti e cinque i borghi, con pranzo a bordo e la possibilità di scendere a terra a Vernazza e Monterosso."
         }
       ]
     },
     {
       "id": "best-snorkelling",
-      "h2": "Dove fare snorkeling alle Cinque Terre e nel Golfo dei Poeti?",
+      "h2": "Dove fare snorkeling alle Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Lungo i tratti rocciosi tra Riomaggiore e Manarola, sulla costa di Tramonti e intorno alla Palmaria."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Manarola**: la sosta per lo snorkeling nei nostri percorsi alle Cinque Terre, in acque cristalline davanti agli scogli.",
-            "**La parete della Via dell'Amore e \"il Panettone\"**: siti noti per gorgonie e aragoste.",
-            "**Lama Crexia**: scogli tra Riomaggiore e Portovenere, vicino alla Grotta del Pescecane.",
-            "**Palmaria**: coste rocciose e calette, bagno e snorkeling con la Grotta Azzurra."
-          ]
+          "text": "Lungo il tratto roccioso tra Riomaggiore e Manarola, sotto Monesteroli e intorno alla Palmaria. Manarola è la sosta snorkeling dei nostri itinerari alle Cinque Terre, in acque cristalline sotto gli scogli. Gli incontri con la vita marina non sono mai garantiti e la visibilità dipende dal meteo dei giorni precedenti."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Se potete, fate snorkeling al mattino. In molte giornate d'estate il mare è più piatto prima che si alzi la brezza del pomeriggio. Restate vicino agli scogli piuttosto che al largo, e tenete sempre la barca in vista."
+          "text": "Se potete, fate snorkeling al mattino. In molte giornate estive il mare è più piatto prima che si alzi la brezza del pomeriggio."
+        }
+      ]
+    },
+    {
+      "id": "why-private-boat",
+      "h2": "Perché fare il bagno da una barca privata Sea Runner?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Perché è la barca ad andare verso l'acqua, non il contrario. Sea Runner è un'azienda di famiglia di La Spezia: il Capitano Marco e Paola, fino a 8 ospiti, un solo gruppo. Abbiamo tutte le autorizzazioni ufficiali per navigare e ancorare nell'Area Marina Protetta delle Cinque Terre, e Marco sceglie ogni sosta sul momento, sul lato più riparato della costa."
         },
         {
           "type": "p",
-          "text": "Gli incontri con la vita marina non sono mai garantiti, e la visibilità dipende dal meteo dei giorni precedenti. Una maglietta da bagno protegge la schiena dal sole durante le nuotate più lunghe."
+          "text": "A bordo trovate attrezzatura da snorkeling, teli, open bar e un bagno con doccia d'acqua dolce, oltre all'ombra del bimini. Vi aspettiamo a Porto Mirabello (2 posti auto gratuiti accanto alla barca), a Portovenere, a Lerici o a 5 minuti a piedi dal terminal crociere."
         }
       ]
     },
     {
       "id": "when-to-swim",
-      "h2": "Quando il mare è abbastanza caldo e calmo per fare il bagno?",
+      "h2": "Quando il mare è abbastanza caldo per fare il bagno?",
       "blocks": [
         {
           "type": "p",
-          "text": "Per la maggior parte delle persone da giugno a settembre, con il picco ad agosto. Queste sono le temperature medie del mare al largo di La Spezia (NOAA, 2011–2025)."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Mese",
-            "Temperatura del mare",
-            "Come si sente"
-          ],
-          "rows": [
-            [
-              "Giugno",
-              "Circa 22,5 °C",
-              "Fresca ma piacevole"
-            ],
-            [
-              "Luglio",
-              "Circa 25,5 °C",
-              "Calda"
-            ],
-            [
-              "Agosto",
-              "Circa 26 °C",
-              "La più calda dell'anno"
-            ],
-            [
-              "Settembre",
-              "Circa 24 °C",
-              "Ancora calda, meno gente"
-            ],
-            [
-              "Ottobre",
-              "Circa 21 °C",
-              "Per nuotatori appassionati"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "La calma conta quanto il caldo. Il mare mosso rende pericolose spiagge come quella di Riomaggiore; dalla barca, il Capitano Marco sceglie il lato più riparato della costa per il bagno. La nostra stagione va da marzo a novembre; per una panoramica mese per mese, leggete [il periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
-        }
-      ]
-    },
-    {
-      "id": "marine-protected-area-rules",
-      "h2": "Quali sono le regole per chi fa il bagno nell'Area Marina Protetta delle Cinque Terre?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Si può nuotare, anche con maschera, boccaglio e pinne, nelle zone B e C. La zona A, la più protetta, è intorno a Punta Mesco e Capo Montenero, con limiti stretti alla balneazione."
-        },
-        {
-          "type": "list",
-          "items": [
-            "L'Area Marina Protetta è stata istituita nel dicembre 1997.",
-            "Le barche a motore procedono a bassa velocità vicino alla costa.",
-            "Da una barca ormeggiata a una boa del Parco si nuota intorno alla propria barca, a motore spento.",
-            "Lasciate tutto come l'avete trovato: non si raccolgono conchiglie, sassi o organismi marini."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Sulla nostra barca non dovete pensare a niente di tutto questo: sappiamo dove possiamo ancorare e dove si può fare il bagno, e ve lo diciamo il giorno stesso."
-        }
-      ]
-    },
-    {
-      "id": "what-to-bring",
-      "h2": "Cosa portare per una giornata di bagni in barca?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Pochissimo. Attrezzatura da snorkeling, teli mare e bevande sono sempre a bordo, e c'è un bagno con doccia di acqua dolce per togliersi il sale. Il bimini estensibile fa ombra su tutto il ponte di poppa. Trovate di più sulla barca nella [pagina dedicata](/boat)."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Crema solare, occhiali da sole e cappello.**",
-            "**Costume**, più un cambio asciutto se pensate di scendere a terra.",
-            "**Scarpette da scoglio** se vi piace camminare sulle rocce.",
-            "**Una sacca stagna** per il telefono quando scendete a terra."
-          ]
+          "text": "Per quasi tutti da giugno a settembre: circa 22,5 °C a giugno, 26 °C ad agosto e ancora 24 °C a settembre, con meno gente. La nostra stagione va da marzo a novembre; leggete anche [il periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Un bagno in quattro ore",
-          "text": "Scegliete le Cinque Terre o il Golfo dei Poeti per una mezza giornata di 4 ore, con soste per il bagno, attrezzatura da snorkeling e aperitivo italiano a bordo. Di mattina, di pomeriggio o di sera."
+          "text": "Scegliete le Cinque Terre o il Golfo dei Poeti per una mezza giornata di 4 ore, con soste per il bagno, snorkeling e aperitivo italiano a bordo. Chiedete un preventivo gratuito: rispondiamo entro 24 ore."
         }
       ]
     }
@@ -258,23 +155,23 @@
   "faq": [
     {
       "q": "Qual è il modo migliore per fare il bagno alle Cinque Terre?",
-      "a": "Dalla barca. Le spiagge dei borghi sono piccole, quasi tutte di ciottoli e d'estate affollate, mentre l'acqua più limpida è in calette raggiungibili solo dal mare. Con un tour privato Sea Runner vi tuffate direttamente dalla piattaforma, con attrezzatura da snorkeling, teli mare e doccia di acqua dolce a bordo."
+      "a": "Dalla barca. Le spiagge dei borghi sono piccole, di ciottoli e affollate d'estate, mentre l'acqua più limpida è nelle calette raggiungibili solo dal mare. Con un giro privato Sea Runner vi tuffate direttamente dalla piattaforma, con snorkeling, teli e doccia d'acqua dolce a bordo."
     },
     {
       "q": "Quale borgo delle Cinque Terre ha la spiaggia più bella?",
-      "a": "Monterosso, per prendere il sole: Fegina è l'unica spiaggia lunga di sabbia e ciottoli, anche se è soprattutto occupata da stabilimenti e d'estate è molto affollata. Vernazza ha una piccola spiaggia di sabbia. Per nuotare, gli scogli di Manarola e le calette raggiungibili solo in barca hanno l'acqua più limpida."
+      "a": "Monterosso, per prendere il sole: Fegina è l'unica spiaggia lunga, anche se quasi tutta a stabilimenti e molto affollata d'estate. Vernazza ha una piccola spiaggia di sabbia. Per nuotare, l'acqua più limpida è sugli scogli di Manarola e nelle calette raggiungibili solo in barca."
     },
     {
       "q": "Si può fare il bagno alla spiaggia di Guvano?",
-      "a": "No. Guvano, tra Corniglia e Vernazza, è chiusa: l'accesso da terra è chiuso dal 2016 e lo sbarco dal mare è vietato per il rischio di frane. La spiaggia si può vedere dalla barca, ma non si può scendere né fare il bagno."
+      "a": "No. Guvano, tra Corniglia e Vernazza, è chiusa: l'accesso da terra è sbarrato dal 2016 e lo sbarco dal mare è vietato per rischio frane. Potete vedere la spiaggia dalla barca, ma non scendere né fare il bagno lì."
     },
     {
       "q": "Si può fare il bagno dalla barca alle Cinque Terre?",
-      "a": "Sì, in gran parte dell'Area Marina Protetta, che consente il bagno con maschera, boccaglio e pinne nelle zone B e C. Sea Runner ha tutte le autorizzazioni ufficiali per navigare e ancorare lì, e il Capitano Marco sceglie ogni sosta per il bagno il giorno stesso in base al mare."
+      "a": "Sì, nella maggior parte dell'Area Marina Protetta. Sea Runner ha tutte le autorizzazioni ufficiali per navigare e ancorare lì, e il Capitano Marco sceglie ogni sosta sul momento in base al mare. Chiedete un preventivo gratuito per organizzare la vostra giornata di bagni."
     },
     {
-      "q": "L'attrezzatura da snorkeling è compresa nel giro in barca privato?",
-      "a": "Nei tour di Sea Runner, sì. Attrezzatura da snorkeling e teli mare fanno sempre parte della giornata, insieme alle bevande a bordo, al Capitano Marco e Paola e al carburante. Le giornate intere comprendono il pranzo a bordo, le mezze giornate e i tour al tramonto un aperitivo. A bordo c'è un bagno con doccia di acqua dolce per sciacquarsi dopo il bagno."
+      "q": "L'attrezzatura da snorkeling fa parte del giro in barca privato?",
+      "a": "Nei tour Sea Runner sì. Attrezzatura da snorkeling, teli, bevande, il Capitano Marco, Paola e il carburante fanno sempre parte della giornata. Le giornate intere comprendono il pranzo a bordo; mezze giornate e tramonto un aperitivo. A bordo c'è anche una doccia d'acqua dolce."
     }
   ],
   "relatedTours": [

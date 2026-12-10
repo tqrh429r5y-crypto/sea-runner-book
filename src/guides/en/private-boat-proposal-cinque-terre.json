@@ -5,11 +5,11 @@
   "seoTitle": "Proposal on a Private Boat in the Cinque Terre",
   "metaDescription": "How to plan a marriage proposal, honeymoon or anniversary on a private boat in the Cinque Terre: best tour and time, keeping the surprise, weather plan B.",
   "excerpt": "A practical guide to proposing, celebrating an anniversary or a honeymoon on a private boat in the Cinque Terre and the Gulf of Poets, from timing to plan B.",
-  "readMinutes": 7,
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "sunset",
   "heroAlt": "Private boat at sunset off Portovenere in the Gulf of Poets, a setting for a marriage proposal",
-  "quickAnswer": "For a proposal in the Cinque Terre, choose a private Sunset Tour: about 3.5 hours, with an aperitivo on board and Portovenere in the evening light. Book it early in your stay so the weather can't spoil the date, tell the crew in advance that it is a surprise, and agree the moment with them before you go.",
+  "quickAnswer": "For a proposal in the Cinque Terre, choose a private Sunset Tour: about 3.5 hours, an aperitivo on board and Portovenere in the evening light, with nobody else on board. Tell the crew it is a surprise and agree the moment together. Book early in your stay, so a bad forecast can't spoil the date.",
   "keyFacts": [
     {
       "label": "Best tour",
@@ -17,11 +17,11 @@
     },
     {
       "label": "On board",
-      "value": "Only you and your guests"
+      "value": "Only you and your guests, up to 8"
     },
     {
-      "label": "Guests",
-      "value": "Up to 8"
+      "label": "Surprise",
+      "value": "Agreed with Marco and Paola"
     },
     {
       "label": "Bad weather",
@@ -29,25 +29,20 @@
     }
   ],
   "intro": [
-    "A proposal needs three things: a beautiful place, a little privacy and a plan that does not depend on luck. A private boat on this coast gives you the first two; this guide helps with the third.",
-    "We are Captain Marco and Paola. Couples choose our boat for proposals, honeymoons and anniversaries, and families for birthdays and reunions. Here is how we would plan the day, what to tell us beforehand, and what happens if the sea has other ideas."
+    "A proposal needs a beautiful place, a little privacy and a plan that does not depend on luck. A private boat on this coast gives you all three."
   ],
   "sections": [
     {
       "id": "why-a-boat",
-      "h2": "Can you propose on a private boat in the Cinque Terre?",
+      "h2": "Why propose on a private boat in the Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Yes, and it is one of the most private places on the coast to do it. The villages are beautiful but crowded, and the classic sunset terraces are small and packed in season. At sea there is no audience, only the people you choose to bring, and the most beautiful view of the coast is the one from the water."
+          "text": "Because at sea there is no audience. The villages are beautiful but crowded, and the classic sunset terraces are small and packed in season. On the water there are only the people you choose to bring, and the most beautiful view of the coast is the one from the sea."
         },
         {
           "type": "p",
-          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers. Whether you are two or eight, the boat is yours alone."
-        },
-        {
-          "type": "p",
-          "text": "That matters on the day. You can choose the moment, take your time, and nobody is waiting for you to finish so the boat can move on."
+          "text": "Sea Runner is a private boat tour company in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers. You choose the moment, take your time, and nobody is waiting for you to finish."
         }
       ]
     },
@@ -57,40 +52,12 @@
       "blocks": [
         {
           "type": "p",
-          "text": "The [Sunset Tour](/booking/sunset) is the natural choice: about 3.5 hours, with an Italian aperitivo, local wines and Prosecco on board. It follows one of two routes, and both start with Portovenere in the evening light."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Route",
-            "The setting",
-            "Aperitivo"
-          ],
-          "rows": [
-            [
-              "Cinque Terre at sunset",
-              "Portovenere, then Riomaggiore with the sunset seen from the sea",
-              "Manarola, final stop"
-            ],
-            [
-              "Golfo dei Poeti at sunset",
-              "Portovenere, then Palmaria as the sun goes down by the island",
-              "Lerici, with castle views"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Portovenere is the reason we love this tour for proposals. The church of San Pietro, Byron's Grotto and the western cliffs of Palmaria face the open sea, so they catch the last of the sun in warm gold."
-        },
-        {
-          "type": "p",
-          "text": "The standard timing is 17:30–21:00, which suits June and July, when the sun sets after 20:50. In spring and autumn we set the start around the actual sunset: about 19:15 in late September. Our [sunset guide](/guides/sunset-boat-tour-la-spezia) has the times month by month."
+          "text": "The [Sunset Tour](/booking/sunset): about 3.5 hours, with an Italian aperitivo, local wines and Prosecco on board. Both routes start with Portovenere in the evening light, then either Riomaggiore and Manarola along the Cinque Terre, or Palmaria and Lerici with castle views in the Gulf of Poets (Golfo dei Poeti). The standard timing is 17:30–21:00 in June and July; in spring and autumn we set the start around the actual sunset."
         },
         {
           "type": "tip",
           "title": "Marco's tip",
-          "text": "Don't wait for the exact moment the sun touches the water. The best light is in the half hour before, when faces glow and the cliffs turn amber. Tell me roughly when you'd like it, and I'll have the boat in the right place."
+          "text": "Don't wait for the exact moment the sun touches the water. The best glow is in the half hour before, when faces shine and the cliffs turn amber. Tell me roughly when you'd like it, and I'll have the boat in the right place."
         },
         {
           "type": "tourCta",
@@ -106,16 +73,15 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Book it yourself and give your partner a simple, true cover story: a sunset aperitivo on a boat. Nothing about that sounds unusual on holiday, so there is nothing to guess."
+          "text": "Book it yourself and give your partner a simple, true cover story: a sunset aperitivo on a boat."
         },
         {
-          "type": "steps",
+          "type": "list",
           "items": [
-            "Send the quote request from your own email or phone, and write in the special requests field that it is a proposal and a surprise.",
-            "Tell us how you'd like the moment to go: at anchor, on the way back, with or without music on the stereo, a toast straight afterwards.",
-            "Agree a discreet signal with us, so we know when to give you space and when to bring the glasses.",
-            "Keep the ring in a zipped pocket or a small bag, never loose on deck or in your swimwear.",
-            "If you plan a swim first, leave the proposal until afterwards, when you are both dry and dressed for the evening."
+            "Send the quote request yourself and write that it is a proposal and a surprise.",
+            "Tell us how you'd like the moment: at anchor or on the way back, with music, a toast straight afterwards.",
+            "Agree a discreet signal, so we know when to give you space and when to bring the glasses.",
+            "Bring your own champagne or a cake if you like; we can also arrange flowers or decorations. Just let us know in advance."
           ]
         },
         {
@@ -125,79 +91,12 @@
       ]
     },
     {
-      "id": "what-to-tell-us",
-      "h2": "What should you tell Marco and Paola in advance?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Tell us the occasion, your date and the moment you have in mind. Every request is agreed directly with us, so the earlier we know, the better we can prepare."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**The occasion and whether it is a secret**, so our messages never give it away.",
-            "**Your preferred date, and a back-up date** if you have one.",
-            "**Where you are staying**: we can pick you up in Portovenere, Lerici, at Porto Mirabello in La Spezia or near the cruise terminal.",
-            "**Anything you'd like to bring**: your own champagne, a bottle of wine or a cake are welcome; just let us know beforehand.",
-            "**Allergies or dietary needs**, so the aperitivo or lunch suits you both.",
-            "**Any other ideas.** Tell us what you have in mind and we'll tell you what's possible."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "We would rather promise less and get every detail right. That is why we agree each special request directly with you rather than offering a fixed package."
-        }
-      ]
-    },
-    {
       "id": "honeymoon-anniversary",
-      "h2": "Which tour is best for a honeymoon or an anniversary?",
+      "h2": "Which tour is best for a honeymoon, anniversary or birthday?",
       "blocks": [
         {
           "type": "p",
-          "text": "For a honeymoon, we usually suggest a full day: the time is the luxury. For an anniversary, the Sunset Tour or a full day both work, depending on how you like to spend it."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**[Cinque Terre](/booking/cinque-terre)**, about 7 hours: all five villages from the sea, swimming stops, lunch on board with local wines, and the possibility to go ashore in Vernazza and Monterosso.",
-            "**[Golfo dei Poeti](/booking/golfo-dei-poeti)**, about 7 hours: Portovenere, the islands of Palmaria, Tino and Tinetto, Lerici and Tellaro, with swimming and snorkelling at Palmaria.",
-            "**[Portofino](/booking/portofino)**, about 10 hours: San Fruttuoso, Portofino and the Cinque Terre on the way back, for a once-in-a-trip day.",
-            "**[Tailored](/booking/tailored)**: your destinations, your hours, your pace."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "After a sunset tour, dinner on land is the natural next step. Our guide to [food in the Cinque Terre and La Spezia](/guides/food-cinque-terre-la-spezia) lists the restaurants we know well and often recommend, including terraces with a view."
-        }
-      ]
-    },
-    {
-      "id": "small-celebrations",
-      "h2": "Can you celebrate a birthday or a family reunion on board?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Yes. With up to 8 guests and nobody else on board, a boat day works well for a milestone birthday, a family reunion or grandparents celebrating with children and grandchildren."
-        },
-        {
-          "type": "p",
-          "text": "For mixed ages, the [Golfo dei Poeti](/booking/golfo-dei-poeti) day or a [Half day](/booking/half-day) is often the easiest: shorter distances, swimming from the platform and shade under the bimini for those who prefer it. Children of any age are welcome, with children's life jackets on board."
-        },
-        {
-          "type": "p",
-          "text": "Bring the birthday cake or a special bottle and we will keep it cool in the fridge until the right moment. For an unusual start time or a mix of coastlines, a tailored tour is the simplest route."
-        },
-        {
-          "type": "tip",
-          "title": "Marco's tip",
-          "text": "For a family celebration, plan the toast for the anchor stop, not while we are moving. Everyone is together on the rear deck and the engines are off."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "custom",
-          "title": "A day built around your occasion",
-          "text": "Choose the destinations, the length and the pace. Tell us what you are celebrating and Marco and Paola will reply within 24 hours."
+          "text": "For a honeymoon, a full day: the time is the luxury. The [Cinque Terre](/booking/cinque-terre) tour shows all five villages from the sea in about 7 hours, with swims and lunch on board with local wines. [Golfo dei Poeti](/booking/golfo-dei-poeti) takes in Portovenere, the islands, Lerici and Tellaro. For a family birthday or reunion with up to 8 guests, a [Half day](/booking/half-day) is often the easiest, with shade and children's life jackets on board."
         }
       ]
     },
@@ -207,15 +106,13 @@
       "blocks": [
         {
           "type": "p",
-          "text": "We move the date or refund you in full. Captain Marco monitors the forecast very carefully and makes the final call; if conditions are not right, we reschedule to another date at your convenience, with no penalty."
+          "text": "We move the date or refund you in full. Captain Marco monitors the forecast very carefully and makes the final call; if conditions are not right, we reschedule to another date at your convenience, with no penalty. That is why the most useful thing you can do is book early in your stay, not on your last evening. We meet you at Porto Mirabello in La Spezia, near the cruise terminal, in Portovenere or in Lerici."
         },
         {
-          "type": "p",
-          "text": "That is why the single most useful thing you can do is book early in your stay, not on your last evening. If the forecast turns, there is still time to move it to another night."
-        },
-        {
-          "type": "p",
-          "text": "Clouds are a different matter: a few can make the sky more dramatic, a solid grey layer hides the sun. Nobody can promise the colours, so keep a land plan in your pocket too: the terrace by San Pietro in Portovenere faces the sunset. For the best months on this coast, see [the best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "A day built around your occasion",
+          "text": "Choose the destinations, the length and the pace. Tell us what you are celebrating and Marco and Paola will reply within 24 hours with a free quote."
         }
       ]
     }
@@ -223,23 +120,23 @@
   "faq": [
     {
       "q": "Can you propose on a boat in the Cinque Terre?",
-      "a": "Yes. A private boat is one of the most discreet places to propose on this coast, because only you and the people you choose are on board. Sea Runner's Sunset Tour, about 3.5 hours with an aperitivo on board, passes Portovenere in the evening light and suits proposals well."
+      "a": "Yes. A private boat is one of the most discreet places to propose on this coast, because only you and the people you choose are on board. Sea Runner's Sunset Tour, about 3.5 hours with an aperitivo on board, passes Portovenere in the evening light."
     },
     {
       "q": "What is the best time of day for a proposal at sea?",
-      "a": "The half hour before sunset usually gives the warmest light. In June and July the Sunset Tour runs about 17:30–21:00; in spring and autumn the start time is set around the actual sunset, which falls around 19:15 in late September. Times are always agreed with you in advance."
+      "a": "The half hour before sunset usually gives the warmest glow. In June and July the Sunset Tour runs about 17:30–21:00; in spring and autumn the start is set around the actual sunset. Times are always agreed with you in advance."
     },
     {
       "q": "Can we bring our own champagne or a cake on board?",
-      "a": "Yes. Guests are welcome to bring their own bottle of champagne or wine, or a birthday or celebration cake, in addition to the drinks served on board. Let Marco and Paola know in advance so they can keep it cool and prepare everything properly."
+      "a": "Yes. Guests are welcome to bring their own champagne, wine or a celebration cake, in addition to the drinks served on board. Let Marco and Paola know in advance so they can keep it cool and prepare everything properly."
     },
     {
       "q": "What happens if the weather is bad on the day of the proposal?",
-      "a": "Captain Marco checks the forecast and makes the final call. If conditions are not right, the tour is rescheduled to another date at your convenience or fully refunded, with no penalty. Booking early in your stay leaves room to move the date if the forecast changes."
+      "a": "Captain Marco checks the forecast and makes the final call. If conditions are not right, the tour is rescheduled at your convenience or fully refunded, with no penalty. Booking early in your stay leaves room to move the date."
     },
     {
       "q": "Can family or friends join a proposal or anniversary boat tour?",
-      "a": "Yes. Sea Runner's boat takes up to 8 guests, all from your own group, so family or close friends can be there for the moment or for the celebration afterwards. Tell Marco and Paola who is coming and whether the occasion is a surprise."
+      "a": "Yes. Sea Runner's boat takes up to 8 guests, all from your own group, so family or close friends can share the moment or the celebration afterwards. Tell Marco and Paola who is coming and whether it is a surprise."
     }
   ],
   "relatedTours": [

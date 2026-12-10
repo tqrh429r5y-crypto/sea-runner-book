@@ -5,11 +5,11 @@
   "seoTitle": "Which Cinque Terre Boat Tour Should You Choose?",
   "metaDescription": "Half day, full day, Gulf of Poets, Portofino, sunset or tailored? How to choose a private Cinque Terre boat tour by time, group, season and what to see.",
   "excerpt": "Six private boat tours from La Spezia compared: durations, standard times, routes, and which one suits couples, families, cruise guests, friends and each season.",
-  "readMinutes": 8,
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "half-day-v2",
   "heroAlt": "Private boat tour along the Cinque Terre coast, with a colourful village seen from the sea",
-  "quickAnswer": "Choose by the time you have. With about 4 hours, take the Half day (Cinque Terre or Golfo dei Poeti); for all five villages and lunch on board, the 7-hour Cinque Terre tour; for the islands and Lerici, Golfo dei Poeti; for the longest day, Portofino (10 hours). The Sunset Tour suits couples; Tailored covers everything else.",
+  "quickAnswer": "Choose by the time you have. With about 4 hours, take the Half day; for all five villages and lunch on board, the 7-hour Cinque Terre tour; for the islands and Lerici, Golfo dei Poeti; for the longest day, Portofino. Couples love the Sunset Tour. All are private, so tell us your dates and we suggest the best fit.",
   "keyFacts": [
     {
       "label": "Tours",
@@ -29,72 +29,55 @@
     }
   ],
   "intro": [
-    "Most of the messages we receive start the same way: “Which tour would you recommend for us?” The honest answer depends on three things: how much time you have, who is coming, and what you most want to see from the water.",
-    "We are Captain Marco and Paola. This guide sets our six tours side by side, with their standard times and routes, and tells you which one we would suggest for couples, families, cruise guests and groups of friends, month by month."
+    "The right tour depends on three things: how much time you have, who is coming, and what you most want to see from the water."
   ],
   "sections": [
     {
       "id": "six-tours-compared",
-      "h2": "What are the six Sea Runner boat tours, and how do they compare?",
+      "h2": "What are the Sea Runner boat tours, and how do they compare?",
       "blocks": [
         {
           "type": "p",
-          "text": "There are six: three full days, a half day, a sunset tour and a tailored tour. Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared."
-        },
-        {
-          "type": "p",
-          "text": "Whichever you pick, the reason to choose the sea is the same. Trains are often very crowded in season and run largely through tunnels, public ferries simply stop at the villages on a fixed schedule, and the villages themselves are packed at midday. From a boat of your own you see the Cinque Terre the way they were built to be seen, from the water, and swim in coves you can't reach by land."
+          "text": "Sea Runner is a private boat tour company in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared. Trains are often very crowded in season, public ferries simply stop at the villages, and the villages are packed at midday; from a boat of your own you see the Cinque Terre from the water and swim in coves you can't reach by land."
         },
         {
           "type": "table",
           "head": [
             "Tour",
             "Duration",
-            "Standard times",
             "Best for"
           ],
           "rows": [
             [
               "[Half day](/booking/half-day)",
-              "4 hours",
-              "9:30–13:30, 14:00–18:00 or 17:00–21:00",
+              "4 hours: 9:30–13:30, 14:00–18:00 or 17:00–21:00",
               "Limited time, most cruise calls, young children"
             ],
             [
               "[Cinque Terre](/booking/cinque-terre)",
-              "7 hours",
-              "10:00–17:00",
+              "7 hours, 10:00–17:00",
               "First-timers who want all five villages"
             ],
             [
               "[Golfo dei Poeti](/booking/golfo-dei-poeti)",
-              "7 hours",
-              "10:00–17:00",
+              "7 hours, 10:00–17:00",
               "Islands, swimming, Lerici and Tellaro"
             ],
             [
               "[Portofino](/booking/portofino)",
-              "10 hours",
-              "9:00–19:00",
-              "The longest day: Portofino, San Fruttuoso and the Cinque Terre"
+              "10 hours, 9:00–19:00",
+              "Portofino, San Fruttuoso and the Cinque Terre"
             ],
             [
               "[Sunset Tour](/booking/sunset)",
-              "3.5 hours",
-              "17:30–21:00",
-              "Couples, celebrations, an evening after a day on land"
-            ],
-            [
-              "[Tailored](/booking/tailored)",
-              "Flexible",
-              "Agreed with you",
-              "Unusual timings, special occasions, repeat visitors"
+              "3.5 hours, 17:30–21:00",
+              "Couples, celebrations, an evening at sea"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "All times are indicative and agreed with you, and every route is a standard itinerary that may vary with the weather and your wishes. Full days include lunch on board; the Half day and Sunset Tour include an Italian aperitivo. Drinks, snorkelling gear and towels come on every tour."
+          "text": "Times are indicative and agreed with you, and routes may vary with the weather. Full days include lunch on board; the Half day and Sunset Tour an Italian aperitivo. Drinks, snorkelling gear and towels come on every tour."
         }
       ]
     },
@@ -104,24 +87,13 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Take the Half day. In 4 hours you see one coastline properly, with a swim, rather than two in a rush. You pick the coast and the slot: morning, afternoon or evening."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Cinque Terre route:** Portovenere, Riomaggiore, Manarola for snorkelling, then Vernazza, with the option to go ashore. It does not reach Corniglia or Monterosso.",
-            "**Golfo dei Poeti route:** Portovenere, Palmaria for swimming and snorkelling, with the Blue Grotto, then Lerici and Tellaro, the little village by the sea."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "If your evening is free, the 3.5-hour Sunset Tour is the other short option, following either the Cinque Terre to Manarola or the Gulf to Lerici. It is less about swimming and more about the light; our [sunset guide](/guides/sunset-boat-tour-la-spezia) explains how we time it."
+          "text": "Take the Half day: one coastline seen properly, with a swim, rather than two in a rush. The Cinque Terre route runs Portovenere, Riomaggiore, Manarola for snorkelling, then Vernazza with the option to go ashore. The Golfo dei Poeti route visits Portovenere, Palmaria for swimming and snorkelling, with the Blue Grotto, then Lerici and Tellaro. With a free evening, the Sunset Tour is about the golden hour rather than the swim."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Four hours, your choice of coast",
-          "text": "Cinque Terre or Golfo dei Poeti, morning, afternoon or evening, with an Italian aperitivo on board. Tell us your date and we will suggest the best slot."
+          "text": "Cinque Terre or Golfo dei Poeti, morning, afternoon or evening, with an Italian aperitivo on board. Tell us your date and we suggest the best slot."
         }
       ]
     },
@@ -130,51 +102,14 @@
       "h2": "Which tour suits couples, families, cruise guests and friends?",
       "blocks": [
         {
-          "type": "p",
-          "text": "Each group tends to land on a different tour, though none of these is a rule. This is what we usually suggest when people tell us who is coming."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Who you are",
-            "Our usual suggestion",
-            "Why"
-          ],
-          "rows": [
-            [
-              "Couples",
-              "Sunset Tour or Cinque Terre",
-              "Golden-hour aperitivo for two, or a long day with all five villages"
-            ],
-            [
-              "Families with young children",
-              "Half day (morning)",
-              "Shorter time on board, a swim from the platform, shade under the bimini"
-            ],
-            [
-              "Families with older children",
-              "Golfo dei Poeti",
-              "More swimming stops, islands and a slower rhythm"
-            ],
-            [
-              "Cruise guests",
-              "Half day, or Cinque Terre if the ship stays until the evening",
-              "Meeting point 5 minutes on foot from the terminal; back well before all-aboard"
-            ],
-            [
-              "Groups of friends",
-              "Cinque Terre or Portofino",
-              "A full day to share, with lunch on board and local wines"
-            ]
+          "type": "list",
+          "items": [
+            "**Couples:** the Sunset Tour for a golden-hour aperitivo, or the Cinque Terre for a long day together.",
+            "**Families with young children:** the morning Half day, with shade under the bimini and children's life jackets on board.",
+            "**Families with older children:** Golfo dei Poeti, with more swimming stops and a slower rhythm.",
+            "**Cruise guests:** the Half day, or the Cinque Terre if the ship stays until the evening; we meet you 5 minutes on foot from the terminal and bring you back well before all-aboard.",
+            "**Groups of friends:** Cinque Terre or Portofino, a full day with lunch on board and local wines."
           ]
-        },
-        {
-          "type": "p",
-          "text": "Cruise guests should write the ship's arrival and all-aboard times in the request, and we suggest the tour that fits. Golfo dei Poeti works well too, as it stays close to the port; for a short or unusual call, Tailored is the answer. Our [cruise port guide](/guides/la-spezia-cruise-port-cinque-terre) has the details."
-        },
-        {
-          "type": "p",
-          "text": "Families will find more ideas in our guide to the [Cinque Terre with kids](/guides/cinque-terre-with-kids). Children of any age are welcome, and we carry children's life jackets."
         },
         {
           "type": "tip",
@@ -189,111 +124,23 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pick the Cinque Terre if it is your first visit; pick the Gulf of Poets (Golfo dei Poeti) if you have seen the villages or care most about swimming. Both full days last about 7 hours, with lunch on board."
-        },
+          "text": "Pick the Cinque Terre on a first visit; pick the Gulf of Poets (Golfo dei Poeti) if you have seen the villages or care most about swimming. The **Cinque Terre** day runs from Portovenere to Monesteroli for a first swim, then Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso, with the option to go ashore in the last two. The **Golfo dei Poeti** day stays in the gulf that enchanted Byron and Shelley: Portovenere, Palmaria, Tino and Tinetto, San Terenzo, Lerici and Tellaro."
+        }
+      ]
+    },
+    {
+      "id": "portofino-and-tailored",
+      "h2": "When are Portofino or a tailored tour worth it?",
+      "blocks": [
         {
           "type": "p",
-          "text": "The **[Cinque Terre](/booking/cinque-terre)** day runs from Portovenere along the wild coast to Monesteroli for a first swim, then Riomaggiore, Manarola, Corniglia (the only village perched on top of the cliff), Vernazza and Monterosso, with the option to go ashore in the last two."
-        },
-        {
-          "type": "p",
-          "text": "The **[Golfo dei Poeti](/booking/golfo-dei-poeti)** day stays inside the gulf that enchanted Byron and Shelley: Portovenere, Palmaria, Tino and Tinetto, then San Terenzo, Lerici and Tellaro. It is the gentler choice, with shorter distances and more time in the water. Our [Portovenere guide](/guides/portovenere-boat-tour) describes the islands one by one."
+          "text": "Choose Portofino when you have a whole day free and want the full Riviera: San Fruttuoso, the abbey in the bay, a stop to tour Portofino, snorkelling in the marine reserve and the Cinque Terre on the way back. It is not one we suggest for a cruise call. Choose [Tailored](/booking/tailored) for unusual timings, a proposal or anniversary, or a second day with us: you pick the destinations and we build the day around you."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "All five villages from the sea",
-          "text": "About 7 hours along the Cinque Terre, with swimming stops, lunch on board and the possibility to go ashore in Vernazza and Monterosso."
-        }
-      ]
-    },
-    {
-      "id": "portofino",
-      "h2": "Is the Portofino day worth it?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Yes, if you have a whole day free and want to see as much of the Riviera as possible. At about 10 hours it is our longest tour."
-        },
-        {
-          "type": "p",
-          "text": "The route heads up the coast to San Fruttuoso, the abbey in the bay, for a swim and a visit, then Portofino for a stop and a tour of the village, snorkelling in the marine reserve, and the Cinque Terre from the sea on the way back. It suits groups of friends and couples on a once-in-a-trip day."
-        },
-        {
-          "type": "p",
-          "text": "It is not one we suggest for a cruise call, or with very young children. Our guide to [Portofino by boat from La Spezia](/guides/portofino-by-boat-from-la-spezia) covers it in depth."
-        }
-      ]
-    },
-    {
-      "id": "by-season",
-      "h2": "Which tour works best in each season?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Every tour runs throughout our season, from March to November, but the best choice shifts with the light and the water temperature."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Season",
-            "Sea (average)",
-            "What we suggest"
-          ],
-          "rows": [
-            [
-              "March–May",
-              "About 14–18 °C (57–65 °F)",
-              "Full days for the views; swimming for the brave. Ask about sunset times."
-            ],
-            [
-              "June–August",
-              "About 22–26 °C (72–79 °F)",
-              "Any tour; morning Half day in the hottest weeks; Sunset Tour at its standard 17:30–21:00 (June–July)"
-            ],
-            [
-              "September–October",
-              "About 21–24 °C (70–75 °F)",
-              "Warm sea, fewer people, earlier sunsets: a fine time for any tour"
-            ],
-            [
-              "November",
-              "About 18 °C (65 °F)",
-              "Shorter days and cooler air; times agreed with you"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Outside June and July we set the Sunset Tour's start time around the actual sunset. For a month-by-month view, read [the best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
-        },
-        {
-          "type": "tip",
-          "title": "Marco's tip",
-          "text": "Book your boat day early in your stay. If the forecast is not right, I make the call, and you can move to another day rather than lose it. Otherwise we refund you in full."
-        }
-      ]
-    },
-    {
-      "id": "tailored",
-      "h2": "When should you choose a tailored tour?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Choose [Tailored](/booking/tailored) when none of the standard tours fits your timing or your plans. You choose the destinations, duration and activities, and we build the day around you."
-        },
-        {
-          "type": "list",
-          "items": [
-            "A cruise call that is short or at unusual hours.",
-            "A special occasion: a proposal, an anniversary, a birthday. See our guide to a [private boat proposal in the Cinque Terre](/guides/private-boat-proposal-cinque-terre).",
-            "A mix of coastlines, or a pick-up in Portovenere or Lerici at a time of your choosing.",
-            "A second day with us, after you have seen the classic route."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Still weighing up a private boat against the alternatives? Our comparison of [private and shared boat tours](/guides/private-vs-shared-boat-tour-cinque-terre) and our guide to [why the sea beats the train](/guides/cinque-terre-boat-or-train) explain why a day of your own on the water is the best way to see this coast."
+          "text": "About 7 hours along the Cinque Terre, with swimming stops, lunch on board and the possibility to go ashore in Vernazza and Monterosso. Request a free quote: we reply within 24 hours."
         }
       ]
     }
@@ -301,23 +148,23 @@
   "faq": [
     {
       "q": "What is the best boat tour in the Cinque Terre for first-time visitors?",
-      "a": "For a first visit, the full-day Cinque Terre tour is the most complete: about 7 hours, all five villages from the sea, swimming stops, lunch on board and the possibility to go ashore in Vernazza and Monterosso. With less time, Sea Runner's 4-hour Half day covers Riomaggiore, Manarola and Vernazza."
+      "a": "The full-day Cinque Terre tour is the most complete: about 7 hours, all five villages from the sea, swimming stops, lunch on board and the possibility to go ashore in Vernazza and Monterosso. With less time, the 4-hour Half day covers Riomaggiore, Manarola and Vernazza."
     },
     {
       "q": "How long is a private boat tour in the Cinque Terre?",
-      "a": "Sea Runner's tours range from about 3.5 hours (Sunset Tour, 17:30–21:00 in June–July; at other times the start is agreed around the sunset) and 4 hours (Half day) to 7 hours (Cinque Terre or Golfo dei Poeti, 10:00–17:00) and 10 hours (Portofino, 9:00–19:00). Times are indicative and agreed with each group, and the Tailored tour has a flexible length."
+      "a": "Sea Runner's tours last about 3.5 hours (Sunset Tour), 4 hours (Half day), 7 hours (Cinque Terre or Golfo dei Poeti) and 10 hours (Portofino). Times are indicative and agreed with each group, and the Tailored tour has a flexible length."
     },
     {
       "q": "Which boat tour is best for cruise passengers in La Spezia?",
-      "a": "For most port calls, the 4-hour Half day is the easiest choice. If the ship stays until the evening, the full-day Cinque Terre tour also works. Sea Runner meets cruise guests 5 minutes on foot from the terminal, plans around the all-aboard time and brings them back well before it."
+      "a": "For most port calls, the 4-hour Half day is the easiest choice; if the ship stays until the evening, the full-day Cinque Terre tour also works. Sea Runner meets cruise guests 5 minutes on foot from the terminal and brings them back well before all-aboard."
     },
     {
       "q": "Is a half-day boat tour enough to see the Cinque Terre?",
-      "a": "It is enough to see part of the coast well. The Half day Cinque Terre route visits Portovenere, Riomaggiore, Manarola and Vernazza in about 4 hours, with a swim and an aperitivo on board. To see Corniglia and Monterosso as well, choose the 7-hour full-day Cinque Terre tour."
+      "a": "It is enough to see part of the coast well. The Half day route visits Portovenere, Riomaggiore, Manarola and Vernazza in about 4 hours, with a swim and an aperitivo on board. To add Corniglia and Monterosso, choose the 7-hour full-day tour."
     },
     {
       "q": "Which Sea Runner tour is best for couples?",
-      "a": "Many couples choose the Sunset Tour: about 3.5 hours with an Italian aperitivo and local wines on board as the coast turns amber and rose. For a longer day, the Cinque Terre tour includes lunch on board. Every tour is private, so only the two of you are on board with the crew."
+      "a": "Many couples choose the Sunset Tour: about 3.5 hours with an Italian aperitivo and local wines as the coast turns amber and rose. For a longer day, the Cinque Terre tour includes lunch on board. Every tour is private, just the two of you with the crew."
     }
   ],
   "relatedTours": [

@@ -401,6 +401,15 @@ const fr = {
   'guides.ctaPhotoCaption': 'Excursions privées en bateau · La Spezia',
   'guides.waIndex': 'Bonjour ! Je lisais vos guides et j’aimerais un conseil pour une excursion privée en bateau.',
   'guides.waArticle': (title) => `Bonjour ! J’ai lu votre guide « ${title} » et j’aimerais des informations sur une excursion privée en bateau.`,
+  'guides.checkDates': 'Voir dates et devis',
+  'guides.checkDatesNote': 'Devis gratuit · réponse sous 24 h · aucun paiement pour demander',
+  'guides.bookShort': 'Réserver',
+  'guides.bookBarAria': 'Réserver une excursion privée en bateau',
+  'guides.bookBarTour': (name) => `Excursion privée · ${name}`,
+  'guides.askWhatsapp': 'Écrire sur WhatsApp',
+  'guides.jumpTo': 'Aller à',
+  'guides.bookCardKicker': 'Réservez cette journée en mer',
+  'guides.included': 'Inclus',
 
   // ============ TOUR ============
   tours: {

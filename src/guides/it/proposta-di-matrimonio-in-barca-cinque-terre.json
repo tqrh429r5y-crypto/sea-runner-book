@@ -2,102 +2,69 @@
   "slug": "proposta-di-matrimonio-in-barca-cinque-terre",
   "translationOf": "private-boat-proposal-cinque-terre",
   "category": "Guida all'esperienza",
-  "title": "Una proposta di matrimonio in barca privata alle Cinque Terre: come organizzarla",
+  "title": "Proposta di matrimonio in barca privata alle Cinque Terre: come organizzarla",
   "seoTitle": "Proposta di matrimonio in barca alle Cinque Terre",
-  "metaDescription": "Come organizzare una proposta di matrimonio, un viaggio di nozze o un anniversario in barca privata alle Cinque Terre: tour, orario, sorpresa e piano B.",
-  "excerpt": "Una guida pratica per fare la proposta, festeggiare un anniversario o il viaggio di nozze in barca privata alle Cinque Terre e nel Golfo dei Poeti, dagli orari al piano B.",
-  "readMinutes": 7,
+  "metaDescription": "Come organizzare una proposta di matrimonio, un viaggio di nozze o un anniversario in barca privata alle Cinque Terre: tour, orario, sorpresa e piano B meteo.",
+  "excerpt": "Guida pratica per una proposta, un anniversario o un viaggio di nozze in barca privata alle Cinque Terre e nel Golfo dei Poeti, dall'orario al piano B.",
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "sunset",
-  "heroAlt": "Barca privata al tramonto davanti a Portovenere nel Golfo dei Poeti, la cornice per una proposta di matrimonio",
-  "quickAnswer": "Per una proposta di matrimonio alle Cinque Terre scegliete un tour privato al tramonto: circa 3 ore e mezza, con aperitivo a bordo e Portovenere nella luce della sera. Prenotatelo all'inizio del soggiorno, così il meteo non rovina la data, avvisate prima l'equipaggio che è una sorpresa e concordate con noi il momento giusto.",
+  "heroAlt": "Barca privata al tramonto al largo di Portovenere nel Golfo dei Poeti, cornice per una proposta di matrimonio",
+  "quickAnswer": "Per una proposta di matrimonio alle Cinque Terre scegliete il tour privato al tramonto: circa 3,5 ore, aperitivo a bordo e Portovenere nella luce della sera, senza nessun altro a bordo. Dite all'equipaggio che è una sorpresa e scegliete insieme il momento. Prenotate all'inizio del soggiorno, così una previsione brutta non rovina la data.",
   "keyFacts": [
     {
-      "label": "Tour ideale",
-      "value": "Tour al tramonto, circa 3 ore e mezza"
+      "label": "Il tour ideale",
+      "value": "Tramonto, circa 3,5 ore"
     },
     {
       "label": "A bordo",
-      "value": "Solo voi e i vostri ospiti"
+      "value": "Solo voi e i vostri ospiti, fino a 8"
     },
     {
-      "label": "Ospiti",
-      "value": "Fino a 8"
+      "label": "Sorpresa",
+      "value": "Concordata con Marco e Paola"
     },
     {
       "label": "Maltempo",
-      "value": "Nuova data o rimborso completo"
+      "value": "Nuova data o rimborso totale"
     }
   ],
   "intro": [
-    "Una proposta di matrimonio ha bisogno di tre cose: un luogo bellissimo, un po' di intimità e un piano che non dipenda dalla fortuna. Una barca privata su questa costa vi dà le prime due; questa guida vi aiuta con la terza.",
-    "Siamo il Capitano Marco e Paola. Le coppie scelgono la nostra barca per proposte, viaggi di nozze e anniversari, le famiglie per compleanni e rimpatriate. Ecco come organizzeremmo la giornata, cosa dirci prima e cosa succede se il mare ha altri programmi."
+    "Una proposta ha bisogno di un posto bellissimo, di un po' di intimità e di un piano che non dipenda dalla fortuna. Una barca privata su questa costa vi dà tutte e tre le cose."
   ],
   "sections": [
     {
       "id": "why-a-boat",
-      "h2": "Si può fare una proposta di matrimonio in barca privata alle Cinque Terre?",
+      "h2": "Perché fare la proposta di matrimonio in barca alle Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Sì, ed è uno dei luoghi più riservati della costa per farlo. I borghi sono bellissimi ma affollati, e in stagione le classiche terrazze per il tramonto sono piccole e piene. In mare non c'è pubblico, solo le persone che scegliete di portare, e la vista più bella della costa è proprio quella dall'acqua."
+          "text": "Perché in mare non c'è pubblico. I borghi sono bellissimi ma affollati, e le classiche terrazze per il tramonto in stagione sono piccole e piene. In acqua ci sono solo le persone che scegliete di portare, e la vista più bella della costa è quella dal mare."
         },
         {
           "type": "p",
-          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei. Che siate in due o in otto, la barca è solo vostra."
-        },
-        {
-          "type": "p",
-          "text": "Il giorno stesso fa la differenza. Potete scegliere il momento, prendervi il vostro tempo, e nessuno aspetta che finiate per ripartire."
+          "text": "Sea Runner organizza tour privati in barca da La Spezia con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei. Scegliete voi il momento, prendetevi il vostro tempo, e nessuno aspetta che abbiate finito."
         }
       ]
     },
     {
       "id": "best-tour-and-time",
-      "h2": "Quale tour e quale momento della giornata sono migliori per una proposta?",
+      "h2": "Quale tour e quale orario scegliere per una proposta?",
       "blocks": [
         {
           "type": "p",
-          "text": "Il [tour al tramonto](/booking/sunset) è la scelta naturale: circa 3 ore e mezza, con aperitivo italiano, vini locali e Prosecco a bordo. Segue uno di due percorsi, ed entrambi iniziano con Portovenere nella luce della sera."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Percorso",
-            "La cornice",
-            "Aperitivo"
-          ],
-          "rows": [
-            [
-              "Cinque Terre al tramonto",
-              "Portovenere, poi Riomaggiore con il tramonto visto dal mare",
-              "Manarola, ultima tappa"
-            ],
-            [
-              "Golfo dei Poeti al tramonto",
-              "Portovenere, poi la Palmaria mentre il sole cala accanto all'isola",
-              "Lerici, con vista sul castello"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Portovenere è il motivo per cui amiamo questo tour per le proposte. La chiesa di San Pietro, la Grotta di Byron e le scogliere occidentali della Palmaria guardano il mare aperto, e prendono l'ultimo sole in un oro caldo."
-        },
-        {
-          "type": "p",
-          "text": "L'orario standard è 17:30–21:00, perfetto per giugno e luglio, quando il sole tramonta dopo le 20:50. In primavera e in autunno fissiamo la partenza in base al tramonto reale: verso le 19:15 a fine settembre. La nostra [guida al tramonto](/guides/sunset-boat-tour-la-spezia) riporta gli orari mese per mese."
+          "text": "Il [tour al tramonto](/booking/sunset): circa 3,5 ore, con aperitivo italiano, vini locali e Prosecco a bordo. Entrambi i percorsi iniziano con Portovenere nella luce della sera, poi proseguono verso Riomaggiore e Manarola lungo le Cinque Terre, oppure verso Palmaria e Lerici, con vista sul castello, nel Golfo dei Poeti. L'orario standard a giugno e luglio è 17:30–21:00; in primavera e in autunno fissiamo la partenza in base al tramonto reale."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Non aspettate il momento esatto in cui il sole tocca l'acqua. La luce migliore è nella mezz'ora prima, quando i volti si illuminano e le scogliere diventano color ambra. Ditemi più o meno quando lo desiderate, e porterò la barca nel posto giusto."
+          "text": "Non aspettate il momento esatto in cui il sole tocca l'acqua. La luce più bella è nella mezz'ora prima, quando i volti si illuminano e le scogliere diventano color ambra. Ditemi più o meno quando lo volete e porterò la barca nel posto giusto."
         },
         {
           "type": "tourCta",
           "tourId": "sunset",
           "title": "L'ora dorata, solo per voi due",
-          "text": "Circa 3 ore e mezza lungo le Cinque Terre o nel Golfo dei Poeti, con aperitivo a bordo. Diteci la data e l'occasione, e vi suggeriremo l'orario di partenza giusto."
+          "text": "Circa 3,5 ore lungo le Cinque Terre o nel Golfo dei Poeti, con aperitivo a bordo. Indicateci la data e l'occasione: vi suggeriamo noi l'orario di partenza giusto."
         }
       ]
     },
@@ -107,116 +74,46 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Prenotate voi e date al vostro partner una copertura semplice e vera: un aperitivo al tramonto in barca. In vacanza non c'è niente di strano, quindi non c'è niente da indovinare."
-        },
-        {
-          "type": "steps",
-          "items": [
-            "Inviate la richiesta di preventivo dalla vostra email o dal vostro telefono, e scrivete nel campo delle richieste speciali che si tratta di una proposta e di una sorpresa.",
-            "Diteci come desiderate che vada il momento: all'ancora, durante il rientro, con o senza musica dall'impianto, un brindisi subito dopo.",
-            "Concordate con noi un segnale discreto, così sappiamo quando lasciarvi spazio e quando portare i bicchieri.",
-            "Tenete l'anello in una tasca con la cerniera o in una piccola borsa, mai sciolto sul ponte o nel costume.",
-            "Se prima pensate di fare un bagno, lasciate la proposta a dopo, quando siete asciutti e vestiti per la sera."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "A bordo manteniamo il segreto. Marco pensa alla barca, Paola all'aperitivo, e nessuno di noi dirà una parola prima di voi."
-        }
-      ]
-    },
-    {
-      "id": "what-to-tell-us",
-      "h2": "Cosa dire in anticipo a Marco e Paola?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Diteci l'occasione, la data e il momento che avete in mente. Ogni richiesta si concorda direttamente con noi, quindi prima lo sappiamo, meglio possiamo prepararci."
+          "text": "Prenotate voi e date al vostro partner una scusa semplice e vera: un aperitivo al tramonto in barca."
         },
         {
           "type": "list",
           "items": [
-            "**L'occasione e se è un segreto**, così i nostri messaggi non la svelano mai.",
-            "**La data preferita, e una data di riserva** se l'avete.",
-            "**Dove alloggiate**: possiamo venirvi a prendere a Portovenere, a Lerici, a Porto Mirabello a La Spezia o a 5 minuti a piedi dal terminal crociere.",
-            "**Cosa desiderate portare**: il vostro champagne, una bottiglia di vino o una torta sono i benvenuti; basta avvisarci prima.",
-            "**Allergie o esigenze alimentari**, così l'aperitivo o il pranzo vanno bene a entrambi.",
-            "**Qualsiasi altra idea.** Raccontateci cosa avete in mente e vi diremo cosa è possibile."
+            "Inviate voi la richiesta di preventivo e scrivete che si tratta di una proposta a sorpresa.",
+            "Diteci come immaginate il momento: all'ancora o sulla via del ritorno, con la musica, un brindisi subito dopo.",
+            "Concordiamo un segnale discreto, così sappiamo quando lasciarvi spazio e quando portare i calici.",
+            "Se volete, portate il vostro champagne o una torta; possiamo anche organizzare fiori o decorazioni. Basta avvisarci prima."
           ]
         },
         {
           "type": "p",
-          "text": "Preferiamo promettere meno e curare ogni dettaglio. Per questo concordiamo ogni richiesta speciale direttamente con voi invece di proporre un pacchetto fisso."
+          "text": "A bordo restiamo discreti. Marco si occupa della barca, Paola dell'aperitivo, e nessuno dei due dirà una parola prima di voi."
         }
       ]
     },
     {
       "id": "honeymoon-anniversary",
-      "h2": "Quale tour è più adatto a un viaggio di nozze o a un anniversario?",
+      "h2": "Quale tour scegliere per un viaggio di nozze, un anniversario o un compleanno?",
       "blocks": [
         {
           "type": "p",
-          "text": "Per un viaggio di nozze di solito suggeriamo una giornata intera: il lusso è il tempo. Per un anniversario vanno bene sia il tour al tramonto sia la giornata intera, a seconda di come preferite passarlo."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**[Cinque Terre](/booking/cinque-terre)**, circa 7 ore: tutti e cinque i borghi dal mare, soste per il bagno, pranzo a bordo con vini locali e possibilità di scendere a terra a Vernazza e Monterosso.",
-            "**[Golfo dei Poeti](/booking/golfo-dei-poeti)**, circa 7 ore: Portovenere, le isole Palmaria, Tino e Tinetto, Lerici e Tellaro, con bagno e snorkeling alla Palmaria.",
-            "**[Portofino](/booking/portofino)**, circa 10 ore: San Fruttuoso, Portofino e le Cinque Terre al rientro, per una giornata unica del viaggio.",
-            "**[Su misura](/booking/tailored)**: le vostre destinazioni, i vostri orari, i vostri ritmi."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Dopo un tour al tramonto, la cena a terra è il passo naturale. La nostra guida a [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia) elenca i ristoranti che conosciamo bene e consigliamo spesso, comprese terrazze con vista."
-        }
-      ]
-    },
-    {
-      "id": "small-celebrations",
-      "h2": "Si può festeggiare a bordo un compleanno o una riunione di famiglia?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sì. Con un massimo di 8 ospiti e nessun altro a bordo, una giornata in barca è perfetta per un compleanno importante, una riunione di famiglia o nonni che festeggiano con figli e nipoti."
-        },
-        {
-          "type": "p",
-          "text": "Con età diverse, la giornata [Golfo dei Poeti](/booking/golfo-dei-poeti) o una [mezza giornata](/booking/half-day) sono spesso le più comode: distanze più brevi, bagni dalla piattaforma e ombra sotto il bimini per chi la preferisce. I bambini di ogni età sono i benvenuti, con giubbotti di salvataggio per bambini a bordo."
-        },
-        {
-          "type": "p",
-          "text": "Portate la torta di compleanno o una bottiglia speciale e la terremo al fresco in frigo fino al momento giusto. Per un orario di partenza particolare o un mix di coste, un tour su misura è la soluzione più semplice."
-        },
-        {
-          "type": "tip",
-          "title": "Il consiglio di Marco",
-          "text": "Per una festa di famiglia, programmate il brindisi durante la sosta all'ancora, non mentre navighiamo. Siete tutti insieme sul ponte di poppa e i motori sono spenti."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "custom",
-          "title": "Una giornata costruita sulla vostra occasione",
-          "text": "Scegliete destinazioni, durata e ritmo. Diteci cosa festeggiate e Marco e Paola vi risponderanno entro 24 ore."
+          "text": "Per il viaggio di nozze, una giornata intera: il vero lusso è il tempo. Il tour [Cinque Terre](/booking/cinque-terre) mostra tutti e cinque i borghi dal mare in circa 7 ore, con bagni e pranzo a bordo con vini locali. Il [Golfo dei Poeti](/booking/golfo-dei-poeti) tocca Portovenere, le isole, Lerici e Tellaro. Per un compleanno o una riunione di famiglia fino a 8 ospiti, la [mezza giornata](/booking/half-day) è spesso la soluzione più semplice, con ombra e giubbotti per bambini a bordo."
         }
       ]
     },
     {
       "id": "weather-plan-b",
-      "h2": "Cosa succede se il giorno stesso il tempo è brutto?",
+      "h2": "Cosa succede se quel giorno il tempo è brutto?",
       "blocks": [
         {
           "type": "p",
-          "text": "Spostiamo la data o vi rimborsiamo per intero. Il Capitano Marco controlla le previsioni con grande attenzione e prende la decisione finale; se le condizioni non sono adatte, spostiamo l'uscita a un'altra data a vostra scelta, senza penali."
+          "text": "Spostiamo la data o vi rimborsiamo per intero. Il Capitano Marco segue le previsioni con grande attenzione e prende la decisione finale; se le condizioni non sono adatte, fissiamo un'altra data a vostra scelta, senza penali. Per questo la cosa più utile è prenotare all'inizio del soggiorno, non l'ultima sera. Vi aspettiamo a Porto Mirabello a La Spezia, vicino al terminal crociere, a Portovenere o a Lerici."
         },
         {
-          "type": "p",
-          "text": "Ecco perché la cosa più utile che potete fare è prenotare all'inizio del soggiorno, non l'ultima sera. Se le previsioni cambiano, c'è ancora tempo per spostarla a un'altra serata."
-        },
-        {
-          "type": "p",
-          "text": "Le nuvole sono un'altra storia: qualcuna può rendere il cielo più spettacolare, uno strato grigio compatto nasconde il sole. Nessuno può promettere i colori, quindi tenete in tasca anche un piano a terra: la terrazza accanto a San Pietro a Portovenere guarda il tramonto. Per i mesi migliori su questa costa, leggete [il periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "Una giornata costruita sulla vostra occasione",
+          "text": "Scegliete mete, durata e ritmo. Diteci cosa festeggiate e Marco e Paola vi rispondono entro 24 ore con un preventivo gratuito."
         }
       ]
     }
@@ -224,23 +121,23 @@
   "faq": [
     {
       "q": "Si può fare una proposta di matrimonio in barca alle Cinque Terre?",
-      "a": "Sì. Una barca privata è uno dei luoghi più discreti di questa costa per fare la proposta, perché a bordo ci siete solo voi e le persone che scegliete. Il tour al tramonto di Sea Runner, circa 3 ore e mezza con aperitivo a bordo, passa davanti a Portovenere nella luce della sera ed è perfetto per una proposta."
+      "a": "Sì. Una barca privata è uno dei posti più riservati per una proposta su questa costa, perché a bordo ci sono solo le persone che scegliete voi. Il tour al tramonto di Sea Runner, circa 3,5 ore con aperitivo a bordo, passa da Portovenere nella luce della sera."
     },
     {
       "q": "Qual è il momento migliore della giornata per una proposta in mare?",
-      "a": "Di solito la mezz'ora prima del tramonto regala la luce più calda. A giugno e luglio il tour al tramonto si svolge indicativamente dalle 17:30 alle 21:00; in primavera e in autunno la partenza si fissa in base al tramonto reale, verso le 19:15 a fine settembre. Gli orari sono sempre concordati con voi in anticipo."
+      "a": "Di solito la luce più calda è nella mezz'ora prima del tramonto. A giugno e luglio il tour al tramonto si svolge indicativamente dalle 17:30 alle 21:00; in primavera e in autunno la partenza si fissa in base al tramonto reale. Gli orari si concordano sempre prima."
     },
     {
       "q": "Possiamo portare a bordo il nostro champagne o una torta?",
-      "a": "Sì. Gli ospiti possono portare la propria bottiglia di champagne o di vino, o una torta di compleanno o per l'occasione, oltre alle bevande servite a bordo. Avvisate Marco e Paola in anticipo, così possono tenerla al fresco e preparare tutto al meglio."
+      "a": "Sì. Potete portare il vostro champagne, un vino o una torta per festeggiare, oltre alle bevande servite a bordo. Avvisate prima Marco e Paola, così possono tenerli in fresco e preparare tutto con cura per il vostro momento."
     },
     {
       "q": "Cosa succede se il giorno della proposta il tempo è brutto?",
-      "a": "Il Capitano Marco controlla le previsioni e prende la decisione finale. Se le condizioni non sono adatte, il tour viene spostato a un'altra data a vostra scelta oppure rimborsato per intero, senza penali. Prenotare all'inizio del soggiorno lascia margine per cambiare data se le previsioni cambiano."
+      "a": "Il Capitano Marco controlla le previsioni e prende la decisione finale. Se le condizioni non sono adatte, il tour viene spostato a un'altra data a vostra scelta o rimborsato per intero, senza penali. Prenotare all'inizio del soggiorno lascia margine per cambiare data."
     },
     {
-      "q": "Familiari o amici possono partecipare a un tour in barca per una proposta o un anniversario?",
-      "a": "Sì. La barca di Sea Runner accoglie fino a 8 ospiti, tutti del vostro gruppo, quindi familiari o amici stretti possono esserci per il momento o per la festa subito dopo. Dite a Marco e Paola chi viene e se l'occasione è una sorpresa."
+      "q": "Familiari o amici possono partecipare alla proposta o all'anniversario in barca?",
+      "a": "Sì. La barca di Sea Runner accoglie fino a 8 ospiti, tutti del vostro gruppo, quindi familiari o amici stretti possono condividere il momento o la festa che segue. Dite a Marco e Paola chi viene e se si tratta di una sorpresa."
     }
   ],
   "relatedTours": [

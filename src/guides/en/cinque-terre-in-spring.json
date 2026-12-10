@@ -5,115 +5,173 @@
   "seoTitle": "Cinque Terre in Spring: April, May & Easter",
   "metaDescription": "Cinque Terre in April, May or at Easter: weather, sea temperature, holiday crowds and why a private boat day is the calm way to see the coast in spring.",
   "excerpt": "March, April and May on the Cinque Terre: weather, sea, Easter and holiday crowds, and what a spring day on a private boat is really like.",
-  "readMinutes": 7,
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "cinque-terre",
   "heroAlt": "Cinque Terre in spring: a colourful village above a calm blue sea on a clear April day, seen from a private boat",
-  "quickAnswer": "Spring is a lovely time for the Cinque Terre: mild days of about 15–22 °C (59–72 °F), green terraces and clear air. Holiday weekends get crowded, so the calmest way to see the coast is a private boat day, which runs from March. The sea is cool, about 14–18 °C, so swimming is for the brave until late May.",
+  "quickAnswer": "Spring is a lovely time for the Cinque Terre: mild days of about 15–22 °C, green terraces and clear air. Holiday weekends get crowded, so the calmest way to see the coast is a private boat day, running from March. The sea is cool until late May. Spring dates are limited, so request your quote early.",
   "keyFacts": [
-    { "label": "Easter 2027", "value": "Sunday 28 March" },
-    { "label": "Sea temperature", "value": "About 14 °C in March, 18 °C in May" },
-    { "label": "Busiest spring days", "value": "Easter, 25 April, 1 May" },
-    { "label": "Sea Runner season", "value": "March to November" }
+    {
+      "label": "Easter 2027",
+      "value": "Sunday 28 March"
+    },
+    {
+      "label": "Sea temperature",
+      "value": "About 14 °C in March, 18 °C in May"
+    },
+    {
+      "label": "Busiest spring days",
+      "value": "Easter, 25 April, 1 May"
+    },
+    {
+      "label": "Sea Runner season",
+      "value": "March to November"
+    }
   ],
   "intro": [
-    "Spring is when the Cinque Terre wake up. Restaurants reopen after the winter, the terraces above the villages turn green and the light on the water is at its clearest.",
-    "We are Captain Marco and Paola, and spring is the start of our boat season. This guide covers March, April and May: the weather and the sea, the holiday weekends to plan around, and what a spring day on the water with us is really like. For the whole year at a glance, see our [month-by-month guide to the best time to visit](/guides/best-time-to-visit-cinque-terre)."
+    "Spring is when the Cinque Terre wake up: restaurants reopen, the terraces turn green and the air over the water is at its clearest."
   ],
   "sections": [
     {
       "id": "spring-weather",
       "h2": "What is the weather like in the Cinque Terre in spring?",
       "blocks": [
-        { "type": "p", "text": "Mild and changeable, warming quickly from March to May. March still feels like late winter on a grey day, April brings proper spring sunshine, and May is warm enough for lunch on deck in a T-shirt." },
-        { "type": "table", "head": ["Month", "Air (average low–high)", "Sea (average)", "Sunset, end of month"], "rows": [
-          ["March", "8–15 °C (46–58 °F)", "About 14 °C (57 °F)", "Around 19:50 (after the clocks change)"],
-          ["April", "11–19 °C (52–66 °F)", "About 15 °C (60 °F)", "Around 20:20"],
-          ["May", "14.5–22 °C (58–72 °F)", "About 18 °C (65 °F)", "Around 20:55"]
-        ] },
-        { "type": "p", "text": "Air temperatures are long-term averages for La Spezia; sea temperatures are NOAA averages for 2011–2025. Rain is moderate: about 105 mm over 7 rainy days in March, 70 mm in April and 85 mm in May." },
-        { "type": "p", "text": "In 2027 the clocks go forward on **28 March**, the same day as Easter Sunday, so evenings suddenly gain an hour of daylight." }
+        {
+          "type": "p",
+          "text": "Mild and changeable, warming quickly from March to May. March can still feel like late winter on a grey day, April brings proper spring sunshine, and May is warm enough for lunch on deck in a T-shirt."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Month",
+            "Air (average low–high)",
+            "Sea (average)"
+          ],
+          "rows": [
+            [
+              "March",
+              "8–15 °C (46–58 °F)",
+              "About 14 °C (57 °F)"
+            ],
+            [
+              "April",
+              "11–19 °C (52–66 °F)",
+              "About 15 °C (60 °F)"
+            ],
+            [
+              "May",
+              "14.5–22 °C (58–72 °F)",
+              "About 18 °C (65 °F)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For the whole year, see our [month-by-month guide to the best time to visit](/guides/best-time-to-visit-cinque-terre)."
+        }
       ]
     },
     {
       "id": "easter-and-holidays",
       "h2": "Is the Cinque Terre busy at Easter, 25 April and 1 May?",
       "blocks": [
-        { "type": "p", "text": "Yes. These are the busiest days of the spring, when Italians head for the coast. Trains are packed, the village lanes fill by mid-morning and the paths between the villages get crowded too." },
-        { "type": "list", "items": [
-          "**Easter Sunday, 28 March 2027**, and **Easter Monday (Pasquetta), 29 March**: the first big weekend of the year, and an early one in 2027.",
-          "**25 April (Liberation Day)**: a Sunday in 2027.",
-          "**1 May (Labour Day)**: a Saturday in 2027.",
-          "**Mid-May**: Monterosso's Lemon Festival, held since 1967."
-        ] },
-        { "type": "p", "text": "Because 25 April and 1 May fall on a weekend in 2027, there are no long \"bridge\" weekends around them: expect two very busy weekends rather than four-day crowds. The quietest stretch of the spring is **late April**, between the holidays." },
-        { "type": "p", "text": "On those busy days the sea is the calm side of the Cinque Terre. From a private boat you see all five villages whole, without queues or crowds, and go ashore only if and where you want. Our guide to [the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds) explains why." },
-        { "type": "tip", "title": "Marco's tip", "text": "If your dates are flexible, a weekday next to the holiday is just as beautiful and much calmer. Give us both options when you request a quote and we will tell you which looks better for the sea." }
+        {
+          "type": "p",
+          "text": "Yes. These are the busiest days of the spring: trains are packed and the village lanes fill by mid-morning. In 2027 Easter falls on **28 March**, 25 April is a Sunday and 1 May a Saturday; mid-May brings Monterosso's Lemon Festival. The quietest stretch is **late April**, between the holidays."
+        },
+        {
+          "type": "p",
+          "text": "On those days the sea is the calm side of the Cinque Terre. From a private boat you see all five villages whole, without queues, and go ashore only if and where you want. See [the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds)."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "If your dates are flexible, a weekday next to the holiday is just as beautiful and much calmer. Give us both options when you request a quote and we will tell you which looks better for the sea."
+        }
       ]
     },
     {
       "id": "spring-boat-day",
-      "h2": "Do boat tours run in the Cinque Terre in spring?",
+      "h2": "What is a spring boat day with Sea Runner like?",
       "blocks": [
-        { "type": "p", "text": "Yes. Our season runs from **March to November**, so spring is fully part of it. Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers." },
-        { "type": "p", "text": "A spring boat day feels different from a summer one. The coast is green rather than sun-baked, the air is clear and the sea is quiet: fewer boats at anchor, more room in the coves. The water is cool, so in April most guests enjoy the coast from the deck and save the swim for late May." },
-        { "type": "list", "items": [
-          "**Comfort**: the extendable bimini covers the whole rear deck, and there is a bathroom on board with a fresh-water shower for anyone who braves the sea.",
-          "**Lunch**: on the [Cinque Terre full day](/booking/cinque-terre), an Italian lunch on board with local wines; the lunch stop is at Vernazza, with the option to go ashore.",
-          "**Meeting points**: Porto Mirabello in La Spezia, with two free parking spaces next to the boat, 5 minutes on foot from the cruise terminal, Portovenere or Lerici.",
-          "**Weather**: Captain Marco monitors the forecast very carefully and makes the final call. If it is not right, we reschedule to another date or refund you in full."
-        ] },
-        { "type": "tourCta", "tourId": "cinque-terre", "title": "A spring day on the water", "text": "All five villages from the sea in about 7 hours, with lunch on board and the option to go ashore. Tell us your spring dates: Marco and Paola reply within 24 hours, no payment needed to ask." }
+        {
+          "type": "p",
+          "text": "Calm and clear. Sea Runner is a private boat tour company in La Spezia, run by Captain Marco and Paola for up to 8 guests, one group on board, and our season starts in March. The coast is green, the sea is quiet and the coves are empty; in April most guests enjoy the view from the deck and save the swim for late May."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Comfort:** a bimini over the whole rear deck and a bathroom with a fresh-water shower.",
+            "**Lunch on board** with local wines on the [Cinque Terre full day](/booking/cinque-terre), with the option to go ashore in Vernazza and Monterosso.",
+            "**Meeting points:** Porto Mirabello, with two free parking spaces next to the boat, 5 minutes on foot from the cruise terminal, Portovenere or Lerici.",
+            "**Weather:** Captain Marco makes the final call; if it is not right, we reschedule or refund you in full."
+          ]
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "A spring day on the water",
+          "text": "All five villages from the sea in about 7 hours, with lunch on board and the option to go ashore. Tell us your spring dates: Marco and Paola reply within 24 hours, no payment needed to ask."
+        }
       ]
     },
     {
       "id": "why-the-sea-in-spring",
       "h2": "Why see the Cinque Terre from the sea in spring?",
       "blocks": [
-        { "type": "p", "text": "Because spring is when the view from the water is at its best. The terraces above the villages are freshly green, the air is clear after the winter, and the colourful houses stand out sharply against the hills." },
-        { "type": "p", "text": "On land, much of that is hidden: trains run largely through tunnels and are often very crowded on spring weekends, and the public ferries simply stop at the villages on a fixed schedule. From a private boat, the coast unfolds in one sweep, from the wild cliffs below Monesteroli to Monterosso, at your own pace." },
-        { "type": "p", "text": "Spring is also a fine time to walk a short stretch of trail on another day, in the cool air. On the boat day, you see the terraces and paths from below, the way few walkers ever do." }
+        {
+          "type": "p",
+          "text": "Because the view from the water is at its best. The terraces are freshly green and the colourful houses stand out sharply against the hills. Trains run largely through tunnels and are often very crowded on spring weekends, while public ferries simply stop at the villages. From a private boat the coast unfolds in one sweep, from the wild cliffs below Monesteroli to Monterosso, at your own pace."
+        }
       ]
     },
     {
       "id": "april-or-may",
       "h2": "Is April or May better for the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "May, if you want to swim and sit out in the evening; April, if you want quieter villages and cooler days." },
-        { "type": "table", "head": ["", "April", "May"], "rows": [
-          ["Best for", "Quieter weekdays, clear air", "Long evenings, first swims"],
-          ["Sea", "About 15 °C (60 °F): cold for most", "About 18 °C (65 °F): keen swimmers go in"],
-          ["Crowds", "Busy on 25 April; quiet late in the month", "Busy, especially 1 May and festival weekends"],
-          ["Sunset", "From about 19:45 to 20:20", "From about 20:20 to 20:55"]
-        ] },
-        { "type": "p", "text": "If you only have part of a day, a [half-day tour](/booking/half-day) works well in spring: the afternoon slot catches the warmest hours in April, and by late May the evening slot ends close to sunset. Our guide to [sunset boat tours](/guides/sunset-boat-tour-la-spezia) explains how the timing shifts through the season." },
-        { "type": "tip", "title": "Marco's tip", "text": "In April, choose the afternoon slot if you can: by then the sun has warmed the air. From mid-May, pack a swimsuit. On a still, sunny day the water is tempting, and there is a fresh-water shower on board afterwards." },
-        { "type": "tourCta", "tourId": "half-day-choice", "title": "Half a day in spring", "text": "Four hours on the water, Cinque Terre or Golfo dei Poeti, with an Italian aperitivo on board. Pick the morning, afternoon or evening slot to suit the weather." }
-      ]
-    },
-    {
-      "id": "what-to-pack",
-      "h2": "What should you pack for the Cinque Terre in spring?",
-      "blocks": [
-        { "type": "p", "text": "Layers. A spring day can start at 12 °C and reach 20 °C by lunchtime, and it always feels cooler on the water once the boat is moving." },
-        { "type": "list", "items": [
-          "**A windproof jacket** or fleece, for the boat and for evenings.",
-          "**Comfortable shoes with a good grip** for the village lanes.",
-          "**A compact umbrella or rain shell**, especially in March and April.",
-          "**Sunglasses and sun cream**: the spring sun on the water is stronger than it feels.",
-          "**A swimsuit**, from May, if you are tempted. Snorkelling gear and towels are on board."
-        ] },
-        { "type": "p", "text": "Coming back later in the year? Our guide to [the Cinque Terre in October](/guides/cinque-terre-in-october) covers the harvest season." }
+        {
+          "type": "p",
+          "text": "May, if you want long evenings and a first swim; April, if you want quieter villages and cooler days. With part of a day, a [half-day tour](/booking/half-day) works well: the afternoon slot catches the warmest hours in April. Pack layers and a windproof jacket, as it always feels cooler on the water; snorkelling gear and towels are on board."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Half a day in spring",
+          "text": "Four hours on the water, Cinque Terre or Golfo dei Poeti, with an Italian aperitivo on board. Pick the morning, afternoon or evening slot and request a free quote."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "Is April a good time to visit the Cinque Terre?", "a": "Yes. April has mild days of about 11–19 °C (52–66 °F), green terraces and clear air. It is busy around Easter and 25 April, but the second half of the month is one of the quietest times of the season. The sea is still cool, about 15 °C, so a boat day is more about the views than the swim." },
-    { "q": "Can you swim in the Cinque Terre in May?", "a": "Keen swimmers can. The sea averages about 18 °C (65 °F) in May, warming towards the end of the month, so a quick swim on a sunny day is realistic. From a private boat it is easy: you dive in from the platform and rinse off under the fresh-water shower on board." },
-    { "q": "What is the Cinque Terre like at Easter?", "a": "Crowded. Easter and Easter Monday bring the first big crowds of the year, with packed trains and village lanes. In 2027 Easter falls early, on 28 March. A private boat is the calm way to see the coast that weekend: all five villages from the sea, with your group alone on board." },
-    { "q": "Is March too early to visit the Cinque Terre?", "a": "Not if you want quiet villages. March averages about 8–15 °C (46–58 °F), restaurants reopen during the month and the coast is green. Sea Runner's private boat tours start in March, weather permitting, and Captain Marco reschedules or refunds you in full if the sea is not right." },
-    { "q": "Is the boat or the train better for the Cinque Terre in spring?", "a": "The boat. On spring weekends and holidays trains are often very crowded and much of the line runs through tunnels. From a private boat you see the whole coast in fresh spring colours, stop where you like and go ashore in Vernazza and Monterosso if you wish." }
+    {
+      "q": "Is April a good time to visit the Cinque Terre?",
+      "a": "Yes. April has mild days of about 11–19 °C, green terraces and clear air. It is busy around Easter and 25 April, but late April is one of the quietest times. The sea is still cool, so a boat day is more about the views than the swim."
+    },
+    {
+      "q": "Can you swim in the Cinque Terre in May?",
+      "a": "Keen swimmers can. The sea averages about 18 °C in May, warming towards the end of the month. From a private boat it is easy: you dive in from the swim platform and rinse off under the fresh-water shower on board."
+    },
+    {
+      "q": "What is the Cinque Terre like at Easter?",
+      "a": "Crowded, with packed trains and village lanes; in 2027 Easter falls on 28 March. A private boat is the calm way to see the coast that weekend: all five villages from the sea, with your group alone on board. Request your quote early."
+    },
+    {
+      "q": "Is March too early to visit the Cinque Terre?",
+      "a": "Not if you want quiet villages. March averages about 8–15 °C and the coast is green. Sea Runner's private boat tours start in March, weather permitting, and Captain Marco reschedules or refunds you in full if the sea is not right."
+    },
+    {
+      "q": "Is the boat or the train better for the Cinque Terre in spring?",
+      "a": "The boat. On spring weekends trains are often very crowded and much of the line runs through tunnels. From a private boat you see the whole coast in fresh spring colours, stop where you like and go ashore in Vernazza and Monterosso if you wish."
+    }
   ],
-  "relatedTours": ["cinque-terre", "half-day-choice", "golfo-poeti"],
-  "relatedGuides": ["best-time-to-visit-cinque-terre", "cinque-terre-without-crowds", "cinque-terre-in-october"]
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "golfo-poeti"
+  ],
+  "relatedGuides": [
+    "best-time-to-visit-cinque-terre",
+    "cinque-terre-without-crowds",
+    "cinque-terre-in-october"
+  ]
 }

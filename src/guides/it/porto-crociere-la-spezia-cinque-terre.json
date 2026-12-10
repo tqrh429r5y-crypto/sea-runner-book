@@ -2,15 +2,15 @@
   "slug": "porto-crociere-la-spezia-cinque-terre",
   "translationOf": "la-spezia-cruise-port-cinque-terre",
   "category": "Guida per crocieristi",
-  "title": "Dal porto crociere di La Spezia alle Cinque Terre: una giornata senza stress",
+  "title": "Dal porto crociere della Spezia alle Cinque Terre: una giornata senza stress",
   "seoTitle": "Porto crociere La Spezia e Cinque Terre: la guida",
-  "metaDescription": "Fate scalo a La Spezia? Vedete le Cinque Terre o Portovenere dal mare in barca privata, a 5 minuti a piedi dal terminal crociere, e rientrate in anticipo.",
-  "excerpt": "La vostra nave fa scalo a La Spezia per un giorno? Come vedere le Cinque Terre dal mare su una barca privata, con la giornata organizzata intorno all'orario di rientro a bordo.",
-  "readMinutes": 8,
+  "metaDescription": "Fate scalo a La Spezia? Vedete le Cinque Terre o Portovenere dal mare in barca privata, a 5 minuti a piedi dal terminal, e rientrate con largo anticipo.",
+  "excerpt": "Una giornata di scalo a La Spezia? Come vedere le Cinque Terre dal mare in barca privata, con il programma costruito sull'orario di rientro a bordo.",
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "half-day-v2",
-  "heroAlt": "Barca privata lungo la costa delle Cinque Terre durante uno scalo crociera a La Spezia",
-  "quickAnswer": "Il modo più semplice per vedere le Cinque Terre dal porto crociere di La Spezia è una barca privata. Sea Runner vi incontra a 5 minuti a piedi dal terminal crociere, vi mostra i borghi dal mare con soste per il bagno e organizza la giornata a ritroso dall'orario di rientro a bordo, così tornate con largo anticipo.",
+  "heroAlt": "Barca privata lungo la costa delle Cinque Terre durante una giornata di scalo dal porto crociere della Spezia",
+  "quickAnswer": "Sì, in un giorno di scalo si vedono le Cinque Terre e si torna in nave con calma. Sea Runner vi aspetta a 5 minuti a piedi dal terminal crociere e vi mostra i borghi dal mare in barca privata, con soste per il bagno, partendo dall'orario di rientro a bordo. Mandateci gli orari della nave e fissate la data.",
   "keyFacts": [
     {
       "label": "Dal terminal alla barca",
@@ -30,107 +30,79 @@
     }
   ],
   "intro": [
-    "La vostra nave è a La Spezia per un giorno, e le Cinque Terre sono lì: cinque borghi aggrappati alle scogliere appena oltre il golfo. La domanda non è mai se ci si può arrivare. È come vedere davvero il celebre vicino del porto crociere di La Spezia, senza passare la giornata in coda, e risalire la passerella con tempo in abbondanza.",
-    "Siamo il Capitano Marco e Paola, e portiamo spesso in mare i crocieristi. Questa guida raccoglie ciò che diciamo loro quando ci scrivono: dove sbarcate, perché il mare è il modo migliore di vivere qui una giornata di scalo e come organizzarsi intorno a una nave che non aspetta."
+    "La vostra nave resta a La Spezia per la giornata e le Cinque Terre sono appena oltre il golfo. Ecco come funziona una giornata in barca privata, come vi riportiamo in tempo e come prenotarla in pochi minuti."
   ],
   "sections": [
     {
-      "id": "where-your-ship-docks",
-      "h2": "Dove attracca la nave a La Spezia?",
+      "id": "back-to-the-ship",
+      "h2": "Si rientra in nave in tempo?",
       "blocks": [
         {
           "type": "p",
-          "text": "La maggior parte delle navi da crociera ormeggia al **Molo Garibaldi**, all'interno del porto commerciale. Il porto non si può attraversare a piedi, quindi una **navetta gratuita** vi porta dalla nave all'edificio del terminal in Largo Michele Fiorillo, su Viale Italia. Il tragitto è breve, circa 5–10 minuti, ma tra le 8:30 e le 10:00 circa si formano code, quando tutti vogliono scendere insieme."
+          "text": "Sì. Organizziamo ogni giornata di scalo **a ritroso dall'orario ufficiale di rientro a bordo** e vi riportiamo in porto con largo anticipo. La nave aspetta le sue escursioni, non chi viaggia per conto proprio, quindi teniamo un margine generoso invece di aggiungere un borgo in più."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Quando ci scrivete, indicate il nome della nave, l'orario di arrivo e l'orario di rientro a bordo stampato sul programma del giorno. Non l'ora in cui sperate di scendere, ma quella ufficiale. Da lì costruiamo la giornata."
+        }
+      ]
+    },
+    {
+      "id": "where-we-meet",
+      "h2": "Dove ci si incontra con la barca?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**A 5 minuti a piedi dal terminal crociere.** Quasi tutte le navi attraccano al Molo Garibaldi e una breve navetta porta all'edificio del terminal in Viale Italia. Da lì raggiungete a piedi la nostra barca, e il punto esatto lo confermiamo con voi prima della giornata. A fine tour vi riportiamo nello stesso posto."
         },
         {
           "type": "p",
-          "text": "Alcune grandi navi restano invece alla fonda nella baia e portano a terra i passeggeri con le lance. Con il vento il servizio di lance si interrompe: un motivo in più per tenere un margine nei vostri programmi."
+          "text": "Sea Runner organizza tour privati in barca da La Spezia con il Capitano Marco e Paola dal 2021, con un punteggio di 5,0 su Google da oltre 100 ospiti. A bordo c'è solo il vostro gruppo, fino a 8 persone."
+        }
+      ]
+    },
+    {
+      "id": "which-tour",
+      "h2": "Quale tour scegliere in base allo scalo?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Mezza giornata, circa 4 ore (la maggior parte degli scali):** Portovenere, Riomaggiore, Manarola per lo snorkeling in acque cristalline e Vernazza con possibilità di scendere a terra. Aperitivo a bordo.",
+            "**Cinque Terre giornata intera, circa 7 ore (nave in porto fino a sera):** tutti e cinque i borghi dal mare, un bagno a Monesteroli e pranzo italiano a bordo.",
+            "**Golfo dei Poeti (vicino al porto):** Portovenere, Palmaria e Lerici, più riparato quando il mare è mosso.",
+            "**Su misura (scalo breve o con orari insoliti):** disegniamo il percorso sui vostri orari."
+          ]
         },
         {
           "type": "p",
-          "text": "Una volta usciti dal terminal, il nostro punto d'incontro è **a 5 minuti a piedi dal terminal crociere**. Vi confermiamo il punto esatto prima della giornata, così andate dritti dal terminal alla barca."
+          "text": "Gli orari sono indicativi e li concordiamo con voi; l'itinerario standard può cambiare in base al meteo."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "La scelta più semplice per la maggior parte degli scali",
+          "text": "Quattro ore in mare e il pomeriggio libero. Indicateci la nave e l'orario di rientro a bordo: Marco e Paola rispondono entro 24 ore."
         }
       ]
     },
     {
       "id": "why-by-boat",
-      "h2": "Perché vedere le Cinque Terre in barca durante uno scalo?",
+      "h2": "Perché in uno scalo la barca privata è meglio del treno?",
       "blocks": [
         {
           "type": "p",
-          "text": "Perché in un giorno di scalo il tempo è l'unica cosa che non potete sprecare. Muoversi per conto proprio significa attraversare la città, poi prendere treni spesso molto affollati nei giorni delle crociere e che corrono quasi sempre in galleria, quindi della costa si vede poco. I traghetti di linea fanno semplicemente tappa nei borghi, e i borghi stessi sono al massimo della ressa proprio quando arrivano i crocieristi."
-        },
-        {
-          "type": "p",
-          "text": "Con una barca privata la giornata comincia a 5 minuti dal terminal e ogni minuto, da lì in poi, fa parte dell'esperienza. Vedete i cinque borghi dal mare, la prospettiva da cui sono nati per essere visti, fate il bagno in calette che da terra non si raggiungono e avete la possibilità di scendere a terra quando vi fa comodo. A bordo c'è solo il vostro gruppo, quindi i ritmi sono i vostri."
+          "text": "Perché in un giorno di scalo ogni minuto conta. Nei giorni delle crociere i treni sono spesso affollatissimi e corrono quasi sempre in galleria, i traghetti si limitano a fermarsi nei borghi e i carruggi sono pieni proprio quando arrivano i crocieristi. Con noi la giornata comincia a 5 minuti dal terminal e ogni minuto successivo fa parte dell'esperienza."
         },
         {
           "type": "list",
           "items": [
-            "**Nessuna coincidenza da prendere.** Vi incontriamo vicino al terminal e vi riportiamo nello stesso punto.",
-            "**Una giornata costruita intorno alla vostra nave.** Partiamo dall'orario di rientro a bordo e lavoriamo a ritroso.",
-            "**Bagno, snorkeling e relax.** Attrezzatura da snorkeling, teli mare, open bar e aperitivo o pranzo a bordo fanno parte della giornata.",
-            "**Ombra e comfort.** Un bimini su tutto il ponte di poppa, bagno e doccia di acqua dolce a bordo."
+            "**La vista migliore:** i cinque borghi dal mare, il punto di vista per cui sono nati.",
+            "**Bagni in calette** che da terra non si raggiungono, con attrezzatura da snorkeling e teli mare.",
+            "**Bevande a bordo:** acqua, bibite, birra, vini locali e Prosecco, più aperitivo o pranzo a bordo a seconda del tour.",
+            "**Ombra e comfort:** un tendalino sul pozzetto di poppa, un bagno e una doccia di acqua dolce."
           ]
-        },
-        {
-          "type": "p",
-          "text": "La nostra guida su [perché vedere le Cinque Terre in barca e non in treno](/guides/cinque-terre-boat-or-train) spiega la differenza più nel dettaglio."
-        }
-      ]
-    },
-    {
-      "id": "sample-timings",
-      "h2": "Quanto si riesce a vedere in un giorno di scalo?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "La maggior parte delle navi resta a La Spezia 8–10 ore, ma controllate sempre il vostro orario di rientro a bordo: è l'unico numero che conta. Ragionate a ritroso da lì, non in avanti dalla colazione."
-        },
-        {
-          "type": "p",
-          "text": "**La regola del rientro:** programmate di essere di nuovo al terminal con un ampio margine prima dell'orario di rientro a bordo, e lasciate spazio alle code della navetta al mattino. Quando uscite con noi, a questa pianificazione pensiamo noi."
-        },
-        {
-          "type": "p",
-          "text": "Il nostro [tour in barca di mezza giornata](/booking/half-day) dura circa 4 ore, con una fascia al mattino (indicativamente 9:30–13:30) adatta alla maggior parte degli scali: Portovenere, Riomaggiore, Manarola per lo snorkeling in acque cristalline e Vernazza, con possibilità di scendere a terra. Rientrate con il pomeriggio libero per esplorare il centro storico della Spezia, a circa 10 minuti a piedi dal terminal."
-        },
-        {
-          "type": "p",
-          "text": "Se la nave resta fino a sera, il [tour in barca di giornata intera alle Cinque Terre](/booking/cinque-terre) tocca tutti e cinque i borghi, con un bagno a Monesteroli e pranzo italiano a bordo. In uno scalo breve di circa sei ore, il lato del Golfo dei Poeti, più vicino al porto, è spesso la scelta più intelligente."
-        },
-        {
-          "type": "tip",
-          "title": "Il consiglio di Marco",
-          "text": "Quando ci scrivete, indicateci tre cose: il nome della nave, l'orario di arrivo e l'orario di rientro a bordo stampato sul programma giornaliero. Non l'ora in cui sperate di scendere, quella ufficiale. Costruiamo la giornata a ritroso da lì e vi riportiamo in porto ben prima dell'orario di rientro."
-        }
-      ]
-    },
-    {
-      "id": "busy-days",
-      "h2": "Cosa succede quando in porto ci sono due o tre navi?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "La Spezia non è mai stata così frequentata. Nel 2025 il porto ha accolto il record di **736.312 crocieristi in 195 scali**, e la grande maggioranza sono visitatori in giornata diretti verso la stessa manciata di borghi. Il 30 giugno 2025 tre navi hanno sbarcato oltre 12.000 passeggeri, più circa 6.000 membri d'equipaggio, in un solo giorno."
-        },
-        {
-          "type": "p",
-          "text": "In giornate così i treni si riempiono, gruppi di decine di persone seguono le guide verso gli stessi belvedere e i carruggi sono al massimo della ressa dalla tarda mattinata al tardo pomeriggio, cioè proprio quando arrivano i crocieristi."
-        },
-        {
-          "type": "p",
-          "text": "Dall'acqua, la stessa giornata è tutta un'altra cosa. La costa è lunga, le baie sono tante e una piccola barca può aspettare all'ancora davanti a una caletta che passi l'ora di punta, prima di entrare in un borgo quando fa comodo a voi. Vedete il porticciolo di Vernazza e le case colorate di Manarola dalla prospettiva da cui sono nati per essere visti: il mare."
-        },
-        {
-          "type": "p",
-          "text": "Scoprite come funziona una giornata di scalo con noi nella nostra [pagina sulle escursioni private per crocieristi](/shore-excursion)."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "half-day-choice",
-          "title": "Una giornata di scalo costruita intorno alla vostra nave",
-          "text": "Diteci la nave, la data e l'orario di rientro a bordo, e vi suggeriremo il tour giusto. Marco e Paola rispondono entro 24 ore."
         }
       ]
     },
@@ -140,88 +112,51 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Il meteo è la variabile che nessuno controlla, e in un giorno di scalo conta più che mai. La nave aspetta le proprie escursioni, ma non chi viaggia per conto proprio: per questo un margine ben pianificato vale più di un borgo in più."
-        },
-        {
-          "type": "p",
-          "text": "Su una barca privata il percorso si adatta al mare. La costa aperta delle Cinque Terre è esposta al tempo, mentre il Golfo dei Poeti è più riparato, quindi in una mattina con mare formato possiamo dirigerci verso Portovenere e le isole. Il Capitano Marco segue da vicino le previsioni e prende la decisione finale. Se le condizioni non sono adatte, ricevete un rimborso completo, senza penali."
-        },
-        {
-          "type": "tip",
-          "title": "Il consiglio di Marco",
-          "text": "Non giudicate il mare dal balcone della nave. Il porto è in fondo al golfo e sembra quasi sempre calmo. La vera domanda è cosa succede al largo della costa aperta, ed è proprio quello che controlliamo prima ancora che scendiate."
+          "text": "Il percorso si adatta al mare. La costa aperta delle Cinque Terre è esposta, mentre il Golfo dei Poeti è più riparato: in una mattina di mare mosso possiamo dirigerci verso Portovenere e le isole. Il Capitano Marco segue da vicino le previsioni e prende la decisione finale: se le condizioni non sono adatte, vi rimborsiamo per intero, senza penali."
         }
       ]
     },
     {
-      "id": "portovenere-alternative",
-      "h2": "In uno scalo breve è meglio Portovenere?",
+      "id": "how-to-book",
+      "h2": "Come si prenota una giornata di scalo con noi?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "Spesso sì. Portovenere è all'imboccatura del golfo, vicino al porto, e condivide con le Cinque Terre lo stesso sito Patrimonio Mondiale UNESCO: \"Portovenere, Cinque Terre e le Isole (Palmaria, Tino e Tinetto)\", iscritto nel 1997."
-        },
-        {
-          "type": "p",
-          "text": "Ha la chiesa a strisce di San Pietro sugli scogli in punta al promontorio, il castello Doria più in alto e l'insenatura rocciosa nota come Grotta di Byron, da dove secondo la leggenda il poeta attraversò a nuoto il golfo per andare a trovare Shelley. In barca privata è la prima tappa di quasi tutti i nostri percorsi, e la vista del suo lungomare colorato dal mare è una delle più belle del golfo."
-        },
-        {
-          "type": "p",
-          "text": "Aggiungete un bagno all'isola Palmaria e avete una mattinata piena e senza fretta, mai lontana dalla nave. La nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour) racconta le isole nel dettaglio."
-        }
-      ]
-    },
-    {
-      "id": "how-it-works",
-      "h2": "Come funziona una giornata di scalo privata con Sea Runner?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti per tour: un solo gruppo, mai condiviso con estranei. Siamo in mare dal 2021 e abbiamo una valutazione di 5.0 su Google da oltre 100 ospiti."
-        },
         {
           "type": "steps",
           "items": [
-            "**Ci inviate nave e orari.** Indicate nella richiesta di preventivo l'orario di arrivo della nave e quello di rientro a bordo.",
-            "**Vi suggeriamo il tour giusto.** Mezza giornata per la maggior parte degli scali, la giornata intera alle Cinque Terre se la nave resta fino a sera, il Golfo dei Poeti per una giornata riparata vicino al porto, o un programma su misura per uno scalo breve o particolare.",
-            "**Ci incontriamo vicino al terminal.** Il punto d'incontro è a 5 minuti a piedi dal terminal crociere, e vi confermiamo il punto esatto.",
-            "**La giornata è vostra.** Bagni, snorkeling, possibilità di scendere a terra in un borgo, bevande a bordo (acqua, bibite, birra, vini locali e Prosecco) e aperitivo o pranzo a bordo a seconda del tour.",
-            "**Rientro con tempo in abbondanza.** Vi riportiamo in porto ben prima dell'orario di rientro a bordo."
+            "**Richiedete un preventivo gratuito** sulla nostra [pagina per i crocieristi](/shore-excursion), con nave, data, orario di arrivo e di rientro a bordo.",
+            "**Rispondiamo entro 24 ore** con il tour adatto al vostro scalo. Per chiedere non serve alcun pagamento.",
+            "**Vi aspettiamo vicino al terminal** e vi riportiamo con largo anticipo sul rientro a bordo."
           ]
-        },
-        {
-          "type": "p",
-          "text": "Gli orari sono indicativi e concordati con voi, e ogni itinerario può cambiare con il meteo. Se state ancora scegliendo le date della crociera, la nostra guida al [periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre) racconta mare, meteo e folla mese per mese. E per cosa mangiare una volta qui, leggete [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia)."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "La nave resta fino a sera?",
-          "text": "Il tour di giornata intera alle Cinque Terre vi mostra tutti e cinque i borghi dal mare, con bagni e pranzo italiano a bordo. Inviateci i vostri orari e vi diremo con onestà se è compatibile con il vostro scalo."
+          "title": "La nave resta in porto fino a sera?",
+          "text": "Il tour di un'intera giornata alle Cinque Terre mostra tutti e cinque i borghi dal mare, con bagni e pranzo italiano a bordo. Mandateci i vostri orari e vi diremo con sincerità se ci state dentro."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "Qual è il modo migliore per vedere le Cinque Terre dal porto crociere di La Spezia?",
-      "a": "Una barca privata. Sea Runner incontra i crocieristi a 5 minuti a piedi dal terminal crociere, mostra i borghi dal mare con soste per il bagno e possibilità di scendere a terra, e vi riporta in porto ben prima dell'orario di rientro a bordo. Evitate i treni affollati e i porticcioli pieni di un giorno di crociere."
+      "q": "Qual è il modo migliore per vedere le Cinque Terre dal porto crociere della Spezia?",
+      "a": "Una barca privata. Sea Runner incontra i crocieristi a 5 minuti a piedi dal terminal, mostra i borghi dal mare con soste per il bagno e possibilità di scendere a terra, e vi riporta con largo anticipo sul rientro a bordo. Richiedete un preventivo gratuito con gli orari della nave."
     },
     {
-      "q": "Quanto ci vuole per raggiungere le Cinque Terre in barca dal porto crociere?",
-      "a": "La barca parte a 5 minuti a piedi dal terminal, e la costa comincia a svelarsi appena usciti dal golfo: prima Portovenere, poi Riomaggiore e Manarola. I tempi esatti dipendono dal mare e dal percorso che concordiamo con voi in base all'orario di rientro a bordo."
+      "q": "Riuscirò a tornare in nave in tempo?",
+      "a": "Organizziamo ogni giornata di scalo a ritroso dall'orario ufficiale di rientro a bordo e vi riportiamo in porto con un margine generoso. Le navi non aspettano chi viaggia per conto proprio, quindi indicateci gli orari esatti quando chiedete il preventivo e costruiamo la giornata su quelli."
     },
     {
-      "q": "Quanti borghi delle Cinque Terre posso vedere in un giorno di scalo?",
-      "a": "Con un tour privato in barca di mezza giornata raggiungete Riomaggiore, Manarola e Vernazza, con possibilità di scendere a terra a Vernazza. Se la nave resta fino a sera, il tour di giornata intera vi mostra tutti e cinque i borghi dal mare, con pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso."
+      "q": "Quanti borghi delle Cinque Terre si vedono in un giorno di scalo?",
+      "a": "Con la mezza giornata in barca privata vedete Riomaggiore, Manarola e Vernazza, con possibilità di scendere a terra a Vernazza. Se la nave resta in porto fino a sera, il tour di un'intera giornata mostra tutti e cinque i borghi dal mare, con pranzo a bordo."
     },
     {
-      "q": "La nave mi aspetta se rientro in ritardo da un tour indipendente?",
-      "a": "No. Le navi da crociera aspettano le proprie escursioni, non chi viaggia per conto proprio, quindi rientrare in tempo è vostra responsabilità. Sea Runner organizza ogni giornata di scalo a ritroso dall'orario ufficiale di rientro a bordo e vi riporta in porto con largo anticipo."
+      "q": "Come si prenota una barca privata per il giorno di scalo?",
+      "a": "Richiedete un preventivo gratuito sulla nostra pagina per i crocieristi con nave, data, orario di arrivo e di rientro a bordo. Il Capitano Marco e Paola rispondono entro 24 ore con il tour adatto, senza pagamenti per chiedere. Nei giorni di molte navi conviene prenotare presto."
     },
     {
       "q": "In uno scalo breve è meglio Portovenere o le Cinque Terre?",
-      "a": "In uno scalo di circa sei ore, di solito sono meglio Portovenere e il Golfo dei Poeti: sono vicini al porto, più riparati con mare mosso e fanno comunque parte del sito UNESCO. Con 8–10 ore, un tour in barca di mezza giornata o di giornata intera raggiunge comodamente i borghi delle Cinque Terre."
+      "a": "Con uno scalo di circa sei ore, Portovenere e il Golfo dei Poeti sono spesso la scelta migliore: vicini al porto, più riparati quando il mare è mosso e parte dello stesso sito UNESCO. Con più tempo, la mezza giornata o la giornata intera arrivano alle Cinque Terre."
     }
   ],
   "relatedTours": [

@@ -2,36 +2,35 @@
   "slug": "plages-cinque-terre-bateau",
   "translationOf": "cinque-terre-beaches-by-boat",
   "category": "Guide baignade",
-  "title": "Les plus belles plages et criques des Cinque Terre, vues depuis un bateau",
+  "title": "Plus belles plages des Cinque Terre : les criques vues du bateau",
   "seoTitle": "Plus belles plages des Cinque Terre : guide baignade",
-  "metaDescription": "Aux Cinque Terre, les plus belles baignades se font dans des criques accessibles seulement en bateau. Plages des villages, snorkeling, mer et journée privée.",
-  "excerpt": "Où se baigner aux Cinque Terre et dans le Golfe des Poètes : plages de village bondées, criques accessibles seulement par la mer, meilleurs spots de snorkeling et saison de l'eau chaude.",
-  "readMinutes": 7,
+  "metaDescription": "Aux Cinque Terre, les plus belles baignades sont dans des criques accessibles en bateau. Plages des villages, snorkeling, température de l'eau, sortie privée.",
+  "excerpt": "Où se baigner aux Cinque Terre et dans le golfe des Poètes : plages bondées des villages, criques accessibles uniquement par la mer, meilleur snorkeling et eau la plus chaude.",
+  "readMinutes": 3,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
-  "heroAlt": "Eau limpide le long de la côte des Cinque Terre vue depuis la mer, avec des criques accessibles seulement en bateau",
-  "quickAnswer": "Aux Cinque Terre, on se baigne le mieux depuis un bateau. Les plages des villages sont petites, surtout en galets et bondées l'été, alors que l'eau la plus claire se trouve dans des criques accessibles seulement par la mer, comme Canneto ou la côte sauvage sous Monesteroli. Un bateau privé vous y emmène, équipement de snorkeling à bord.",
+  "heroAlt": "Eau limpide le long de la côte des Cinque Terre vue depuis la mer, avec des criques accessibles uniquement en bateau",
+  "quickAnswer": "Aux Cinque Terre, on se baigne le mieux depuis un bateau. Les plages des villages sont petites, en galets et bondées l'été ; l'eau la plus claire est dans des criques accessibles par la mer, comme Canneto ou la côte sauvage sous Monesteroli. Le bateau privé Sea Runner vous y emmène. Les dates d'été partent vite.",
   "keyFacts": [
     {
       "label": "Plages de sable",
       "value": "Seulement Monterosso et Vernazza"
     },
     {
-      "label": "Meilleures baignades",
+      "label": "Plus belles baignades",
       "value": "Criques accessibles par la mer"
     },
     {
       "label": "Mer la plus chaude",
-      "value": "Environ 26 °C en août"
+      "value": "Environ 26 °C en août"
     },
     {
-      "label": "Plage de Guvano",
-      "value": "Fermée, par terre et par mer"
+      "label": "À bord",
+      "value": "Snorkeling, serviettes, douche"
     }
   ],
   "intro": [
-    "Les Cinque Terre n'ont pas été conçues pour les vacances à la plage. Les villages sont bâtis sur la roche et l'essentiel de la côte plonge directement dans une eau profonde et limpide. C'est justement pour cela que la baignade y est si belle, à condition d'arriver par la mer.",
-    "Nous sommes le capitaine Marco et Paola, et choisir l'arrêt baignade du jour est l'un de nos moments préférés. Ce guide présente les plages des villages, les criques accessibles seulement en bateau, les meilleurs spots de snorkeling, la saison de l'eau chaude et les règles de l'Aire marine protégée."
+    "Les villages des Cinque Terre sont bâtis sur la roche, et la côte plonge presque partout dans une eau profonde et limpide. C'est pour cela que la baignade y est si belle, à condition d'arriver par la mer."
   ],
   "sections": [
     {
@@ -40,21 +39,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Deux seulement. Monterosso possède la seule longue plage de sable et de galets, Fegina, et Vernazza une petite plage de sable près de l'église Santa Margherita. Partout ailleurs, on se baigne depuis des galets, de gros cailloux ou des rochers."
-        },
-        {
-          "type": "p",
-          "text": "Les deux sont bondées en juillet et en août, et Fegina est en grande partie occupée par des établissements de plage. En bateau, vous échappez à la course aux serviettes et vous plongez directement depuis la plateforme dans une eau claire et profonde."
-        }
-      ]
-    },
-    {
-      "id": "best-beach-each-village",
-      "h2": "Quelle est la plus belle plage de chacun des cinq villages ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Monterosso est la meilleure pour bronzer, Riomaggiore et Manarola ont la plus belle eau pour se baigner depuis les rochers. Voici comment se comparent les cinq, du nord au sud."
+          "text": "Deux seulement : Fegina à Monterosso, en grande partie occupée par des établissements de plage, et une petite plage de sable à Vernazza. Ailleurs, on se baigne depuis des galets, des pierres ou des rochers, et toutes les plages des villages sont prises d'assaut à midi, justement quand on a envie d'être dans l'eau."
         },
         {
           "type": "table",
@@ -67,33 +52,29 @@
             [
               "Monterosso",
               "Fegina",
-              "Sable et galets, surtout des établissements ; très fréquentée l'été"
+              "Sable et galets, surtout des plages privées ; très fréquentée"
             ],
             [
               "Vernazza",
               "Près de l'église Santa Margherita",
-              "Petite et sablonneuse ; bondée à midi"
+              "Petite, en sable ; bondée à midi"
             ],
             [
               "Corniglia",
               "Marina di Corniglia",
-              "Rochers accessibles par un long escalier"
+              "Rochers au bout d'un long escalier"
             ],
             [
               "Manarola",
               "Les rochers du port",
-              "Pas de plage ; eau claire pour nageurs confirmés"
+              "Pas de plage ; eau claire pour bons nageurs"
             ],
             [
               "Riomaggiore",
               "Plage de Riomaggiore",
-              "Gros galets, sans surveillance ; dangereuse par mer agitée"
+              "Gros galets ; dangereuse par mer agitée"
             ]
           ]
-        },
-        {
-          "type": "p",
-          "text": "Les villages sont au plus bondé à midi, précisément quand on a envie d'être dans l'eau. Notre guide des [Cinque Terre sans la foule](/guides/cinque-terre-without-crowds) explique pourquoi la mer est la solution."
         }
       ]
     },
@@ -103,154 +84,70 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La plus connue est Canneto, près de Riomaggiore, accessible uniquement par la mer. Le long de la côte sauvage entre Portovenere et Riomaggiore, et autour de Palmaria, d'autres coins de baignade sont tout simplement hors de portée à pied."
+          "text": "Les plus belles baignades sont tout simplement hors de portée à pied :"
         },
         {
           "type": "list",
           "items": [
-            "**Canneto** (Riomaggiore) : entre Punta Castagna et Punta del Cavo, avec une cascade d'eau douce qui tombe sur la plage. Uniquement par la mer.",
-            "**Monesteroli et Campiglia** (côte de Tramonti) : au pied d'un hameau abandonné qu'on rejoint d'en haut par plus de 1 200 marches à travers les terrasses de vigne. Lors de notre journée aux Cinque Terre, c'est le premier arrêt baignade.",
-            "**Cala dello Schenello et Cala Fornace** (Palmaria) : deux petites criques sans aucun sentier depuis la terre. Lisez notre [guide de l'île Palmaria](/guides/palmaria-island-guide)."
+            "**Canneto** (Riomaggiore) : une crique où une cascade d'eau douce tombe sur la plage. Accessible uniquement par la mer.",
+            "**Monesteroli et Campiglia** : la côte sauvage sous un hameau abandonné, à plus de 1 200 marches depuis le haut. C'est le premier arrêt baignade de notre journée aux Cinque Terre.",
+            "**Cala dello Schenello et Cala Fornace** (Palmaria) : de petites criques sans sentier depuis la terre. Voir notre [guide de l'île de Palmaria](/guides/palmaria-island-guide)."
           ]
         },
         {
           "type": "p",
-          "text": "**La plage de Guvano est fermée.** Elle se trouve entre Corniglia et Vernazza ; l'accès par la terre est fermé depuis 2016, et il est interdit d'y accoster par la mer en raison du risque d'éboulements. Nous vous la montrons depuis l'eau."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola pour 8 personnes au maximum : un seul groupe, jamais partagé. Nous disposons de toutes les autorisations officielles pour naviguer et mouiller dans l'Aire marine protégée des Cinque Terre, et nous choisissons chaque arrêt baignade le jour même, selon la mer."
+          "text": "**La plage de Guvano est fermée**, par la terre comme par la mer, en raison du risque d'éboulement ; nous vous la montrons depuis l'eau."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "Baignez-vous là où la foule ne va pas",
-          "text": "Notre journée aux Cinque Terre commence par une baignade sur la côte de Tramonti, se poursuit avec du snorkeling à Manarola et longe les cinq villages, avec le déjeuner à bord. L'équipement de snorkeling et les serviettes vous attendent."
+          "title": "Baignez-vous loin de la foule",
+          "text": "Notre journée aux Cinque Terre commence par une baignade sur la côte sauvage, continue avec du snorkeling à Manarola et longe les cinq villages, avec déjeuner à bord et possibilité de descendre à terre à Vernazza et Monterosso."
         }
       ]
     },
     {
       "id": "best-snorkelling",
-      "h2": "Où faire le meilleur snorkeling aux Cinque Terre et dans le Golfe des Poètes ?",
+      "h2": "Où faire le meilleur snorkeling ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Le long des portions rocheuses entre Riomaggiore et Manarola, sur la côte de Tramonti et autour de Palmaria."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Manarola** : l'arrêt snorkeling de nos parcours aux Cinque Terre, dans des eaux cristallines au pied des rochers.",
-            "**Le mur de la Via dell'Amore et « il Panettone »** : des sites connus pour leurs gorgones et leurs langoustes.",
-            "**Lama Crexia** : des rochers entre Riomaggiore et Portovenere, près de la Grotta del Pescecane.",
-            "**Palmaria** : côtes rocheuses et criques, baignade et snorkeling avec la Grotte Bleue."
-          ]
+          "text": "Sur la côte rocheuse entre Riomaggiore et Manarola, sous Monesteroli et autour de Palmaria. Manarola est l'étape snorkeling de nos itinéraires aux Cinque Terre, dans une eau cristalline au pied des rochers. La faune marine n'est jamais garantie, et la visibilité dépend de la météo des jours précédents."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Faites du snorkeling le matin si possible. Beaucoup de jours d'été, la mer est plus plate avant que la brise de l'après-midi ne se lève. Restez près des rochers plutôt qu'au large, et gardez le bateau en vue."
+          "text": "Faites du snorkeling le matin si possible. Bien des jours d'été, la mer est plus plate avant que la brise de l'après-midi se lève."
+        }
+      ]
+    },
+    {
+      "id": "why-private-boat",
+      "h2": "Pourquoi se baigner depuis un bateau privé avec Sea Runner ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Parce que c'est le bateau qui va vers la belle eau, et non l'inverse. Sea Runner est une entreprise familiale de La Spezia : le capitaine Marco et Paola, jusqu'à 8 personnes, un seul groupe à bord. Nous disposons de toutes les autorisations officielles pour naviguer et mouiller dans l'Aire marine protégée des Cinque Terre, et Marco choisit chaque arrêt baignade le jour même, du côté abrité de la côte."
         },
         {
           "type": "p",
-          "text": "La faune marine n'est jamais garantie, et la visibilité dépend de la météo des jours précédents. Un t-shirt anti-UV protège votre dos du soleil lors des longues sorties de snorkeling."
+          "text": "Masques et tubas, serviettes, open bar et toilettes avec douche d'eau douce sont à bord, avec de l'ombre sous le bimini. Nous vous retrouvons à Porto Mirabello (2 places de parking gratuites à côté du bateau), à Portovenere, à Lerici ou à 5 minutes à pied du terminal de croisière."
         }
       ]
     },
     {
       "id": "when-to-swim",
-      "h2": "Quand la mer est-elle assez chaude et calme pour se baigner ?",
+      "h2": "Quand la mer est-elle assez chaude pour se baigner ?",
       "blocks": [
         {
           "type": "p",
-          "text": "De juin à septembre pour la plupart des gens, avec un pic en août. Voici les températures moyennes de la mer au large de La Spezia (NOAA, 2011–2025)."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Mois",
-            "Température de la mer",
-            "Ressenti"
-          ],
-          "rows": [
-            [
-              "Juin",
-              "Environ 22,5 °C",
-              "Fraîche mais agréable"
-            ],
-            [
-              "Juillet",
-              "Environ 25,5 °C",
-              "Chaude"
-            ],
-            [
-              "Août",
-              "Environ 26 °C",
-              "La plus chaude de l'année"
-            ],
-            [
-              "Septembre",
-              "Environ 24 °C",
-              "Encore chaude, moins de monde"
-            ],
-            [
-              "Octobre",
-              "Environ 21 °C",
-              "Pour les nageurs motivés"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Le calme compte autant que la chaleur. Une mer agitée rend dangereuses des plages comme celle de Riomaggiore ; en bateau, le capitaine Marco choisit le côté abrité de la côte pour la baignade. Notre saison va de mars à novembre ; pour une vue mois par mois, lisez [la meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
-        }
-      ]
-    },
-    {
-      "id": "marine-protected-area-rules",
-      "h2": "Quelles sont les règles de baignade dans l'Aire marine protégée des Cinque Terre ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Les baigneurs, y compris avec masque, tuba et palmes, peuvent nager dans les zones B et C. La zone A, la plus stricte, se trouve autour de Punta Mesco et du Capo Montenero, avec des limites strictes à la baignade."
-        },
-        {
-          "type": "list",
-          "items": [
-            "L'Aire marine protégée a été créée en décembre 1997.",
-            "Les bateaux à moteur naviguent à vitesse réduite près de la côte.",
-            "Depuis un bateau amarré à une bouée du Parc, on se baigne autour de son propre bateau, moteur coupé.",
-            "Laissez tout comme vous l'avez trouvé : on ne ramasse ni coquillages, ni pierres, ni organismes marins."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Sur notre bateau, vous n'avez à vous soucier de rien : nous savons où mouiller et où vous pouvez nager, et nous vous l'indiquons le jour même."
-        }
-      ]
-    },
-    {
-      "id": "what-to-bring",
-      "h2": "Que prévoir pour une journée baignade en bateau ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Très peu de choses. L'équipement de snorkeling, les serviettes et les boissons sont toujours à bord, avec des toilettes et une douche d'eau douce pour vous rincer du sel. Le bimini extensible ombrage tout le pont arrière. Pour en savoir plus sur le bateau, consultez la [page du bateau](/boat)."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Crème solaire, lunettes de soleil et chapeau.**",
-            "**Maillot de bain**, et des vêtements secs de rechange si vous comptez descendre à terre.",
-            "**Chaussures d'eau** si vous aimez marcher sur les rochers.",
-            "**Un sac étanche** pour votre téléphone quand vous descendez à terre."
-          ]
+          "text": "De juin à septembre pour la plupart des gens : environ 22,5 °C en juin, 26 °C en août et encore 24 °C en septembre, avec moins de monde. Notre saison va de mars à novembre ; voir [la meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Une baignade en quatre heures",
-          "text": "Choisissez les Cinque Terre ou le Golfe des Poètes pour une demi-journée de 4 heures, avec baignades, équipement de snorkeling et apéritif à l'italienne à bord. Le matin, l'après-midi ou en soirée."
+          "text": "Choisissez les Cinque Terre ou le golfe des Poètes pour une demi-journée de 4 heures, avec baignades, snorkeling et apéritif italien à bord. Demandez un devis gratuit : réponse sous 24 heures."
         }
       ]
     }
@@ -258,23 +155,23 @@
   "faq": [
     {
       "q": "Quelle est la meilleure façon de se baigner aux Cinque Terre ?",
-      "a": "Depuis un bateau. Les plages des villages sont petites, surtout en galets et bondées l'été, alors que l'eau la plus claire se trouve dans des criques accessibles seulement par la mer. Lors d'une excursion privée Sea Runner, vous plongez directement depuis la plateforme, avec équipement de snorkeling, serviettes et douche d'eau douce à bord."
+      "a": "Depuis un bateau. Les plages des villages sont petites, en galets et bondées l'été, alors que l'eau la plus claire se trouve dans des criques accessibles seulement par la mer. En sortie privée Sea Runner, vous plongez directement depuis la plateforme, avec masques, serviettes et douche d'eau douce à bord."
     },
     {
       "q": "Quel village des Cinque Terre a la plus belle plage ?",
-      "a": "Monterosso, pour bronzer : Fegina est la seule longue plage de sable et de galets, même si elle est surtout occupée par des établissements et très fréquentée l'été. Vernazza a une petite plage de sable. Pour nager, les rochers de Manarola et les criques accessibles seulement en bateau offrent l'eau la plus claire."
+      "a": "Monterosso, pour bronzer : Fegina est la seule longue plage, mais surtout occupée par des plages privées et très fréquentée l'été. Vernazza a une petite plage de sable. Pour nager, les rochers de Manarola et les criques accessibles en bateau offrent l'eau la plus claire."
     },
     {
       "q": "Peut-on se baigner à la plage de Guvano ?",
-      "a": "Non. Guvano, entre Corniglia et Vernazza, est fermée : l'accès par la terre est fermé depuis 2016, et il est interdit d'y accoster par la mer en raison du risque d'éboulements. On peut voir la plage depuis un bateau, mais on ne peut ni y descendre ni s'y baigner."
+      "a": "Non. Guvano, entre Corniglia et Vernazza, est fermée : l'accès par la terre est interdit depuis 2016 et le débarquement par la mer est interdit à cause du risque d'éboulement. Vous pouvez voir la plage depuis un bateau, mais pas y accoster ni vous y baigner."
     },
     {
       "q": "Peut-on se baigner depuis un bateau aux Cinque Terre ?",
-      "a": "Oui, dans la majeure partie de l'Aire marine protégée, qui autorise la baignade avec masque, tuba et palmes dans les zones B et C. Sea Runner dispose de toutes les autorisations officielles pour y naviguer et y mouiller, et le capitaine Marco choisit chaque arrêt baignade le jour même, selon la mer."
+      "a": "Oui, dans la majeure partie de l'Aire marine protégée. Sea Runner dispose de toutes les autorisations officielles pour y naviguer et mouiller, et le capitaine Marco choisit chaque arrêt baignade le jour même selon la mer. Demandez un devis gratuit pour votre journée baignade."
     },
     {
-      "q": "L'équipement de snorkeling fait-il partie d'une excursion en bateau privé ?",
-      "a": "Avec Sea Runner, oui. L'équipement de snorkeling et les serviettes font toujours partie de la journée, tout comme les boissons à bord, le capitaine Marco et Paola, et le carburant. La journée complète comprend le déjeuner à bord, la demi-journée et le coucher du soleil un apéritif. Des toilettes avec douche d'eau douce permettent de se rincer après la baignade."
+      "q": "Le matériel de snorkeling est-il fourni lors d'une sortie en bateau privé ?",
+      "a": "Chez Sea Runner, oui. Masques et tubas, serviettes, boissons, le capitaine Marco et Paola et le carburant font toujours partie de la journée. Les journées complètes comprennent le déjeuner à bord ; les demi-journées et le coucher de soleil, un apéritif. Une douche d'eau douce est à bord."
     }
   ],
   "relatedTours": [

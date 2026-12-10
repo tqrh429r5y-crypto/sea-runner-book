@@ -5,110 +5,168 @@
   "seoTitle": "La Spezia Cruise Port to Cinque Terre: Local Guide",
   "metaDescription": "Docking in La Spezia? See the Cinque Terre or Portovenere from the sea on a private boat 5 min from the terminal, back well before all-aboard time.",
   "excerpt": "Docking in La Spezia for the day? How to see the Cinque Terre from the sea on a private boat, planned around your all-aboard time.",
-  "readMinutes": 8,
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "half-day-v2",
   "heroAlt": "Private boat cruising along the Cinque Terre coast on a shore day from La Spezia cruise port",
-  "quickAnswer": "The easiest way to see the Cinque Terre from La Spezia cruise port is by private boat. Sea Runner meets you 5 minutes on foot from the terminal, shows you the villages from the sea with swim stops, and plans the whole day backwards from your all-aboard time, so you are back well before it.",
+  "quickAnswer": "Yes, you can see the Cinque Terre on a port day and be back in good time. Sea Runner meets you 5 minutes on foot from the La Spezia cruise terminal and shows you the villages from the sea on a private boat, with swim stops, planned backwards from your all-aboard time. Send your ship's times to book your date.",
   "keyFacts": [
-    { "label": "Terminal to our boat", "value": "5 minutes on foot" },
-    { "label": "Best fit for most calls", "value": "Half day, about 4 hours" },
-    { "label": "On board", "value": "Your group only, up to 8" },
-    { "label": "Golden rule", "value": "Plan back from all-aboard" }
+    {
+      "label": "Terminal to our boat",
+      "value": "5 minutes on foot"
+    },
+    {
+      "label": "Best fit for most calls",
+      "value": "Half day, about 4 hours"
+    },
+    {
+      "label": "On board",
+      "value": "Your group only, up to 8"
+    },
+    {
+      "label": "Golden rule",
+      "value": "Plan back from all-aboard"
+    }
   ],
   "intro": [
-    "Your ship is in La Spezia for the day, and the Cinque Terre is right there: the “Five Lands”, five villages strung along the cliffs just beyond the gulf. The question is never whether you can get there. It is how to see the La Spezia cruise port's famous neighbour properly, without spending the day in queues, and still walk back up the gangway with time to spare.",
-    "We are Captain Marco and Paola, and we often take cruise passengers out on the water. This guide is what we tell them when they write to us: where you land, why the sea is the best way to spend a port day here, and how to plan around a ship that will not wait."
+    "Your ship is in La Spezia for the day and the Cinque Terre is just beyond the gulf. Here is how a private boat day works, how we get you back on time, and how to book it in a few minutes."
   ],
   "sections": [
     {
-      "id": "where-your-ship-docks",
-      "h2": "Where does your ship dock in La Spezia?",
+      "id": "back-to-the-ship",
+      "h2": "Will you be back on board in time?",
       "blocks": [
-        { "type": "p", "text": "Most cruise ships berth at **Molo Garibaldi**, inside the commercial port. You cannot walk through the port itself, so a **free shuttle bus** takes you from the ship to the terminal building at Largo Michele Fiorillo, on Viale Italia. The ride is short, about 5–10 minutes, but queues build between roughly 08:30 and 10:00 when everyone wants to get off at once." },
-        { "type": "p", "text": "A few large ships anchor in the bay instead and bring passengers ashore by tender. Tendering stops when the wind gets up, which is one more reason to keep a margin in your plans." },
-        { "type": "p", "text": "Once you are out of the terminal, our meeting point is **about 5 minutes on foot**. We confirm the exact spot with you before the day, so you walk straight from the terminal to the boat." }
+        {
+          "type": "p",
+          "text": "Yes. We plan every cruise day **backwards from your official all-aboard time** and bring you back to port well before it. Your ship waits for its own excursions, not for independent travellers, so we build in a generous margin rather than squeezing in one more village."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "When you write to us, give us the ship's name, the arrival time and the all-aboard time printed on your daily planner. Not the time you hope to leave the ship, the official one. We build the day from there."
+        }
+      ]
+    },
+    {
+      "id": "where-we-meet",
+      "h2": "Where do you meet the boat?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**5 minutes on foot from the cruise terminal.** Most ships berth at Molo Garibaldi, and a short shuttle takes you to the terminal building on Viale Italia. From there you walk straight to our boat, and we confirm the exact spot with you before the day. At the end of the tour we bring you back to the same place."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola since 2021 and rated 5.0 on Google by more than 100 guests. On board there is only your group, up to 8 guests."
+        }
+      ]
+    },
+    {
+      "id": "which-tour",
+      "h2": "Which tour fits your port call?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Half day, about 4 hours (most port calls):** Portovenere, Riomaggiore, Manarola for snorkelling in crystal waters, and Vernazza with the option to go ashore. Aperitif on board.",
+            "**Cinque Terre full day, about 7 hours (ship staying into the evening):** all five villages from the sea, a swim at Monesteroli and an Italian lunch on board.",
+            "**Golfo dei Poeti (close to the port):** Portovenere, Palmaria and Lerici, more sheltered on a choppy day.",
+            "**Tailored (short or unusual call):** we shape the route around your times."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Times are indicative and agreed with you, and the standard itinerary may vary with the weather."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "The easiest choice for most port calls",
+          "text": "Four hours on the water, back with the afternoon free. Tell us your ship and all-aboard time and Marco and Paola reply within 24 hours."
+        }
       ]
     },
     {
       "id": "why-by-boat",
-      "h2": "Why see the Cinque Terre by boat on a port day?",
+      "h2": "Why is a private boat better than the train on a port day?",
       "blocks": [
-        { "type": "p", "text": "Because on a port day, time is the one thing you cannot waste. Going independently means getting across town, then trains that are often very crowded on cruise days and that run mostly through tunnels, so you see little of the coast. The public ferries simply stop at the villages, and the villages themselves are at their busiest exactly when cruise passengers arrive." },
-        { "type": "p", "text": "With a private boat, the day starts 5 minutes from the terminal and every minute after that is part of the experience. You see the five villages from the sea, the angle they were built to be seen from, you swim in coves you cannot reach by land, and you have the option to go ashore when it suits you. There is only your group on board, so the pace is yours." },
-        { "type": "list", "items": [
-          "**No connections to catch.** We meet you near the terminal and bring you back to the same place.",
-          "**A day built around your ship.** We start from your all-aboard time and work backwards.",
-          "**Swim, snorkel and relax.** Snorkelling gear, towels, an open bar and an aperitif or lunch on board are part of the day.",
-          "**Shade and comfort.** A bimini over the whole rear deck, a bathroom and a fresh-water shower on board."
-        ] },
-        { "type": "p", "text": "Our guide on [why to see the Cinque Terre by boat, not by train](/guides/cinque-terre-boat-or-train) explains the difference in more detail." }
-      ]
-    },
-    {
-      "id": "sample-timings",
-      "h2": "How much can you see in one port day?",
-      "blocks": [
-        { "type": "p", "text": "Most ships stay in La Spezia for 8–10 hours, but always check your own all-aboard time: it is the only number that matters. Work backwards from it, not forwards from breakfast." },
-        { "type": "p", "text": "**The be-back-by rule:** plan to be back at the terminal with a generous margin before all-aboard, and leave room for the shuttle queues in the morning. When you sail with us, we do that planning for you." },
-        { "type": "p", "text": "Our [half-day boat tour](/booking/half-day) runs for about 4 hours, with a morning slot (roughly 9:30–13:30) that suits most port calls: Portovenere, Riomaggiore, Manarola for snorkelling in crystal waters, and Vernazza, with the option to go ashore. You are back with the afternoon free to explore La Spezia's old town, about 10 minutes on foot from the terminal." },
-        { "type": "p", "text": "If your ship stays into the evening, the [full-day Cinque Terre boat tour](/booking/cinque-terre) covers all five villages, with a swim at Monesteroli and an Italian lunch on board. On a short call of about six hours, the Gulf of Poets side, closer to the port, is often the smarter choice." },
-        { "type": "tip", "title": "Marco's tip", "text": "When you write to us, give us three things: the ship's name, the arrival time and the all-aboard time printed on your daily planner. Not the time you hope to leave the ship, the official one. We build the day backwards from there and bring you back to port well before all-aboard." }
-      ]
-    },
-    {
-      "id": "busy-days",
-      "h2": "What happens when two or three ships are in port?",
-      "blocks": [
-        { "type": "p", "text": "La Spezia is busier than ever. In 2025 the port handled a record **736,312 cruise passengers across 195 calls**, and the vast majority are day visitors heading for the same handful of villages. On 30 June 2025, three ships brought more than 12,000 passengers ashore, plus around 6,000 crew, in a single day." },
-        { "type": "p", "text": "On days like that, the trains fill up, groups of dozens follow guides to the same viewpoints, and village lanes are busiest from late morning to late afternoon, which is exactly when cruise passengers arrive." },
-        { "type": "p", "text": "From the water, the same day feels completely different. The coastline is long, the bays are many, and a small boat can wait out the busiest hour at anchor off a cove before heading into a village when it suits you. You see Vernazza's harbour and Manarola's coloured houses from the angle they were built to be seen from: the sea." },
-        { "type": "p", "text": "See how a cruise day with us works on our [private shore excursion page](/shore-excursion)." },
-        { "type": "tourCta", "tourId": "half-day-choice", "title": "A shore day planned around your ship", "text": "Tell us your ship, your date and your all-aboard time, and we will suggest the tour that fits. Marco and Paola reply within 24 hours." }
+        {
+          "type": "p",
+          "text": "Because on a port day every minute counts. The trains are often very crowded on cruise days and run mostly through tunnels, the public ferries simply stop at the villages, and the village lanes are busiest exactly when cruise passengers arrive. With us, the day starts 5 minutes from the terminal and every minute after that is part of the experience."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**The best view:** the five villages from the sea, the angle they were built to be seen from.",
+            "**Swims in coves** you cannot reach by land, with snorkelling gear and towels.",
+            "**Drinks on board:** water, soft drinks, beer, local wines and Prosecco, plus an aperitif or lunch on board depending on the tour.",
+            "**Shade and comfort:** a bimini over the rear deck, a bathroom and a fresh-water shower."
+          ]
+        }
       ]
     },
     {
       "id": "rough-sea",
       "h2": "What if the sea is rough on your port day?",
       "blocks": [
-        { "type": "p", "text": "Weather is the variable nobody controls, and on a port day it matters more than ever. Your ship waits for its own excursions, but not for independent travellers, which is why a planned margin matters more than squeezing in one more village." },
-        { "type": "p", "text": "On a private boat, the route adapts to the sea. The open Cinque Terre coast faces the weather, while the Gulf of Poets (Golfo dei Poeti) is more sheltered, so on a choppy morning we can turn towards Portovenere and the islands instead. Captain Marco watches the forecast closely and makes the final call. If conditions are not right, you get a full refund, with no penalty." },
-        { "type": "tip", "title": "Marco's tip", "text": "Do not judge the sea from your balcony on the ship. The port sits deep inside the gulf and almost always looks calm. The real question is what is happening off the open coast, and that is what we check before you even step off." }
+        {
+          "type": "p",
+          "text": "The route adapts to the sea. The open Cinque Terre coast faces the weather, while the Gulf of Poets (Golfo dei Poeti) is more sheltered, so on a choppy morning we can turn towards Portovenere and the islands instead. Captain Marco watches the forecast closely and makes the final call: if conditions are not right, you get a full refund, with no penalty."
+        }
       ]
     },
     {
-      "id": "portovenere-alternative",
-      "h2": "Is Portovenere a better choice on a short port call?",
+      "id": "how-to-book",
+      "h2": "How do you book a shore day with us?",
       "blocks": [
-        { "type": "p", "text": "Often, yes. Portovenere sits at the mouth of the gulf, close to the port, and shares the same UNESCO World Heritage listing as the Cinque Terre: “Portovenere, Cinque Terre, and the Islands (Palmaria, Tino and Tinetto)”, inscribed in 1997." },
-        { "type": "p", "text": "It has the striped church of San Pietro on the rocks at the tip of the promontory, the Doria castle above, and the rocky inlet known as Byron's Grotto, where legend has it the poet swam across the gulf to visit Shelley. By private boat it is the first stop on almost every route we run, and the view of its coloured waterfront from the sea is one of the finest in the gulf." },
-        { "type": "p", "text": "Add the island of Palmaria for a swim and you have a full, unhurried morning that never strays far from the ship. Our [Portovenere boat tour guide](/guides/portovenere-boat-tour) explains the islands in detail." }
-      ]
-    },
-    {
-      "id": "how-it-works",
-      "h2": "How does a private shore day with Sea Runner work?",
-      "blocks": [
-        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests per tour: one group only, never shared with strangers. We have been running tours since 2021 and are rated 5.0 on Google by more than 100 guests." },
-        { "type": "steps", "items": [
-          "**You send your ship and times.** Write the ship's arrival and all-aboard times in your quote request.",
-          "**We suggest the right tour.** Half day for most port calls, the full Cinque Terre day if your ship stays into the evening, the Gulf of Poets for a sheltered day close to port, or a tailored plan for a short or unusual call.",
-          "**We meet near the terminal.** The meeting point is 5 minutes on foot from the cruise terminal, and we confirm the exact spot with you.",
-          "**The day is yours.** Swims, snorkelling, the option to go ashore in a village, drinks on board (water, soft drinks, beer, local wines and Prosecco), and an aperitif or lunch on board depending on the tour.",
-          "**Back with time to spare.** We bring you back to port well before all-aboard time."
-        ] },
-        { "type": "p", "text": "Timings are indicative and agreed with you, and every itinerary can change with the weather. If you are still choosing your cruise dates, our guide to the [best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre) covers the sea, the weather and the crowds month by month. And for what to eat once you are here, see [Cinque Terre and La Spezia food](/guides/food-cinque-terre-la-spezia)." },
-        { "type": "tourCta", "tourId": "cinque-terre", "title": "Ship staying into the evening?", "text": "The full-day Cinque Terre tour takes in all five villages from the sea, with swims and an Italian lunch on board. Send us your times and we will tell you honestly whether it fits your call." }
+        {
+          "type": "steps",
+          "items": [
+            "**Request a free quote** on our [shore excursion page](/shore-excursion) with your ship, date, arrival and all-aboard times.",
+            "**We reply within 24 hours** with the tour that fits your call. No payment is required to ask.",
+            "**We meet you near the terminal** and bring you back well before all-aboard."
+          ]
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Ship staying into the evening?",
+          "text": "The full-day Cinque Terre tour takes in all five villages from the sea, with swims and an Italian lunch on board. Send us your times and we will tell you honestly whether it fits."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "What is the best way to see the Cinque Terre from La Spezia cruise port?", "a": "A private boat. Sea Runner meets cruise passengers 5 minutes on foot from the terminal, shows you the villages from the sea with swim stops and the option to go ashore, and brings you back to port well before all-aboard time. You skip the crowded trains and busy harbours of a cruise day." },
-    { "q": "How long does it take to reach the Cinque Terre by boat from the cruise port?", "a": "The boat leaves about 5 minutes on foot from the terminal, and the coast starts unfolding as soon as you leave the gulf: Portovenere first, then Riomaggiore and Manarola. Exact timings depend on the sea and on the route we agree with you around your all-aboard time." },
-    { "q": "How many Cinque Terre villages can I see in one port day?", "a": "On a half-day private boat tour you reach Riomaggiore, Manarola and Vernazza, with the option to go ashore in Vernazza. If your ship stays into the evening, the full-day tour sees all five from the sea, with lunch on board and the option to go ashore at Vernazza and Monterosso." },
-    { "q": "Will the ship wait if I am late back from an independent tour?", "a": "No. Cruise ships wait for their own excursions, not for independent travellers, so getting back on time is your responsibility. Sea Runner plans every cruise day backwards from your official all-aboard time and brings you back to port well before it." },
-    { "q": "Is Portovenere or the Cinque Terre better on a short port call?", "a": "On a call of around six hours, Portovenere and the Gulf of Poets are usually the better choice: they are close to the port, more sheltered in rough weather and still part of the UNESCO site. With 8–10 hours, a half-day or full-day boat tour reaches the Cinque Terre villages comfortably." }
+    {
+      "q": "What is the best way to see the Cinque Terre from La Spezia cruise port?",
+      "a": "A private boat. Sea Runner meets cruise passengers 5 minutes on foot from the terminal, shows you the villages from the sea with swim stops and the option to go ashore, and brings you back well before all-aboard time. Request a free quote with your ship's times."
+    },
+    {
+      "q": "Will I be back at the ship in time?",
+      "a": "We plan every cruise day backwards from your official all-aboard time and bring you back to port well before it, with a generous margin. Ships do not wait for independent travellers, so tell us your exact times when you request a quote and we build around them."
+    },
+    {
+      "q": "How many Cinque Terre villages can I see in one port day?",
+      "a": "On the half-day private boat tour you see Riomaggiore, Manarola and Vernazza, with the option to go ashore in Vernazza. If your ship stays into the evening, the full-day tour shows all five villages from the sea, with lunch on board."
+    },
+    {
+      "q": "How do I book a private boat for my cruise day?",
+      "a": "Request a free quote on our shore excursion page with your ship, date, arrival and all-aboard times. Captain Marco and Paola reply within 24 hours with the tour that fits, and no payment is required to ask. Booking early helps on busy cruise days."
+    },
+    {
+      "q": "Is Portovenere or the Cinque Terre better on a short port call?",
+      "a": "On a call of around six hours, Portovenere and the Gulf of Poets are often the better choice: close to the port, more sheltered in rough weather and part of the same UNESCO site. With more time, a half-day or full-day boat tour reaches the Cinque Terre."
+    }
   ],
-  "relatedTours": ["half-day-choice", "cinque-terre", "golfo-poeti"],
-  "relatedGuides": ["cinque-terre-boat-or-train", "portovenere-boat-tour", "best-time-to-visit-cinque-terre", "food-cinque-terre-la-spezia"]
+  "relatedTours": [
+    "half-day-choice",
+    "cinque-terre",
+    "golfo-poeti"
+  ],
+  "relatedGuides": [
+    "cinque-terre-boat-or-train",
+    "portovenere-boat-tour",
+    "best-time-to-visit-cinque-terre",
+    "food-cinque-terre-la-spezia"
+  ]
 }

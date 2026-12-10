@@ -4,33 +4,32 @@
   "title": "The Cinque Terre Without the Crowds: A Local Skipper's Guide",
   "seoTitle": "Cinque Terre Without the Crowds: When & Where",
   "metaDescription": "Cinque Terre without the crowds: the hours and days to avoid, the quiet corners most visitors miss, and why the busy middle of the day is best spent at sea.",
-  "excerpt": "When the crowds come, where they never reach and how locals enjoy the Cinque Terre: timing, quiet corners, wine and dinner tips from Captain Marco and Paola.",
-  "readMinutes": 8,
+  "excerpt": "When the crowds come, where they never reach and why the busy hours are best spent at sea: a local skipper's guide to a quieter Cinque Terre.",
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
   "heroAlt": "Cinque Terre without crowds: a quiet cove on the wild coast near Monesteroli seen from a private boat",
-  "quickAnswer": "The best way to enjoy the Cinque Terre without the crowds is from the sea. The villages are busiest from about 10:00 to 17:00, so spend those hours on a private boat, swimming in quiet coves, and go ashore when it suits you. Late April and late October are the calmest months.",
+  "quickAnswer": "The easiest way to enjoy the Cinque Terre without the crowds is from the sea. The villages are busiest from about 10:00 to 17:00, so spend those hours on a private Sea Runner boat, swimming in quiet coves, and go ashore when it suits you. Summer dates fill early, so book yours now.",
   "keyFacts": [
     {
       "label": "Busiest hours",
       "value": "About 10:00 to 17:00"
     },
     {
-      "label": "Busiest months",
-      "value": "May, June, September"
-    },
-    {
-      "label": "Quietest",
+      "label": "Quietest months",
       "value": "Late April, late October"
     },
     {
-      "label": "Monesteroli stairway",
-      "value": "1,200+ steps"
+      "label": "Best escape",
+      "value": "The sea, on a private boat"
+    },
+    {
+      "label": "On board",
+      "value": "Your group only, up to 8"
     }
   ],
   "intro": [
-    "The Cinque Terre, the “Five Lands”, is five small villages and an estimated 2.5 million visitors a year, most of them day-trippers. On a busy afternoon in June, the lanes of Vernazza and Manarola can feel more like a city street at rush hour than a fishing village. That is the honest picture, and it is why so many people now search for the Cinque Terre without crowds.",
-    "The good news is that the crowds are predictable, and they move in a narrow band: the same hours, the same trains, the same viewpoints. We work on this coast from spring to autumn, and this guide shares how to step outside that band, starting with the simplest way of all: the sea. For why the boat beats the train, see our guide on [seeing the Cinque Terre by boat, not by train](/guides/cinque-terre-boat-or-train)."
+    "The Cinque Terre's five small villages welcome millions of visitors a year, most of them day-trippers. The good news: the crowds are predictable, and the sea is where they never reach."
   ],
   "sections": [
     {
@@ -38,151 +37,92 @@
       "h2": "When are the Cinque Terre crowds at their worst?",
       "blocks": [
         {
-          "type": "p",
-          "text": "**By the hour.** The villages and trails are busiest from late morning to late afternoon, roughly 10:00 to 17:00. That is when day-trippers arrive by train and coach, and when guided groups of dozens make their way to the same viewpoints. After sunset, the villages empty out again."
-        },
-        {
-          "type": "p",
-          "text": "**By the day.** Cruise ships make a big difference: in 2025 La Spezia handled a record 736,312 cruise passengers, and on 30 June 2025 three ships brought more than 12,000 people ashore in a single day. Italian holiday weekends are just as heavy."
-        },
-        {
-          "type": "p",
-          "text": "**By the month.** May, June and September are the busiest months, with July and August close behind. The quietest windows are late April and late October, when the sea is still pleasant: around 21 °C (70 °F) on average in October. Our month-by-month guide to the [best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre) has the details."
-        }
-      ]
-    },
-    {
-      "id": "classic-advice",
-      "h2": "What is the simplest way to avoid the crowds?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The classic advice still holds up, and it all comes down to timing:"
-        },
-        {
           "type": "list",
           "items": [
-            "**Go early or late.** Be in the villages before the day-trippers arrive, or stay on after they leave.",
-            "**Sleep on the coast.** Staying in or near the Cinque Terre or the Gulf of Poets lets you have the lanes to yourself at both ends of the day.",
-            "**Get out of the villages at midday.** The busiest hours are exactly the ones to spend on the water."
+            "**By the hour:** roughly 10:00 to 17:00, when day-trippers and guided groups arrive. After sunset the villages empty out.",
+            "**By the day:** Italian holiday weekends and days with several cruise ships in La Spezia.",
+            "**By the month:** May, June and September, with July and August close behind. Late April and late October are calmest. See the [best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
           ]
-        },
-        {
-          "type": "p",
-          "text": "That last point is where a private boat makes all the difference: while the lanes are at their busiest, you are swimming off a cove with the coast all to yourselves."
         }
       ]
     },
     {
       "id": "from-the-water",
-      "h2": "Why see the Cinque Terre from the water?",
+      "h2": "Why is the sea the best way to avoid the crowds?",
       "blocks": [
         {
           "type": "p",
-          "text": "Because on land the crowds are channelled. Trains, lanes and harbours are narrow by nature, and everyone uses them at the same time: the trains are often very crowded in season, and the public ferries simply stop at the same busy villages, deck after deck of passengers."
+          "text": "Because on land everyone uses the same narrow lanes at the same hours. The trains are often very crowded, and the public ferries simply stop at the same busy villages. The coastline is different: long, and much of it unreachable by road or path."
         },
         {
           "type": "p",
-          "text": "The coastline is a different story. It is long, and much of it cannot be reached by road or path: bays under the vineyard terraces, stretches of rock between the villages, the wild coast south of Riomaggiore. A small boat can anchor off a cove during the busiest hours, then head into a village when the moment suits you. And the view of the five villages from the sea is the most beautiful one there is. That is the idea behind our [private Cinque Terre boat tour](/booking/cinque-terre)."
-        },
-        {
-          "type": "p",
-          "text": "We will be honest: in July and August you will see other boats along the coast too. But they spread out, and on a private boat you decide where to stop and for how long."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared with strangers, with an open bar, snorkelling gear and lunch on board on the full day. We hold all the official authorisations required to navigate and anchor within the Cinque Terre Marine Protected Area."
+          "text": "On a private boat you anchor off a quiet cove during the busiest hours, swim and snorkel, and head into a village when the moment suits you. And the view of the five villages from the sea is the most beautiful one there is."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Spend the busy hours at sea",
-          "text": "Our full-day Cinque Terre tour starts with a swim on the wild Monesteroli coast and reaches all five villages, with the option to go ashore at Vernazza and Monterosso and lunch on board."
+          "text": "All five villages from the sea, a swim on the wild Monesteroli coast, the option to go ashore at Vernazza and Monterosso, and lunch on board. Request a free quote: Marco and Paola reply within 24 hours."
         }
       ]
     },
     {
       "id": "places-most-visitors-miss",
-      "h2": "Which places in the Cinque Terre do most visitors miss?",
+      "h2": "Which quiet corners do most visitors miss?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "A handful of places sit just outside the day-tripper circuit. Some can only be appreciated from the sea."
-        },
         {
           "type": "list",
           "items": [
-            "**Monesteroli.** A tiny, now uninhabited hamlet on the Tramonti coast, inside the National Park, reached on land only by a stairway of more than 1,200 steps through the vineyards. The FAI's “Luoghi del Cuore” programme helped fund the restoration of its great stair. It is the first swim stop on our Cinque Terre route.",
-            "**The Tramonti coast.** The steep stretch between Portovenere and Riomaggiore, terraced for vines that go into Cinque Terre DOC wine. There is no road down to the water: only tiny hamlets such as Schiara, Monesteroli and Fossola, reached by long stairways from the ridge. From the boat you see it all.",
-            "**Corniglia from below.** The only village perched on top of the cliff, about 100 metres up, with no harbour. From the water you see it the way it was built: on a rock above the sea.",
-            "**Guvano beach.** Between Corniglia and Vernazza. The land access closed in 2016 and landing by sea is not allowed because of landslide risk, so it is one to admire from the boat.",
-            "**Punta Mesco.** The headland beyond Monterosso, one of the strictly protected zones of the Marine Protected Area.",
-            "**Palmaria.** Not part of the five villages, but part of the same UNESCO site: the largest island in the Gulf of Poets, off Portovenere. Our [Portovenere boat tour guide](/guides/portovenere-boat-tour) covers it."
+            "**Monesteroli:** a tiny hamlet reached on land only by a stairway of more than 1,200 steps. It is our first swim stop.",
+            "**The Tramonti coast:** vineyard terraces dropping to the sea, with no road down to the water.",
+            "**Corniglia from below:** the only village perched on top of the cliff, seen as it was built, on a rock above the sea.",
+            "**Guvano beach:** closed by land, so one to admire from the boat."
           ]
         },
         {
           "type": "tip",
           "title": "Marco's tip",
-          "text": "On a busy day, the crowd moves in one direction at the same hours. Tell us which village you most want to walk around, and we will plan the day so that you are out swimming during its busiest hours and have the option to go ashore when the lanes are quieter. For a fully [tailored boat day](/booking/tailored), the timing is yours to choose."
+          "text": "Tell us which village you most want to walk around. We plan the day so you are swimming during its busiest hours and have the option to go ashore when the lanes are quieter."
         }
       ]
     },
     {
-      "id": "taste-like-a-local",
-      "h2": "How do you taste the Cinque Terre like a local?",
+      "id": "who-we-are",
+      "h2": "What is a private day at sea with Sea Runner like?",
       "blocks": [
         {
           "type": "p",
-          "text": "Skip the gelato queue and look for a glass of wine instead. **Cinque Terre DOC** white wine, recognised since 1973, is based on the Bosco grape (at least 40%), with Albarola and Vermentino, grown on the same terraces you see from the sea. The Cantina Cinque Terre cooperative, between Manarola and Volastra, has been making it since 1982."
+          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola and rated 5.0 on Google by more than 100 guests. On board there is only your group, up to 8 guests, with an open bar, snorkelling gear, towels and lunch on board on the full day."
         },
         {
           "type": "p",
-          "text": "Then there is **Sciacchetrà**, the coast's rare sweet wine. The grapes are dried for at least 70 days before pressing, yielding a little over 25 litres of wine per 100 kg of grapes, and every step is done by hand on the terraces. It is a Slow Food Presidium, and a perfect end to a dinner."
-        },
-        {
-          "type": "p",
-          "text": "For dinner after the day visitors have gone, these are the restaurants we know well and often recommend to our guests:"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Il Ciliegio**, at Beo in the hills above Monterosso. A terrace among the Mediterranean scrub, with views over the coast, and about as far from the crowds as you can get. Ask about the restaurant's shuttle from Monterosso when you book.",
-            "**L'Ancora della Tortuga**, in Monterosso. Built into the cliff on the San Cristoforo hill, a short uphill walk from the centre, with a seafood menu that changes daily. It is listed in the Michelin Guide.",
-            "**Ristorante Belforte**, in Vernazza. Three terraces set into the old fortifications beside the Belforte tower, above the sea. A good table for the sunset hour."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Opening seasons vary and some close in winter, so book ahead and check opening days. On our full-day tours, lunch is served on board with local wines. For dishes, more addresses and the whole Ligurian table, read our guide to [food in the Cinque Terre and La Spezia](/guides/food-cinque-terre-la-spezia)."
+          "text": "We meet you at **Porto Mirabello** (2 free parking spaces next to the boat), 5 minutes on foot from the cruise terminal, in Portovenere or in Lerici. We hold all the official authorisations required to navigate and anchor within the Cinque Terre Marine Protected Area."
         }
       ]
     },
     {
-      "id": "respect-the-place",
-      "h2": "How can you visit the Cinque Terre responsibly?",
+      "id": "dinner-like-a-local",
+      "h2": "Where do you eat once the day-trippers leave?",
       "blocks": [
         {
           "type": "p",
-          "text": "Fewer crowds is also about how we all behave once we are here. The villages are lived-in places, and both the land and the sea are fragile. A few things we ask of our guests, and of every visitor:"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**The sea is protected.** The Cinque Terre Marine Protected Area has strict zones around Punta Mesco and Capo Montenero, with specific rules for boats. We hold all the authorisations needed and know where we can anchor.",
-            "**Leave the coves as you found them.** Nothing taken from the seabed, nothing left in the water.",
-            "**The villages are homes.** Keep voices down in the lanes early and late, and step aside on narrow stairs.",
-            "**Take your rubbish with you.** On board we take care of everything; on land, bins are few."
-          ]
-        },
+          "text": "Evening is the calmest time in the villages. These are restaurants we know well and often recommend: **Il Ciliegio** at Beo, in the hills above Monterosso; **L'Ancora della Tortuga** in Monterosso; and **Ristorante Belforte** in Vernazza, set into the old fortifications above the sea. Book ahead and check opening days. More in our guide to [food in the Cinque Terre and La Spezia](/guides/food-cinque-terre-la-spezia)."
+        }
+      ]
+    },
+    {
+      "id": "quiet-day",
+      "h2": "Can you plan a whole day around quiet?",
+      "blocks": [
         {
           "type": "p",
-          "text": "Seeing the coast from the sea is also one of the lightest ways to visit: you enjoy the villages without adding to the crush in their lanes at the busiest hour."
+          "text": "Yes. An early start, a slower route, or a day that skips the busiest villages altogether: we build the day around you. Seeing the coast from the sea is also one of the gentlest ways to visit, without adding to the crush in the lanes."
         },
         {
           "type": "tourCta",
           "tourId": "custom",
           "title": "A day built around quiet",
-          "text": "Want a slower day, an early start or a route that avoids the busiest villages altogether? Tell us what you have in mind and Marco and Paola will shape a tailored day around it."
+          "text": "Tell us what you have in mind and Marco and Paola will shape a tailored day around it. Request a free quote, no payment needed to ask."
         }
       ]
     }
@@ -190,23 +130,23 @@
   "faq": [
     {
       "q": "How do you avoid the crowds in the Cinque Terre?",
-      "a": "Spend the busy middle of the day on the water. The villages are calmest before about 10:00 and after 17:00, so a private boat lets you swim in quiet coves during the peak hours and see the villages from the sea, where the view is best. Avoid big cruise-ship days and Italian holiday weekends, and travel in late April or late October if you can."
+      "a": "Spend the busy middle of the day on the water. The villages are calmest before about 10:00 and after 17:00, so a private boat lets you swim in quiet coves during the peak hours and see the villages from the sea. Request a free quote with your dates."
     },
     {
       "q": "When is the Cinque Terre least crowded?",
-      "a": "The quietest times are late April and late October, outside Italian holiday weekends and on days without several cruise ships in La Spezia. Within any day, the villages are calmest before about 10:00 and after 17:00, and they empty out after sunset. May, June and September are the busiest months, with July and August close behind."
+      "a": "Late April and late October, outside Italian holiday weekends and big cruise days. Within any day, the villages are calmest before 10:00 and after 17:00. Our private boat season runs from March to November, so the sea is an option even in the quiet months."
     },
     {
       "q": "Which Cinque Terre village is least crowded?",
-      "a": "Corniglia usually feels the calmest, because it has no harbour and sits about 100 metres above the sea, so fewer day-trippers make the climb. From a boat you see it at its best, standing on its rock above the vineyards. Any village is quieter early in the morning and in the evening, once the day visitors have left."
+      "a": "Corniglia usually feels calmest, because it has no harbour and sits high on its cliff, so fewer day-trippers make the climb. From a boat you see it at its best, standing on its rock above the vineyards. Every village is quieter early and late."
     },
     {
       "q": "Is the Cinque Terre too touristy?",
-      "a": "At peak hours in peak season, the villages can feel crowded, with an estimated 2.5 million visitors a year. But the crowds are concentrated between about 10:00 and 17:00 and along the train line. Spend those hours on the water, visit the villages early or late, travel in the shoulder season, and the Cinque Terre still feels authentic."
+      "a": "At peak hours in peak season the villages can feel crowded, but the crowds gather between about 10:00 and 17:00 and along the train line. Spend those hours at sea on a private boat, visit the villages early or late, and the coast still feels authentic."
     },
     {
-      "q": "What time do crowds arrive in the Cinque Terre?",
-      "a": "Day-trippers start to arrive from about 10:00, by train, coach and cruise excursion, and the villages stay busy until around 17:00. On days with two or three cruise ships in La Spezia, the lanes fill earlier. By sunset most day visitors have left. Those middle hours are the best time to be out at sea."
+      "q": "Is a private boat tour quieter than a public ferry?",
+      "a": "Yes. Public ferries simply stop at the same busy villages on a fixed schedule. A Sea Runner boat carries your group only, up to 8 guests, with a route shaped around you and swim stops in coves you cannot reach by land. Ask for your date."
     }
   ],
   "relatedTours": [

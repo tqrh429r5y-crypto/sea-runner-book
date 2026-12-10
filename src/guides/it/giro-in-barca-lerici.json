@@ -3,26 +3,26 @@
   "translationOf": "lerici-boat-tour",
   "category": "Guida alla destinazione",
   "title": "Lerici, San Terenzo e Tellaro: il Golfo dei Poeti in barca",
-  "seoTitle": "Giro in barca da Lerici: San Terenzo, Tellaro e il golf",
+  "seoTitle": "Giro in barca da Lerici: San Terenzo e Tellaro",
   "metaDescription": "Alloggiate a Lerici? Il castello, San Terenzo, la piccola Tellaro e una giornata in barca privata verso Portovenere, Palmaria o le Cinque Terre, da Lerici.",
-  "excerpt": "La guida di uno skipper del posto a Lerici, San Terenzo e Tellaro: cosa vedere, com'è la costa dal mare e come iniziare da Lerici una giornata in barca privata.",
-  "readMinutes": 7,
+  "excerpt": "Lerici, San Terenzo e Tellaro visti dal mare: cosa vedrete, quale tour in barca privata scegliere e come iniziare la giornata in mare direttamente da Lerici.",
+  "readMinutes": 3,
   "updated": "2026-12-10",
   "heroImage": "boat-2",
   "heroAlt": "Barca privata sull'acqua calma del Golfo dei Poeti, durante un giro in barca da Lerici verso San Terenzo e Tellaro",
-  "quickAnswer": "Un giro in barca da Lerici segue il lato orientale del Golfo dei Poeti: San Terenzo e il suo castello, Lerici, la piccola Tellaro, poi Portovenere e un bagno alla Palmaria. Con Sea Runner la barca è solo vostra, per circa 4 ore nella mezza giornata o 7 con pranzo a bordo, e possiamo venirvi a prendere a Lerici.",
+  "quickAnswer": "Un giro in barca da Lerici mostra il lato est del Golfo dei Poeti come nessuna strada: il castello di San Terenzo, Lerici, la piccola Tellaro, poi Portovenere e un bagno a Palmaria. Con Sea Runner la barca è solo vostra, fino a 8 ospiti, con partenza da Lerici. Le date estive vanno via presto: chiedete subito un preventivo.",
   "keyFacts": [
     {
-      "label": "Punto d'incontro",
-      "value": "Possibile a Lerici"
+      "label": "Partenza",
+      "value": "Lerici, La Spezia o Portovenere"
     },
     {
       "label": "Borghi",
       "value": "San Terenzo, Lerici, Tellaro"
     },
     {
-      "label": "Durata del tour",
-      "value": "Da 3 ore e mezza a 7 ore"
+      "label": "Durata",
+      "value": "Da 3,5 a 7 ore"
     },
     {
       "label": "A bordo",
@@ -30,208 +30,115 @@
     }
   ],
   "intro": [
-    "Lerici si trova sul lato tranquillo del Golfo della Spezia, di fronte a Portovenere. Ha un castello sul porto, un lungomare da percorrere da un capo all'altro e, ai due lati, due dei borghi più belli di questa costa: San Terenzo a ovest e Tellaro a est.",
-    "È anche uno dei luoghi dove veniamo a prendere i nostri ospiti. In questa guida trovate cosa vedere a Lerici, San Terenzo e Tellaro, com'è la costa dal mare e come passare una giornata in barca se Lerici è la vostra base."
+    "Lerici guarda Portovenere dall'altra parte del golfo, con il castello sul porto e San Terenzo e Tellaro ai due lati. È anche uno dei punti in cui il Capitano Marco e Paola fanno salire a bordo gli ospiti."
   ],
   "sections": [
     {
       "id": "lerici-as-a-base",
-      "h2": "Lerici è una buona base per il Golfo dei Poeti e le Cinque Terre?",
+      "h2": "Lerici è una buona base per una giornata in barca?",
       "blocks": [
         {
           "type": "p",
-          "text": "Sì, soprattutto se volete il mare sotto casa e serate più tranquille di quelle dei borghi delle Cinque Terre. Nel 2026 Lerici ha cinque spiagge Bandiera Blu (Eco del Mare, Colombo, Lido, Fiascherino e Baia Blu/Marinella), un porto vivace e ottimi ristoranti."
+          "text": "Sì. Sea Runner, azienda familiare di tour privati in barca con base a La Spezia, fa salire gli ospiti a Lerici: la giornata in mare comincia sotto casa. Ci incontriamo anche a Porto Mirabello (2 posti auto gratuiti accanto alla barca), a 5 minuti a piedi dal terminal crociere, o a Portovenere."
         },
         {
           "type": "p",
-          "text": "Da Lerici, il mare è il modo naturale per esplorare. Tutto il golfo, le isole e le Cinque Terre si affacciano sull'acqua, e da una barca si svelano uno dopo l'altro, senza folla né coincidenze a cui pensare."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso. Lerici è uno dei nostri punti d'incontro, quindi non dovete guidare fino a La Spezia. Il punto esatto lo concordiamo con voi dopo la prenotazione."
-        }
-      ]
-    },
-    {
-      "id": "things-to-do-in-lerici",
-      "h2": "Cosa fare a Lerici?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Il castello, la passeggiata sul mare fino a San Terenzo e un bagno. È tutto vicino, quindi mezza giornata a piedi basta."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Il castello di Lerici.** Una fortezza del XII secolo costruita durante le guerre tra Pisa e Genova, con all'interno la cappella di Sant'Anastasia.",
-            "**La passeggiata da castello a castello.** Un lungomare collega il castello di Lerici a quello di San Terenzo, passando dalla spiaggia della Venere Azzurra.",
-            "**Le spiagge.** Le spiagge Bandiera Blu di Lerici si estendono dal paese verso Fiascherino, sulla strada per Tellaro.",
-            "**La Caletta.** Un parco archeologico subacqueo con il carico di una nave romana del I secolo, che comprendeva una colonna di marmo di Carrara, segnalato da boe gialle."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Se siete qui d'estate, andate a cercare la **Farfalla Dorata** ai Monti di San Lorenzo: da metà giugno a metà luglio il sole al tramonto passa attraverso un trilite di pietra e proietta su una roccia la sagoma di una farfalla."
-        }
-      ]
-    },
-    {
-      "id": "san-terenzo",
-      "h2": "Per cosa è famosa San Terenzo?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Per i suoi poeti. Percy Bysshe Shelley e Mary Shelley vissero a Villa Magni, qui sulla riva, dall'aprile del 1822; quel luglio Shelley annegò rientrando in barca dalla Toscana. Il nome \"Golfo dei Poeti\" arrivò più tardi, dal drammaturgo Sem Benelli, nel 1919."
-        },
-        {
-          "type": "p",
-          "text": "D.H. Lawrence vi passò nel 1913 e Virginia Woolf nel 1933. Dall'acqua, San Terenzo è il borgo dei pescatori con il suo castello: una piccola fortezza sulla punta, sopra una curva di spiaggia e case antiche. Nel nostro percorso del Golfo dei Poeti è il primo borgo che raggiungiamo dopo la traversata dalle isole."
-        }
-      ]
-    },
-    {
-      "id": "tellaro",
-      "h2": "Perché vale la pena arrivare fino a Tellaro?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Perché è uno dei borghi più piccoli e perfetti di tutta la Riviera, inserito tra \"I Borghi più belli d'Italia\". Le case salgono direttamente dagli scogli, con la chiesetta di San Giorgio sul filo dell'acqua."
-        },
-        {
-          "type": "p",
-          "text": "Una leggenda locale racconta che un polpo suonò la campana della chiesa per avvisare gli abitanti di un'incursione saracena. Ecco perché qui il piatto da ordinare è il polpo alla tellarese. Dal mare, Tellaro è il piccolo borgo sull'acqua: l'ultima tappa del nostro percorso di mezza giornata nel golfo."
-        },
-        {
-          "type": "tip",
-          "title": "Il consiglio di Marco",
-          "text": "Guardate Tellaro dall'acqua prima di visitarla a piedi. Dal mare vedete come tutto il borgo poggi su un unico scoglio, con San Giorgio proprio in fondo. Su questo tratto le mattine sono di solito più calme, e aiuta se volete fare il bagno lì vicino."
+          "text": "Da qui il mare è il modo naturale per esplorare. I battelli di linea si limitano a fermarsi nei borghi con orari fissi e in stagione sono spesso affollati. In barca privata il golfo, le isole e le calette scorrono ai vostri ritmi, senza nessun altro a bordo."
         }
       ]
     },
     {
       "id": "coast-from-the-sea",
-      "h2": "Com'è la costa dal mare, da San Terenzo a Montemarcello?",
+      "h2": "Cosa si vede dal mare tra San Terenzo e Tellaro?",
       "blocks": [
         {
           "type": "p",
-          "text": "Una catena di piccole baie, castelli e promontori boscosi che dalla strada non si riesce ad abbracciare. Andando verso est dalle isole si incontrano San Terenzo, Lerici, le calette intorno a Fiascherino e poi Tellaro."
+          "text": "Una serie di piccole baie, castelli e promontori boscosi che dalla strada non si colgono:"
         },
         {
-          "type": "p",
-          "text": "Oltre Tellaro la costa sale verso il promontorio del Caprione, all'interno del Parco Naturale Regionale di Montemarcello-Magra. In cima, a 226 m, c'è Montemarcello, un altro dei \"Borghi più belli d'Italia\"."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Luogo",
-            "Si vede meglio",
-            "Cosa colpisce"
-          ],
-          "rows": [
-            [
-              "San Terenzo",
-              "Dal mare",
-              "Il castello sulla punta, Villa Magni"
-            ],
-            [
-              "Lerici",
-              "Dal mare, poi a piedi",
-              "Il castello sopra il porto"
-            ],
-            [
-              "Tellaro",
-              "Dal mare",
-              "Il borgo sul suo scoglio, la chiesa di San Giorgio"
-            ],
-            [
-              "Promontorio di Montemarcello",
-              "Dal mare",
-              "Scogliere boscose e il borgo in alto"
-            ]
+          "type": "list",
+          "items": [
+            "**San Terenzo**, il borgo dei pescatori con il suo castello, dove Percy e Mary Shelley vissero a Villa Magni nel 1822.",
+            "**Il castello di Lerici**, una fortezza del XII secolo sopra il porto.",
+            "**Le calette verso Fiascherino**, verdi e tranquille, con acqua limpida.",
+            "**Tellaro**, uno dei Borghi più belli d'Italia: case che salgono direttamente dalla roccia e la chiesa di San Giorgio a pelo d'acqua."
           ]
         },
         {
-          "type": "p",
-          "text": "I nostri percorsi standard invertono la rotta a Tellaro. Se desiderate vedere di più della costa di Montemarcello, chiedeteci un [tour su misura](/booking/tailored) e lo organizzeremo con voi, mare permettendo."
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Guardate Tellaro dal mare prima di visitarla a piedi. Dall'acqua si capisce come tutto il borgo stia su un unico scoglio, con San Giorgio proprio in punta."
         }
       ]
     },
     {
       "id": "boat-tour-from-lerici",
-      "h2": "Si può iniziare un giro in barca privato da Lerici?",
+      "h2": "Quale giro in barca privato scegliere partendo da Lerici?",
       "blocks": [
         {
           "type": "p",
-          "text": "Sì. Sea Runner può venirvi a prendere a Lerici, oltre che a Porto Mirabello a La Spezia, a 5 minuti a piedi dal terminal crociere o a Portovenere. Da qui tre percorsi funzionano particolarmente bene."
+          "text": "Da qui partono naturalmente tre percorsi. Gli orari sono indicativi e li concordiamo con voi; ogni itinerario standard si adatta al mare e ai vostri desideri."
         },
         {
           "type": "table",
           "head": [
-            "Tempo a bordo",
             "Tour",
+            "Durata",
             "Cosa vedete"
           ],
           "rows": [
             [
-              "Circa 3 ore e mezza",
-              "[Tour al tramonto](/booking/sunset)",
-              "Portovenere nell'ora dorata, il sole che cala vicino alla Palmaria, aperitivo con vista sul castello di Lerici"
-            ],
-            [
-              "Circa 4 ore",
-              "[Mezza giornata](/booking/half-day)",
-              "Portovenere, un bagno alla Palmaria, Lerici e Tellaro"
-            ],
-            [
-              "Circa 7 ore",
               "[Golfo dei Poeti](/booking/golfo-dei-poeti)",
+              "Circa 7 ore",
               "Portovenere, Palmaria, Tino, Tinetto, San Terenzo, Lerici e Tellaro, con pranzo a bordo"
+            ],
+            [
+              "[Mezza giornata](/booking/half-day)",
+              "Circa 4 ore",
+              "Portovenere, un bagno a Palmaria, Lerici e Tellaro, con aperitivo"
+            ],
+            [
+              "[Tour al tramonto](/booking/sunset)",
+              "Circa 3,5 ore",
+              "Portovenere nella luce della sera, Palmaria al tramonto, aperitivo con vista sul castello di Lerici"
             ]
           ]
-        },
-        {
-          "type": "p",
-          "text": "Gli orari sono indicativi e concordati con voi, e ogni percorso è un itinerario standard che adattiamo al mare e ai vostri desideri. Nella giornata intera del Golfo dei Poeti, Lerici è la sosta per il pranzo, con vista sul castello; il pranzo è servito a bordo, con vini locali."
         },
         {
           "type": "tourCta",
           "tourId": "golfo-poeti",
           "title": "Una giornata intera nel Golfo dei Poeti",
-          "text": "Le tre isole, San Terenzo, Lerici e Tellaro, con bagni, snorkeling e pranzo a bordo. Diteci che alloggiate a Lerici e organizzeremo la partenza da lì."
+          "text": "Le tre isole, San Terenzo, Lerici e Tellaro, con bagni, snorkeling e pranzo a bordo con vini locali. Diteci che alloggiate a Lerici e organizziamo noi la partenza."
         }
       ]
     },
     {
       "id": "lerici-to-cinque-terre",
-      "h2": "Perché vedere Portovenere e le Cinque Terre da Lerici in barca privata?",
+      "h2": "Da Lerici si arriva in barca a Portovenere e alle Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Perché il mare è il panorama. I battelli di linea fanno semplicemente tappa nei borghi con orari fissi e in stagione sono spesso affollati, e i borghi stessi a mezzogiorno sono pieni. Una barca privata attraversa il golfo con i vostri ritmi, si ferma in calette che da terra non si raggiungono e vi fa scendere a terra solo dove volete."
+          "text": "Sì, ed è il modo migliore per vederle. A mezzogiorno i borghi sono pieni, mentre dal mare li vedete interi, vi fermate in calette che da terra non si raggiungono e scendete a terra solo dove volete."
         },
         {
           "type": "p",
-          "text": "Da Lerici possiamo proseguire fino alle Cinque Terre. La nostra [giornata intera alle Cinque Terre](/booking/cinque-terre) vi mostra tutti e cinque i borghi dal mare, con un primo bagno lungo la costa selvaggia sotto Monesteroli e Campiglia, snorkeling a Manarola, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "half-day-choice",
-          "title": "Avete solo qualche ora?",
-          "text": "Una mezza giornata di 4 ore da Lerici tocca Portovenere, un bagno alla Palmaria e Tellaro, con aperitivo italiano a bordo. Di mattina, di pomeriggio o di sera: scegliete voi."
+          "text": "La nostra [giornata alle Cinque Terre](/booking/cinque-terre) tocca tutti e cinque i borghi, con un primo bagno sotto Monesteroli e Campiglia, snorkeling a Manarola, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso. Tutto è incluso: skipper, hostess, carburante, open bar, attrezzatura da snorkeling e teli mare."
         }
       ]
     },
     {
       "id": "eat-and-when",
-      "h2": "Dove mangiare a Lerici, e qual è il periodo migliore per andarci?",
+      "h2": "Quando andare a Lerici, e cosa mangiare?",
       "blocks": [
         {
           "type": "p",
-          "text": "Mangiate i muscoli: nel golfo si allevano dalla fine dell'Ottocento. La Guida Michelin segnala Il Fico trentacareghe a Lerici e Pescarino a Montemarcello. A settembre degli anni pari Lerici ospita la Mytiliade, la sua festa dei muscoli."
+          "text": "Giugno e settembre sono il momento ideale: acqua calda e spiagge più tranquille che ad agosto. La nostra stagione va da marzo a novembre. A terra ordinate i muscoli, allevati nel golfo dalla fine dell'Ottocento, o il polpo a Tellaro. Leggete anche le nostre guide su [cosa mangiare a La Spezia](/guides/food-cinque-terre-la-spezia) e sull'[isola Palmaria](/guides/palmaria-island-guide)."
         },
         {
-          "type": "p",
-          "text": "Per il mare, giugno e settembre sono i mesi ideali: acqua calda e spiagge più tranquille che ad agosto. La nostra stagione va da marzo a novembre. Le nostre guide a [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia) e al [periodo migliore per visitarle](/guides/best-time-to-visit-cinque-terre) entrano più nel dettaglio, e l'[isola Palmaria](/guides/palmaria-island-guide) è la tappa naturale successiva, dall'altra parte del golfo."
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Avete solo poche ore?",
+          "text": "Una mezza giornata di 4 ore da Lerici con Portovenere, un bagno a Palmaria e Tellaro, e aperitivo italiano a bordo. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
         }
       ]
     }
@@ -239,23 +146,23 @@
   "faq": [
     {
       "q": "Si può fare un giro in barca partendo da Lerici?",
-      "a": "Sì. Sea Runner viene a prendere gli ospiti a Lerici per tour privati nel Golfo dei Poeti, alle Cinque Terre o per un aperitivo al tramonto, per un massimo di 8 ospiti con il Capitano Marco e Paola. La barca è solo vostra, e il punto d'incontro esatto si concorda dopo la prenotazione."
+      "a": "Sì. Sea Runner fa salire gli ospiti a Lerici per tour privati nel Golfo dei Poeti, alle Cinque Terre o per un aperitivo al tramonto, fino a 8 ospiti con il Capitano Marco e Paola. Il punto esatto di partenza si concorda dopo la prenotazione."
     },
     {
       "q": "Vale la pena visitare Tellaro?",
-      "a": "Sì. Tellaro è uno dei \"Borghi più belli d'Italia\": un borgo minuscolo costruito su uno scoglio, con la chiesa di San Giorgio sul filo dell'acqua e un'antica leggenda su un polpo che suonò la campana per avvisare dell'arrivo dei pirati. È bellissima a piedi e ancora di più vista dal mare."
+      "a": "Sì. Tellaro è uno dei Borghi più belli d'Italia: un piccolo paese costruito su uno scoglio, con la chiesa di San Giorgio a pelo d'acqua. È bello a piedi e ancora di più dal mare, con la nostra mezza giornata o il tour del Golfo dei Poeti."
     },
     {
-      "q": "Qual è il modo migliore per andare da Lerici a Portovenere e alla Palmaria?",
-      "a": "Una barca privata. Invece di seguire orari fissi in mezzo alla folla, attraversate il golfo con i vostri ritmi, con possibilità di scendere a terra a Portovenere e soste per bagno e snorkeling alla Palmaria. I percorsi Mezza giornata e Golfo dei Poeti di Sea Runner fanno esattamente questo, partendo da Lerici."
+      "q": "Come andare da Lerici a Portovenere e Palmaria?",
+      "a": "In barca privata. Invece di orari fissi e folla, attraversate il golfo ai vostri ritmi, con possibilità di scendere a terra a Portovenere e bagni e snorkeling a Palmaria. La nostra mezza giornata e il tour del Golfo dei Poeti partono anche da Lerici."
     },
     {
       "q": "Dove fare il bagno vicino a Lerici?",
-      "a": "Nel 2026 Lerici ha cinque spiagge Bandiera Blu: Eco del Mare, Colombo, Lido, Fiascherino e Baia Blu/Marinella. Per un'acqua più limpida e tranquilla, una giornata in barca è imbattibile: le soste per il bagno sono di solito intorno alla Palmaria, tra scogli perfetti per lo snorkeling e senza folla."
+      "a": "Lerici ha diverse spiagge Bandiera Blu verso Fiascherino, affollate d'estate. Per un'acqua più limpida e tranquilla una giornata in barca è imbattibile: le soste per il bagno sono di solito intorno a Palmaria, tra scogli ideali per lo snorkeling. Attrezzatura e teli mare sono a bordo."
     },
     {
-      "q": "Lerici è una buona base per una giornata in barca?",
-      "a": "Sì. Lerici è ideale per spiagge, panorami sul mare e serate tranquille, e per una giornata in barca vale quanto qualsiasi altro punto: Sea Runner parte da Lerici oltre che da La Spezia e Portovenere, quindi la vostra giornata in mare comincia sotto casa."
+      "q": "Quanto dura un giro in barca da Lerici?",
+      "a": "Circa 3,5 ore il tour al tramonto, 4 ore la mezza giornata e 7 ore la giornata intera nel Golfo dei Poeti o alle Cinque Terre. Gli orari sono indicativi e li concordiamo con voi. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
     }
   ],
   "relatedTours": [

@@ -6,14 +6,14 @@
   "seoTitle": "Cinque Terre in barca o in treno? Perché vince il mare",
   "metaDescription": "Cinque Terre in barca o in treno? Perché una barca privata batte treni e traghetti affollati: i cinque borghi dal mare, soste per il bagno e pranzo a bordo.",
   "excerpt": "Barca o treno? Perché il modo più bello di vedere le Cinque Terre è dal mare, su una barca privata con soste per il bagno, pranzo a bordo e niente folla.",
-  "readMinutes": 8,
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
   "heroAlt": "La costa delle Cinque Terre vista dal mare, il modo migliore per vedere i cinque borghi insieme",
-  "quickAnswer": "La barca. I treni sono spesso pieni e corrono quasi sempre in galleria, quindi della costa si vede poco, e i traghetti di linea fanno semplicemente la spola tra un borgo e l'altro. Una barca privata vi mostra i cinque borghi dal mare, dove nasce la vista famosa, con soste per il bagno in calette tranquille e pranzo a bordo.",
+  "quickAnswer": "La barca. I treni sono spesso pieni e corrono quasi sempre in galleria, e i traghetti di linea saltano da un borgo all'altro. Una barca privata Sea Runner vi mostra i cinque borghi dal mare, da dove nasce la vista famosa, con bagni in calette tranquille e pranzo a bordo. Le date estive vanno via presto: chiedete la vostra ora.",
   "keyFacts": [
     {
-      "label": "La vista migliore sui borghi",
+      "label": "Vista migliore sui borghi",
       "value": "Dal mare"
     },
     {
@@ -25,13 +25,12 @@
       "value": "Tutti e cinque i borghi, circa 7 ore"
     },
     {
-      "label": "Incluso",
+      "label": "Compreso",
       "value": "Pranzo a bordo, open bar, snorkeling"
     }
   ],
   "intro": [
-    "Cinque borghi su un tratto ripido di costa ligure e una domanda che si fanno tutti: barca o treno? Il modo in cui vedete le Cinque Terre decide tutta la giornata: cosa vedete, quanta coda fate e come arrivate all'ora di cena.",
-    "Siamo il Capitano Marco e Paola, e dalla primavera all'autunno accompagniamo i nostri ospiti lungo questa costa in barca. La nostra risposta è semplice, e in questa guida vi spieghiamo perché: le Cinque Terre sono nate guardando il mare, ed è dal mare che vanno viste."
+    "Barca o treno è la domanda che si fa chiunque visiti le Cinque Terre. La nostra risposta è semplice: i borghi sono nati guardando il mare, ed è dal mare che vanno visti."
   ],
   "sections": [
     {
@@ -40,102 +39,56 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La barca. La ferrovia è stata costruita per collegare i borghi, non per mostrarli: gran parte della linea corre dentro la roccia, e tra un borgo e l'altro vedete soprattutto le pareti di una galleria. In stagione i treni sono spesso molto affollati, si viaggia in piedi, stretti, con lunghe attese per salire."
-        },
-        {
-          "type": "p",
-          "text": "Poi scendete in un borgo dove sono scesi anche tutti gli altri. Verso mezzogiorno i carruggi di Vernazza, Manarola e Monterosso sono al massimo della ressa, e i panorami per cui siete venuti sono proprio quelli che si fa fatica a godersi."
-        },
-        {
-          "type": "p",
-          "text": "Dall'acqua, la stessa costa è un altro mondo. I cinque borghi compaiono uno dopo l'altro, ognuno nella sua baia, con i vigneti a terrazze alle spalle. In mezzo ci sono scogliere, calette e tratti di costa che la maggior parte dei visitatori non vede mai."
+          "text": "La barca. Gran parte della ferrovia corre dentro la roccia, quindi tra un borgo e l'altro vedete le pareti di una galleria, e in stagione i treni sono spesso molto affollati. Poi scendete in un borgo dove sono scesi tutti gli altri. Nemmeno i traghetti di linea sono una via di fuga: si fermano negli stessi porticcioli pieni, a orari fissi, senza bagni."
         },
         {
           "type": "list",
           "items": [
             "**Vedete la costa, non le gallerie.** Ogni minuto tra un borgo e l'altro fa parte del panorama.",
-            "**Niente code, niente viaggi in piedi.** Il vostro posto è sul ponte della vostra barca, al sole o sotto il bimini.",
-            "**Fate il bagno.** L'acqua di questa costa è limpida e invitante, e ci fermiamo dove da terra non si arriva.",
-            "**Decidete voi quando scendere a terra.** A Vernazza e Monterosso, se vi va, quando vi fa comodo."
+            "**Niente code, niente viaggi in piedi.** Il vostro posto è sul vostro ponte, al sole o all'ombra.",
+            "**Fate il bagno** dove da terra non si arriva.",
+            "**Decidete voi** se e quando scendere a terra."
           ]
         }
       ]
     },
     {
       "id": "view-from-the-sea",
-      "h2": "Perché la vista dal mare è la più bella delle Cinque Terre?",
+      "h2": "Perché la vista dal mare è la più bella?",
       "blocks": [
         {
           "type": "p",
-          "text": "La foto che tutti conoscono, le case colorate una sopra l'altra sopra un minuscolo porticciolo, è scattata dal mare. Manarola, Riomaggiore e Vernazza erano borghi di pescatori e guardano ancora l'acqua: dalla barca li vedete interi, come sono stati pensati per essere visti."
-        },
-        {
-          "type": "p",
-          "text": "Il mare apre anche luoghi che non si raggiungono in altro modo. **Monesteroli** via terra si raggiunge solo con una scalinata di oltre 1.200 gradini; dalla barca è la nostra prima sosta per il bagno, sotto la costa selvaggia di Campiglia. La spiaggia di **Guvano** si può ammirare solo dall'acqua, perché lo sbarco è vietato. E **Corniglia**, l'unico borgo arroccato in cima alla scogliera, non ha un porto: dal mare la vedete in piedi sulla sua roccia, sopra i vigneti."
-        },
-        {
-          "type": "p",
-          "text": "Per scoprire da vicino le calette e i punti per il bagno lungo il percorso, leggete la nostra guida alle [spiagge delle Cinque Terre in barca](/guides/cinque-terre-beaches-by-boat)."
+          "text": "La cartolina delle case colorate sopra il porticciolo è scattata dal mare. Dalla barca vedete ogni borgo per intero, come è stato pensato. Il mare apre anche luoghi altrimenti irraggiungibili: **Monesteroli**, che da terra richiede oltre 1.200 gradini, è la nostra prima sosta per il bagno, e **Corniglia**, l'unico borgo arroccato in cima alla scogliera, non ha nemmeno un porto."
         }
       ]
     },
     {
       "id": "a-day-on-board",
-      "h2": "Com'è una giornata alle Cinque Terre sulla nostra barca?",
+      "h2": "Com'è un giro in barca alle Cinque Terre con noi?",
       "blocks": [
         {
           "type": "p",
-          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei, con una valutazione di 5.0 su Google da oltre 100 ospiti. La nostra barca, Sea Runner II, è una Jeanneau Cap Camarat 9.0 WA, una barca privata premium con bagno, doccia di acqua dolce e un bimini che ombreggia tutto il ponte di poppa."
-        },
-        {
-          "type": "p",
-          "text": "Il nostro [tour privato in barca alle Cinque Terre](/booking/cinque-terre) di giornata intera dura circa 7 ore (indicativamente dalle 10:00 alle 17:00, con flessibilità) e segue questo percorso:"
+          "text": "Sea Runner organizza giri in barca privati da La Spezia, con il Capitano Marco e Paola, e ha 5.0 su Google da oltre 100 ospiti. Il nostro [tour delle Cinque Terre](/booking/cinque-terre) di una giornata dura circa 7 ore (indicativamente dalle 10:00 alle 17:00, orario flessibile):"
         },
         {
           "type": "steps",
           "items": [
-            "**Partenza** dal punto d'incontro che preferite.",
-            "**Portovenere**: navigazione panoramica davanti al borgo.",
-            "**Monesteroli e Campiglia**: costa selvaggia e prima sosta per il bagno.",
-            "**Riomaggiore**, il primo dei cinque borghi.",
-            "**Manarola**: snorkeling in acque cristalline.",
-            "**Corniglia**, l'unico borgo arroccato in cima alla scogliera, visto dal mare.",
-            "**Vernazza**: sosta per il pranzo a bordo, con possibilità di scendere a terra.",
-            "**Monterosso**: possibilità di scendere a terra, ultima tappa, poi rientro al punto di partenza."
+            "**Portovenere**: navigazione panoramica lungo il borgo.",
+            "**Monesteroli e Campiglia**: costa selvaggia, primo bagno.",
+            "**Riomaggiore e Manarola**: snorkeling in acque cristalline.",
+            "**Corniglia** dal mare, poi **Vernazza**: sosta pranzo a bordo, con la possibilità di scendere a terra.",
+            "**Monterosso**: possibilità di scendere a terra, ultima tappa."
           ]
         },
         {
           "type": "p",
-          "text": "Questo è l'itinerario standard; può cambiare in base al meteo e ai vostri desideri, perché costruiamo la giornata intorno a voi. Pranzo a bordo con specialità liguri, open bar (acqua, bibite, birra, vini locali e Prosecco), attrezzatura da snorkeling e teli mare fanno sempre parte della giornata."
+          "text": "Pranzo a bordo con specialità liguri, open bar con vini locali e Prosecco, attrezzatura da snorkeling e teli sono sempre compresi. L'itinerario può cambiare in base al meteo e ai vostri desideri."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "Tutti e cinque i borghi visti dal mare",
-          "text": "Soste per il bagno, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso, senza nessun altro a bordo. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
-        }
-      ]
-    },
-    {
-      "id": "private-boat-or-ferry",
-      "h2": "Perché una barca privata e non il traghetto di linea?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "I traghetti di linea offrono uno scorcio della costa, ma sono una navetta, non una giornata in mare. Fanno semplicemente tappa nei borghi con orari fissi, con il ponte affollato, senza bagni e senza tempo per fermarsi dove la costa è più bella. E vi lasciano negli stessi porticcioli pieni di gente di tutti gli altri."
-        },
-        {
-          "type": "p",
-          "text": "Su una barca privata la costa è vostra. Il percorso si adatta a voi: più bagni, una sosta più lunga in una caletta che vi piace, un passaggio lento sotto Corniglia per le foto, o la visita a un borgo quando i carruggi sono più tranquilli. Nessun estraneo a bordo: solo voi, le persone che avete scelto, il Capitano Marco e Paola."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Bagno e snorkeling** in calette che da terra non si raggiungono, direttamente dalla piattaforma di poppa.",
-            "**Pranzo a bordo** nella giornata intera, offerto da Marco e Paola, con vino locale.",
-            "**Ombra, bagno e doccia di acqua dolce**, per una giornata comoda dall'inizio alla fine.",
-            "**Un prezzo per tutta la barca**, non a persona: per famiglie e gruppi di amici una giornata privata diventa particolarmente conveniente."
-          ]
+          "title": "I cinque borghi visti dal mare",
+          "text": "Soste per il bagno, pranzo a bordo e la possibilità di scendere a terra, senza nessun altro a bordo. Chiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
         }
       ]
     },
@@ -145,16 +98,12 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La folla alle Cinque Terre si concentra negli stessi posti e alle stesse ore: sui treni, nei porticcioli e nei carruggi, dalla tarda mattinata al tardo pomeriggio. La barca vi porta fuori da questo ritmo. Mentre i borghi sono al massimo della ressa, voi fate il bagno davanti a una caletta o pranzate all'ancora con la costa davanti."
+          "text": "La folla si concentra sui treni, nei porticcioli e nei carruggi dalla tarda mattinata al tardo pomeriggio. Mentre i borghi sono al massimo della ressa, voi fate il bagno in una caletta o pranzate all'ancora con tutta la costa intorno."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Diteci quale borgo desiderate di più girare a piedi: organizzeremo la giornata in modo che lo vediate dal mare nella luce migliore, con la possibilità di scendere a terra quando vi fa comodo. I momenti più belli della giornata, di solito, sono quelli nel mezzo, all'ancora, a motori spenti."
-        },
-        {
-          "type": "p",
-          "text": "La nostra guida dedicata spiega altri modi per godersi [le Cinque Terre senza folla](/guides/cinque-terre-without-crowds)."
+          "text": "Diteci quale borgo vi interessa di più visitare a piedi e organizzeremo la giornata perché possiate scendere quando vi è più comodo. I momenti più belli, di solito, sono quelli in mezzo: all'ancora, a motori spenti."
         }
       ]
     },
@@ -164,34 +113,23 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Non dovete incastrare coincidenze o trasferimenti affollati per arrivare sulla costa: la giornata comincia in barca. Il nostro punto d'incontro standard è **Porto Mirabello** a La Spezia, con **2 posti auto gratuiti accanto alla barca**. Incontriamo gli ospiti anche **a 5 minuti a piedi dal terminal crociere**, a **Portovenere** e a **Lerici**, e in altri punti su richiesta."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Arrivate in nave da crociera?** Organizziamo la giornata in base all'orario di rientro a bordo. Leggete la nostra [guida al porto crociere di La Spezia](/guides/la-spezia-cruise-port-cinque-terre) e la nostra [pagina sulle escursioni per crocieristi](/shore-excursion).",
-            "**Alloggiate a Firenze, Pisa, Lucca o in Versilia?** Organizziamo il trasferimento con società di transfer locali di fiducia con cui lavoriamo abitualmente. Leggete la nostra guida alle [Cinque Terre dalla Toscana](/guides/cinque-terre-day-trip-from-tuscany)."
-          ]
+          "text": "Dalla barca. Il punto d'incontro standard è **Porto Mirabello** a La Spezia, con **2 posti auto gratuiti accanto alla barca**. Incontriamo gli ospiti anche a 5 minuti a piedi dal terminal crociere, a Portovenere, a Lerici e altrove su richiesta. Siete in Toscana? Organizziamo il vostro transfer con aziende locali di fiducia."
         }
       ]
     },
     {
       "id": "which-tour",
-      "h2": "Giornata intera, mezza giornata o tramonto: quale giro in barca fa per voi?",
+      "h2": "Poco tempo? Quale giro in barca fa per voi?",
       "blocks": [
         {
           "type": "p",
-          "text": "La giornata intera vi mostra tutti e cinque i borghi. Se avete meno tempo, il nostro [tour di mezza giornata](/booking/half-day) dura circa 4 ore, di mattina, di pomeriggio o di sera, verso Riomaggiore, Manarola e Vernazza, con aperitivo italiano a bordo. Il [tour al tramonto](/booking/sunset) è la costa nell'ora dorata, e il [tour del Golfo dei Poeti](/booking/golfo-dei-poeti) vi porta a Portovenere, Palmaria, Lerici e Tellaro."
-        },
-        {
-          "type": "p",
-          "text": "Usciamo in mare da marzo a novembre. Da giugno a settembre il mare è caldo e i bagni sono il momento clou; in primavera e in autunno la costa è più tranquilla e la luce è morbida. La nostra guida mese per mese al [periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre) vi aiuta a scegliere."
+          "text": "Il nostro [giro di mezza giornata](/booking/half-day) dura circa 4 ore, al mattino, al pomeriggio o alla sera, verso Riomaggiore, Manarola e Vernazza con aperitivo a bordo. Il [tour al tramonto](/booking/sunset) vi mostra la costa nell'ora dorata. Usciamo in mare da marzo a novembre."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
-          "title": "Poco tempo? Mezza giornata in mare",
-          "text": "Quattro ore di mattina, di pomeriggio o di sera, alle Cinque Terre o nel Golfo dei Poeti, con aperitivo italiano a bordo. Diteci la vostra data e vi suggeriremo la fascia migliore."
+          "title": "Mezza giornata in mare",
+          "text": "Quattro ore alle Cinque Terre o nel Golfo dei Poeti, con aperitivo italiano a bordo. Diteci la vostra data e vi suggeriremo la fascia oraria migliore."
         }
       ]
     }
@@ -199,23 +137,23 @@
   "faq": [
     {
       "q": "Meglio vedere le Cinque Terre in treno o in barca?",
-      "a": "In barca. Gran parte della ferrovia corre in galleria e in stagione i treni sono spesso molto affollati, quindi della costa si vede poco. Dalla barca vedete tutti e cinque i borghi dal mare, la vista che li ha resi famosi, e potete fare il bagno in calette che da terra non si raggiungono."
+      "a": "In barca. Gran parte della ferrovia corre in galleria e in stagione i treni sono spesso molto affollati, quindi della costa si vede poco. Da una barca privata vedete tutti e cinque i borghi dal mare e fate il bagno in calette che da terra non si raggiungono."
     },
     {
       "q": "Si possono vedere tutti e cinque i borghi delle Cinque Terre in barca in un giorno?",
-      "a": "Sì. Il tour di giornata intera di Sea Runner da La Spezia dura circa 7 ore e passa davanti a tutti e cinque i borghi, con soste per il bagno, snorkeling, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso. Corniglia sta in cima alla sua scogliera e si vede meglio dal mare."
+      "a": "Sì. Il tour di una giornata Sea Runner da La Spezia dura circa 7 ore e tocca tutti e cinque i borghi, con soste per il bagno, snorkeling, pranzo a bordo e la possibilità di scendere a Vernazza e Monterosso. Chiedete un preventivo gratuito per la vostra data."
     },
     {
       "q": "Un giro in barca privato è meglio del traghetto di linea?",
-      "a": "Per la maggior parte dei visitatori, sì. I traghetti di linea fanno semplicemente tappa nei borghi con orari fissi, con il ponte affollato e senza bagni. Una barca privata è solo per il vostro gruppo, fino a 8 ospiti, con un percorso su misura, soste per il bagno, open bar e pranzo o aperitivo a bordo."
+      "a": "Quasi sempre sì. I traghetti si fermano nei borghi a orari fissi, con il ponte affollato e senza bagni. Una barca privata è solo per il vostro gruppo, fino a 8 ospiti, con un percorso pensato per voi, soste per il bagno e pranzo o aperitivo a bordo."
     },
     {
       "q": "Durante il giro in barca si può scendere nei borghi?",
-      "a": "Sì, se lo desiderate. Nel tour di giornata intera alle Cinque Terre c'è la possibilità di scendere a terra a Vernazza e Monterosso, e nel percorso di mezza giornata a Vernazza. Molti ospiti preferiscono passare in mare le ore di punta e visitare un borgo quando fa comodo a loro."
+      "a": "Sì, se lo desiderate. Nella giornata intera alle Cinque Terre c'è la possibilità di scendere a Vernazza e Monterosso, nella mezza giornata a Vernazza. Molti ospiti preferiscono passare in mare le ore più affollate e visitare un borgo quando fa più comodo."
     },
     {
       "q": "Cosa succede se il giorno del giro in barca il mare è mosso?",
-      "a": "Il Capitano Marco controlla le previsioni con grande attenzione e prende la decisione finale. Se le condizioni non sono adatte, spostiamo l'uscita a un'altra data a vostra scelta oppure vi rimborsiamo per intero, senza penali. In molte giornate il percorso può anche adattarsi al mare, per esempio verso il più riparato Golfo dei Poeti."
+      "a": "Il Capitano Marco controlla le previsioni con grande attenzione e prende la decisione finale. Se le condizioni non sono adatte, spostiamo la data quando vi è più comodo o vi rimborsiamo per intero, senza penali. Spesso il percorso può spostarsi verso il Golfo dei Poeti, più riparato."
     }
   ],
   "relatedTours": [

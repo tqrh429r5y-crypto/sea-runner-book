@@ -2,19 +2,19 @@
   "slug": "excursion-bateau-lerici",
   "translationOf": "lerici-boat-tour",
   "category": "Guide destination",
-  "title": "Lerici, San Terenzo et Tellaro : le Golfe des Poètes en bateau",
-  "seoTitle": "Excursion en bateau à Lerici, San Terenzo, Tellaro",
-  "metaDescription": "Vous logez à Lerici ? Le château, San Terenzo, Tellaro et une journée en bateau privé vers Portovenere, Palmaria ou les Cinque Terre, départ depuis Lerici.",
-  "excerpt": "Le guide d'un skipper local pour Lerici, San Terenzo et Tellaro : que voir, à quoi ressemble la côte depuis la mer, et comment commencer une journée en bateau privé depuis Lerici.",
-  "readMinutes": 7,
+  "title": "Lerici, San Terenzo et Tellaro : le golfe des Poètes en bateau",
+  "seoTitle": "Excursion en bateau à Lerici : San Terenzo et Tellaro",
+  "metaDescription": "Séjour à Lerici ? Le château, San Terenzo, le petit Tellaro et une journée en bateau privé vers Portovenere, Palmaria ou les Cinque Terre, départ de Lerici.",
+  "excerpt": "Lerici, San Terenzo et Tellaro vus de la mer : ce que vous verrez, quelle excursion en bateau privé choisir et comment partir en mer depuis Lerici.",
+  "readMinutes": 3,
   "updated": "2026-12-10",
   "heroImage": "boat-2",
-  "heroAlt": "Bateau privé sur l'eau calme du Golfe des Poètes, lors d'une excursion depuis Lerici vers San Terenzo et Tellaro",
-  "quickAnswer": "Une excursion en bateau depuis Lerici longe la rive est du Golfe des Poètes : San Terenzo et son château, Lerici, le minuscule Tellaro, puis la traversée vers Portovenere et une baignade à Palmaria. Avec Sea Runner, le bateau est à vous seuls, environ 4 heures ou 7 avec déjeuner à bord, et nous venons vous chercher à Lerici.",
+  "heroAlt": "Bateau privé sur l'eau calme du golfe des Poètes, lors d'une excursion depuis Lerici vers San Terenzo et Tellaro",
+  "quickAnswer": "Une excursion en bateau depuis Lerici dévoile l'est du golfe des Poètes comme aucune route : le château de San Terenzo, Lerici, le minuscule Tellaro, puis Portovenere et une baignade à Palmaria. Avec Sea Runner, le bateau est à vous seuls, jusqu'à 8 personnes, avec prise en charge à Lerici. Les dates d'été partent vite : demandez votre devis tôt.",
   "keyFacts": [
     {
       "label": "Prise en charge",
-      "value": "Possible à Lerici"
+      "value": "Lerici, La Spezia ou Portovenere"
     },
     {
       "label": "Villages",
@@ -30,208 +30,115 @@
     }
   ],
   "intro": [
-    "Lerici se trouve sur la rive tranquille du golfe de La Spezia, face à Portovenere de l'autre côté de l'eau. Elle possède un château sur le port, un front de mer que l'on parcourt d'un bout à l'autre, et deux des plus jolis villages de cette côte de part et d'autre : San Terenzo à l'ouest et Tellaro à l'est.",
-    "C'est aussi l'un des endroits où nous venons chercher nos hôtes. Ce guide présente que voir à Lerici, San Terenzo et Tellaro, à quoi ressemble la côte depuis la mer, et comment passer une journée sur l'eau si Lerici est votre point de chute."
+    "Lerici fait face à Portovenere de l'autre côté du golfe de La Spezia, avec son château sur le port, San Terenzo d'un côté et Tellaro de l'autre. C'est aussi l'un des lieux où le capitaine Marco et Paola accueillent leurs passagers."
   ],
   "sections": [
     {
       "id": "lerici-as-a-base",
-      "h2": "Lerici est-elle une bonne base pour le Golfe des Poètes et les Cinque Terre ?",
+      "h2": "Lerici est-elle une bonne base pour une journée en bateau ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, surtout si vous voulez la mer à votre porte et des soirées plus calmes que dans les villages des Cinque Terre. Lerici compte cinq plages Pavillon bleu en 2026 (Eco del Mare, Colombo, Lido, Fiascherino et Baia Blu/Marinella), un port animé et de bons restaurants."
+          "text": "Oui. Sea Runner, entreprise familiale d'excursions en bateau privé basée à La Spezia, vient vous chercher à Lerici : votre journée en mer commence au pied de votre hébergement. Nous accueillons aussi nos passagers à Porto Mirabello (2 places de parking gratuites à côté du bateau), à 5 minutes à pied du terminal de croisière, ou à Portovenere."
         },
         {
           "type": "p",
-          "text": "Depuis Lerici, la mer est la façon naturelle d'explorer. Tout le golfe, les îles et les Cinque Terre s'égrènent le long de l'eau, et depuis un bateau ils se dévoilent l'un après l'autre, sans foule ni correspondances."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola pour 8 personnes au maximum : un seul groupe, jamais partagé. Lerici est l'un de nos points de prise en charge : inutile de rouler jusqu'à La Spezia. Nous convenons du lieu exact avec vous après la réservation."
-        }
-      ]
-    },
-    {
-      "id": "things-to-do-in-lerici",
-      "h2": "Que faire à Lerici ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Le château, la promenade en bord de mer jusqu'à San Terenzo et une baignade. Tout est proche : une demi-journée à pied suffit."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Le château de Lerici.** Une forteresse du XIIe siècle construite pendant les guerres entre Pise et Gênes, qui abrite la chapelle Sant'Anastasia.",
-            "**La promenade d'un château à l'autre.** Une promenade en bord de mer relie le château de Lerici à celui de San Terenzo, en passant par la plage de la Venere Azzurra.",
-            "**Les plages.** Les plages Pavillon bleu de Lerici s'étirent de la ville vers Fiascherino, sur la route de Tellaro.",
-            "**La Caletta.** Un parc archéologique sous-marin avec une cargaison romaine du Ier siècle, dont une colonne en marbre de Carrare, signalé par des bouées jaunes."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Si vous êtes là en été, cherchez le **Papillon doré** (Farfalla Dorata) aux Monti di San Lorenzo : de mi-juin à mi-juillet, le soleil couchant passe à travers un trilithe de pierre et projette une forme de papillon sur un rocher."
-        }
-      ]
-    },
-    {
-      "id": "san-terenzo",
-      "h2": "Pourquoi San Terenzo est-il célèbre ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Pour ses poètes. Percy Bysshe Shelley et Mary Shelley ont vécu à la Villa Magni, ici sur le rivage, à partir d'avril 1822 ; en juillet de la même année, Shelley s'est noyé en revenant de Toscane à la voile. Le nom de « Golfe des Poètes » est venu plus tard, du dramaturge Sem Benelli, en 1919."
-        },
-        {
-          "type": "p",
-          "text": "D. H. Lawrence y est venu en 1913 et Virginia Woolf en 1933. Depuis l'eau, San Terenzo est le village de pêcheurs avec son château : une petite forteresse sur la pointe, au-dessus d'une courbe de plage et de vieilles maisons. Sur notre parcours du Golfe des Poètes, c'est le premier village que nous atteignons après la traversée depuis les îles."
-        }
-      ]
-    },
-    {
-      "id": "tellaro",
-      "h2": "Pourquoi Tellaro vaut-il le détour ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Parce que c'est l'un des plus petits et des plus parfaits villages de toute la Riviera, classé parmi les « Borghi più belli d'Italia ». Ses maisons s'élèvent directement des rochers, avec la petite église San Giorgio au bord de l'eau."
-        },
-        {
-          "type": "p",
-          "text": "Selon la légende locale, une pieuvre aurait un jour sonné la cloche de l'église pour prévenir les habitants d'un raid sarrasin. C'est pourquoi le poulpe, le polpo alla tellarese, est le plat à commander ici. Par la mer, Tellaro est le petit village au bord de l'eau : le dernier arrêt de notre parcours d'une demi-journée dans le golfe."
-        },
-        {
-          "type": "tip",
-          "title": "Le conseil de Marco",
-          "text": "Découvrez Tellaro depuis l'eau avant de le visiter à pied. Depuis la mer, vous voyez comment tout le village tient sur un seul rocher, avec San Giorgio tout au bout. Les matinées sont généralement plus calmes sur cette portion de côte, ce qui aide si vous voulez vous baigner à proximité."
+          "text": "La mer est la façon naturelle de découvrir les environs. Les bateaux publics se contentent de s'arrêter aux villages selon un horaire fixe, souvent bondés en saison. En bateau privé, le golfe, les îles et les criques se dévoilent à votre rythme, sans personne d'autre à bord."
         }
       ]
     },
     {
       "id": "coast-from-the-sea",
-      "h2": "À quoi ressemble la côte depuis la mer, de San Terenzo à Montemarcello ?",
+      "h2": "Que voit-on depuis la mer entre San Terenzo et Tellaro ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Une succession de petites baies, de châteaux et de promontoires boisés que l'on ne peut pas embrasser depuis la route. En partant des îles vers l'est, on rencontre San Terenzo, Lerici, les criques autour de Fiascherino, puis Tellaro."
+          "text": "Une succession de petites baies, de châteaux et de caps boisés que la route ne permet pas d'apprécier :"
         },
         {
-          "type": "p",
-          "text": "Au-delà de Tellaro, la côte s'élève vers le promontoire du Caprione, dans le parc régional de Montemarcello-Magra. Montemarcello, un autre des « Borghi più belli d'Italia », domine l'ensemble à 226 m d'altitude."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Lieu",
-            "Mieux vu",
-            "Ce qui frappe"
-          ],
-          "rows": [
-            [
-              "San Terenzo",
-              "Depuis la mer",
-              "Le château sur la pointe, la Villa Magni"
-            ],
-            [
-              "Lerici",
-              "Depuis la mer, puis à pied",
-              "Le château au-dessus du port"
-            ],
-            [
-              "Tellaro",
-              "Depuis la mer",
-              "Le village sur son rocher, l'église San Giorgio"
-            ],
-            [
-              "Promontoire de Montemarcello",
-              "Depuis la mer",
-              "Falaises boisées et village perché"
-            ]
+          "type": "list",
+          "items": [
+            "**San Terenzo**, le village de pêcheurs et son château, où Percy et Mary Shelley vécurent à la Villa Magni en 1822.",
+            "**Le château de Lerici**, une forteresse du XIIe siècle qui domine le port.",
+            "**Les criques autour de Fiascherino**, verdoyantes et paisibles, à l'eau limpide.",
+            "**Tellaro**, classé parmi les « Borghi più belli d'Italia » (plus beaux villages d'Italie) : des maisons qui jaillissent du rocher et l'église San Giorgio au bord de l'eau."
           ]
         },
         {
-          "type": "p",
-          "text": "Nos parcours habituels font demi-tour à Tellaro. Si vous souhaitez voir davantage la côte de Montemarcello, demandez-nous une [excursion sur mesure](/booking/tailored) et nous la préparerons avec vous, si la mer le permet."
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Regardez Tellaro depuis l'eau avant de le visiter à pied. De la mer, vous comprenez comment tout le village tient sur un seul rocher, avec San Giorgio tout au bout."
         }
       ]
     },
     {
       "id": "boat-tour-from-lerici",
-      "h2": "Peut-on commencer une excursion en bateau privé à Lerici ?",
+      "h2": "Quelle excursion en bateau privé choisir depuis Lerici ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui. Sea Runner peut venir vous chercher à Lerici, ainsi qu'à Porto Mirabello à La Spezia, à 5 minutes à pied du terminal de croisière ou à Portovenere. Trois parcours fonctionnent particulièrement bien d'ici."
+          "text": "Trois itinéraires partent naturellement d'ici. Les horaires sont indicatifs et convenus avec vous ; chaque itinéraire est un parcours standard que nous adaptons à la mer et à vos envies."
         },
         {
           "type": "table",
           "head": [
-            "Temps à bord",
             "Excursion",
+            "Durée",
             "Ce que vous voyez"
           ],
           "rows": [
             [
-              "Environ 3 h 30",
-              "[Coucher de soleil](/booking/sunset)",
-              "Portovenere à l'heure dorée, le soleil qui se couche près de Palmaria, apéritif avec vue sur le château de Lerici"
-            ],
-            [
-              "Environ 4 heures",
-              "[Demi-journée](/booking/half-day)",
-              "Portovenere, une baignade à Palmaria, Lerici et Tellaro"
-            ],
-            [
-              "Environ 7 heures",
               "[Golfo dei Poeti](/booking/golfo-dei-poeti)",
-              "Portovenere, Palmaria, le Tino, le Tinetto, San Terenzo, Lerici et Tellaro, avec déjeuner à bord"
+              "Environ 7 heures",
+              "Portovenere, Palmaria, Tino, Tinetto, San Terenzo, Lerici et Tellaro, avec déjeuner à bord"
+            ],
+            [
+              "[Demi-journée](/booking/half-day)",
+              "Environ 4 heures",
+              "Portovenere, une baignade à Palmaria, Lerici et Tellaro, avec un apéritif"
+            ],
+            [
+              "[Sunset Tour](/booking/sunset)",
+              "Environ 3 h 30",
+              "Portovenere dans la lumière du soir, Palmaria au coucher du soleil, apéritif face au château de Lerici"
             ]
           ]
         },
         {
-          "type": "p",
-          "text": "Les horaires sont indicatifs et convenus avec vous, et chaque parcours est un itinéraire type que nous adaptons à la mer et à vos envies. Lors de la journée complète dans le Golfe des Poètes, Lerici est l'arrêt déjeuner, avec vue sur le château ; le déjeuner est servi à bord, avec des vins locaux."
-        },
-        {
           "type": "tourCta",
           "tourId": "golfo-poeti",
-          "title": "Une journée complète dans le Golfe des Poètes",
-          "text": "Les trois îles, San Terenzo, Lerici et Tellaro, avec baignades, snorkeling et déjeuner à bord. Dites-nous que vous logez à Lerici et nous organiserons la prise en charge."
+          "title": "Une journée entière dans le golfe des Poètes",
+          "text": "Les trois îles, San Terenzo, Lerici et Tellaro, avec baignades, snorkeling et déjeuner à bord accompagné de vins locaux. Dites-nous que vous logez à Lerici, nous organisons la prise en charge."
         }
       ]
     },
     {
       "id": "lerici-to-cinque-terre",
-      "h2": "Pourquoi découvrir Portovenere et les Cinque Terre depuis Lerici en bateau privé ?",
+      "h2": "Peut-on rejoindre Portovenere et les Cinque Terre en bateau depuis Lerici ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Parce que la vue, c'est la mer. Les bateaux publics se contentent de s'arrêter dans les villages selon un horaire fixe et sont souvent bondés en saison, et les villages eux-mêmes sont pleins à midi. Un bateau privé traverse le golfe à votre rythme, s'arrête dans des criques inaccessibles par la terre et vous laisse descendre à terre seulement là où vous le souhaitez."
+          "text": "Oui, et c'est la plus belle façon de les voir. Les villages sont bondés à midi, alors que depuis la mer vous les voyez en entier, vous vous arrêtez dans des criques inaccessibles par la terre et vous descendez à terre seulement où vous le souhaitez."
         },
         {
           "type": "p",
-          "text": "Depuis Lerici, nous pouvons poursuivre jusqu'aux Cinque Terre. Notre [journée complète aux Cinque Terre](/booking/cinque-terre) couvre les cinq villages depuis la mer, avec une première baignade le long de la côte sauvage sous Monesteroli et Campiglia, du snorkeling à Manarola, le déjeuner à bord et la possibilité de descendre à terre à Vernazza et Monterosso."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "half-day-choice",
-          "title": "Vous n'avez que quelques heures ?",
-          "text": "Une demi-journée de 4 heures depuis Lerici avec Portovenere, une baignade à Palmaria et Tellaro, et un apéritif à l'italienne à bord. Le matin, l'après-midi ou en soirée : c'est vous qui choisissez."
+          "text": "Notre [journée Cinque Terre](/booking/cinque-terre) passe par les cinq villages, avec une première baignade sous Monesteroli et Campiglia, du snorkeling à Manarola, le déjeuner à bord et la possibilité de descendre à terre à Vernazza et Monterosso. Tout est compris : skipper, hôtesse, carburant, open bar, matériel de snorkeling et serviettes."
         }
       ]
     },
     {
       "id": "eat-and-when",
-      "h2": "Où manger à Lerici, et quelle est la meilleure période pour y aller ?",
+      "h2": "Quand partir et que manger à Lerici ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Mangez des moules : le golfe les élève depuis la fin du XIXe siècle. Le Guide Michelin cite Il Fico trentacareghe à Lerici et Pescarino à Montemarcello. En septembre des années paires, Lerici organise la Mytiliade, sa fête des moules."
+          "text": "Juin et septembre sont parfaits : une eau chaude et des plages plus calmes qu'en août. Notre saison va de mars à novembre. À terre, commandez des moules, élevées dans le golfe depuis la fin du XIXe siècle, ou du poulpe à Tellaro. Lisez aussi nos guides sur la [cuisine de La Spezia](/guides/food-cinque-terre-la-spezia) et l'[île de Palmaria](/guides/palmaria-island-guide)."
         },
         {
-          "type": "p",
-          "text": "Pour la mer, juin et septembre sont l'idéal : une eau chaude et des plages plus calmes qu'en août. Notre saison va de mars à novembre. Nos guides [que manger aux Cinque Terre et à La Spezia](/guides/food-cinque-terre-la-spezia) et [la meilleure période pour visiter](/guides/best-time-to-visit-cinque-terre) vous en disent plus, et [l'île Palmaria](/guides/palmaria-island-guide) est l'étape suivante toute trouvée, de l'autre côté de l'eau."
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Vous n'avez que quelques heures ?",
+          "text": "Une demi-journée de 4 heures depuis Lerici, avec Portovenere, une baignade à Palmaria et Tellaro, et un apéritif à l'italienne à bord. Demandez un devis gratuit : Marco et Paola répondent sous 24 heures."
         }
       ]
     }
@@ -239,23 +146,23 @@
   "faq": [
     {
       "q": "Peut-on faire une excursion en bateau au départ de Lerici ?",
-      "a": "Oui. Sea Runner vient chercher ses hôtes à Lerici pour des excursions privées dans le Golfe des Poètes, aux Cinque Terre ou pour un apéritif au coucher du soleil, jusqu'à 8 personnes avec le capitaine Marco et Paola. Le bateau est à vous seuls, et le lieu exact de prise en charge est convenu après la réservation."
+      "a": "Oui. Sea Runner vient chercher ses passagers à Lerici pour des excursions privées dans le golfe des Poètes, aux Cinque Terre ou pour un apéritif au coucher du soleil, jusqu'à 8 personnes avec le capitaine Marco et Paola. Le point exact est convenu après la réservation."
     },
     {
-      "q": "Tellaro vaut-il la visite ?",
-      "a": "Oui. Tellaro fait partie des « Borghi più belli d'Italia » : un minuscule village bâti sur un rocher, avec l'église San Giorgio au bord de l'eau et une vieille légende de pieuvre qui aurait sonné la cloche pour prévenir d'une attaque de pirates. Il est beau à pied, et plus beau encore depuis la mer."
+      "q": "Tellaro vaut-il le détour ?",
+      "a": "Oui. Tellaro fait partie des « Borghi più belli d'Italia » : un minuscule village bâti sur un rocher, avec l'église San Giorgio au bord de l'eau. Il est charmant à pied et plus beau encore depuis la mer, sur nos itinéraires demi-journée ou Golfo dei Poeti."
     },
     {
-      "q": "Quelle est la meilleure façon d'aller de Lerici à Portovenere et Palmaria ?",
-      "a": "Le bateau privé. Au lieu de suivre un horaire fixe au milieu de la foule, vous traversez le golfe à votre rythme, avec la possibilité de descendre à terre à Portovenere et des arrêts baignade et snorkeling à Palmaria. C'est exactement ce que font nos parcours demi-journée et Golfo dei Poeti au départ de Lerici."
+      "q": "Comment aller de Lerici à Portovenere et Palmaria ?",
+      "a": "En bateau privé. Sans horaire fixe ni foule, vous traversez le golfe à votre rythme, avec la possibilité de descendre à terre à Portovenere, puis baignade et snorkeling à Palmaria. Nos itinéraires demi-journée et Golfo dei Poeti partent de Lerici."
     },
     {
       "q": "Où se baigner près de Lerici ?",
-      "a": "Lerici compte cinq plages Pavillon bleu en 2026 : Eco del Mare, Colombo, Lido, Fiascherino et Baia Blu/Marinella. Pour une eau plus claire et plus calme, rien ne vaut une journée en bateau : les baignades se font généralement autour de Palmaria, avec des rochers parfaits pour le snorkeling et sans la foule."
+      "a": "Lerici compte plusieurs plages Pavillon Bleu vers Fiascherino, très fréquentées en été. Pour une eau plus claire et plus calme, rien ne vaut une journée en bateau : les baignades se font souvent autour de Palmaria, avec des rochers parfaits pour le snorkeling et sans foule."
     },
     {
-      "q": "Lerici est-elle une bonne base pour une journée en bateau ?",
-      "a": "Oui. Lerici est idéale pour les plages, la vue sur la mer et les soirées tranquilles, et pour une journée en bateau elle vaut n'importe quelle autre base : Sea Runner prend en charge ses hôtes à Lerici comme à La Spezia et à Portovenere, et votre journée en mer commence à votre porte."
+      "q": "Combien de temps dure une excursion en bateau depuis Lerici ?",
+      "a": "Environ 3 h 30 pour le Sunset Tour, 4 heures pour la demi-journée et 7 heures pour la journée Golfo dei Poeti ou Cinque Terre. Les horaires sont indicatifs et convenus avec vous. Demandez un devis gratuit : Marco et Paola répondent sous 24 heures."
     }
   ],
   "relatedTours": [

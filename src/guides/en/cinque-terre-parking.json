@@ -5,80 +5,142 @@
   "seoTitle": "Cinque Terre Parking: Park Next to the Boat",
   "metaDescription": "Can you drive into the Cinque Terre? Not into the villages. Park free next to our boat at Porto Mirabello in La Spezia and see all five villages from the sea.",
   "excerpt": "Closed village centres, hairpin roads and scarce spaces: why drivers do better leaving the car next to our boat in La Spezia and seeing the coast from the sea.",
-  "readMinutes": 6,
+  "readMinutes": 3,
   "updated": "2026-12-10",
   "heroImage": "boat-2",
   "heroAlt": "Sea Runner II moored at Porto Mirabello in La Spezia, where guests arriving by car can park next to the boat",
-  "quickAnswer": "Don't try to drive into the Cinque Terre villages: their centres are closed to non-residents and the few spaces above them are scarce and far from the sea. The simplest answer is to park free next to our boat at Porto Mirabello in La Spezia and reach all five villages by sea.",
+  "quickAnswer": "Don't try to drive into the Cinque Terre villages: their centres are closed to visitors' cars and the few spaces above them are scarce and far from the sea. Park free next to our boat at Porto Mirabello in La Spezia instead, and see all five villages from the sea. The two spaces go with each booking, so request your date early.",
   "keyFacts": [
-    { "label": "Village centres", "value": "Closed to visitors' cars" },
-    { "label": "Sea Runner guests", "value": "2 free spaces next to the boat" },
-    { "label": "Where", "value": "Porto Mirabello, La Spezia" },
-    { "label": "On board", "value": "Your group only, up to 8" }
+    {
+      "label": "Village centres",
+      "value": "Closed to visitors' cars"
+    },
+    {
+      "label": "Sea Runner guests",
+      "value": "2 free spaces next to the boat"
+    },
+    {
+      "label": "Where",
+      "value": "Porto Mirabello, La Spezia"
+    },
+    {
+      "label": "On board",
+      "value": "Your group only, up to 8"
+    }
   ],
   "intro": [
-    "Driving to the Cinque Terre sounds simple until the last few kilometres: hairpin bends, closed village centres and a handful of spaces high above the harbours. The villages were built for mules and boats long before cars, and it shows.",
-    "We are Captain Marco and Paola, and we run private boat tours from La Spezia. When friends ask us where to leave the car, our answer is always the same: next to our boat. Here is why, and what your day looks like once the engine is off."
+    "Driving to the Cinque Terre sounds simple until the last few kilometres: hairpin bends, closed village centres and a handful of spaces high above the harbours. When friends ask Captain Marco and Paola where to leave the car, the answer is always the same: next to our boat."
   ],
   "sections": [
     {
       "id": "can-you-drive",
       "h2": "Can you drive into the Cinque Terre villages?",
       "blocks": [
-        { "type": "p", "text": "No. Visitors cannot drive into the centres of the five villages: restricted zones are signed at the entrance and fines apply. The coast roads that lead there are narrow and winding, with bends that turn back on themselves, and in summer they are slow going." },
-        { "type": "p", "text": "Village parking is scarce, often full early in the day and usually a long, steep walk above the sea. Even when you find a space, you have reached one village, on foot, in the busiest hours. That is a lot of effort for a single view." },
-        { "type": "tip", "title": "Marco's tip", "text": "Set your sat nav straight to Porto Mirabello, not to the city centre. You avoid the restricted streets in La Spezia, and five minutes after parking you are on board with a coffee in your hand." }
+        {
+          "type": "p",
+          "text": "No. Visitors cannot drive into the centres of the five villages: restricted zones are signed and fines apply. The coast roads are narrow and winding, slow going in summer."
+        },
+        {
+          "type": "p",
+          "text": "Village parking is scarce, often full early and usually a long, steep walk above the sea. Even when you find a space, you have reached one village, on foot, in the busiest hours."
+        }
       ]
     },
     {
       "id": "park-by-the-boat",
       "h2": "Where should you park to see the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "At Porto Mirabello in La Spezia, next to our boat. Sea Runner is a private boat tour company run by Captain Marco and Paola for up to 8 guests, and our standard departure point has **two free parking spaces next to the boat**. You drive in, park and step on board." },
-        { "type": "p", "text": "From there the whole coast opens up without another kilometre of driving. On the [Cinque Terre private boat tour](/booking/cinque-terre) you see all five villages from the sea in about 7 hours, with swim stops in coves you can't reach by land, lunch on board and the possibility to go ashore in Vernazza and Monterosso. Times are indicative and agreed with you." },
-        { "type": "tourCta", "tourId": "cinque-terre", "title": "Park by the boat, see all five villages", "text": "Two free spaces next to the boat at Porto Mirabello, then a day at sea with nobody else on board. Request a free quote: Marco and Paola reply within 24 hours." }
+        {
+          "type": "p",
+          "text": "At Porto Mirabello in La Spezia, next to our boat. Sea Runner is a family-run private boat company with Captain Marco and Paola, for up to 8 guests, and our standard departure point has **two free parking spaces next to the boat**. You drive in, park and step on board."
+        },
+        {
+          "type": "p",
+          "text": "From there the whole coast opens up without another kilometre of driving. The [Cinque Terre private boat tour](/booking/cinque-terre) shows all five villages from the sea in about 7 hours (10:00–17:00, indicative and agreed with you)."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "Set your sat nav straight to Porto Mirabello, not to the city centre. You avoid the restricted streets in La Spezia, and a few minutes after parking you are on board."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Park by the boat, see all five villages",
+          "text": "Two free spaces next to the boat, then a day at sea with nobody else on board. Request a free quote: Marco and Paola reply within 24 hours."
+        }
       ]
     },
     {
       "id": "why-the-sea",
-      "h2": "Why is the sea a better way to see the Cinque Terre than the road?",
+      "h2": "Why is the sea better than the road for the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "Because the villages face the water. Their colourful houses, harbours and vineyard terraces were made to be seen from the sea, and from a boat you take in all five in a single sweep, from Riomaggiore to Monterosso." },
-        { "type": "list", "items": [
-          "**No crowds on board.** At midday the village lanes are packed; on our boat it is just your group, Captain Marco and Paola.",
-          "**Swims where the roads don't reach.** Our first stop is usually the wild coast below Monesteroli and Campiglia, then snorkelling in crystal waters at Manarola.",
-          "**Your pace.** Stay longer where you are happy, skip what doesn't interest you, and go ashore only if you feel like it.",
-          "**Everything on board.** Fuel, drinks (water, soft drinks, beer, local wines and Prosecco), snorkelling gear and towels, with lunch on board on full days and an Italian aperitivo on half days and at sunset."
-        ] },
-        { "type": "p", "text": "The other ways in all share the same problem: you queue with everyone else and you see the coast from the inside out. Trains are often very crowded in season and much of the line runs through tunnels, while public ferries simply stop at the villages to a fixed schedule. From a private boat, the coast is the whole point of the day." }
+        {
+          "type": "p",
+          "text": "Because the villages face the water, and the most beautiful view of them is from the sea. The alternatives share one problem: trains are often very crowded, with much of the line in tunnels, and public boats simply stop at the villages on a fixed schedule. With us:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**No crowds on board**: just your group, Captain Marco and Paola.",
+            "**Swims where roads don't reach**: the wild coast below Monesteroli and Campiglia, then snorkelling at Manarola.",
+            "**Your pace**, with the option to go ashore in Vernazza and Monterosso.",
+            "**Everything on board**: fuel, open bar with local wines and Prosecco, snorkelling gear, towels and lunch on board on full days."
+          ]
+        }
       ]
     },
     {
       "id": "other-meeting-points",
       "h2": "What if you are not staying in La Spezia?",
       "blocks": [
-        { "type": "p", "text": "Then we come to you, or close to it. Besides Porto Mirabello, we meet guests 5 minutes on foot from the La Spezia cruise terminal, in Portovenere and in Lerici, and at other points on request. We agree the exact spot with you after booking." },
-        { "type": "p", "text": "If you are staying in Portovenere or Lerici, leave the car where it is: parking there is hard in summer, and we can pick you up by sea. Portovenere is in fact our most popular departure point. Read more in our [Portovenere boat tour guide](/guides/portovenere-boat-tour)." },
-        { "type": "p", "text": "If two spaces are not enough for your group, tell us how many cars you are bringing when you request a quote and we will suggest the easiest arrangement." }
-      ]
-    },
-    {
-      "id": "from-tuscany",
-      "h2": "Do you need a car at all for a Cinque Terre day?",
-      "blocks": [
-        { "type": "p", "text": "Not necessarily. A car is handy for reaching La Spezia on a longer road trip through Liguria and Tuscany. Between the villages it is the slowest and most stressful option you have, and the boat makes it unnecessary." },
-        { "type": "p", "text": "Coming for one day from Florence, Pisa, Lucca or Versilia? We can organise your transfer with trusted local transfer companies we work with regularly. Just tell us where you are staying when you request a quote. Our guide to the [Cinque Terre from Tuscany](/guides/cinque-terre-day-trip-from-tuscany) has the details." },
-        { "type": "tourCta", "tourId": "half-day-choice", "title": "Half a day at sea, the car parked by the boat", "text": "Four hours along the Cinque Terre or the Gulf of Poets, morning, afternoon or evening, with an Italian aperitivo on board." }
+        {
+          "type": "p",
+          "text": "Then we come to you, or close to it. We also meet guests 5 minutes on foot from the cruise terminal, in Portovenere, our most popular departure point, and in Lerici, plus other points on request. If you are staying there, leave the car where it is."
+        },
+        {
+          "type": "p",
+          "text": "Coming for the day from Florence, Pisa or Lucca? We can organise your transfer with trusted local transfer companies we work with regularly. See our guide to the [Cinque Terre from Tuscany](/guides/cinque-terre-day-trip-from-tuscany)."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Half a day at sea, the car parked by the boat",
+          "text": "Four hours along the Cinque Terre or the Gulf of Poets, morning, afternoon or evening, with an Italian aperitivo on board. Tell us how many cars you are bringing when you request a quote."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "Is it easy to park in the Cinque Terre?", "a": "Not really. The village centres are closed to visitors' cars, and the few spaces above them are scarce, fill early in season and leave you a long walk down to the sea. Sea Runner guests avoid the problem entirely by parking free next to the boat at Porto Mirabello in La Spezia." },
-    { "q": "Where is the best place to park for a Cinque Terre day?", "a": "Porto Mirabello in La Spezia, if you are joining a Sea Runner tour. Two free parking spaces are next to the boat, and from there we reach all five villages by sea, with swim stops and the possibility to go ashore. No more driving, no searching for a space." },
-    { "q": "Can you drive between the five villages?", "a": "Only on narrow, winding roads, with a hunt for parking at every stop and closed centres when you arrive. It is slow and tiring. From a private boat you see all five villages in one day, from the sea, which is the view they were built for." },
-    { "q": "Is the train or the boat better if you arrive by car?", "a": "The boat. Trains are often very crowded in season and much of the line runs through tunnels, so you see little of the coast. With Sea Runner you park next to the boat, step on board and spend the day swimming, snorkelling and seeing the villages from the sea." },
-    { "q": "Is parking included with a Sea Runner tour?", "a": "Yes. Sea Runner has two free parking spaces next to the boat at Porto Mirabello in La Spezia, our standard departure point. Tell us how many cars you are bringing when you request a quote. If you are staying in Portovenere or Lerici, we can pick you up there instead." }
+    {
+      "q": "Is it easy to park in the Cinque Terre?",
+      "a": "Not really. The village centres are closed to visitors' cars, and the few spaces above them are scarce, fill early and leave you a long walk to the sea. Sea Runner guests park free next to the boat at Porto Mirabello in La Spezia instead."
+    },
+    {
+      "q": "Where is the best place to park for a Cinque Terre day?",
+      "a": "Porto Mirabello in La Spezia, if you are joining a Sea Runner tour. Two free parking spaces are next to the boat, and from there we reach all five villages by sea, with swim stops and the possibility to go ashore."
+    },
+    {
+      "q": "Can you drive between the five villages?",
+      "a": "Only on narrow, winding roads, with a hunt for parking at every stop and closed centres when you arrive. It is slow and tiring. From a private boat you see all five villages in one day, from the sea, the view they were built for."
+    },
+    {
+      "q": "Is the train or the boat better if you arrive by car?",
+      "a": "The boat. Trains are often very crowded in season and much of the line runs through tunnels, so you see little of the coast. With Sea Runner you park next to the boat, step on board and spend the day swimming and sightseeing from the sea."
+    },
+    {
+      "q": "Is parking included with a Sea Runner tour?",
+      "a": "Yes. Sea Runner has two free parking spaces next to the boat at Porto Mirabello in La Spezia. Tell us how many cars you are bringing when you request a quote. If you are staying in Portovenere or Lerici, we can meet you there instead."
+    }
   ],
-  "relatedTours": ["cinque-terre", "half-day-choice", "golfo-poeti"],
-  "relatedGuides": ["cinque-terre-boat-or-train", "la-spezia-boat-tour", "cinque-terre-day-trip-from-tuscany"]
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "golfo-poeti"
+  ],
+  "relatedGuides": [
+    "cinque-terre-boat-or-train",
+    "la-spezia-boat-tour",
+    "cinque-terre-day-trip-from-tuscany"
+  ]
 }

@@ -5,94 +5,148 @@
   "seoTitle": "Palmaria Island Guide: Coves, Swims & the Islands",
   "metaDescription": "Palmaria island off Portovenere, seen the best way: by private boat. Coves only reachable by sea, swims and snorkelling, the Blue Grotto, Tino and Tinetto.",
   "excerpt": "Palmaria island from the sea: coves with no path from land, marble quarries and forts, the Blue Grotto, Tino and Tinetto, and a swim day on a private boat.",
-  "readMinutes": 6,
+  "readMinutes": 3,
   "updated": "2026-12-10",
   "heroImage": "golfo-poeti",
   "heroAlt": "Palmaria island and Portovenere seen from a private boat in the Gulf of Poets",
-  "quickAnswer": "Palmaria is the largest of the three islands off Portovenere, with no cars, no bridge and clear water all around. The best way to enjoy it is by private boat: you swim and snorkel in coves with no path from land, see the Blue Grotto and sail on to Tino and Tinetto, with your group alone on board.",
+  "quickAnswer": "Palmaria is the largest of the three islands off Portovenere, with no cars and clear water all around. The best way to enjoy it is by private boat: you swim and snorkel in coves with no path from land, see the Blue Grotto and sail on to Tino and Tinetto. Summer days go fast, so request your quote early.",
   "keyFacts": [
-    { "label": "Best way to see it", "value": "From the sea, by private boat" },
-    { "label": "Highest point", "value": "About 188 m" },
-    { "label": "On our routes", "value": "Golfo dei Poeti, Half day, Sunset" },
-    { "label": "UNESCO since", "value": "1997" }
+    {
+      "label": "Best way to see it",
+      "value": "By private boat"
+    },
+    {
+      "label": "On our routes",
+      "value": "Golfo dei Poeti, Half day, Sunset"
+    },
+    {
+      "label": "On board",
+      "value": "Your group only, up to 8"
+    },
+    {
+      "label": "Pick-up",
+      "value": "Portovenere, La Spezia, Lerici"
+    }
   ],
   "intro": [
-    "Palmaria sits just across a narrow channel from Portovenere, close enough to see its houses from the harbour. Yet out on the water it feels a world away: no cars, old marble quarries, forts in the woods and clear sea in every direction.",
-    "We are Captain Marco and Paola, and Palmaria is one of our favourite swim stops. This guide covers what makes the island special, where the best water is, and why the sea is the way to enjoy it. For the wider area, our [Portovenere boat tour guide](/guides/portovenere-boat-tour) covers the routes in detail."
+    "Palmaria sits across a narrow channel from Portovenere, yet out on the water it feels a world away: marble quarries, forts in the woods and clear sea in every direction. It is one of Captain Marco and Paola's favourite swim stops."
   ],
   "sections": [
     {
       "id": "why-visit-palmaria",
-      "h2": "Where is Palmaria and why visit it?",
+      "h2": "Why is Palmaria worth visiting?",
       "blocks": [
-        { "type": "p", "text": "Palmaria is the island facing Portovenere, at the western tip of the Gulf of La Spezia, and it is worth it for the water, the wild cliffs and the views back to the village. It is the largest of three islands in a short chain, followed by Tino and tiny Tinetto, and the only one that is inhabited." },
-        { "type": "p", "text": "The island is part of the UNESCO World Heritage site \"Portovenere, Cinque Terre and the Islands (Palmaria, Tino and Tinetto)\", inscribed in 1997. Its western cliffs rise to about 188 m above the open sea, while the side facing Portovenere is gentle, green and dotted with houses." },
-        { "type": "list", "items": [
-          "**The portoro marble quarries** at Pozzale, where the black and gold stone was once cut.",
-          "**Fortezza Umberto I** and **Forte Cavour**, two of the forts built to defend the gulf.",
-          "**The Grotta dei Colombi**, a cave known for its prehistoric finds.",
-          "**The Blue Grotto (Grotta Azzurra)**, on the sea side of the island."
-        ] }
+        {
+          "type": "p",
+          "text": "For the water, the wild cliffs and the views back to Portovenere. Palmaria is the only inhabited island of a short chain with Tino and tiny Tinetto, all part of the UNESCO site of Portovenere, the Cinque Terre and the Islands. Its western cliffs face the open sea; from a boat you also see:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**The portoro marble quarries** at Pozzale, where the black and gold stone was cut.",
+            "**Fortezza Umberto I** and **Forte Cavour**, built to defend the gulf.",
+            "**The Blue Grotto (Grotta Azzurra)**, on the sea side of the island."
+          ]
+        }
       ]
     },
     {
       "id": "how-to-see-palmaria",
       "h2": "What is the best way to visit Palmaria?",
       "blocks": [
-        { "type": "p", "text": "By boat, with us. Palmaria is an island that shows its best side to the sea: the cliffs, the quarries and the coves line the shore, and the clearest water is far from the landing spots. Public boats run in season, but they simply drop you at the busiest points of the island." },
-        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola for up to 8 guests: one group only, never shared. On our Golfo dei Poeti and Half day routes, Palmaria is the stop for swimming and snorkelling, with the Blue Grotto. We can pick you up in Portovenere, at Porto Mirabello in La Spezia, in Lerici or 5 minutes on foot from the cruise terminal." },
-        { "type": "tip", "title": "Marco's tip", "text": "The coves on the far side of Palmaria, such as Cala dello Schenello and Cala Fornace, have no path from land. On a calm morning the water there is so clear you can see the rocks metres below the swim platform." }
+        {
+          "type": "p",
+          "text": "By private boat. Palmaria shows its best side to the sea, and the clearest water is far from the landing spots. Public boats simply drop you at the busiest points of the island, with everyone else."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner is a family-run private boat company based in La Spezia: Captain Marco and Paola, up to 8 guests, one group only. On our Golfo dei Poeti and Half day routes, Palmaria is the stop for swimming and snorkelling, with the Blue Grotto. We pick you up in Portovenere, at Porto Mirabello (2 free parking spaces next to the boat), in Lerici or 5 minutes on foot from the cruise terminal."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Swim around Palmaria",
+          "text": "Our 4-hour half day stops at Palmaria for swimming and snorkelling, then carries on to Lerici and Tellaro, with an Italian aperitivo on board."
+        }
       ]
     },
     {
       "id": "palmaria-swimming",
       "h2": "Where are the best swimming spots around Palmaria?",
       "blocks": [
-        { "type": "p", "text": "The best swims are in the small coves you can only reach by sea. The island's pebble beaches get busy in summer; from a private boat you choose the quietest water of the day." },
-        { "type": "table", "head": ["Spot", "What it is like", "Good to know"], "rows": [
-          ["Cala dello Schenello", "Small, wild cove", "By sea only"],
-          ["Cala Fornace", "Small, quiet cove", "By sea only"],
-          ["Pozzale", "Smooth pebbles below the old quarries", "Busy in high season"],
-          ["Punta Secco", "Pebbles facing Portovenere", "Busy in high season"]
-        ] },
-        { "type": "p", "text": "Snorkelling gear, towels and drinks are always on board, along with a bathroom with a fresh-water shower to rinse off the salt. For more swimming spots along the coast, see our guide to [the best Cinque Terre beaches by boat](/guides/cinque-terre-beaches-by-boat)." },
-        { "type": "tourCta", "tourId": "half-day-choice", "title": "Swim around Palmaria", "text": "Our 4-hour half day in the Gulf of Poets stops at Palmaria for swimming and snorkelling, then carries on to Lerici and Tellaro, with an Italian aperitivo on board." }
-      ]
-    },
-    {
-      "id": "blue-grotto",
-      "h2": "What is the Blue Grotto of Palmaria?",
-      "blocks": [
-        { "type": "p", "text": "The Blue Grotto (Grotta Azzurra) is a sea cave on Palmaria, on the water side of the island. It is not the same as the Grotta dei Colombi, the cave with prehistoric remains higher up the cliffs." },
-        { "type": "p", "text": "On our [Golfo dei Poeti](/booking/golfo-dei-poeti) and [half-day](/booking/half-day) routes, Palmaria is the stop for swimming and snorkelling, with the Blue Grotto. Like every part of the itinerary, it depends on the sea on the day." }
+        {
+          "type": "p",
+          "text": "In the small coves reachable only by sea, such as Cala dello Schenello and Cala Fornace. The island's pebble beaches at Pozzale and Punta Secco get busy in summer; from a private boat you choose the quietest water of the day."
+        },
+        {
+          "type": "p",
+          "text": "Snorkelling gear, towels and an open bar are always on board, with a bathroom and fresh-water shower to rinse off the salt."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "On a calm morning the water in the far-side coves is so clear you can see the rocks metres below the swim platform."
+        }
       ]
     },
     {
       "id": "tino-and-tinetto",
       "h2": "Can you see Tino and Tinetto?",
       "blocks": [
-        { "type": "p", "text": "Yes, and the sea is the only way to see them properly. Landing on Tino is possible only a couple of days a year, and on Tinetto not at all, so both are islands to admire from a boat." },
-        { "type": "p", "text": "**Tino**, about 500 m from Palmaria, is a military zone of the Italian Navy: the island of the lighthouse and the old monastery, with the San Venerio lighthouse and the ruins of an 11th-century monastery. **Tinetto**, just over half a hectare, holds the remains of an early hermit settlement. On the Golfo dei Poeti day we sail around the smallest of the three islands." },
-        { "type": "tourCta", "tourId": "golfo-poeti", "title": "All three islands in one day", "text": "Our Golfo dei Poeti tour takes in Portovenere, Palmaria, Tino and Tinetto, then San Terenzo, Lerici and Tellaro, with lunch on board and snorkelling gear ready." }
+        {
+          "type": "p",
+          "text": "Yes, and the sea is the only way to see them properly. **Tino**, the island of the lighthouse and the old monastery, is a Navy zone open to visitors only a couple of days a year; **Tinetto** cannot be visited at all. On the Golfo dei Poeti day we sail around the smallest of the three islands."
+        }
       ]
     },
     {
       "id": "when-to-go",
       "h2": "When is the best time to visit Palmaria?",
       "blocks": [
-        { "type": "p", "text": "June and September are the sweet spot: the sea is warm (about 22.5 °C in June and 24 °C in September) and the coves are quieter than in August. Our season runs from March to November." },
-        { "type": "p", "text": "At the end of the day Palmaria's western cliffs catch the last of the sun. Our [Sunset Tour](/booking/sunset) passes the island as the sun goes down, before an aperitivo with castle views at Lerici. Our guides to [Lerici, San Terenzo and Tellaro](/guides/lerici-boat-tour) and the [sunset from the sea](/guides/sunset-boat-tour-la-spezia) have more ideas." },
-        { "type": "p", "text": "Try the local mussels when you are back on land: they have been farmed between Portovenere, Palmaria and Lerici since 1887." }
+        {
+          "type": "p",
+          "text": "June and September are the sweet spot: warm sea and quieter coves than in August. Our season runs from March to November. At sunset Palmaria's cliffs catch the last light: our [Sunset Tour](/booking/sunset) passes the island before an aperitivo with castle views at Lerici. See also our guide to [Lerici, San Terenzo and Tellaro](/guides/lerici-boat-tour)."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "golfo-poeti",
+          "title": "All three islands in one day",
+          "text": "Portovenere, Palmaria, Tino and Tinetto, then San Terenzo, Lerici and Tellaro, with swims, snorkelling and lunch on board. Request a free quote: Marco and Paola reply within 24 hours."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "What is the best way to get to Palmaria island?", "a": "A private boat. Palmaria is a short crossing from Portovenere, and by boat you reach coves with no path from land, swim and snorkel in clear water and see the Blue Grotto, Tino and Tinetto in the same trip. Sea Runner can pick you up in Portovenere, La Spezia or Lerici." },
-    { "q": "Is Palmaria worth visiting?", "a": "Yes, especially from the sea. Palmaria has clear water, wild cliffs facing the open sea, old marble quarries, forts and quiet coves. It is part of the same UNESCO World Heritage site as Portovenere and the Cinque Terre, and it is the swim stop on Sea Runner's Golfo dei Poeti and Half day routes." },
-    { "q": "Are there sandy beaches on Palmaria?", "a": "No. Palmaria's beaches are pebbly or rocky, and the best-known ones get busy in summer. The most beautiful swims are in small coves such as Cala dello Schenello and Cala Fornace, which have no path from land and are reached by boat." },
-    { "q": "Can you see Tino and Tinetto on a boat tour?", "a": "Yes. Tino, the island of the lighthouse and the old monastery, is a Navy zone with landing allowed only a couple of days a year, and Tinetto cannot be visited at all. On Sea Runner's Golfo dei Poeti day we sail around Tinetto and see Tino from the water." },
-    { "q": "Can you combine Palmaria and Portovenere in one day?", "a": "Yes, easily, and a boat is the simplest way. Sea Runner's Golfo dei Poeti and Half day routes start with Portovenere, with the option to go ashore, then stop at Palmaria for swimming and snorkelling, with the Blue Grotto. Portovenere is also one of our pick-up points." }
+    {
+      "q": "What is the best way to get to Palmaria island?",
+      "a": "A private boat. By boat you reach coves with no path from land, swim and snorkel in clear water and see the Blue Grotto, Tino and Tinetto in the same trip. Sea Runner can pick you up in Portovenere, La Spezia or Lerici."
+    },
+    {
+      "q": "Is Palmaria worth visiting?",
+      "a": "Yes, especially from the sea. Palmaria has clear water, wild cliffs, old marble quarries, forts and quiet coves, and it is part of the same UNESCO site as Portovenere and the Cinque Terre. It is the swim stop on our Golfo dei Poeti and Half day routes."
+    },
+    {
+      "q": "Are there sandy beaches on Palmaria?",
+      "a": "No. Palmaria's beaches are pebbly or rocky, and the best-known ones get busy in summer. The most beautiful swims are in small coves such as Cala dello Schenello and Cala Fornace, which have no path from land and are reached by boat."
+    },
+    {
+      "q": "Can you see Tino and Tinetto on a boat tour?",
+      "a": "Yes. Tino is a Navy zone open only a couple of days a year, and Tinetto cannot be visited at all, so both are best seen from the water. On Sea Runner's Golfo dei Poeti day we see Tino and sail around Tinetto."
+    },
+    {
+      "q": "Can you combine Palmaria and Portovenere in one day?",
+      "a": "Yes, and a boat is the simplest way. Our Golfo dei Poeti and Half day routes start with Portovenere, with the option to go ashore, then stop at Palmaria for swimming and snorkelling. Request a free quote and we reply within 24 hours."
+    }
   ],
-  "relatedTours": ["golfo-poeti", "half-day-choice", "sunset"],
-  "relatedGuides": ["portovenere-boat-tour", "lerici-boat-tour", "cinque-terre-beaches-by-boat", "la-spezia-boat-tour"]
+  "relatedTours": [
+    "golfo-poeti",
+    "half-day-choice",
+    "sunset"
+  ],
+  "relatedGuides": [
+    "portovenere-boat-tour",
+    "lerici-boat-tour",
+    "cinque-terre-beaches-by-boat",
+    "la-spezia-boat-tour"
+  ]
 }

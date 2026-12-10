@@ -5,117 +5,164 @@
   "seoTitle": "Cinque Terre: Boat or Train? Why the Sea Wins",
   "metaDescription": "Boat or train for the Cinque Terre? Why a private boat beats crowded trains and ferries: all five villages from the sea, swim stops and lunch on board.",
   "excerpt": "Boat or train? Why the best way to see the Cinque Terre is from the sea, on a private boat with swim stops, lunch on board and no crowds.",
-  "readMinutes": 8,
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
   "heroAlt": "The Cinque Terre coastline seen from the sea, the best way to see the five villages together",
-  "quickAnswer": "The boat. Trains are often packed and run mostly through tunnels, so you see little of the coast, and public ferries simply hop from village to village. A private boat shows you all five villages from the sea, where the famous view is, with swim stops in quiet coves and lunch on board.",
+  "quickAnswer": "The boat. Trains are often packed and run mostly through tunnels, and public ferries simply hop from village to village. A private Sea Runner boat shows you all five villages from the sea, where the famous view is, with swims in quiet coves and lunch on board. Summer dates go quickly, so ask for yours now.",
   "keyFacts": [
-    { "label": "Best view of the villages", "value": "From the sea" },
-    { "label": "On board", "value": "Your group only, up to 8" },
-    { "label": "Full day", "value": "All five villages, about 7 hours" },
-    { "label": "Included", "value": "Lunch on board, open bar, snorkelling" }
+    {
+      "label": "Best view of the villages",
+      "value": "From the sea"
+    },
+    {
+      "label": "On board",
+      "value": "Your group only, up to 8"
+    },
+    {
+      "label": "Full day",
+      "value": "All five villages, about 7 hours"
+    },
+    {
+      "label": "Included",
+      "value": "Lunch on board, open bar, snorkelling"
+    }
   ],
   "intro": [
-    "Five villages on a steep stretch of the Ligurian coast, and one question every visitor asks: boat or train? How you see the Cinque Terre (the “Five Lands”) shapes your whole day: what you see, how much you queue, and how you feel by dinner.",
-    "We are Captain Marco and Paola, and we take guests along this coast by boat from spring to autumn. Our answer is simple, and this guide explains why: the Cinque Terre was built facing the sea, and the sea is where you should see it from."
+    "Boat or train is the question every Cinque Terre visitor asks. Our answer is simple: the villages were built facing the sea, and the sea is where you should see them from."
   ],
   "sections": [
     {
       "id": "boat-or-train",
       "h2": "Is the boat or the train better for the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "The boat. The railway was built to link the villages, not to show them: most of the line runs inside the cliffs, so between one village and the next you mostly see the walls of a tunnel. In season the trains are often very crowded, with people standing shoulder to shoulder and long waits to get on." },
-        { "type": "p", "text": "Then you step off into a village where everyone else has stepped off too. Around midday the lanes of Vernazza, Manarola and Monterosso are at their busiest, and the famous views are the ones you came for but cannot quite get to." },
-        { "type": "p", "text": "From the water, the same coast is a different place. The five villages appear one after another, each in its own bay, with the terraced vineyards rising behind them. Between them are cliffs, coves and stretches of coast that most visitors never see at all." },
-        { "type": "list", "items": [
-          "**You see the coast, not the tunnels.** Every minute between villages is part of the view.",
-          "**No queues, no standing.** Your seat is on the deck of your own boat, in the sun or under the bimini.",
-          "**You swim.** The water off this coast is clear and inviting, and we stop where the land cannot take you.",
-          "**You choose when to go ashore.** At Vernazza and Monterosso, if you want to, when it suits you."
-        ] }
+        {
+          "type": "p",
+          "text": "The boat. Most of the railway runs inside the cliffs, so between villages you see tunnel walls, and in season the trains are often very crowded. Then you step off into a village where everyone else has stepped off too. Public ferries are no escape: they simply stop at the same busy harbours on a fixed schedule, with no swimming."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**You see the coast, not the tunnels.** Every minute between villages is part of the view.",
+            "**No queues, no standing.** Your seat is on your own deck, in the sun or in the shade.",
+            "**You swim** where the land cannot take you.",
+            "**You choose** if and when to go ashore."
+          ]
+        }
       ]
     },
     {
       "id": "view-from-the-sea",
-      "h2": "Why is the view from the sea the best view of the Cinque Terre?",
+      "h2": "Why is the view from the sea the best one?",
       "blocks": [
-        { "type": "p", "text": "The picture everyone recognises, colourful houses stacked above a tiny harbour, is taken from the sea. Manarola, Riomaggiore and Vernazza were fishing villages, and they still face the water: from a boat you see them whole, the way they were meant to be seen." },
-        { "type": "p", "text": "The sea also opens up places you cannot reach any other way. **Monesteroli** is reached on land only by a stair of more than 1,200 steps; from the boat it is our first swim stop, below the wild coast of Campiglia. **Guvano** beach can only be admired from the water, since landing there is prohibited. And **Corniglia**, the only village perched on top of the cliff, has no harbour at all: from the sea you see it standing on its rock, above the vineyards." },
-        { "type": "p", "text": "For a closer look at the coves and swim spots along the way, see our guide to the [Cinque Terre beaches by boat](/guides/cinque-terre-beaches-by-boat)." }
+        {
+          "type": "p",
+          "text": "The postcard of colourful houses above a tiny harbour is taken from the sea. From a boat you see each village whole, the way it was meant to be seen. The sea also opens places you cannot reach otherwise: **Monesteroli**, reached on land only by more than 1,200 steps, is our first swim stop, and **Corniglia**, the only village perched on top of the cliff, has no harbour at all."
+        }
       ]
     },
     {
       "id": "a-day-on-board",
       "h2": "What does a Cinque Terre day on our boat look like?",
       "blocks": [
-        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers, rated 5.0 on Google by more than 100 guests. Our boat, Sea Runner II, is a premium Jeanneau Cap Camarat 9.0 WA with a bathroom, a fresh-water shower and a bimini that shades the whole rear deck." },
-        { "type": "p", "text": "Our standard full-day [Cinque Terre private boat tour](/booking/cinque-terre) takes about 7 hours (indicatively 10:00 to 17:00, flexible) and follows this route:" },
-        { "type": "steps", "items": [
-          "**Pick-up** from the meeting point of your choice.",
-          "**Portovenere**: a scenic cruise past the village.",
-          "**Monesteroli and Campiglia**: wild coastline and the first stop for a swim.",
-          "**Riomaggiore**, the first of the five villages.",
-          "**Manarola**: snorkelling in crystal waters.",
-          "**Corniglia**, the only village perched on top of the cliff, seen from the sea.",
-          "**Vernazza**: lunch stop on board, with the option to go ashore.",
-          "**Monterosso**: option to go ashore, final stop, then back to where we started."
-        ] },
-        { "type": "p", "text": "This is the standard itinerary; it may vary with the weather and your preferences, because we build the day around you. Lunch on board with Ligurian specialities, an open bar (water, soft drinks, beer, local wines and Prosecco), snorkelling gear and towels are always part of the day." },
-        { "type": "tourCta", "tourId": "cinque-terre", "title": "See all five villages from the sea", "text": "Swim stops, lunch on board and the option to go ashore in Vernazza and Monterosso, with nobody else on board. Request a free quote: Marco and Paola reply within 24 hours." }
-      ]
-    },
-    {
-      "id": "private-boat-or-ferry",
-      "h2": "Why a private boat rather than a public ferry?",
-      "blocks": [
-        { "type": "p", "text": "Public ferries do give you a glimpse of the coast, but they are a shuttle, not a day at sea. They simply stop at the villages on a fixed schedule, with a crowded deck, no swimming and no time to linger where the coast is most beautiful. And they land you in the same busy harbours as everyone else." },
-        { "type": "p", "text": "On a private boat the coast is yours. The route is shaped around you: more swimming, a longer stop in a cove you love, a slower pass under Corniglia for photos, or a village visit when the lanes are quieter. There are no strangers on board, just you, the people you chose, Captain Marco and Paola." },
-        { "type": "list", "items": [
-          "**Swim and snorkel** in coves you cannot reach by land, straight from the swim platform.",
-          "**Lunch on board** on the full day, offered by Marco and Paola, with local wine.",
-          "**Shade, a bathroom and a fresh-water shower**, so the day stays comfortable from start to finish.",
-          "**A price for the whole boat**, not per person, which makes a private day especially good value for families and groups of friends."
-        ] }
+        {
+          "type": "p",
+          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola and rated 5.0 on Google by more than 100 guests. Our full-day [Cinque Terre tour](/booking/cinque-terre) lasts about 7 hours (indicatively 10:00 to 17:00, flexible):"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Portovenere**: a scenic cruise past the village.",
+            "**Monesteroli and Campiglia**: wild coastline, first swim.",
+            "**Riomaggiore and Manarola**: snorkelling in crystal waters.",
+            "**Corniglia** from the sea, then **Vernazza**: lunch stop on board, with the option to go ashore.",
+            "**Monterosso**: option to go ashore, final stop."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Lunch on board with Ligurian specialities, an open bar with local wines and Prosecco, snorkelling gear and towels are always included. The itinerary may vary with the weather and your wishes."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "See all five villages from the sea",
+          "text": "Swim stops, lunch on board and the option to go ashore, with nobody else on board. Request a free quote: Marco and Paola reply within 24 hours."
+        }
       ]
     },
     {
       "id": "avoid-the-crowds",
       "h2": "How does the boat help you avoid the crowds?",
       "blocks": [
-        { "type": "p", "text": "The crowds in the Cinque Terre gather in the same places at the same time: the trains, the harbours and the village lanes, from late morning to late afternoon. A boat lets you step out of that rhythm. While the villages are at their busiest, you are swimming off a cove or having lunch at anchor with the coast in front of you." },
-        { "type": "tip", "title": "Marco's tip", "text": "Tell us which village you most want to walk around, and we will plan the day so you see it from the sea at its best and have the option to go ashore when it suits you. The most beautiful moments of the day are usually in between, at anchor, with the engines off." },
-        { "type": "p", "text": "Our companion guide explains more ways to enjoy [the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds)." }
+        {
+          "type": "p",
+          "text": "The crowds gather on the trains, in the harbours and in the lanes from late morning to late afternoon. While the villages are at their busiest, you are swimming off a cove or having lunch at anchor with the whole coast around you."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "Tell us which village you most want to walk around, and we will plan the day so you have the option to go ashore when it suits you. The best moments are usually in between, at anchor, with the engines off."
+        }
       ]
     },
     {
       "id": "getting-on-board",
       "h2": "Where does the day start?",
       "blocks": [
-        { "type": "p", "text": "You do not need to work out connections or crowded transfers to reach the coast: the day starts on the boat. Our standard meeting point is **Porto Mirabello** in La Spezia, with **2 free parking spaces next to the boat**. We also meet guests **5 minutes on foot from the cruise terminal**, in **Portovenere** and in **Lerici**, and at other points on request." },
-        { "type": "list", "items": [
-          "**Arriving by cruise ship?** We plan the day around your all-aboard time. See our [La Spezia cruise port guide](/guides/la-spezia-cruise-port-cinque-terre) and our [shore excursion page](/shore-excursion).",
-          "**Staying in Florence, Pisa, Lucca or Versilia?** We organise the transfer with trusted local transfer companies we work with regularly. See our guide to the [Cinque Terre from Tuscany](/guides/cinque-terre-day-trip-from-tuscany)."
-        ] }
+        {
+          "type": "p",
+          "text": "On the boat. Our standard meeting point is **Porto Mirabello** in La Spezia, with **2 free parking spaces next to the boat**. We also meet guests 5 minutes on foot from the cruise terminal, in Portovenere, in Lerici and elsewhere on request. Staying in Tuscany? We organise your transfer with trusted local transfer companies."
+        }
       ]
     },
     {
       "id": "which-tour",
-      "h2": "Full day, half day or sunset: which boat tour fits you?",
+      "h2": "Short on time? Which tour fits you?",
       "blocks": [
-        { "type": "p", "text": "The full day shows you all five villages. If you have less time, our [half-day tour](/booking/half-day) runs for about 4 hours, in the morning, afternoon or evening, to Riomaggiore, Manarola and Vernazza with an Italian aperitivo on board. The [sunset tour](/booking/sunset) is the coast at golden hour, and the [Golfo dei Poeti tour](/booking/golfo-dei-poeti) takes you to Portovenere, Palmaria, Lerici and Tellaro." },
-        { "type": "p", "text": "We sail from March to November. From June to September the sea is warm and the swim stops are the highlight; in spring and autumn the coast is quieter and the light is soft. Our month-by-month guide to the [best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre) helps you choose." },
-        { "type": "tourCta", "tourId": "half-day-choice", "title": "Short on time? Half a day at sea", "text": "Four hours in the morning, afternoon or evening, Cinque Terre or Golfo dei Poeti, with an Italian aperitivo on board. Tell us your date and we will suggest the best slot." }
+        {
+          "type": "p",
+          "text": "Our [half-day tour](/booking/half-day) lasts about 4 hours, morning, afternoon or evening, to Riomaggiore, Manarola and Vernazza with an aperitivo on board. The [sunset tour](/booking/sunset) shows the coast at golden hour. We sail from March to November."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Half a day at sea",
+          "text": "Four hours on the Cinque Terre or the Golfo dei Poeti, with an Italian aperitivo on board. Tell us your date and we will suggest the best slot."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "Is it better to see the Cinque Terre by train or by boat?", "a": "By boat. Most of the railway runs through tunnels and the trains are often very crowded in season, so you see little of the coast. From a boat you see all five villages from the sea, the view they are famous for, and you can swim in coves you cannot reach by land." },
-    { "q": "Can you see all five Cinque Terre villages by boat in one day?", "a": "Yes. Sea Runner's full-day Cinque Terre tour from La Spezia takes about 7 hours and passes all five villages, with swim stops, snorkelling, lunch on board and the option to go ashore in Vernazza and Monterosso. Corniglia sits on top of its cliff, and you see it best from the sea." },
-    { "q": "Is a private boat tour better than the public ferry?", "a": "For most visitors, yes. Public ferries simply stop at the villages on a fixed schedule, with a crowded deck and no swimming. A private boat is for your group only, up to 8 guests, with a route shaped around you, swim stops, an open bar and lunch or an aperitivo on board." },
-    { "q": "Can you go ashore in the villages on a boat tour?", "a": "Yes, if you want to. On the full-day Cinque Terre tour there is the option to go ashore in Vernazza and Monterosso, and on the half-day Cinque Terre route in Vernazza. Many guests prefer to spend the busiest hours at sea and visit a village when it suits them." },
-    { "q": "What happens if the sea is rough on the day of my boat tour?", "a": "Captain Marco checks the forecast very carefully and makes the final call. If conditions are not right, we reschedule to another date at your convenience or refund you in full, with no penalty. On many days the route can also adapt to the sea, for example towards the more sheltered Gulf of Poets." }
+    {
+      "q": "Is it better to see the Cinque Terre by train or by boat?",
+      "a": "By boat. Most of the railway runs through tunnels and the trains are often very crowded in season, so you see little of the coast. From a private boat you see all five villages from the sea and swim in coves you cannot reach by land."
+    },
+    {
+      "q": "Can you see all five Cinque Terre villages by boat in one day?",
+      "a": "Yes. Sea Runner's full-day Cinque Terre tour from La Spezia takes about 7 hours and passes all five villages, with swim stops, snorkelling, lunch on board and the option to go ashore in Vernazza and Monterosso. Request a free quote for your date."
+    },
+    {
+      "q": "Is a private boat tour better than the public ferry?",
+      "a": "For most visitors, yes. Public ferries simply stop at the villages on a fixed schedule, with a crowded deck and no swimming. A private boat is for your group only, up to 8 guests, with a route shaped around you, swim stops and lunch or an aperitivo on board."
+    },
+    {
+      "q": "Can you go ashore in the villages on a boat tour?",
+      "a": "Yes, if you want to. On the full-day Cinque Terre tour there is the option to go ashore in Vernazza and Monterosso, and on the half-day route in Vernazza. Many guests prefer to spend the busiest hours at sea and visit a village when it suits them."
+    },
+    {
+      "q": "What happens if the sea is rough on the day of my boat tour?",
+      "a": "Captain Marco checks the forecast very carefully and makes the final call. If conditions are not right, we reschedule to another date at your convenience or refund you in full, with no penalty. Often the route can adapt towards the more sheltered Gulf of Poets."
+    }
   ],
-  "relatedTours": ["cinque-terre", "half-day-choice", "golfo-poeti"],
-  "relatedGuides": ["cinque-terre-without-crowds", "best-time-to-visit-cinque-terre", "la-spezia-cruise-port-cinque-terre"]
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "golfo-poeti"
+  ],
+  "relatedGuides": [
+    "cinque-terre-without-crowds",
+    "best-time-to-visit-cinque-terre",
+    "la-spezia-cruise-port-cinque-terre"
+  ]
 }

@@ -2,73 +2,72 @@
   "slug": "bateau-prive-ou-partage-cinque-terre",
   "translationOf": "private-vs-shared-boat-tour-cinque-terre",
   "category": "Préparer son voyage",
-  "title": "Excursion en bateau privé ou partagé aux Cinque Terre : comment choisir",
-  "seoTitle": "Bateau privé ou partagé aux Cinque Terre ?",
-  "metaDescription": "Bateau partagé ou entièrement privé aux Cinque Terre ? Ce qui change vraiment (arrêts, baignades, rythme, déjeuner, qui est à bord) et quoi demander.",
-  "excerpt": "Bateau partagé ou privé aux Cinque Terre : ce qui change vraiment sur l'eau, les questions à poser à tout prestataire, et pourquoi nous pensons que le privé en vaut la peine.",
-  "readMinutes": 7,
+  "title": "Bateau privé ou partagé aux Cinque Terre : comment choisir ?",
+  "seoTitle": "Bateau privé ou partagé aux Cinque Terre : quel choix ?",
+  "metaDescription": "Excursion en bateau partagé ou privé aux Cinque Terre ? Ce qui change vraiment (arrêts, baignades, rythme, repas, qui est à bord) et les questions à poser.",
+  "excerpt": "Bateau partagé ou privé aux Cinque Terre : ce qui change vraiment sur l'eau, les questions à poser à tout opérateur, et pourquoi le privé en vaut la peine.",
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "boat-3",
   "heroAlt": "Un bateau privé au mouillage dans une eau limpide au pied des falaises des Cinque Terre, avec un seul groupe à bord",
-  "quickAnswer": "Choisissez le bateau privé pour vivre les Cinque Terre selon vos envies : votre groupe seul, un parcours adapté à vous, des baignades dans des criques inaccessibles par la terre et le déjeuner ou l'apéritif à bord. Une excursion partagée vend une place sur un horaire fixe. Dans tous les cas, vérifiez autorisations, taille du groupe et politique météo.",
+  "quickAnswer": "Choisissez un bateau privé si vous voulez les Cinque Terre à votre façon : votre groupe seul, un itinéraire pensé pour vous, des baignades dans des criques inaccessibles par la terre et un déjeuner ou un apéritif à bord. Une sortie partagée vend une place sur un horaire fixe. En saison, les dates privées partent vite : demandez votre devis tôt.",
   "keyFacts": [
     {
-      "label": "Excursion partagée",
-      "value": "Une place, parcours fixe, autres passagers"
+      "label": "Sortie partagée",
+      "value": "Une place, itinéraire fixe, autres passagers"
     },
     {
-      "label": "Excursion privée",
-      "value": "Tout le bateau, parcours adapté à vous"
+      "label": "Sortie privée",
+      "value": "Tout le bateau, itinéraire sur mesure"
     },
     {
       "label": "Sea Runner",
       "value": "Jusqu'à 8 personnes, un seul groupe"
     },
     {
-      "label": "Question clé",
-      "value": "Autorisé dans l'Aire marine protégée ?"
+      "label": "La question clé",
+      "value": "Autorisé dans l'aire marine protégée ?"
     }
   ],
   "intro": [
-    "Une fois que vous savez que les Cinque Terre se découvrent le mieux depuis la mer, la question suivante est : avec qui partager le bateau ? Ce choix change plus de choses qu'on ne le croit : où vous vous arrêtez, combien de temps vous nagez, quand vous mangez et l'atmosphère de toute la journée.",
-    "Nous sommes le capitaine Marco et Paola, et nous proposons des excursions privées : nous avons donc un avis clair sur la question. Nous avons voulu que la liste de vérification ci-dessous reste juste et utilisable avec n'importe quel prestataire, nous compris. Notre conclusion, en revanche, est simple : sur cette côte, c'est un bateau rien qu'à vous qui fait la journée."
+    "Avec qui vous partagez le bateau change tout : où vous vous arrêtez, combien de temps vous nagez, quand vous mangez et l'ambiance de la journée. Voici une liste de contrôle honnête, et pourquoi nous pensons qu'un bateau rien qu'à vous fait la différence."
   ],
   "sections": [
     {
       "id": "difference",
-      "h2": "Quelle est la différence entre une excursion en bateau partagée et privée ?",
+      "h2": "Quelle différence entre une excursion en bateau partagée et privée ?",
       "blocks": [
         {
           "type": "p",
-          "text": "La différence, c'est qui d'autre est à bord et qui décide de la journée. Lors d'une excursion partagée, vous achetez une place et suivez un parcours fixe avec d'autres voyageurs ; lors d'une excursion privée, vous réservez tout le bateau et le parcours s'adapte à votre groupe."
+          "text": "Qui est à bord et qui décide de la journée. En sortie partagée, vous achetez une place et suivez un itinéraire fixe avec d'autres voyageurs ; en sortie privée, vous réservez tout le bateau et l'itinéraire se construit autour de votre groupe."
         },
         {
           "type": "table",
           "head": [
             "",
-            "Excursion partagée ou en petit groupe",
-            "Excursion privée"
+            "Sortie partagée",
+            "Sortie privée"
           ],
           "rows": [
             [
               "**Qui est à bord**",
-              "D'autres voyageurs ; taille du groupe variable",
-              "Seulement votre groupe"
+              "D'autres voyageurs",
+              "Votre groupe seulement"
             ],
             [
-              "**Parcours et horaires**",
-              "Parcours et horaire fixes",
+              "**Itinéraire et horaires**",
+              "Itinéraire et horaire fixes",
               "Adaptés à vous, à la mer et au vent"
             ],
             [
               "**Baignade**",
               "Parfois, à des arrêts prévus",
-              "Quand et où cela vous convient, si la météo le permet"
+              "Quand et où vous voulez, si la météo le permet"
             ],
             [
               "**Descendre à terre**",
-              "Selon l'horaire du prestataire",
-              "Seulement si vous le souhaitez, et où vous le souhaitez"
+              "Selon le programme de l'opérateur",
+              "Seulement si et où vous le souhaitez"
             ],
             [
               "**Réservation**",
@@ -76,105 +75,30 @@
               "Tout le bateau"
             ]
           ]
-        },
-        {
-          "type": "p",
-          "text": "Les ferries publics ne sont pas des excursions : ils se contentent de s'arrêter dans les villages selon un horaire fixe, sont souvent bondés en saison et ne s'arrêtent jamais pour une baignade. Si vous voulez vivre la côte plutôt que de la parcourir comme un trajet quotidien, le vrai choix se fait entre une excursion partagée et un bateau rien qu'à vous."
         }
       ]
     },
     {
       "id": "worth-it",
-      "h2": "Une excursion en bateau privé aux Cinque Terre en vaut-elle la peine ?",
+      "h2": "Une excursion en bateau privé aux Cinque Terre vaut-elle le coup ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, pour la plupart des voyageurs qui peuvent l'envisager. C'est le choix évident pour les familles, les groupes d'amis, les croisiéristes tenus par une heure de retour à bord et tous ceux qui ont quelque chose à fêter. Pour les couples, un bateau privé est l'une des façons les plus intimes de découvrir la côte : vous deux, la mer et la Riviera italienne."
+          "text": "Oui, pour les familles, les amis, les croisiéristes tenus par l'heure de retour à bord et tous ceux qui ont quelque chose à fêter. Les villages sont bondés à midi, et leur plus belle vue est depuis la mer. Sur votre propre bateau, vous vous attardez là où les couleurs sont les plus belles, vous vous baignez dans des criques inaccessibles par la terre et vous donnez vous-même le rythme."
         },
         {
           "type": "list",
           "items": [
-            "**Les villages sans la foule.** À midi, les ruelles de Vernazza et Manarola sont pleines ; depuis le bateau, vous les voyez en entier, sans personne devant vous.",
-            "**La vue qui compte.** La plus belle vue des Cinque Terre est celle depuis la mer, et un bateau privé vous permet de vous attarder là où les couleurs sont les plus belles.",
-            "**Votre rythme.** Une journée plus lente pour les aînés, plus animée pour les ados, tout en douceur pour une demande en mariage.",
-            "**Tout le bateau, pas une place.** Le tarif est pour tout le bateau, et non par personne : plus votre groupe est grand, plus la journée est avantageuse."
+            "**Des arrêts à la demande :** plus de baignades, plus de photos, ou la possibilité de descendre à terre.",
+            "**Un itinéraire qui suit la mer :** le skipper choisit le côté abrité quand le vent se lève.",
+            "**Tout le bateau, pas une place :** le prix est pour le bateau entier, donc plus votre groupe est grand, plus il est avantageux."
           ]
-        },
-        {
-          "type": "p",
-          "text": "Demandez un devis pour votre groupe et vos dates exacts plutôt que de comparer des chiffres d'appel : vous verrez ce que la journée comprend réellement."
-        }
-      ]
-    },
-    {
-      "id": "what-private-adds",
-      "h2": "Que peut faire un bateau privé qu'un bateau partagé ne peut pas ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Changer d'avis. Sur un bateau privé, le skipper peut rester plus longtemps là où vous vous sentez bien, sauter un arrêt qui ne vous intéresse pas et choisir le côté abrité d'un promontoire quand le vent se lève."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Des arrêts à la demande** : plus de baignade, plus de photos, ou la possibilité de descendre à terre dans un village que vous voulez parcourir.",
-            "**Le bon moment pour se baigner** : dans l'eau quand les enfants sont prêts, pas quand le programme le dit.",
-            "**Un parcours qui suit la mer** : un bon skipper organise la journée selon le vent, pour que vous vous baigniez en eau calme.",
-            "**Des criques inaccessibles par la terre** : la côte sauvage de Tramonti sous Monesteroli, le snorkeling au pied des rochers de Manarola."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner est une entreprise d'excursions en bateau privé à La Spezia, tenue par le capitaine Marco et Paola pour 8 personnes au maximum, avec une note de 5,0 sur Google attribuée par plus de 100 clients. Si aucun de nos parcours habituels ne vous convient, nous construisons la journée autour de vous."
         },
         {
           "type": "tourCta",
           "tourId": "custom",
           "title": "Votre journée, à votre façon",
-          "text": "Choisissez les destinations, la durée et le rythme, et le capitaine Marco et Paola construiront une journée privée en mer autour de votre groupe. Demandez un devis gratuit : nous vous répondons sous 24 heures."
-        }
-      ]
-    },
-    {
-      "id": "what-boat",
-      "h2": "Quel type de bateau rechercher ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Un bateau confortable pour toute une journée, pas seulement rapide. Les détails comptent surtout pour les familles et les aînés : renseignez-vous avant de réserver."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Équipement",
-            "Pourquoi c'est important"
-          ],
-          "rows": [
-            [
-              "**De l'ombre**",
-              "Un bimini ou un taud rend les après-midi d'été agréables"
-            ],
-            [
-              "**Des toilettes à bord**",
-              "Indispensables sur une journée complète, surtout avec des enfants"
-            ],
-            [
-              "**Une plateforme de bain**",
-              "Pour entrer et sortir de l'eau facilement"
-            ],
-            [
-              "**L'espace par personne**",
-              "Vérifiez combien de passagers le bateau embarque réellement"
-            ],
-            [
-              "**L'équipement de sécurité**",
-              "Des gilets de sauvetage pour tous, y compris en tailles enfant"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Notre bateau, le Sea Runner II, est un Jeanneau Cap Camarat 9.0 WA avec un bimini extensible sur tout le pont arrière, des toilettes avec douche d'eau douce et une large plateforme de bain. Vous pouvez le découvrir sur [la page de notre bateau](/boat)."
+          "text": "Choisissez les destinations, la durée et le rythme : le capitaine Marco et Paola construisent une journée en mer privée autour de votre groupe. Demandez un devis gratuit, nous répondons sous 24 heures."
         }
       ]
     },
@@ -184,25 +108,22 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Posez-les, quel que soit le prestataire. Un bon prestataire y répond clairement et par écrit."
+          "text": "Posez-les, quel que soit l'opérateur. Un bon prestataire répond clairement et par écrit."
         },
         {
-          "type": "steps",
+          "type": "list",
           "items": [
-            "**Êtes-vous autorisé à naviguer et à mouiller dans l'Aire marine protégée des Cinque Terre ?**",
-            "**L'excursion est-elle entièrement privée, ou partagerons-nous le bateau ?** « Petit groupe » et « privé », ce n'est pas la même chose.",
-            "**Quel est le nombre maximal de passagers à bord ?**",
-            "**Que comprend exactement la journée ?** Déjeuner, boissons, équipement de snorkeling, serviettes, carburant.",
-            "**Où est le point de rendez-vous, et y a-t-il un parking ?**",
-            "**Y a-t-il des toilettes à bord, et de l'ombre ?**",
-            "**Quelles langues parle l'équipage ?**",
-            "**Que se passe-t-il en cas de mauvais temps ?** Report, remboursement intégral, ou ni l'un ni l'autre ?"
+            "**Êtes-vous autorisé à naviguer et à mouiller dans l'aire marine protégée des Cinque Terre ?**",
+            "**La sortie est-elle entièrement privée ?** « Petit groupe » et « privé », ce n'est pas la même chose.",
+            "**Combien de passagers, et y a-t-il de l'ombre et des toilettes à bord ?**",
+            "**Que comprend la journée ?** Repas, boissons, matériel de snorkeling, serviettes, carburant.",
+            "**Que se passe-t-il en cas de mauvais temps ?**"
           ]
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Demandez qui sera réellement votre skipper et depuis combien de temps il navigue sur cette côte. Le meilleur parcours du jour dépend de la lecture de la mer et du vent ce matin-là, et cela vient d'années passées sur l'eau, pas d'une brochure."
+          "text": "Demandez qui sera réellement votre skipper et depuis combien de temps il navigue sur cette côte. Le meilleur itinéraire du jour dépend de la lecture de la mer et du vent ce matin-là, et cela vient avec des années sur l'eau."
         }
       ]
     },
@@ -212,45 +133,51 @@
       "blocks": [
         {
           "type": "p",
-          "text": "En bref : nous disposons de toutes les autorisations officielles pour naviguer et mouiller dans l'Aire marine protégée des Cinque Terre. Le bateau est 100 % privé, pour 8 personnes au maximum, et le capitaine Marco et Paola parlent anglais, italien et français."
+          "text": "Sea Runner propose des excursions en bateau privé au départ de La Spezia, avec le capitaine Marco et Paola depuis 2021, et est noté 5,0 sur Google par plus de 100 clients. Nous disposons de toutes les autorisations officielles requises pour naviguer et mouiller dans l'aire marine protégée des Cinque Terre. Le bateau est 100 % privé, jusqu'à 8 personnes, et nous parlons français, anglais et italien."
         },
         {
           "type": "p",
-          "text": "Skipper, hôtesse, carburant, boissons (eau, sodas, bière, vins locaux et prosecco), équipement de snorkeling et serviettes font toujours partie de la journée, avec le déjeuner à bord lors des journées complètes et un apéritif à l'italienne lors des demi-journées et au coucher du soleil. Nous vous retrouvons à Porto Mirabello à La Spezia, avec deux places de parking gratuites à côté du bateau, à 5 minutes à pied du terminal de croisière, à Portovenere, à Lerici ou ailleurs sur demande."
-        },
+          "text": "Skipper, hôtesse, carburant, boissons (eau, sodas, bière, vins locaux et Prosecco), matériel de snorkeling et serviettes font toujours partie de la journée, avec le déjeuner à bord à la journée et un apéritif en demi-journée et au coucher du soleil. Le [Sea Runner II](/boat) a un bimini sur le pont arrière, une salle d'eau avec douche d'eau douce et une plateforme de bain. Si la météo n'est pas au rendez-vous, nous reportons ou vous remboursons intégralement."
+        }
+      ]
+    },
+    {
+      "id": "where-we-meet",
+      "h2": "Où embarquer et comment réserver ?",
+      "blocks": [
         {
           "type": "p",
-          "text": "Si la météo n'est pas favorable, le capitaine Marco prend la décision et nous reportons à une autre date qui vous convient ou nous vous remboursons intégralement, sans pénalité. Les familles trouveront plus d'informations dans notre guide des [Cinque Terre avec des enfants](/guides/cinque-terre-with-kids)."
+          "text": "Nous vous retrouvons à Porto Mirabello à La Spezia, avec deux places de parking gratuites à côté du bateau, à 5 minutes à pied du terminal de croisière, à Portovenere, à Lerici ou ailleurs sur demande. Demandez un devis gratuit avec vos dates et le nombre de personnes ; aucun paiement n'est demandé pour faire la demande."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Les cinq villages, sans personne d'autre à bord",
-          "text": "Environ 7 heures de baignades, de snorkeling et de déjeuner à bord, avec possibilité de descendre à terre à Vernazza et Monterosso. Demandez un devis gratuit : Marco et Paola vous répondent sous 24 heures."
+          "text": "Environ 7 heures de baignades, de snorkeling et un déjeuner à bord, avec la possibilité de descendre à terre à Vernazza et Monterosso. Demandez un devis gratuit : Marco et Paola répondent sous 24 heures."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "Bateau privé ou partagé : que choisir aux Cinque Terre ?",
-      "a": "Pour la plupart des voyageurs, le privé. Le bateau est à vous : le parcours, les baignades et le rythme suivent votre groupe plutôt qu'un horaire fixe, et vous voyez les villages depuis la mer, sans la foule. Les excursions privées de Sea Runner accueillent jusqu'à 8 personnes, avec le capitaine Marco et Paola à bord."
+      "q": "Bateau privé ou partagé : que choisir pour les Cinque Terre ?",
+      "a": "Pour la plupart des voyageurs, le privé. L'itinéraire, les baignades et le rythme suivent votre groupe plutôt qu'un horaire fixe, et vous voyez les villages depuis la mer, loin de la foule. Les sorties privées de Sea Runner accueillent jusqu'à 8 personnes, avec le capitaine Marco et Paola."
     },
     {
-      "q": "Combien de personnes peut accueillir une excursion en bateau privé ?",
-      "a": "Cela dépend du bateau : demandez toujours. Chez Sea Runner, la limite est de 8 personnes, plus le capitaine Marco et Paola. L'excursion est entièrement privée, que vous soyez deux ou huit, et le tarif est pour tout le bateau, et non par personne."
+      "q": "Combien de personnes peut accueillir un bateau privé ?",
+      "a": "Cela dépend du bateau, demandez toujours. Chez Sea Runner, la limite est de 8 passagers, plus le capitaine Marco et Paola. La sortie est entièrement privée, que vous soyez deux ou huit, et le prix s'entend pour tout le bateau, pas par personne."
     },
     {
-      "q": "Le déjeuner fait-il partie d'une excursion privée en bateau aux Cinque Terre ?",
-      "a": "Cela varie selon les prestataires : renseignez-vous avant de réserver. Lors des journées complètes de Sea Runner, le déjeuner à bord avec des spécialités ligures fait toujours partie de la journée, avec des vins locaux et du prosecco. Les demi-journées et les couchers de soleil comprennent à la place un apéritif à l'italienne à bord."
+      "q": "Le déjeuner est-il compris dans une excursion privée aux Cinque Terre ?",
+      "a": "Cela varie selon l'opérateur, posez la question avant de réserver. Lors des sorties à la journée de Sea Runner, le déjeuner à bord aux spécialités ligures fait toujours partie de la journée, avec vins locaux et Prosecco. Les demi-journées et couchers de soleil comprennent un apéritif à bord."
     },
     {
-      "q": "Une excursion en bateau vaut-elle mieux que le ferry aux Cinque Terre ?",
-      "a": "Oui, si vous voulez vraiment vivre la côte. Les ferries publics se contentent de s'arrêter dans les villages selon un horaire fixe, sont souvent bondés et ne s'arrêtent jamais pour une baignade. Un bateau privé vous emmène dans des criques inaccessibles par la terre, vous permet de faire du snorkeling et de descendre à terre quand vous le décidez."
+      "q": "Le bateau privé vaut-il mieux que le ferry pour les Cinque Terre ?",
+      "a": "Oui, si vous voulez vraiment vivre la côte. Les ferries publics se contentent de s'arrêter aux villages selon un horaire fixe, sont souvent bondés et ne prévoient aucune baignade. Un bateau privé vous emmène dans des criques inaccessibles par la terre, pour nager et descendre à terre à votre guise."
     },
     {
-      "q": "Que devient une excursion en bateau si la mer est agitée ?",
-      "a": "Chaque prestataire a sa propre politique : renseignez-vous avant de réserver. Avec Sea Runner, le capitaine Marco suit les prévisions et prend la décision finale pour la sécurité. Si les conditions ne sont pas réunies, vous pouvez reporter à une autre date ou être remboursé intégralement, sans pénalité."
+      "q": "Que se passe-t-il si la mer est agitée ?",
+      "a": "Chaque opérateur a sa propre politique, renseignez-vous avant de réserver. Chez Sea Runner, le capitaine Marco suit la météo et prend la décision finale pour votre sécurité. Si les conditions ne sont pas réunies, vous pouvez reporter à une autre date ou être intégralement remboursé, sans pénalité."
     }
   ],
   "relatedTours": [

@@ -1,0 +1,78 @@
+/* ==========================================================================
+   GUIDE — stesso stile Apple del sito (src/apple.css): molle, vetro, pillole.
+   Contrasto >= 4,5:1, aree di tocco >= 44 px, "Riduci movimento" e "Riduci trasparenza".
+   ========================================================================== */
+
+/* superfici in vetro (riquadro "In breve", barra di prenotazione) */
+.sr-g-glass {
+  background: rgba(15, 23, 42, 0.72);
+  -webkit-backdrop-filter: blur(16px) saturate(170%);
+  backdrop-filter: blur(16px) saturate(170%);
+  border: 0.5px solid var(--sr-glass-border);
+  box-shadow: inset 0 1px 0 var(--sr-glass-highlight), 0 24px 60px -28px rgba(0, 0, 0, 0.8);
+}
+
+/* titoletti in SF (non nel serif dei titoli): "In breve", domande frequenti */
+:is(h2, h3).sr-g-label.sr-g-label { font-family: var(--sr-sans) !important; font-weight: 600; letter-spacing: 0; }
+h2.sr-g-label.sr-g-label { letter-spacing: 0.14em; }
+
+/* righe di pillole che scorrono in orizzontale (telefono) senza barra di scorrimento */
+.sr-g-chips { scrollbar-width: none; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; scroll-padding-inline: 16px; }
+.sr-g-chips::-webkit-scrollbar { display: none; }
+.sr-g-chips > * { scroll-snap-align: start; }
+.sr-g-chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 16px; border-radius: 999px;
+  background: rgba(30, 41, 59, 0.7);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  color: #e2e8f0; font-size: 14px; line-height: 1.2; white-space: nowrap;
+}
+.sr-g-chip:hover { background: rgba(51, 65, 85, 0.85); color: #fff; }
+.sr-g-chip:active { transform: scale(0.96); }
+.sr-g-chip[aria-pressed="true"] { background: #fbbf24; color: #020617; border-color: #fbbf24; font-weight: 600; }
+
+/* domande frequenti: elenco raggruppato come in Impostazioni di iOS; la freccia ruota con la molla */
+.sr-g-faq summary::-webkit-details-marker { display: none; }
+.sr-g-faq summary .lucide { transition: transform 520ms var(--sr-spring-bounce); }
+.sr-g-faq details[open] summary .lucide { transform: rotate(180deg); }
+.sr-g-faq details[open] > div { animation: sr-g-reveal 420ms var(--sr-ease-out) both; }
+@keyframes sr-g-reveal { from { opacity: 0; transform: translateY(-6px); } }
+
+/* barra di prenotazione in basso (solo telefono e tablet): sale come un pannello di iOS */
+.sr-g-bar {
+  position: fixed; left: 8px; right: 8px; z-index: 55;
+  bottom: calc(8px + env(safe-area-inset-bottom));
+  border-radius: 999px;
+  transform: translateY(calc(100% + 24px));
+  opacity: 0; visibility: hidden;
+  transition: transform 460ms var(--sr-ease-drawer), opacity 260ms var(--sr-ease-out), visibility 0s linear 460ms;
+}
+.sr-g-bar[data-show="true"] {
+  transform: none; opacity: 1; visibility: visible;
+  transition: transform 560ms var(--sr-spring), opacity 220ms var(--sr-ease-out), visibility 0s;
+}
+.sr-g-bar .sr-g-wa {
+  width: 44px; height: 44px; border-radius: 999px; flex-shrink: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--sr-whatsapp-text-bg); color: #fff;
+}
+.sr-g-bar .sr-g-wa:hover { background: var(--sr-whatsapp-text-bg-hover); }
+.sr-g-bar .sr-g-wa:active { transform: scale(0.92); }
+@media (min-width: 1024px) { .sr-g-bar { display: none; } }
+
+/* foto: angoli continui e fondo scuro mentre arrivano */
+.sr-g-photo { border-radius: var(--sr-radius-lg); overflow: hidden; isolation: isolate; background: #1e293b; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sr-g-bar, .sr-g-bar[data-show="true"] { transform: none; transition: opacity 200ms linear, visibility 0s linear 200ms; }
+  .sr-g-bar[data-show="true"] { transition: opacity 200ms linear, visibility 0s; }
+  .sr-g-faq details[open] > div { animation: none; }
+  .sr-g-faq summary .lucide { transition: none; }
+  .sr-g-chip:active { transform: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .sr-g-glass { -webkit-backdrop-filter: none; backdrop-filter: none; background: #0f172a; }
+}
+@media (prefers-contrast: more) {
+  .sr-g-glass, .sr-g-chip { border-color: #94a3b8; }
+}

@@ -5,20 +5,20 @@
   "title": "Quale giro in barca alle Cinque Terre scegliere?",
   "seoTitle": "Quale giro in barca alle Cinque Terre scegliere?",
   "metaDescription": "Mezza giornata, giornata intera, Golfo dei Poeti, Portofino, tramonto o su misura? Come scegliere il giro in barca privato alle Cinque Terre giusto per voi.",
-  "excerpt": "Sei tour privati in barca da La Spezia a confronto: durate, orari standard, percorsi, e quale scegliere per coppie, famiglie, crocieristi, amici e in ogni stagione.",
-  "readMinutes": 8,
+  "excerpt": "Sei tour privati in barca da La Spezia a confronto: durate, orari standard, percorsi e quale scegliere per coppie, famiglie, crocieristi, amici e ogni stagione.",
+  "readMinutes": 4,
   "updated": "2026-12-10",
   "heroImage": "half-day-v2",
   "heroAlt": "Giro in barca privato lungo la costa delle Cinque Terre, con un borgo colorato visto dal mare",
-  "quickAnswer": "Scegliete in base al tempo. Con 4 ore, la Mezza giornata (Cinque Terre o Golfo dei Poeti); per i cinque borghi con pranzo a bordo, il tour Cinque Terre di 7 ore; per le isole e Lerici, il Golfo dei Poeti; per la giornata più lunga, Portofino (10 ore). Il tramonto è per le coppie.",
+  "quickAnswer": "Dipende dal tempo che avete. Con 4 ore, la mezza giornata; per tutti e cinque i borghi e il pranzo a bordo, il tour Cinque Terre di 7 ore; per le isole e Lerici, il Golfo dei Poeti; per la giornata più lunga, Portofino. Le coppie amano il tramonto. Tutti privati: indicateci le date e vi consigliamo il migliore.",
   "keyFacts": [
     {
       "label": "Tour",
       "value": "Sei, tutti privati"
     },
     {
-      "label": "Durate",
-      "value": "Da 3 ore e mezza a 10 ore"
+      "label": "Durata",
+      "value": "Da 3,5 a 10 ore"
     },
     {
       "label": "Ospiti",
@@ -30,72 +30,55 @@
     }
   ],
   "intro": [
-    "Quasi tutti i messaggi che riceviamo cominciano allo stesso modo: \"Quale tour ci consigliate?\" La risposta onesta dipende da tre cose: quanto tempo avete, chi viene e cosa desiderate vedere di più dal mare.",
-    "Siamo il Capitano Marco e Paola. Questa guida mette a confronto i nostri sei tour, con orari standard e percorsi, e vi dice quale suggeriremmo a coppie, famiglie, crocieristi e gruppi di amici, mese per mese."
+    "Il tour giusto dipende da tre cose: quanto tempo avete, chi viene con voi e cosa volete vedere di più dal mare."
   ],
   "sections": [
     {
       "id": "six-tours-compared",
-      "h2": "Quali sono i sei tour in barca di Sea Runner e come si confrontano?",
+      "h2": "Quali sono i tour in barca di Sea Runner e come si confrontano?",
       "blocks": [
         {
           "type": "p",
-          "text": "Sono sei: tre giornate intere, una mezza giornata, un tour al tramonto e un tour su misura. Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso."
-        },
-        {
-          "type": "p",
-          "text": "Qualunque scegliate, il motivo per scegliere il mare è lo stesso. In stagione i treni sono spesso molto affollati e corrono in gran parte in galleria, i traghetti di linea fanno semplicemente tappa nei borghi con orari fissi, e i borghi stessi a mezzogiorno sono pieni. Da una barca tutta vostra vedete le Cinque Terre come sono nate per essere viste, dall'acqua, e fate il bagno in calette che da terra non si raggiungono."
+          "text": "Sea Runner organizza tour privati in barca da La Spezia con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso. In stagione i treni sono spesso affollatissimi, i traghetti si limitano a fermarsi nei borghi e a mezzogiorno i paesi sono pieni; da una barca tutta vostra vedete le Cinque Terre dal mare e fate il bagno in calette irraggiungibili da terra."
         },
         {
           "type": "table",
           "head": [
             "Tour",
             "Durata",
-            "Orari standard",
             "Ideale per"
           ],
           "rows": [
             [
               "[Mezza giornata](/booking/half-day)",
-              "4 ore",
-              "9:30–13:30, 14:00–18:00 o 17:00–21:00",
+              "4 ore: 9:30–13:30, 14:00–18:00 o 17:00–21:00",
               "Poco tempo, la maggior parte degli scali crociera, bambini piccoli"
             ],
             [
               "[Cinque Terre](/booking/cinque-terre)",
-              "7 ore",
-              "10:00–17:00",
+              "7 ore, 10:00–17:00",
               "Chi viene per la prima volta e vuole tutti e cinque i borghi"
             ],
             [
               "[Golfo dei Poeti](/booking/golfo-dei-poeti)",
-              "7 ore",
-              "10:00–17:00",
+              "7 ore, 10:00–17:00",
               "Isole, bagni, Lerici e Tellaro"
             ],
             [
               "[Portofino](/booking/portofino)",
-              "10 ore",
-              "9:00–19:00",
-              "La giornata più lunga: Portofino, San Fruttuoso e le Cinque Terre"
+              "10 ore, 9:00–19:00",
+              "Portofino, San Fruttuoso e le Cinque Terre"
             ],
             [
-              "[Tour al tramonto](/booking/sunset)",
-              "3 ore e mezza",
-              "17:30–21:00",
-              "Coppie, occasioni speciali, una serata dopo una giornata a terra"
-            ],
-            [
-              "[Su misura](/booking/tailored)",
-              "Flessibile",
-              "Concordati con voi",
-              "Orari particolari, occasioni speciali, chi torna"
+              "[Tramonto](/booking/sunset)",
+              "3,5 ore, 17:30–21:00",
+              "Coppie, occasioni speciali, una serata in mare"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Tutti gli orari sono indicativi e concordati con voi, e ogni percorso è un itinerario standard che può cambiare in base al meteo e ai vostri desideri. Le giornate intere comprendono il pranzo a bordo; la Mezza giornata e il tour al tramonto un aperitivo italiano. Bevande, attrezzatura da snorkeling e teli mare ci sono in ogni tour."
+          "text": "Gli orari sono indicativi e li concordiamo con voi; i percorsi possono cambiare in base al meteo. Le giornate intere includono il pranzo a bordo, la mezza giornata e il tramonto un aperitivo italiano. Bevande, attrezzatura da snorkeling e teli mare ci sono in ogni tour."
         }
       ]
     },
@@ -105,82 +88,34 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Scegliete la Mezza giornata. In 4 ore vedete bene un tratto di costa, con un bagno, invece di due di corsa. Scegliete voi la costa e la fascia: mattina, pomeriggio o sera."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Percorso Cinque Terre:** Portovenere, Riomaggiore, Manarola per lo snorkeling, poi Vernazza, con possibilità di scendere a terra. Non arriva a Corniglia né a Monterosso.",
-            "**Percorso Golfo dei Poeti:** Portovenere, la Palmaria per bagno e snorkeling, con la Grotta Azzurra, poi Lerici e Tellaro, il piccolo borgo sull'acqua."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Se avete la serata libera, il tour al tramonto di 3 ore e mezza è l'altra opzione breve, lungo le Cinque Terre fino a Manarola o nel golfo fino a Lerici. È meno dedicato al bagno e più alla luce; la nostra [guida al tramonto](/guides/sunset-boat-tour-la-spezia) spiega come scegliamo i tempi."
+          "text": "La mezza giornata: una costa vista bene, con un bagno, invece di due di corsa. Il percorso Cinque Terre tocca Portovenere, Riomaggiore, Manarola per lo snorkeling e poi Vernazza, con possibilità di scendere a terra. Il percorso Golfo dei Poeti passa da Portovenere, Palmaria per bagno e snorkeling, con la Grotta Azzurra, poi Lerici e Tellaro. Se avete libera la sera, il tramonto punta sull'ora dorata più che sul bagno."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Quattro ore, la costa la scegliete voi",
-          "text": "Cinque Terre o Golfo dei Poeti, di mattina, di pomeriggio o di sera, con aperitivo italiano a bordo. Diteci la vostra data e vi suggeriremo la fascia migliore."
+          "text": "Cinque Terre o Golfo dei Poeti, mattina, pomeriggio o sera, con aperitivo italiano a bordo. Indicateci la data e vi suggeriamo la fascia migliore."
         }
       ]
     },
     {
       "id": "by-who-you-are",
-      "h2": "Quale tour è adatto a coppie, famiglie, crocieristi e amici?",
+      "h2": "Quale tour per coppie, famiglie, crocieristi e amici?",
       "blocks": [
         {
-          "type": "p",
-          "text": "Ogni gruppo tende a scegliere un tour diverso, anche se nessuna di queste è una regola. Ecco cosa suggeriamo di solito quando ci dite chi viene."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Chi siete",
-            "Il nostro consiglio abituale",
-            "Perché"
-          ],
-          "rows": [
-            [
-              "Coppie",
-              "Tour al tramonto o Cinque Terre",
-              "Un aperitivo per due nell'ora dorata, o una lunga giornata con tutti e cinque i borghi"
-            ],
-            [
-              "Famiglie con bambini piccoli",
-              "Mezza giornata (mattina)",
-              "Meno tempo a bordo, un bagno dalla piattaforma, ombra sotto il bimini"
-            ],
-            [
-              "Famiglie con ragazzi",
-              "Golfo dei Poeti",
-              "Più soste per il bagno, le isole e un ritmo più lento"
-            ],
-            [
-              "Crocieristi",
-              "Mezza giornata, o Cinque Terre se la nave resta fino a sera",
-              "Punto d'incontro a 5 minuti a piedi dal terminal crociere; rientro ben prima dell'orario di rientro a bordo"
-            ],
-            [
-              "Gruppi di amici",
-              "Cinque Terre o Portofino",
-              "Una giornata intera da condividere, con pranzo a bordo e vini locali"
-            ]
+          "type": "list",
+          "items": [
+            "**Coppie:** il tramonto per un aperitivo nell'ora dorata, o le Cinque Terre per una lunga giornata insieme.",
+            "**Famiglie con bambini piccoli:** la mezza giornata del mattino, con l'ombra del tendalino e giubbotti salvagente per bambini a bordo.",
+            "**Famiglie con ragazzi:** il Golfo dei Poeti, con più soste per il bagno e un ritmo più lento.",
+            "**Crocieristi:** la mezza giornata, o le Cinque Terre se la nave resta fino a sera; vi aspettiamo a 5 minuti a piedi dal terminal e vi riportiamo con largo anticipo sul rientro a bordo.",
+            "**Gruppi di amici:** Cinque Terre o Portofino, una giornata intera con pranzo a bordo e vini locali."
           ]
-        },
-        {
-          "type": "p",
-          "text": "I crocieristi dovrebbero indicare nella richiesta l'orario di arrivo della nave e quello di rientro a bordo: vi suggeriremo il tour giusto. Anche il Golfo dei Poeti funziona bene, perché resta vicino al porto; per uno scalo breve o particolare, la risposta è il Su misura. La nostra [guida al porto crociere](/guides/la-spezia-cruise-port-cinque-terre) ha tutti i dettagli."
-        },
-        {
-          "type": "p",
-          "text": "Le famiglie troveranno altre idee nella nostra guida alle [Cinque Terre con i bambini](/guides/cinque-terre-with-kids). I bambini di ogni età sono i benvenuti, e a bordo abbiamo giubbotti di salvataggio per bambini."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Con bambini piccoli, scegliete la Mezza giornata del mattino. Presto il mare è spesso più calmo, e tornate in tempo per pranzo e pisolino prima del caldo del pomeriggio."
+          "text": "Con bambini piccoli scegliete la mezza giornata del mattino. Presto il mare è spesso più calmo, e siete di ritorno per il pranzo e il riposino prima del caldo del pomeriggio."
         }
       ]
     },
@@ -190,135 +125,47 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Scegliete le Cinque Terre se è la vostra prima visita; il Golfo dei Poeti se avete già visto i borghi o se vi interessa soprattutto fare il bagno. Entrambe le giornate intere durano circa 7 ore, con pranzo a bordo."
-        },
+          "text": "Le Cinque Terre se è la prima volta; il Golfo dei Poeti se i borghi li avete già visti o se per voi conta soprattutto il bagno. La giornata **Cinque Terre** va da Portovenere a Monesteroli per un primo bagno, poi Riomaggiore, Manarola, Corniglia, Vernazza e Monterosso, con possibilità di scendere a terra negli ultimi due. La giornata **Golfo dei Poeti** resta nel golfo che incantò Byron e Shelley: Portovenere, Palmaria, Tino e Tinetto, San Terenzo, Lerici e Tellaro."
+        }
+      ]
+    },
+    {
+      "id": "portofino-and-tailored",
+      "h2": "Quando vale la pena Portofino o un tour su misura?",
+      "blocks": [
         {
           "type": "p",
-          "text": "La giornata **[Cinque Terre](/booking/cinque-terre)** parte da Portovenere lungo la costa selvaggia fino a Monesteroli per un primo bagno, poi Riomaggiore, Manarola, Corniglia (l'unico borgo arroccato in cima alla scogliera), Vernazza e Monterosso, con possibilità di scendere a terra negli ultimi due."
-        },
-        {
-          "type": "p",
-          "text": "La giornata **[Golfo dei Poeti](/booking/golfo-dei-poeti)** resta nel golfo che incantò Byron e Shelley: Portovenere, Palmaria, Tino e Tinetto, poi San Terenzo, Lerici e Tellaro. È la scelta più rilassata, con distanze più brevi e più tempo in acqua. La nostra [guida a Portovenere](/guides/portovenere-boat-tour) descrive le isole una per una."
+          "text": "Scegliete Portofino quando avete una giornata intera libera e volete tutta la Riviera: San Fruttuoso, l'abbazia nella baia, una sosta per visitare Portofino, snorkeling nell'area marina protetta e le Cinque Terre al ritorno. Non lo proponiamo per uno scalo crociera. Scegliete il [tour su misura](/booking/tailored) per orari insoliti, una proposta o un anniversario, o un secondo giorno con noi: scegliete voi le mete e costruiamo la giornata intorno a voi."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Tutti e cinque i borghi dal mare",
-          "text": "Circa 7 ore lungo le Cinque Terre, con soste per il bagno, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso."
-        }
-      ]
-    },
-    {
-      "id": "portofino",
-      "h2": "Vale la pena la giornata a Portofino?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sì, se avete una giornata intera libera e volete vedere il più possibile della Riviera. Con circa 10 ore è il nostro tour più lungo."
-        },
-        {
-          "type": "p",
-          "text": "Il percorso risale la costa fino a San Fruttuoso, l'abbazia nella baia, per un bagno e una visita, poi Portofino per una sosta e la visita del borgo, snorkeling nella riserva marina e le Cinque Terre dal mare al rientro. È perfetto per gruppi di amici e coppie in cerca di una giornata unica del viaggio."
-        },
-        {
-          "type": "p",
-          "text": "Non lo suggeriamo per uno scalo crociera, né con bambini molto piccoli. La nostra guida a [Portofino in barca da La Spezia](/guides/portofino-by-boat-from-la-spezia) lo racconta in dettaglio."
-        }
-      ]
-    },
-    {
-      "id": "by-season",
-      "h2": "Quale tour funziona meglio in ogni stagione?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Ogni tour è disponibile per tutta la nostra stagione, da marzo a novembre, ma la scelta migliore cambia con la luce e la temperatura dell'acqua."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Stagione",
-            "Mare (media)",
-            "Cosa suggeriamo"
-          ],
-          "rows": [
-            [
-              "Marzo–maggio",
-              "Circa 14–18 °C",
-              "Giornate intere per i panorami; il bagno per i coraggiosi. Chiedeteci gli orari del tramonto."
-            ],
-            [
-              "Giugno–agosto",
-              "Circa 22–26 °C",
-              "Qualsiasi tour; Mezza giornata al mattino nelle settimane più calde; tour al tramonto nell'orario standard 17:30–21:00 (giugno–luglio)"
-            ],
-            [
-              "Settembre–ottobre",
-              "Circa 21–24 °C",
-              "Mare caldo, meno gente, tramonti anticipati: un ottimo periodo per qualsiasi tour"
-            ],
-            [
-              "Novembre",
-              "Circa 18 °C",
-              "Giornate più corte e aria più fresca; orari concordati con voi"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Fuori da giugno e luglio fissiamo la partenza del tour al tramonto in base al tramonto reale. Per una panoramica mese per mese, leggete [il periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
-        },
-        {
-          "type": "tip",
-          "title": "Il consiglio di Marco",
-          "text": "Prenotate la giornata in barca all'inizio del soggiorno. Se le previsioni non sono buone, decido io, e potete spostarvi a un altro giorno invece di perderlo. Altrimenti vi rimborsiamo per intero."
-        }
-      ]
-    },
-    {
-      "id": "tailored",
-      "h2": "Quando scegliere un tour su misura?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Scegliete il [Su misura](/booking/tailored) quando nessuno dei tour standard si adatta ai vostri orari o ai vostri programmi. Scegliete voi destinazioni, durata e attività, e noi costruiamo la giornata su di voi."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Uno scalo crociera breve o a orari insoliti.",
-            "Un'occasione speciale: una proposta, un anniversario, un compleanno. Leggete la nostra guida alla [proposta di matrimonio in barca privata alle Cinque Terre](/guides/private-boat-proposal-cinque-terre).",
-            "Un mix di coste, o una partenza da Portovenere o Lerici all'orario che preferite.",
-            "Un secondo giorno con noi, dopo aver visto il percorso classico."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "State ancora confrontando una barca privata con le alternative? Il nostro confronto tra [giri in barca privati e condivisi](/guides/private-vs-shared-boat-tour-cinque-terre) e la nostra guida su [perché il mare batte il treno](/guides/cinque-terre-boat-or-train) spiegano perché una giornata tutta vostra in mare è il modo migliore di vedere questa costa."
+          "text": "Circa 7 ore lungo le Cinque Terre, con soste per il bagno, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso. Richiedete un preventivo gratuito: rispondiamo entro 24 ore."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "Qual è il giro in barca migliore alle Cinque Terre per chi viene per la prima volta?",
-      "a": "Per una prima visita, il tour di giornata intera alle Cinque Terre è il più completo: circa 7 ore, tutti e cinque i borghi dal mare, soste per il bagno, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso. Con meno tempo, la Mezza giornata di 4 ore di Sea Runner tocca Riomaggiore, Manarola e Vernazza."
+      "q": "Qual è il giro in barca alle Cinque Terre migliore per chi viene la prima volta?",
+      "a": "Il tour di un'intera giornata alle Cinque Terre è il più completo: circa 7 ore, tutti e cinque i borghi dal mare, soste per il bagno, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso. Con meno tempo, la mezza giornata copre Riomaggiore, Manarola e Vernazza."
     },
     {
       "q": "Quanto dura un giro in barca privato alle Cinque Terre?",
-      "a": "I tour di Sea Runner vanno da circa 3 ore e mezza (tour al tramonto, 17:30–21:00 a giugno e luglio; negli altri periodi la partenza si concorda in base al tramonto) e 4 ore (Mezza giornata) a 7 ore (Cinque Terre o Golfo dei Poeti, 10:00–17:00) e 10 ore (Portofino, 9:00–19:00). Gli orari sono indicativi e concordati con ogni gruppo, e il tour Su misura ha una durata flessibile."
+      "a": "I tour di Sea Runner durano circa 3,5 ore (tramonto), 4 ore (mezza giornata), 7 ore (Cinque Terre o Golfo dei Poeti) e 10 ore (Portofino). Gli orari sono indicativi e si concordano con ogni gruppo, e il tour su misura ha una durata flessibile."
     },
     {
-      "q": "Qual è il giro in barca migliore per i crocieristi a La Spezia?",
-      "a": "Per la maggior parte degli scali, la Mezza giornata di 4 ore è la scelta più semplice. Se la nave resta fino a sera, funziona anche il tour di giornata intera alle Cinque Terre. Sea Runner incontra i crocieristi a 5 minuti a piedi dal terminal crociere, organizza la giornata in base all'orario di rientro a bordo e li riporta in porto con largo anticipo."
+      "q": "Quale giro in barca è migliore per i crocieristi a La Spezia?",
+      "a": "Per la maggior parte degli scali la mezza giornata di 4 ore è la scelta più semplice; se la nave resta fino a sera, anche la giornata intera alle Cinque Terre. Sea Runner incontra i crocieristi a 5 minuti a piedi dal terminal e li riporta con largo anticipo."
     },
     {
-      "q": "Basta una mezza giornata in barca per vedere le Cinque Terre?",
-      "a": "Basta per vedere bene una parte della costa. Il percorso Cinque Terre della Mezza giornata tocca Portovenere, Riomaggiore, Manarola e Vernazza in circa 4 ore, con un bagno e aperitivo a bordo. Per vedere anche Corniglia e Monterosso, scegliete il tour di giornata intera alle Cinque Terre di 7 ore."
+      "q": "Basta mezza giornata in barca per vedere le Cinque Terre?",
+      "a": "Basta per vedere bene una parte della costa. La mezza giornata tocca Portovenere, Riomaggiore, Manarola e Vernazza in circa 4 ore, con un bagno e un aperitivo a bordo. Per aggiungere Corniglia e Monterosso scegliete il tour di un'intera giornata, di 7 ore."
     },
     {
-      "q": "Quale tour di Sea Runner è più adatto alle coppie?",
-      "a": "Molte coppie scelgono il tour al tramonto: circa 3 ore e mezza con aperitivo italiano e vini locali a bordo mentre la costa si tinge d'ambra e di rosa. Per una giornata più lunga, il tour delle Cinque Terre comprende il pranzo a bordo. Ogni tour è privato, quindi a bordo ci siete solo voi due con l'equipaggio."
+      "q": "Quale tour di Sea Runner è migliore per le coppie?",
+      "a": "Molte coppie scelgono il tramonto: circa 3,5 ore con aperitivo italiano e vini locali mentre la costa si tinge d'ambra e di rosa. Per una giornata più lunga, il tour Cinque Terre include il pranzo a bordo. Ogni tour è privato: solo voi due e l'equipaggio."
     }
   ],
   "relatedTours": [

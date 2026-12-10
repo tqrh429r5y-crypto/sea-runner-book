@@ -14,8 +14,9 @@ const CROP_SIZES = {
   'seaside-beach': [536, 670], 'sunset-aperitif': [560, 700], 'tellaro': [536, 670], 'tino-lighthouse': [559, 699],
   'vernazza': [544, 680], 'village-cove': [540, 675],
 };
+import { LUCA_IMAGES, LUCA_HERO, LUCA_GALLERY } from './foto-luca.js';
 const crop = (name, alt, extra = {}) => ({ src: `/img/guides/${name}.webp`, w: CROP_SIZES[name][0], h: CROP_SIZES[name][1], ...extra, alt });
-export const GUIDE_IMAGES = {
+const BASE_IMAGES = {
   // pannelli ritagliati dai collage dei tour (536×670 circa)
   'vernazza': crop('vernazza', {
     en: 'Vernazza seen from above: the harbour, the breakwater and the colourful houses of the Cinque Terre',
@@ -125,6 +126,10 @@ export const GUIDE_IMAGES = {
   } },
 };
 
+// Foto vere di Luca (src/guides/foto-luca.js, generato da scripts/import-foto.mjs) PRIMA di tutte le altre:
+// quando una foto va scelta "da tutte" (planGuidePhotos) si pesca prima tra queste; i ritagli dei collage restano solo di riserva.
+export const GUIDE_IMAGES = { ...LUCA_IMAGES, ...BASE_IMAGES };
+
 // FOTO DI OGNI GUIDA (per slug inglese: vale anche per le traduzioni, tramite "translationOf").
 // Sostituisce il campo "heroImage" del JSON (che puntava ai collage dei tour).
 //   la-spezia-cruise-port-cinque-terre → vernazza            (il borgo che i crocieristi vogliono vedere)
@@ -138,7 +143,7 @@ export const GUIDE_IMAGES = {
 //   portofino-by-boat-from-la-spezia   → san-fruttuoso
 //   best-time-to-visit-cinque-terre    → manarola
 // Una guida non in elenco usa il suo "heroImage" (se è una foto vera), altrimenti boat-1.
-export const HERO_BY_SLUG = {
+const BASE_HERO = {
   'la-spezia-cruise-port-cinque-terre': 'vernazza',
   'portovenere-boat-tour': 'boat-1',
   'la-spezia-boat-tour': 'boat-3',
@@ -161,6 +166,8 @@ export const HERO_BY_SLUG = {
   'cinque-terre-in-spring': 'cinque-terre-aerial',
   'cinque-terre-in-october': 'gulf-cliffs',
 };
+// le foto di Luca (piano in catalogo.json) hanno la precedenza; senza piano resta la foto di prima
+export const HERO_BY_SLUG = { ...BASE_HERO, ...LUCA_HERO };
 
 export function guideImage(k) {
   return GUIDE_IMAGES[k] || GUIDE_IMAGES['boat-1'];
@@ -191,12 +198,13 @@ const isPortrait = (k) => guideImage(k).h > guideImage(k).w;
 // foto vere per i riquadri dei tour (dentro le guide e "tour collegati"), in ordine di preferenza:
 // si usa la prima non ancora usata nella pagina (vedi planGuidePhotos)
 export const TOUR_PHOTOS = {
-  'cinque-terre': ['vernazza', 'manarola', 'cinque-terre-cliffs', 'cinque-terre-aerial', 'riomaggiore', 'cinque-terre-harbour'],
-  'golfo-poeti': ['tellaro', 'gulf-cliffs', 'tino-lighthouse', 'portovenere-sunset', 'hidden-cove', 'village-cove'],
-  'portofino': ['san-fruttuoso', 'portofino-villa', 'portofino-coast'],
-  'half-day-choice': ['riomaggiore', 'cinque-terre-harbour', 'cinque-terre-cliffs', 'boat-3'],
-  'sunset': ['portovenere-sunset', 'tino-lighthouse', 'sunset-aperitif', 'sunset-table'],
-  'custom': ['hidden-cove', 'village-cove', 'seaside-beach', 'boat-3'],
+  // prima le foto vere di Luca, poi (di riserva) i ritagli dei collage
+  'cinque-terre': ['vernazza-from-sea', 'manarola-from-boat-guests', 'riomaggiore-turquoise-water', 'vernazza-castle-rocks', 'vernazza-from-boat-hardtop', 'riomaggiore-from-boat-guests', 'vernazza', 'manarola', 'cinque-terre-cliffs', 'cinque-terre-aerial', 'riomaggiore', 'cinque-terre-harbour'],
+  'golfo-poeti': ['portovenere-arpaia-rocks', 'tellaro-san-giorgio-church', 'lerici-castle-dusk', 'palmaria-cliff-grotto', 'fiascherino-cove-arch', 'tino-island-from-palmaria', 'tellaro', 'gulf-cliffs', 'tino-lighthouse', 'portovenere-sunset', 'hidden-cove', 'village-cove'],
+  'portofino': ['portofino-harbour-guest', 'cockpit-view-palmaria-cliffs', 'boat-helm-cockpit', 'san-fruttuoso', 'portofino-villa', 'portofino-coast'],
+  'half-day-choice': ['riomaggiore-from-boat-guests', 'vernazza-from-boat-hardtop', 'palmaria-swim-stop', 'coast-cliffs-from-bow', 'riomaggiore', 'cinque-terre-harbour', 'cinque-terre-cliffs', 'boat-3'],
+  'sunset': ['sunset-guests-hats', 'portovenere-sunset-wake', 'portovenere-san-pietro-dusk', 'sunset-from-bow-tino', 'sunset-champagne-on-board', 'portovenere-sunset', 'tino-lighthouse', 'sunset-aperitif', 'sunset-table'],
+  'custom': ['waterfall-turquoise-cove', 'palmaria-swim-stop', 'aperitivo-fruit-stern', 'fiascherino-rock-stack', 'hidden-cove', 'village-cove', 'seaside-beach', 'boat-3'],
 };
 export function tourPhotoKey(tourId, avoid) {
   const list = TOUR_PHOTOS[tourId] || ['boat-2'];
@@ -207,7 +215,7 @@ export function tourPhotoKey(tourId, avoid) {
 // Galleria di ogni guida (per slug inglese, vale anche per le traduzioni): foto messe tra un paragrafo e l'altro
 // (dopo il 2°, 4°, 6°... paragrafo). Mai la foto della guida; mai la stessa foto due volte nella pagina
 // (se una foto è già usata da un riquadro tour, si passa alla successiva; se finiscono, si pesca da tutte le altre).
-export const GALLERY_BY_SLUG = {
+const BASE_GALLERY = {
   'la-spezia-cruise-port-cinque-terre': ['cinque-terre-cliffs', 'boat-1', 'manarola', 'cinque-terre-harbour', 'tino-lighthouse'],
   'portovenere-boat-tour': ['portovenere-sunset', 'tino-lighthouse', 'gulf-cliffs', 'hidden-cove', 'boat-3'],
   'la-spezia-boat-tour': ['tellaro', 'portovenere-sunset', 'cinque-terre-cliffs', 'sunset-table', 'gulf-cliffs'],
@@ -229,6 +237,9 @@ export const GALLERY_BY_SLUG = {
   'cinque-terre-in-spring': ['manarola', 'boat-1', 'vernazza', 'gulf-cliffs', 'cinque-terre-cliffs'],
   'cinque-terre-in-october': ['cinque-terre-aerial', 'portovenere-sunset', 'vernazza', 'boat-3', 'tino-lighthouse'],
 };
+// galleria di Luca + (di riserva) la galleria di prima, senza doppioni
+export const GALLERY_BY_SLUG = Object.fromEntries([...new Set([...Object.keys(BASE_GALLERY), ...Object.keys(LUCA_GALLERY)])]
+  .map(slug => [slug, [...new Set([...(LUCA_GALLERY[slug] || []), ...(BASE_GALLERY[slug] || [])])]]));
 // impaginazione "da rivista": una foto larga, poi due foto verticali affiancate (computer), poi di nuovo larga...
 const SLOT_LAYOUTS = ['single', 'pair', 'single', 'single'];
 const MAX_SLOTS = 4;
@@ -249,7 +260,7 @@ export function planGuidePhotos({ enSlug, heroKey, sectionCount = 0, tourCtaIds 
     if (k) used.add(k);
     return k;
   };
-  const finalCta = take(['boat-2', 'boat-1']);
+  const finalCta = take(['boat-2', 'boat-1', 'boat-3']);
   const tourCta = tourCtaIds.map(id => take(TOUR_PHOTOS[id] || []));
   const gallery = GALLERY_BY_SLUG[enSlug] || [];
   const slots = [];
