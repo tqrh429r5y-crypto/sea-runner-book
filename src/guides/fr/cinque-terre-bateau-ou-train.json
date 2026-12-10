@@ -2,335 +2,220 @@
   "slug": "cinque-terre-bateau-ou-train",
   "translationOf": "cinque-terre-boat-or-train",
   "category": "Préparer son voyage",
-  "title": "Bateau, train, ferry ou à pied : comment visiter les Cinque Terre ?",
-  "seoTitle": "Cinque Terre : bateau, train ou randonnée ?",
-  "metaDescription": "Comment visiter les Cinque Terre ? Train, ferry, bateau privé ou sentier comparés : temps, budget, foule et vues, par un skipper qui dit quand le train gagne.",
-  "excerpt": "Train, ferry public, bateau privé ou sentier côtier : une comparaison honnête de la rapidité, du budget, de l'affluence et des vues, avec les meilleures combinaisons sur un à trois jours.",
-  "readMinutes": 10,
+  "title": "Pourquoi découvrir les Cinque Terre en bateau plutôt qu'en train",
+  "seoTitle": "Cinque Terre : bateau ou train ? La mer l'emporte",
+  "metaDescription": "Bateau ou train aux Cinque Terre ? Pourquoi un bateau privé bat trains bondés et ferries : les cinq villages vus de la mer, baignades et déjeuner à bord.",
+  "excerpt": "Bateau ou train ? Pourquoi la plus belle façon de découvrir les Cinque Terre, c'est depuis la mer, en bateau privé, avec baignades, déjeuner à bord et sans la foule.",
+  "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
-  "heroAlt": "La côte des Cinque Terre vue depuis la mer, la meilleure façon de voir les cinq villages d'un seul regard",
-  "quickAnswer": "Pour visiter les Cinque Terre, le mieux est de combiner. Le train est le plus rapide entre les villages (environ 20 minutes de La Spezia à Monterosso) ; le ferry, panoramique mais saisonnier, ne dessert pas Corniglia. Le bateau privé ajoute la vue depuis la mer et les baignades : beaucoup passent une journée en mer et une à terre.",
+  "heroAlt": "La côte des Cinque Terre vue depuis la mer, la meilleure façon de voir les cinq villages ensemble",
+  "quickAnswer": "Le bateau. Les trains sont souvent bondés et roulent surtout en tunnel : on ne voit presque rien de la côte. Les ferries publics, eux, se contentent de relier les villages. Un bateau privé vous montre les cinq villages depuis la mer, là où se trouve la vue célèbre, avec des baignades dans des criques tranquilles et le déjeuner à bord.",
   "keyFacts": [
     {
-      "label": "Train La Spezia–Monterosso",
-      "value": "Environ 20 minutes"
+      "label": "Plus belle vue des villages",
+      "value": "Depuis la mer"
     },
     {
-      "label": "Saison du ferry public (2026)",
-      "value": "28 mars – 1er novembre"
+      "label": "À bord",
+      "value": "Votre groupe seul, jusqu'à 8"
     },
     {
-      "label": "Village sans embarcadère",
-      "value": "Corniglia"
+      "label": "Journée complète",
+      "value": "Les cinq villages, environ 7 heures"
     },
     {
-      "label": "Bateau privé",
-      "value": "8 personnes max., votre groupe seul"
+      "label": "Inclus",
+      "value": "Déjeuner à bord, open bar, snorkeling"
     }
   ],
   "intro": [
-    "Cinq villages sur une portion escarpée de la côte ligure, une ligne de chemin de fer, un ferry saisonnier et un réseau de sentiers à flanc de falaise. La façon dont vous vous déplacez aux Cinque Terre (les « Cinq Terres ») façonne toute votre journée : ce que vous voyez, le temps passé à faire la queue et votre état de fatigue à l'heure du dîner.",
-    "Nous sommes le capitaine Marco et Paola. Nous emmenons nos hôtes le long de cette côte en bateau du printemps à l'automne, et voici une comparaison honnête : il y a des jours où le train l'emporte, et nous le dirons.",
-    "Si c'est surtout la foule qui vous préoccupe, plus que le moyen de transport, lisez notre guide complémentaire pour [visiter les Cinque Terre sans la foule](/guides/cinque-terre-without-crowds)."
+    "Cinq villages sur une portion escarpée de la côte ligure, et une question que tous les visiteurs se posent : bateau ou train ? La façon dont vous découvrez les Cinque Terre (les « Cinq Terres ») façonne toute votre journée : ce que vous voyez, le temps passé à faire la queue et votre humeur à l'heure du dîner.",
+    "Nous sommes le capitaine Marco et Paola, et nous emmenons nos hôtes le long de cette côte en bateau du printemps à l'automne. Notre réponse est simple, et ce guide explique pourquoi : les Cinque Terre ont été construites face à la mer, et c'est depuis la mer qu'il faut les voir."
   ],
   "sections": [
     {
-      "id": "comparatif",
-      "h2": "Bateau, train, ferry ou randonnée : que vaut chaque option ?",
+      "id": "boat-or-train",
+      "h2": "Bateau ou train : quel est le meilleur choix pour les Cinque Terre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Chaque option répond à un besoin différent. Le train vous déplace vite, le ferry et le bateau vous montrent la côte, et les sentiers vous font découvrir les terrasses. Voici comment elles se comparent sur ce qui compte le plus pour les visiteurs."
-        },
-        {
-          "type": "table",
-          "head": [
-            "",
-            "Budget",
-            "Rapidité entre les villages",
-            "Ce que vous voyez"
-          ],
-          "rows": [
-            [
-              "**Train**",
-              "Le plus bas. Une carte journalière couvre les trains régionaux en illimité",
-              "Le plus rapide : quelques minutes par trajet",
-              "Surtout des tunnels. Vous voyez les villages de l'intérieur"
-            ],
-            [
-              "**Ferry public**",
-              "Billet journée de gamme moyenne, vendu séparément de la Cinque Terre Card",
-              "Lent : plus de 2 heures de La Spezia à Monterosso",
-              "La côte depuis la mer, sur un pont partagé"
-            ],
-            [
-              "**Bateau privé**",
-              "Le plus élevé, mais le prix s'entend pour tout le bateau, pas par personne",
-              "À votre rythme : vous vous arrêtez où et quand vous voulez",
-              "Toute la côte, les criques et les baignades"
-            ],
-            [
-              "**Randonnée**",
-              "Bas : une Trekking Card pour les sentiers payants",
-              "Le plus lent : environ 1 h 30 à 2 h par tronçon ouvert",
-              "Terrasses, vignes et panoramas d'en haut"
-            ]
-          ]
-        },
-        {
-          "type": "table",
-          "head": [
-            "",
-            "Affluence",
-            "Risque météo",
-            "Saison (2026)"
-          ],
-          "rows": [
-            [
-              "**Train**",
-              "Quais bondés aux heures de pointe",
-              "Faible ; quelques interruptions programmées en hiver",
-              "Toute l'année. Cinque Terre Express du 14 mars au 1er novembre"
-            ],
-            [
-              "**Ferry public**",
-              "Jusqu'à 400 passagers environ par bateau",
-              "Escales supprimées ou traversées annulées par mer agitée",
-              "Service complet du 28 mars au 1er novembre"
-            ],
-            [
-              "**Bateau privé**",
-              "Votre groupe seulement, 8 personnes maximum",
-              "Dépend de la mer. Report ou remboursement si les conditions ne sont pas réunies",
-              "Sea Runner navigue de mars à novembre"
-            ],
-            [
-              "**Randonnée**",
-              "Plus chargé de la fin de matinée à la fin d'après-midi",
-              "Tous les sentiers ferment en cas d'alerte météo orange ou rouge",
-              "Toute l'année, sauf fermetures"
-            ]
-          ]
+          "text": "Le bateau. La voie ferrée a été construite pour relier les villages, pas pour les montrer : l'essentiel de la ligne passe à l'intérieur des falaises, si bien qu'entre deux villages on voit surtout les parois d'un tunnel. En saison, les trains sont souvent très bondés, on voyage debout, serrés les uns contre les autres, après une longue attente pour monter."
         },
         {
           "type": "p",
-          "text": "**En une phrase :** le train pour la rapidité et le budget, le ferry pour la vue sur la mer par temps calme, les sentiers pour le paysage, un bateau privé pour la côte à votre rythme."
-        }
-      ]
-    },
-    {
-      "id": "en-train",
-      "h2": "Le train est-il le meilleur moyen de se déplacer aux Cinque Terre ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Pour aller d'un village à l'autre, oui. La ligne dessert les cinq villages entre Levanto et La Spezia. Depuis La Spezia Centrale, il faut environ **10 minutes pour Riomaggiore** et environ **20 minutes pour Monterosso**, et les trajets entre villages sont encore plus courts."
+          "text": "Puis vous descendez dans un village où tout le monde descend aussi. Vers midi, les ruelles de Vernazza, Manarola et Monterosso sont à leur maximum d'affluence, et les vues célèbres, celles pour lesquelles vous êtes venus, deviennent difficiles à approcher."
         },
         {
           "type": "p",
-          "text": "En saison (du 14 mars au 1er novembre en 2026), le **Cinque Terre Express** ajoute des trains toutes les 30 minutes environ en plus du service régional normal. Un billet Express simple est valable 75 minutes, sans arrêt intermédiaire. L'alternative est la **Cinque Terre Train Card**, qui donne accès en illimité aux trains régionaux entre Levanto et La Spezia pour la journée."
-        },
-        {
-          "type": "p",
-          "text": "Les tarifs suivent un calendrier du Parc à code couleur (jours verts, jaunes et rouges) : le même billet coûte donc plus cher les jours d'affluence. Vérifiez les tarifs en vigueur sur le [site officiel de la Cinque Terre Card](https://card.parconazionale5terre.it/en) du Parc national avant de partir. Hors saison, seuls les trains régionaux classiques circulent, et moins souvent."
-        },
-        {
-          "type": "p",
-          "text": "Les inconvénients sont réels. La ligne passe en grande partie en tunnel : vous voyez très peu la côte. Les quais se remplissent aux heures de pointe : en avril 2025, la presse locale décrivait un « mur de touristes » attendant les trains. Et la gare de Corniglia se trouve en contrebas du village : l'escalier de la Lardarina compte 377 marches, sinon une petite navette monte depuis la gare."
+          "text": "Depuis l'eau, la même côte devient un autre monde. Les cinq villages apparaissent l'un après l'autre, chacun dans sa baie, avec les vignes en terrasses qui s'élèvent derrière eux. Entre eux, des falaises, des criques et des pans de côte que la plupart des visiteurs ne voient jamais."
         },
         {
           "type": "list",
           "items": [
-            "**Prenez le train si** vous avez un budget serré ou voyagez seul, s'il pleut, ou si vous voulez flâner dans les ruelles de plusieurs villages en une journée.",
-            "**C'est aussi le seul moyen pratique** de visiter Corniglia, car le village n'a pas de port. Depuis la gare, montez les marches ou prenez la navette ; la Cinque Terre Card du Parc couvre les bus des villages."
+            "**Vous voyez la côte, pas les tunnels.** Chaque minute entre deux villages fait partie du paysage.",
+            "**Ni queue ni trajet debout.** Votre place est sur le pont de votre propre bateau, au soleil ou sous le bimini.",
+            "**Vous vous baignez.** L'eau de cette côte est limpide et invitante, et nous nous arrêtons là où la terre ne mène pas.",
+            "**Vous choisissez quand descendre.** À Vernazza et Monterosso, vous avez la possibilité de descendre à terre, si vous le souhaitez et quand cela vous convient."
           ]
         }
       ]
     },
     {
-      "id": "en-ferry",
-      "h2": "Le ferry des Cinque Terre s'arrête-t-il dans les cinq villages ?",
+      "id": "view-from-the-sea",
+      "h2": "Pourquoi la vue depuis la mer est-elle la plus belle des Cinque Terre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Non. Le ferry public (ligne 02, exploitée par Navigazione Golfo dei Poeti) part de La Spezia depuis la **Passeggiata Morin** et dessert Portovenere, Riomaggiore, Manarola, Vernazza et Monterosso, ainsi que Lerici et Levanto. **Corniglia n'a pas d'embarcadère**, car le village est perché sur une falaise à environ 100 m au-dessus de la mer."
+          "text": "L'image que tout le monde connaît, ces maisons colorées empilées au-dessus d'un minuscule port, est prise depuis la mer. Manarola, Riomaggiore et Vernazza étaient des villages de pêcheurs, et elles regardent toujours l'eau : depuis un bateau, vous les voyez en entier, telles qu'elles ont été pensées."
         },
         {
           "type": "p",
-          "text": "Le service complet a fonctionné **du 28 mars au 1er novembre en 2026**. Un « Cinque Terre Trip » réduit circule en mars et de début novembre au 8 décembre. Consultez le [calendrier de service de l'exploitant](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) pour l'année en cours."
+          "text": "La mer ouvre aussi des lieux inaccessibles autrement. **Monesteroli** ne se rejoint à pied que par un escalier de plus de 1 200 marches ; en bateau, c'est notre premier arrêt baignade, au pied de la côte sauvage de Campiglia. La plage de **Guvano** ne s'admire que depuis l'eau, puisqu'il est interdit d'y accoster. Et **Corniglia**, le seul village perché au sommet de la falaise, n'a pas de port : depuis la mer, vous la voyez dressée sur son rocher, au-dessus des vignes."
         },
         {
           "type": "p",
-          "text": "Ce n'est pas une option rapide. De La Spezia à Monterosso, il faut **plus de deux heures**, car le bateau fait le détour par Portovenere. Les bateaux transportent jusqu'à 400 passagers environ, et par mer agitée certaines escales sont supprimées ou les traversées annulées ; l'exploitant publie des mises à jour chaque jour dès 8 h."
-        },
-        {
-          "type": "p",
-          "text": "Les billets de ferry sont vendus séparément de la Cinque Terre Card. **Le ferry est un bon choix** par temps calme si vous voulez la vue depuis la mer avec un budget modeste et que la partager ne vous dérange pas."
+          "text": "Pour découvrir de plus près les criques et les coins de baignade du parcours, lisez notre guide des [plages des Cinque Terre en bateau](/guides/cinque-terre-beaches-by-boat)."
         }
       ]
     },
     {
-      "id": "en-bateau-prive",
-      "h2": "Une excursion en bateau privé aux Cinque Terre vaut-elle le coup ?",
+      "id": "a-day-on-board",
+      "h2": "À quoi ressemble une journée aux Cinque Terre sur notre bateau ?",
       "blocks": [
         {
           "type": "p",
-          "text": "L'image que tout le monde connaît, des maisons colorées empilées au-dessus d'un minuscule port, est prise depuis la mer. Le bateau est aussi le seul moyen pratique de voir certaines parties de cette côte : **Monesteroli** n'est accessible par la terre que par un escalier de plus de 1 200 marches, et la plage de **Guvano** ne se voit que depuis l'eau, car il est interdit d'y débarquer."
+          "text": "Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola, pour 8 personnes au maximum : un seul groupe à bord, jamais d'inconnus, avec une note de 5,0 sur Google attribuée par plus de 100 clients. Notre bateau, le Sea Runner II, est un Jeanneau Cap Camarat 9.0 WA haut de gamme, avec toilettes, douche d'eau douce et un bimini qui ombrage tout le pont arrière."
         },
         {
           "type": "p",
-          "text": "Sea Runner est une société d'excursions privées en bateau basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 personnes maximum : un seul groupe à bord, jamais d'inconnus, et une note de 5,0 sur Google attribuée par plus de 100 clients. Notre bateau, le Sea Runner II, est un Jeanneau Cap Camarat 9.0 WA avec toilettes, douche d'eau douce et bimini pour l'ombre. Nous disposons de toutes les autorisations officielles nécessaires pour naviguer et mouiller dans l'Aire marine protégée des Cinque Terre."
-        },
-        {
-          "type": "p",
-          "text": "Notre [excursion privée en bateau aux Cinque Terre](/booking/cinque-terre) à la journée dure environ 7 heures (à titre indicatif, de 10 h à 17 h) et suit cet itinéraire :"
+          "text": "Notre [excursion privée d'une journée aux Cinque Terre](/booking/cinque-terre) dure environ 7 heures (à titre indicatif de 10 h à 17 h, horaires flexibles) et suit ce parcours :"
         },
         {
           "type": "steps",
           "items": [
-            "**Départ** du point de rendez-vous de votre choix : Porto Mirabello à La Spezia, près du terminal de croisière, Portovenere, Lerici ou un autre point sur demande.",
-            "**Portovenere** : croisière panoramique le long du village.",
-            "**Monesteroli et Campiglia** : une côte sauvage et la première baignade.",
+            "**Prise en charge** au point de rendez-vous de votre choix.",
+            "**Portovenere** : passage panoramique le long du village.",
+            "**Monesteroli et Campiglia** : côte sauvage et première baignade.",
             "**Riomaggiore**, le premier des cinq villages.",
             "**Manarola** : snorkeling dans des eaux cristallines.",
             "**Corniglia**, le seul village perché au sommet de la falaise, vu depuis la mer.",
             "**Vernazza** : pause déjeuner à bord, avec possibilité de descendre à terre.",
-            "**Monterosso** : possibilité de descendre à terre, dernière étape, puis retour au point de départ."
+            "**Monterosso** : possibilité de descendre à terre, dernier arrêt, puis retour au point de départ."
           ]
         },
         {
           "type": "p",
-          "text": "Il s'agit de l'itinéraire standard ; il peut varier selon la météo et vos envies. Le déjeuner à bord aux spécialités ligures, les boissons (eau, sodas, bière, vins locaux et Prosecco), l'équipement de snorkeling et les serviettes font toujours partie de la journée."
+          "text": "C'est l'itinéraire type ; il peut varier selon la météo et vos envies, car nous construisons la journée autour de vous. Le déjeuner à bord avec des spécialités ligures, l'open bar (eau, sodas, bière, vins locaux et prosecco), l'équipement de snorkeling et les serviettes font toujours partie de la journée."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Les cinq villages depuis la mer",
-          "text": "Baignades, déjeuner à bord et possibilité de descendre à terre à Vernazza et à Monterosso, sans personne d'autre à bord. Demandez un devis gratuit : Marco et Paola répondent sous 24 heures."
-        },
-        {
-          "type": "p",
-          "text": "**Quand un bateau privé ne vaut pas le coup.** Si vous voulez passer toute la journée à flâner dans les ruelles, le train vous servira mieux. Si vous voyagez seul avec un budget serré, un bateau dont le prix s'entend pour tout le groupe est surtout intéressant de deux à huit personnes. Et si la mer est agitée, Marco vous le dira : nous reportons à une autre date ou vous remboursons intégralement, sans pénalité."
+          "text": "Baignades, déjeuner à bord et possibilité de descendre à terre à Vernazza et Monterosso, sans personne d'autre à bord. Demandez un devis gratuit : Marco et Paola vous répondent sous 24 heures."
         }
       ]
     },
     {
-      "id": "a-pied",
-      "h2": "Peut-on randonner d'un village à l'autre aux Cinque Terre ?",
+      "id": "private-boat-or-ferry",
+      "h2": "Pourquoi un bateau privé plutôt qu'un ferry public ?",
       "blocks": [
         {
           "type": "p",
-          "text": "En partie. Le sentier côtier, le **Sentiero Azzurro**, relie les villages, mais tous les tronçons ne sont pas ouverts. Voici la situation fin novembre 2026 :"
-        },
-        {
-          "type": "table",
-          "head": [
-            "Tronçon",
-            "État",
-            "Distance et durée"
-          ],
-          "rows": [
-            [
-              "Riomaggiore → Manarola (Via dell'Amore)",
-              "Ouvert, **dans un seul sens**, avec un créneau de 30 minutes réservé, vendu avec une Cinque Terre Card",
-              "Environ 1 km, 25 min"
-            ],
-            [
-              "Manarola → Corniglia",
-              "**Fermé** à cause des glissements de terrain",
-              "—"
-            ],
-            [
-              "Corniglia → Vernazza",
-              "Ouvert",
-              "4,1 km, environ 1 h 30"
-            ],
-            [
-              "Vernazza ↔ Monterosso",
-              "Ouvert ; **sens unique Monterosso → Vernazza de 9 h à 14 h** les jours de pointe",
-              "3,7 km, environ 2 h"
-            ]
-          ]
+          "text": "Le ferry public offre un aperçu de la côte, mais c'est une navette, pas une journée en mer. Il se contente de s'arrêter dans les villages selon un horaire fixe, avec un pont bondé, sans baignade et sans le temps de s'attarder là où la côte est la plus belle. Et il vous dépose dans les mêmes ports encombrés que tout le monde."
         },
         {
           "type": "p",
-          "text": "Les sentiers payants nécessitent une Cinque Terre Trekking Card, et une alerte météo orange ou rouge les ferme tous. Le créneau de la Via dell'Amore se réserve sur son site officiel, [viadellamore.info](https://www.viadellamore.info/en/method-of-use). L'état des sentiers change au cours de l'année : consultez le [site du Parc national des Cinque Terre](https://www.parconazionale5terre.it) avant de partir."
-        },
-        {
-          "type": "p",
-          "text": "**Randonnez si** vous êtes en assez bonne forme et que vous venez au printemps ou à l'automne. Partez tôt : les sentiers sont les plus fréquentés de la fin de matinée à la fin d'après-midi, aux mêmes heures que les villages."
-        }
-      ]
-    },
-    {
-      "id": "meilleure-combinaison",
-      "h2": "Quelle combinaison choisir pour 1, 2 ou 3 jours ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Beaucoup de visiteurs combinent les moyens de transport. Ces formules fonctionnent bien."
+          "text": "Sur un bateau privé, la côte est à vous. Le parcours s'adapte à vous : plus de baignades, une pause plus longue dans une crique qui vous plaît, un passage plus lent sous Corniglia pour les photos, ou la visite d'un village quand ses ruelles sont plus calmes. Pas d'inconnus à bord : seulement vous, les personnes que vous avez choisies, le capitaine Marco et Paola."
         },
         {
           "type": "list",
           "items": [
-            "**Un jour.** Soit une journée complète en mer (les cinq villages, baignades, déjeuner à bord), soit une [excursion privée en bateau d'une demi-journée](/booking/half-day) le matin, puis le train l'après-midi pour flâner dans un ou deux villages. Vous arrivez en croisière ? Notre [guide escale à La Spezia](/guides/la-spezia-cruise-port-cinque-terre) explique comment tout caler selon votre heure de retour à bord.",
-            "**Deux jours.** Le premier jour en mer. Le second en train et à pied : marchez de Monterosso à Vernazza le matin, prenez le train jusqu'à Corniglia, terminez à Manarola ou à Riomaggiore pour le dîner.",
-            "**Trois jours.** Ajoutez une journée dans le Golfe des Poètes (Golfo dei Poeti) : Portovenere, aussi écrit Porto Venere, les îles de Palmaria et du Tino, Lerici et Tellaro."
+            "**Baignade et snorkeling** dans des criques inaccessibles par la terre, directement depuis la plateforme de bain.",
+            "**Déjeuner à bord** lors de la journée complète, offert par Marco et Paola, avec du vin local.",
+            "**De l'ombre, des toilettes et une douche d'eau douce**, pour une journée confortable du début à la fin.",
+            "**Un tarif pour tout le bateau**, et non par personne, ce qui rend la journée privée particulièrement intéressante pour les familles et les groupes d'amis."
           ]
-        },
-        {
-          "type": "tip",
-          "title": "Le conseil de Marco",
-          "text": "Si vous n'avez qu'une demi-journée pour la mer, choisissez le créneau du matin (9 h 30–13 h 30). Vous découvrez la côte avant que les villages ne se remplissent, et l'après-midi, quand ils sont les plus animés, vous pouvez choisir tranquillement celui qui mérite une visite à pied."
-        },
-        {
-          "type": "p",
-          "text": "Vous séjournez à Florence, Pise ou Lucques ? La même logique fonctionne pour une longue excursion à la journée : consultez notre guide [Cinque Terre depuis la Toscane](/guides/cinque-terre-day-trip-from-tuscany). Nous pouvons organiser votre transfert avec des sociétés de transport locales de confiance avec lesquelles nous travaillons régulièrement."
         }
       ]
     },
     {
-      "id": "saison",
-      "h2": "La saison change-t-elle la donne ?",
+      "id": "avoid-the-crowds",
+      "h2": "Comment le bateau vous aide-t-il à éviter la foule ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, beaucoup. De mi-mars à début novembre, toutes les options sont disponibles : trains supplémentaires, service complet du ferry et nos sorties en bateau. En hiver, l'Express et le service complet du ferry s'arrêtent, les trains sont moins nombreux et les tempêtes peuvent fermer les sentiers sans préavis."
+          "text": "Aux Cinque Terre, la foule se concentre aux mêmes endroits et aux mêmes heures : les trains, les ports et les ruelles des villages, de la fin de matinée à la fin d'après-midi. Le bateau vous fait sortir de ce rythme. Pendant que les villages sont au plus fort de l'affluence, vous nagez dans une crique ou vous déjeunez au mouillage, la côte devant vous."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Dites-nous quel village vous tenez le plus à parcourir, et nous organiserons la journée pour que vous le voyiez depuis la mer sous son meilleur jour, avec la possibilité de descendre à terre au moment qui vous convient. Les plus beaux moments de la journée se trouvent souvent entre les deux, au mouillage, moteurs coupés."
         },
         {
           "type": "p",
-          "text": "La mer change aussi. Avec 22 à 26 °C environ de juin à septembre, les baignades sont le temps fort d'une journée en bateau ; au printemps et en fin d'automne, la côte est plus calme mais l'eau plus fraîche. Notre guide mois par mois sur la [meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre) contient le tableau complet."
+          "text": "Notre guide complémentaire donne d'autres idées pour profiter des [Cinque Terre sans la foule](/guides/cinque-terre-without-crowds)."
+        }
+      ]
+    },
+    {
+      "id": "getting-on-board",
+      "h2": "Où commence la journée ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Inutile de jongler avec les correspondances ou les transferts bondés pour rejoindre la côte : la journée commence sur le bateau. Notre point de rendez-vous habituel est **Porto Mirabello**, à La Spezia, avec **2 places de parking gratuites à côté du bateau**. Nous retrouvons aussi nos hôtes **à 5 minutes à pied du terminal de croisière**, à **Portovenere** et à **Lerici**, ainsi qu'en d'autres points sur demande."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Vous arrivez en croisière ?** Nous organisons la journée en fonction de votre heure de retour à bord. Consultez notre [guide du port de croisière de La Spezia](/guides/la-spezia-cruise-port-cinque-terre) et notre [page excursion pour croisiéristes](/shore-excursion).",
+            "**Vous séjournez à Florence, Pise, Lucques ou en Versilia ?** Nous organisons le transfert avec des sociétés de transport locales de confiance avec lesquelles nous travaillons régulièrement. Lisez notre guide des [Cinque Terre depuis la Toscane](/guides/cinque-terre-day-trip-from-tuscany)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "which-tour",
+      "h2": "Journée, demi-journée ou coucher de soleil : quelle excursion vous correspond ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La journée complète vous montre les cinq villages. Si vous avez moins de temps, notre [demi-journée](/booking/half-day) dure environ 4 heures, le matin, l'après-midi ou en soirée, vers Riomaggiore, Manarola et Vernazza, avec un apéritif à l'italienne à bord. L'[excursion au coucher du soleil](/booking/sunset) vous offre la côte à l'heure dorée, et l'[excursion dans le Golfe des Poètes](/booking/golfo-dei-poeti) vous emmène à Portovenere, Palmaria, Lerici et Tellaro."
+        },
+        {
+          "type": "p",
+          "text": "Nous naviguons de mars à novembre. De juin à septembre, la mer est chaude et les baignades sont le temps fort ; au printemps et en automne, la côte est plus calme et la lumière plus douce. Notre guide mois par mois de la [meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre) vous aide à choisir."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Peu de temps ? Une demi-journée en mer",
-          "text": "Quatre heures le matin, l'après-midi ou le soir, Cinque Terre ou Golfo dei Poeti, avec un apéritif italien à bord. À combiner avec le train pour le reste de la journée."
+          "text": "Quatre heures le matin, l'après-midi ou en soirée, Cinque Terre ou Golfe des Poètes, avec un apéritif à l'italienne à bord. Indiquez-nous votre date et nous vous suggérerons le meilleur créneau."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "Vaut-il mieux visiter les Cinque Terre en train ou en bateau ?",
-      "a": "Tout dépend de ce que vous recherchez. Le train est plus rapide et moins cher pour passer d'un village à l'autre, mais la ligne passe surtout en tunnel. Le bateau vous montre la côte, les villages depuis la mer et des lieux comme Monesteroli, difficiles d'accès par la terre, et vous permet de vous baigner. Beaucoup de visiteurs passent une journée en mer et une autre en train et à pied."
+      "q": "Vaut-il mieux découvrir les Cinque Terre en train ou en bateau ?",
+      "a": "En bateau. La voie ferrée passe surtout en tunnel et les trains sont souvent très bondés en saison : on voit peu de la côte. En bateau, vous voyez les cinq villages depuis la mer, la vue qui les a rendus célèbres, et vous vous baignez dans des criques inaccessibles par la terre."
     },
     {
-      "q": "La Cinque Terre Card vaut-elle le coup ?",
-      "a": "La Train Card est intéressante si vous prévoyez plusieurs trajets en train dans la journée, car elle donne accès en illimité aux trains régionaux entre Levanto et La Spezia. La Trekking Card couvre les sentiers payants, les bus des villages, les toilettes du Parc et le Wi-Fi. Le créneau de la Via dell'Amore n'est vendu qu'avec une Cinque Terre Card. Les tarifs varient selon les jours verts, jaunes et rouges : vérifiez-les avant de partir."
+      "q": "Peut-on voir les cinq villages des Cinque Terre en bateau en une journée ?",
+      "a": "Oui. L'excursion d'une journée de Sea Runner au départ de La Spezia dure environ 7 heures et longe les cinq villages, avec baignades, snorkeling, déjeuner à bord et possibilité de descendre à terre à Vernazza et Monterosso. Corniglia est perchée sur sa falaise : c'est depuis la mer qu'on la voit le mieux."
     },
     {
-      "q": "Le ferry s'arrête-t-il dans les cinq villages ?",
-      "a": "Non. Le ferry public au départ de La Spezia dessert Riomaggiore, Manarola, Vernazza et Monterosso, ainsi que Portovenere, Lerici et Levanto. Corniglia n'a pas d'embarcadère, car le village est perché sur une falaise à environ 100 m au-dessus de la mer. Pour visiter Corniglia, prenez le train et montez les marches depuis la gare, ou admirez-le depuis la mer lors d'une excursion en bateau."
+      "q": "Un bateau privé vaut-il mieux que le ferry public ?",
+      "a": "Pour la plupart des visiteurs, oui. Le ferry public se contente de s'arrêter dans les villages selon un horaire fixe, avec un pont bondé et sans baignade. Un bateau privé est réservé à votre groupe, jusqu'à 8 personnes, avec un parcours adapté à vous, des baignades, un open bar et le déjeuner ou l'apéritif à bord."
     },
     {
-      "q": "Peut-on visiter les cinq villages en une journée ?",
-      "a": "Oui. En train, vous pouvez vous arrêter dans les cinq lors d'une longue journée, en passant une heure ou deux dans chacun. Lors d'une excursion privée en bateau à la journée depuis La Spezia, vous voyez les cinq depuis la mer en 7 heures environ, avec baignades, déjeuner à bord et possibilité de descendre à terre à Vernazza et à Monterosso."
+      "q": "Peut-on descendre dans les villages pendant une excursion en bateau ?",
+      "a": "Oui, si vous le souhaitez. Lors de la journée complète aux Cinque Terre, vous avez la possibilité de descendre à terre à Vernazza et Monterosso, et lors de la demi-journée Cinque Terre à Vernazza. Beaucoup de nos hôtes préfèrent passer les heures les plus chargées en mer et visiter un village quand cela leur convient."
     },
     {
-      "q": "Les ferries circulent-ils en hiver ou par mauvais temps ?",
-      "a": "Le service complet du ferry public fonctionne de fin mars au 1er novembre (dates 2026), avec un service réduit en mars et jusqu'au 8 décembre. Par mer agitée, des escales sont supprimées ou des traversées annulées, avec des mises à jour publiées dès 8 h. Les excursions en bateau privé dépendent aussi de la mer : Sea Runner reporte la sortie ou rembourse intégralement si les conditions ne sont pas réunies."
+      "q": "Que se passe-t-il si la mer est agitée le jour de l'excursion ?",
+      "a": "Le capitaine Marco suit les prévisions avec une grande attention et prend la décision finale. Si les conditions ne sont pas réunies, nous reportons à une autre date qui vous convient ou nous vous remboursons intégralement, sans pénalité. Bien souvent, le parcours peut aussi s'adapter à la mer, par exemple vers le Golfe des Poètes, plus abrité."
     }
   ],
   "relatedTours": [

@@ -5,7 +5,7 @@
 // scritte grandi ("Full day Tour..."): sembrano pubblicità, quindi NON si usano nelle guide.
 // I singoli pannelli dei collage sono stati ritagliati (senza scritte né bordi) in public/img/guides/*.webp, formato 4:5.
 // pos = punto della foto da tenere al centro quando viene tagliata (object-position);
-// caption = didascalia sotto la foto grande (nomi di luoghi: uguali in tutte le lingue); alt per lingua.
+// caption = didascalia sotto la foto (nomi di luoghi: testo unico; altrimenti { en, it, fr }: vedi imageCaption); alt per lingua.
 // misure reali dei file ritagliati (per width/height: niente salti di pagina)
 const CROP_SIZES = {
   'cinque-terre-aerial': [544, 680], 'cinque-terre-cliffs': [536, 670], 'cinque-terre-harbour': [547, 684],
@@ -51,17 +51,17 @@ export const GUIDE_IMAGES = {
     en: 'A narrow, quiet cove with clear water between green cliffs on the Ligurian coast',
     it: 'Una caletta stretta e tranquilla con acqua limpida tra scogliere verdi sulla costa ligure',
     fr: 'Une crique étroite et tranquille à l’eau claire entre des falaises vertes, sur la côte ligure',
-  }, { pos: '50% 55%' }),
+  }, { caption: { en: 'Ligurian coast', it: 'Costa ligure', fr: 'Côte ligure' }, pos: '50% 55%' }),
   'village-cove': crop('village-cove', {
     en: 'A colourful Ligurian village above a small beach and turquoise bay',
     it: 'Un borgo ligure colorato sopra una piccola spiaggia e una baia turchese',
     fr: 'Un village ligure coloré au-dessus d’une petite plage et d’une baie turquoise',
-  }, { pos: '50% 45%' }),
+  }, { caption: { en: 'Ligurian coast', it: 'Costa ligure', fr: 'Côte ligure' }, pos: '50% 45%' }),
   'seaside-beach': crop('seaside-beach', {
     en: 'A busy village beach with colourful umbrellas and clear shallow water on the Ligurian coast',
     it: 'Una spiaggia di paese con ombrelloni colorati e acqua bassa e limpida sulla costa ligure',
     fr: 'Une plage de village avec des parasols colorés et une eau claire, sur la côte ligure',
-  }, { pos: '50% 50%' }),
+  }, { caption: { en: 'Swimming in Liguria', it: 'Un bagno in Liguria', fr: 'Baignade en Ligurie' }, pos: '50% 50%' }),
   'tellaro': crop('tellaro', {
     en: 'The pink bell tower of the church of San Giorgio in Tellaro above the sea at dusk',
     it: 'Il campanile rosa della chiesa di San Giorgio a Tellaro sul mare, al tramonto',
@@ -71,7 +71,7 @@ export const GUIDE_IMAGES = {
     en: 'Sheer limestone cliffs dropping into deep blue water in the Gulf of Poets, seen from a boat',
     it: 'Scogliere di calcare a picco sul mare blu nel Golfo dei Poeti, viste dalla barca',
     fr: 'Falaises calcaires plongeant dans une eau bleu profond, golfe des Poètes, vues du bateau',
-  }, { pos: '60% 50%' }),
+  }, { caption: { en: 'Gulf of Poets', it: 'Golfo dei Poeti', fr: 'Golfe des Poètes' }, pos: '60% 50%' }),
   'san-fruttuoso': crop('san-fruttuoso', {
     en: 'San Fruttuoso: the Doria tower, the abbey and the small beach in their cove near Portofino',
     it: 'San Fruttuoso: la torre dei Doria, l’abbazia e la piccola spiaggia nella baia vicino a Portofino',
@@ -96,7 +96,7 @@ export const GUIDE_IMAGES = {
     en: 'Aperitif on board at sunset, with two glasses and the coast on the horizon',
     it: 'Aperitivo a bordo al tramonto, con due calici e la costa all’orizzonte',
     fr: 'Apéritif à bord au coucher du soleil, deux verres et la côte à l’horizon',
-  }, { pos: '50% 40%' }),
+  }, { caption: { en: 'Aperitif on board', it: 'Aperitivo a bordo', fr: 'Apéritif à bord' }, pos: '50% 40%' }),
   'tino-lighthouse': crop('tino-lighthouse', {
     en: 'The lighthouse of Tino island at dusk, seen from the sea in the Gulf of Poets',
     it: 'Il faro dell’isola del Tino al crepuscolo, visto dal mare nel Golfo dei Poeti',
@@ -108,17 +108,17 @@ export const GUIDE_IMAGES = {
     it: 'Sea Runner, barca privata Cap Camarat 9.0 WA, sotto le scogliere e il faro del Golfo dei Poeti',
     fr: 'Sea Runner, bateau privé Cap Camarat 9.0 WA, sous les falaises et le phare du golfe des Poètes',
   } },
-  'boat-2': { src: '/boat-2.webp', w: 1877, h: 1251, pos: '45% 50%', alt: {
+  'boat-2': { src: '/boat-2.webp', w: 1877, h: 1251, caption: 'Sea Runner', pos: '45% 50%', alt: {
     en: 'Sea Runner private boat cruising at speed on the deep blue sea',
     it: 'La barca privata Sea Runner in navigazione sul mare blu',
     fr: 'Le bateau privé Sea Runner naviguant sur la mer bleue',
   } },
-  'boat-3': { src: '/boat-3.webp', small: '/img/guides/boat-3-800.webp', smallW: 800, w: 1319, h: 1668, pos: '50% 45%', alt: {
+  'boat-3': { src: '/boat-3.webp', small: '/img/guides/boat-3-800.webp', smallW: 800, w: 1319, h: 1668, caption: { en: 'Sea Runner · on board', it: 'Sea Runner · a bordo', fr: 'Sea Runner · à bord' }, pos: '50% 45%', alt: {
     en: 'Sea Runner private boat seen from above, with its sun pad and table, sailing on calm water',
     it: 'La barca privata Sea Runner vista dall’alto, con prendisole e tavolo, in navigazione sul mare calmo',
     fr: 'Le bateau privé Sea Runner vu d’en haut, avec son bain de soleil et sa table, sur une mer calme',
   } },
-  'sunset-table': { src: '/sunset-table.webp', small: '/img/guides/sunset-table-1000.webp', smallW: 1000, w: 1920, h: 1280, pos: '40% 50%', alt: {
+  'sunset-table': { src: '/sunset-table.webp', small: '/img/guides/sunset-table-1000.webp', smallW: 1000, w: 1920, h: 1280, caption: { en: 'Sunset on board', it: 'Tramonto a bordo', fr: 'Coucher de soleil à bord' }, pos: '40% 50%', alt: {
     en: 'A couple sharing local food and wine at the table on board at sunset',
     it: 'Una coppia a tavola a bordo al tramonto, con cibo e vino locali',
     fr: 'Un couple à table à bord au coucher du soleil, avec des plats et du vin locaux',
@@ -180,17 +180,96 @@ export function ogImageFor(k) {
   return img.w > img.h ? img : GUIDE_IMAGES['boat-1'];
 }
 
-// foto vere per i riquadri dei tour dentro le guide (al posto dei collage): la seconda si usa se la prima è già la foto della guida
+// didascalia di una foto nella lingua della pagina ('' se non c'è)
+export function imageCaption(k, lang = 'en') {
+  const c = guideImage(k).caption;
+  if (!c) return '';
+  return typeof c === 'string' ? c : (c[lang] || c.en || '');
+}
+const isPortrait = (k) => guideImage(k).h > guideImage(k).w;
+
+// foto vere per i riquadri dei tour (dentro le guide e "tour collegati"), in ordine di preferenza:
+// si usa la prima non ancora usata nella pagina (vedi planGuidePhotos)
 export const TOUR_PHOTOS = {
-  'cinque-terre': ['vernazza', 'manarola'],
-  'golfo-poeti': ['tellaro', 'gulf-cliffs'],
-  'portofino': ['san-fruttuoso', 'portofino-villa'],
-  'half-day-choice': ['riomaggiore', 'cinque-terre-harbour'],
-  'sunset': ['portovenere-sunset', 'tino-lighthouse'],
-  'custom': ['hidden-cove', 'village-cove'],
+  'cinque-terre': ['vernazza', 'manarola', 'cinque-terre-cliffs', 'cinque-terre-aerial', 'riomaggiore', 'cinque-terre-harbour'],
+  'golfo-poeti': ['tellaro', 'gulf-cliffs', 'tino-lighthouse', 'portovenere-sunset', 'hidden-cove', 'village-cove'],
+  'portofino': ['san-fruttuoso', 'portofino-villa', 'portofino-coast'],
+  'half-day-choice': ['riomaggiore', 'cinque-terre-harbour', 'cinque-terre-cliffs', 'boat-3'],
+  'sunset': ['portovenere-sunset', 'tino-lighthouse', 'sunset-aperitif', 'sunset-table'],
+  'custom': ['hidden-cove', 'village-cove', 'seaside-beach', 'boat-3'],
 };
 export function tourPhotoKey(tourId, avoid) {
   const list = TOUR_PHOTOS[tourId] || ['boat-2'];
   return list.find(k => k !== avoid) || list[0];
 }
 
+// ============ FOTO DENTRO L'ARTICOLO ============
+// Galleria di ogni guida (per slug inglese, vale anche per le traduzioni): foto messe tra un paragrafo e l'altro
+// (dopo il 2°, 4°, 6°... paragrafo). Mai la foto della guida; mai la stessa foto due volte nella pagina
+// (se una foto è già usata da un riquadro tour, si passa alla successiva; se finiscono, si pesca da tutte le altre).
+export const GALLERY_BY_SLUG = {
+  'la-spezia-cruise-port-cinque-terre': ['cinque-terre-cliffs', 'boat-1', 'manarola', 'cinque-terre-harbour', 'tino-lighthouse'],
+  'portovenere-boat-tour': ['portovenere-sunset', 'tino-lighthouse', 'gulf-cliffs', 'hidden-cove', 'boat-3'],
+  'la-spezia-boat-tour': ['tellaro', 'portovenere-sunset', 'cinque-terre-cliffs', 'sunset-table', 'gulf-cliffs'],
+  'cinque-terre-day-trip-from-tuscany': ['boat-1', 'vernazza', 'manarola', 'cinque-terre-aerial', 'portofino-coast'],
+  'cinque-terre-without-crowds': ['cinque-terre-cliffs', 'boat-3', 'village-cove', 'cinque-terre-harbour', 'sunset-aperitif'],
+  'cinque-terre-boat-or-train': ['boat-1', 'vernazza', 'cinque-terre-harbour', 'manarola', 'boat-3'],
+  'food-cinque-terre-la-spezia': ['manarola', 'sunset-aperitif', 'vernazza', 'cinque-terre-aerial', 'portovenere-sunset', 'tellaro'],
+  'sunset-boat-tour-la-spezia': ['sunset-aperitif', 'sunset-table', 'tellaro', 'boat-1', 'gulf-cliffs'],
+  'portofino-by-boat-from-la-spezia': ['boat-1', 'portofino-coast', 'cinque-terre-cliffs', 'cinque-terre-aerial', 'tellaro'],
+  'best-time-to-visit-cinque-terre': ['cinque-terre-aerial', 'seaside-beach', 'boat-1', 'cinque-terre-cliffs', 'portovenere-sunset'],
+  'lerici-boat-tour': ['boat-1', 'gulf-cliffs', 'village-cove', 'portovenere-sunset', 'tino-lighthouse'],
+  'palmaria-island-guide': ['hidden-cove', 'gulf-cliffs', 'boat-3', 'portovenere-sunset', 'seaside-beach'],
+  'cinque-terre-beaches-by-boat': ['hidden-cove', 'boat-3', 'village-cove', 'cinque-terre-cliffs', 'manarola'],
+  'cinque-terre-parking': ['boat-1', 'portovenere-sunset', 'vernazza', 'tellaro', 'boat-3'],
+  'cinque-terre-with-kids': ['boat-3', 'seaside-beach', 'hidden-cove', 'manarola', 'boat-1'],
+  'private-vs-shared-boat-tour-cinque-terre': ['boat-3', 'sunset-table', 'hidden-cove', 'cinque-terre-cliffs', 'boat-1'],
+  'which-boat-tour-cinque-terre': ['cinque-terre-aerial', 'portofino-coast', 'portovenere-sunset', 'tellaro', 'boat-3'],
+  'private-boat-proposal-cinque-terre': ['sunset-table', 'portovenere-sunset', 'boat-3', 'tino-lighthouse', 'manarola'],
+  'cinque-terre-in-spring': ['manarola', 'boat-1', 'vernazza', 'gulf-cliffs', 'cinque-terre-cliffs'],
+  'cinque-terre-in-october': ['cinque-terre-aerial', 'portovenere-sunset', 'vernazza', 'boat-3', 'tino-lighthouse'],
+};
+// impaginazione "da rivista": una foto larga, poi due foto verticali affiancate (computer), poi di nuovo larga...
+const SLOT_LAYOUTS = ['single', 'pair', 'single', 'single'];
+const MAX_SLOTS = 4;
+
+// Decide TUTTE le foto di una pagina guida, in ordine di importanza, senza ripetizioni:
+// foto della guida → foto del riquadro finale → riquadri tour nel testo → galleria → card "tour collegati".
+// tourCtaIds = tourId dei riquadri tour nel testo, in ordine; ritorna anche slots = [{ after: indice paragrafo, layout, keys }].
+// reserved = foto già fisse più in basso (copertine delle "altre guide"): si evitano se possibile,
+// ma una foto adatta all'articolo vale più di una ripetizione con una copertina in fondo alla pagina.
+export function planGuidePhotos({ enSlug, heroKey, sectionCount = 0, tourCtaIds = [], relatedTourIds = [], reserved = [] }) {
+  const used = new Set([heroKey]);
+  const soft = new Set(reserved);
+  const all = Object.keys(GUIDE_IMAGES);
+  const take = (cands, ok = () => true) => {
+    const free = (c) => GUIDE_IMAGES[c] && !used.has(c) && ok(c);
+    const k = cands.find(c => free(c) && !soft.has(c)) || cands.find(free)
+      || all.find(c => free(c) && !soft.has(c)) || all.find(free);
+    if (k) used.add(k);
+    return k;
+  };
+  const finalCta = take(['boat-2', 'boat-1']);
+  const tourCta = tourCtaIds.map(id => take(TOUR_PHOTOS[id] || []));
+  const gallery = GALLERY_BY_SLUG[enSlug] || [];
+  const slots = [];
+  for (let i = 1; i < sectionCount - 1 && slots.length < MAX_SLOTS; i += 2) {
+    let layout = SLOT_LAYOUTS[slots.length];
+    let keys;
+    if (layout === 'pair') {
+      const a = take(gallery, isPortrait);
+      const b = a && take(gallery, isPortrait);
+      keys = [a, b].filter(Boolean);
+      if (keys.length < 2) layout = 'single';
+    } else keys = [take(gallery)].filter(Boolean);
+    if (keys.length) slots.push({ after: i, layout, keys: layout === 'single' ? keys.slice(0, 1) : keys });
+  }
+  // card dei tour collegati: solo foto adatte al tour, poi foto della barca (se sono già tutte usate, la prima)
+  const relatedTours = Object.fromEntries(relatedTourIds.map(id => {
+    const list = [...(TOUR_PHOTOS[id] || []), 'boat-1', 'boat-3', 'sunset-table', 'boat-2'];
+    const k = list.find(c => !used.has(c) && !soft.has(c)) || list.find(c => !used.has(c)) || list[0];
+    used.add(k);
+    return [id, k];
+  }));
+  return { finalCta, tourCta, slots, relatedTours };
+}

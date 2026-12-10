@@ -2,271 +2,262 @@
   "slug": "cinque-terre-avec-enfants",
   "translationOf": "cinque-terre-with-kids",
   "category": "Guide famille",
-  "title": "Les Cinque Terre avec des enfants : une journée en famille facile, sur terre et en mer",
-  "seoTitle": "Cinque Terre avec enfants : le guide famille local",
-  "metaDescription": "Escaliers, poussettes, trains bondés et sentiers brûlants : profiter des Cinque Terre avec des enfants, quel village choisir et pourquoi le bateau est idéal.",
-  "excerpt": "Marches, chaleur, trains bondés et plages de galets : un guide honnête des Cinque Terre en famille, avec les villages, les balades et les journées en bateau qui conviennent le mieux aux enfants.",
-  "readMinutes": 8,
+  "title": "Les Cinque Terre avec des enfants : la journée facile se passe en mer",
+  "seoTitle": "Cinque Terre avec des enfants : le guide famille",
+  "metaDescription": "Escaliers, chaleur, trains bondés, ruelles pleines : profiter des Cinque Terre avec des enfants, quel village choisir et pourquoi le bateau privé fonctionne.",
+  "excerpt": "Marches, chaleur, foule et plages de galets : un guide famille honnête des Cinque Terre, et pourquoi une journée en bateau privé est la façon la plus simple de montrer la côte aux enfants.",
+  "readMinutes": 7,
   "updated": "2026-12-10",
   "heroImage": "half-day-v2",
   "heroAlt": "Une famille se baigne depuis un bateau privé au mouillage dans une crique tranquille de la côte des Cinque Terre",
-  "quickAnswer": "Oui, les Cinque Terre se visitent avec des enfants si l'on anticipe les escaliers et la chaleur. Laissez la poussette, prenez un porte-bébé, choisissez Monterosso pour sa plage de sable et limitez les balades. Une demi-journée en bateau privé est souvent la sortie la plus simple : ombre, baignades, toilettes à bord et aucun âge minimum.",
+  "quickAnswer": "Oui, les Cinque Terre se visitent avec des enfants, et le plus simple est le bateau privé. Vous évitez escaliers, chaleur et trains bondés, et profitez d'ombre, de baignades, de toilettes à bord et de gilets de sauvetage enfants, sans âge minimum. Une demi-journée de 4 heures convient aux petits ; à terre, limitez-vous à un village avec un porte-bébé.",
   "keyFacts": [
     {
-      "label": "Meilleur village en famille",
-      "value": "Monterosso (plage de sable)"
+      "label": "Sortie la plus facile en famille",
+      "value": "Une demi-journée privée en mer"
     },
     {
-      "label": "Corniglia depuis la gare",
-      "value": "377 marches, ou la navette"
+      "label": "Meilleur village pour les familles",
+      "value": "Monterosso (plage de sable)"
     },
     {
       "label": "Mer en juillet et août",
       "value": "Environ 25–26 °C"
     },
     {
-      "label": "Âge minimum à bord",
+      "label": "Âge minimum sur notre bateau",
       "value": "Aucun"
     }
   ],
   "intro": [
-    "Les Cinque Terre ont des airs de carte postale et se gravissent comme un escalier. Les familles qui en profitent le plus sont celles qui l'ont prévu : moins de villages, des balades plus courtes, plus de temps dans l'eau.",
-    "Nous sommes le capitaine Marco et Paola, et nous emmenons des familles en bateau au départ de La Spezia de mars à novembre. Voici ce que nous disons aux parents qui nous demandent comment découvrir la côte avec des enfants, des tout-petits en porte-bébé aux ados qui veulent sauter de la plateforme de bain."
+    "Les Cinque Terre ont des airs de carte postale et grimpent comme un escalier. Les familles qui en profitent le plus sont celles qui l'ont prévu : moins de villages, moins de marche, plus de temps dans l'eau.",
+    "Nous sommes le capitaine Marco et Paola, et nous emmenons des familles en mer sur notre bateau au départ de La Spezia de mars à novembre. Voici ce que nous disons aux parents qui nous demandent comment montrer la côte à leurs enfants, des tout-petits aux ados qui rêvent de sauter de la plateforme de bain."
   ],
   "sections": [
     {
-      "id": "avec-des-enfants",
+      "id": "good-with-kids",
       "h2": "Les Cinque Terre sont-elles une bonne destination avec des enfants ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, à condition de les aborder comme des vacances à la mer plutôt que comme un marathon de visites. Les enfants adorent les couleurs, les trains qui surgissent des tunnels, les ports remplis de bateaux et, surtout, la mer."
+          "text": "Oui, à condition de les aborder comme des vacances à la mer plutôt que comme un marathon de visites. Les enfants adorent les couleurs, les ports pleins de bateaux et, par-dessus tout, la mer."
         },
         {
           "type": "p",
-          "text": "Les difficultés sont physiques. Les villages sont bâtis sur des ruelles en pente et des escaliers, les trains et les quais sont bondés dès la fin de matinée en saison, et en juillet et août la chaleur de l'après-midi fatigue les jeunes enfants. Des pics de 32–33 °C sont normaux en juillet."
+          "text": "Les difficultés sont à terre. Les villages sont bâtis sur des ruelles en pente et des escaliers, les trains sont souvent très bondés dès la fin de matinée en saison, et en juillet et août la chaleur de l'après-midi fatigue les plus petits. Des pics à 32–33 °C sont normaux en juillet."
         },
         {
           "type": "list",
           "items": [
-            "**À faire :** choisir un ou deux villages par jour, partir tôt et prévoir une baignade aux heures les plus chaudes.",
-            "**À éviter :** vouloir voir les cinq villages à pied et en train dans la même journée avec des enfants de moins de cinq ans."
+            "**À faire** : des visites à terre courtes, un départ tôt et une baignade aux heures les plus chaudes.",
+            "**À éviter** : vouloir voir les cinq villages à pied en une journée avec des moins de cinq ans. La mer vous les montre tous sans faire un pas."
           ]
         }
       ]
     },
     {
-      "id": "poussette",
-      "h2": "Peut-on venir aux Cinque Terre avec une poussette ?",
+      "id": "boat-with-kids",
+      "h2": "Une journée en bateau est-elle une bonne idée avec de jeunes enfants ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, mais vous la porterez plus souvent que vous ne la pousserez. Les rues principales qui descendent vers les ports sont praticables, mais presque tout le reste n'est qu'escaliers, et les ruelles des villages sont étroites et bondées en été. Un porte-bébé ou un porte-bébé dorsal est bien plus pratique."
+          "text": "Oui, et pour beaucoup de familles, c'est la plus belle journée du séjour. Ni escaliers, ni queue, ni inconnus : le bateau est à vous, vous vous baignez quand les enfants en ont envie et vous rentrez quand ils en ont assez. Les cinq villages défilent depuis la mer, qui offre de toute façon la plus belle vue."
         },
         {
           "type": "p",
-          "text": "**Corniglia** est le plus difficile. Le village est perché sur une falaise, sans port, et l'escalier de la Lardarina depuis la gare compte 377 marches. Avec de jeunes enfants, prenez plutôt la petite navette qui monte depuis la gare ; la Cinque Terre Card du Parc couvre les bus des villages."
-        },
-        {
-          "type": "p",
-          "text": "Beaucoup de logements dans les villages se trouvent dans de vieilles maisons sans ascenseur. Si vous voyagez avec une poussette et des bagages, La Spezia ou Levanto sont des bases plus faciles, et notre guide du [parking aux Cinque Terre](/guides/cinque-terre-parking) explique où laisser la voiture."
-        }
-      ]
-    },
-    {
-      "id": "meilleur-village",
-      "h2": "Quel village des Cinque Terre choisir en famille ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Monterosso, pour la plupart des familles. C'est le seul village doté d'une longue plage de sable, Fegina, et son front de mer est plus plat et plus spacieux que dans les autres villages. Attention, l'eau devient vite profonde : gardez les petits près de vous."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Village",
-            "En famille",
-            "Points de vigilance"
-          ],
-          "rows": [
-            [
-              "**Monterosso**",
-              "Longue plage de sable, front de mer plus plat, beaucoup d'espace",
-              "Plage bondée en août ; l'eau devient vite profonde"
-            ],
-            [
-              "**Vernazza**",
-              "Petite plage du port, une jolie place où s'asseoir",
-              "Très fréquenté en milieu de journée"
-            ],
-            [
-              "**Corniglia**",
-              "Ruelles tranquilles et vue depuis le sommet",
-              "377 marches depuis la gare ; pas de plage pour les jeunes enfants"
-            ],
-            [
-              "**Manarola**",
-              "La vue classique ; parfait pour une courte visite",
-              "Pentu, avec des rochers plutôt qu'une plage"
-            ],
-            [
-              "**Riomaggiore**",
-              "Port coloré, proche de La Spezia",
-              "Plage de gros galets sans surveillance, dangereuse par mer agitée"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Juste à l'extérieur du Parc, **Levanto** a une large plage de sable, à un arrêt de train de Monterosso. Les informations sur les plages proviennent de [lecinqueterre.org](https://www.lecinqueterre.org/eng/beaches.php) ; pour les criques accessibles uniquement par la mer, consultez notre guide des [plages des Cinque Terre en bateau](/guides/cinque-terre-beaches-by-boat)."
-        }
-      ]
-    },
-    {
-      "id": "randonnee-avec-enfants",
-      "h2": "Quels sentiers des Cinque Terre peut-on faire avec des enfants ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Les plus courts. La **Via dell'Amore** de Riomaggiore à Manarola fait environ 1 km et 25 minutes, en sens unique, avec un créneau horaire réservé vendu avec une Cinque Terre Card. C'est la meilleure première balade pour les jeunes enfants."
-        },
-        {
-          "type": "p",
-          "text": "Les enfants plus grands et bons marcheurs peuvent tenter **Corniglia–Vernazza** (4,1 km, environ 1 h 30), qui est ouvert. Le tronçon Manarola–Corniglia est fermé à la suite de glissements de terrain. Les sentiers payants nécessitent une Cinque Terre Card, qui existe en version famille pour deux adultes et deux enfants : consultez le [site officiel de la carte](https://card.parconazionale5terre.it/en)."
-        },
-        {
-          "type": "p",
-          "text": "Des chaussures adaptées sont obligatoires sur les sentiers du Parc, y compris pour les enfants : gardez les tongs pour la plage. Évitez le milieu de journée en été, emportez beaucoup d'eau et consultez le [site du Parc national](https://www.parconazionale5terre.it) pour les fermetures : une alerte météo orange ou rouge ferme tous les sentiers."
-        }
-      ]
-    },
-    {
-      "id": "bateau-avec-enfants",
-      "h2": "Une journée en bateau, une bonne idée avec de jeunes enfants ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Oui, et pour beaucoup de familles c'est la journée la plus facile du séjour. Pas d'escaliers, pas de quais, pas d'inconnus : le bateau est à vous, on se baigne quand les enfants en ont envie et on rentre quand ils en ont assez."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner est une société familiale d'excursions en bateau privé à La Spezia : le capitaine Marco et Paola, 8 passagers maximum, un seul groupe à bord. Sur le Sea Runner II, voici ce qui compte pour les parents :"
+          "text": "Sea Runner est une entreprise familiale d'excursions en bateau privé à La Spezia : le capitaine Marco et Paola, 8 personnes au maximum, un seul groupe à bord. Sur le Sea Runner II, voici ce qui compte pour les parents :"
         },
         {
           "type": "list",
           "items": [
-            "**Aucun âge minimum.** Bébés et tout-petits sont les bienvenus.",
+            "**Pas d'âge minimum.** Bébés et tout-petits sont les bienvenus.",
             "**Des gilets de sauvetage pour enfants à bord**, ainsi qu'un gilet pour chaque passager.",
-            "**De l'ombre :** un bimini extensible couvre tout le pont arrière. Soleil ou ombre, c'est vous qui choisissez.",
+            "**De l'ombre** : un bimini extensible couvre tout le pont arrière. Soleil ou ombre, c'est vous qui choisissez.",
             "**Des toilettes à bord** avec une douche d'eau douce pour se rincer du sel.",
-            "**Des arrêts baignade** depuis une large plateforme de bain, avec matériel de snorkeling et serviettes toujours fournis.",
-            "**Le déjeuner à bord** lors des journées complètes et un apéritif à l'italienne lors des demi-journées. Signalez-nous allergies et régimes lors de votre demande de devis."
+            "**Des baignades** depuis une large plateforme de bain, avec équipement de snorkeling et serviettes toujours fournis.",
+            "**Le déjeuner à bord** lors des journées complètes et un apéritif à l'italienne lors des demi-journées. Signalez-nous allergies et régimes en demandant un devis."
           ]
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Indiquez-nous l'âge des enfants dans votre demande de devis. Ainsi, les bons gilets de sauvetage sont prêts avant votre arrivée, et nous pouvons organiser la journée autour d'eux : quand se baigner, quand se reposer à l'ombre, quand rentrer."
+          "text": "Indiquez-nous l'âge des enfants en demandant un devis. Ainsi, les bons gilets de sauvetage sont prêts avant votre arrivée, et nous pouvons organiser la journée autour d'eux : quand se baigner, quand se reposer à l'ombre, quand rentrer."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Quatre heures en mer, la bonne durée pour les petits",
-          "text": "Cinque Terre ou Golfe des Poètes, le matin, l'après-midi ou le soir, avec arrêts baignade et apéritif à l'italienne à bord. Demandez un devis gratuit : Marco et Paola répondent sous 24 heures."
+          "text": "Cinque Terre ou Golfe des Poètes, le matin, l'après-midi ou en soirée, avec baignades et apéritif à l'italienne à bord. Demandez un devis gratuit : Marco et Paola vous répondent sous 24 heures."
         }
       ]
     },
     {
-      "id": "quelle-excursion",
-      "h2": "Quelle durée d'excursion en bateau pour de jeunes enfants ?",
+      "id": "which-tour",
+      "h2": "Quelle durée d'excursion convient aux jeunes enfants ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Avec des moins de cinq ans, une demi-journée est généralement idéale ; avec des enfants d'âge scolaire qui adorent l'eau, une journée complète fonctionne bien. La [Demi-journée](/booking/half-day) dure environ 4 heures, sur trois créneaux : matin 9 h 30–13 h 30, après-midi 14 h–18 h ou soir 17 h–21 h."
+          "text": "Avec des moins de cinq ans, la demi-journée est généralement idéale ; avec des enfants d'âge scolaire qui adorent l'eau, la journée complète fonctionne très bien. La [demi-journée](/booking/half-day) dure environ 4 heures, sur trois créneaux : le matin de 9 h 30 à 13 h 30, l'après-midi de 14 h à 18 h ou en soirée de 17 h à 21 h."
         },
         {
           "type": "table",
           "head": [
             "Excursion",
             "Durée",
-            "Idéale pour"
+            "Idéal pour"
           ],
           "rows": [
             [
               "**Demi-journée**",
               "Environ 4 heures",
-              "Tout-petits et jeunes enfants ; familles qui combinent mer et terre"
+              "Tout-petits et jeunes enfants"
             ],
             [
               "**Golfo dei Poeti**",
               "Environ 7 heures",
-              "Familles amatrices de baignade : Palmaria, Lerici et Tellaro, une côte plus calme"
+              "Familles qui aiment nager : Palmaria, Lerici et Tellaro, une côte plus abritée"
             ],
             [
               "**Cinque Terre**",
               "Environ 7 heures",
-              "Enfants plus grands qui veulent voir les cinq villages et se baigner plusieurs fois"
+              "Enfants plus grands qui veulent les cinq villages et plusieurs baignades"
             ],
             [
-              "**Coucher du soleil**",
+              "**Coucher de soleil**",
               "Environ 3 h 30",
-              "Familles avec ados, ou pour une soirée spéciale"
+              "Familles avec ados, ou une soirée spéciale"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "La journée [Golfo dei Poeti](/booking/golfo-dei-poeti) convient aux familles qui veulent surtout se baigner, avec un arrêt à Palmaria pour la baignade et le snorkeling. L'[excursion Cinque Terre](/booking/cinque-terre) montre les cinq villages, avec la possibilité de débarquer à Vernazza et Monterosso. Les horaires sont indicatifs et l'itinéraire s'adapte à la météo et à vous."
+          "text": "L'[excursion dans le Golfe des Poètes](/booking/golfo-dei-poeti) convient aux familles qui veulent surtout se baigner, avec un arrêt à Palmaria pour la baignade et le snorkeling. L'[excursion aux Cinque Terre](/booking/cinque-terre) montre les cinq villages, avec possibilité de descendre à terre à Vernazza et Monterosso. Les horaires sont indicatifs et l'itinéraire s'adapte à la météo et à vous."
         },
         {
           "type": "tourCta",
           "tourId": "golfo-poeti",
           "title": "Une journée baignade dans le Golfe des Poètes",
-          "text": "Portovenere, Palmaria, Lerici et Tellaro, avec déjeuner à bord et arrêts baignade sur une côte plus calme, avec seulement votre famille à bord."
+          "text": "Portovenere, Palmaria, Lerici et Tellaro, avec le déjeuner à bord et des baignades sur une côte plus abritée, avec seulement votre famille à bord."
         }
       ]
     },
     {
-      "id": "organiser-la-journee",
-      "h2": "Comment organiser une journée en famille entre siestes, chaleur et mer ?",
+      "id": "best-village",
+      "h2": "Quel village des Cinque Terre est le meilleur pour les familles ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Faites la partie active tôt et la baignade en milieu de journée. Un schéma qui fonctionne pour beaucoup de familles :"
+          "text": "Monterosso, pour la plupart des familles. Il possède la seule longue plage de sable et de galets, Fegina, et un front de mer plus plat et plus spacieux que les autres villages. L'eau devient vite profonde : gardez les petits près de vous."
         },
         {
-          "type": "steps",
-          "items": [
-            "**Le matin :** le bateau ou une courte balade à la fraîche, avant que les villages ne se remplissent.",
-            "**À midi :** une baignade et un déjeuner à l'ombre, puis la sieste au logement.",
-            "**En fin d'après-midi :** un saut en train jusqu'à Monterosso ou Vernazza pour une glace et la plage, quand les excursionnistes repartent."
+          "type": "table",
+          "head": [
+            "Village",
+            "Pour les familles",
+            "Attention à"
+          ],
+          "rows": [
+            [
+              "**Monterosso**",
+              "Longue plage, front de mer plat",
+              "Bondé en août ; l'eau devient vite profonde"
+            ],
+            [
+              "**Vernazza**",
+              "Petite plage dans le port, une jolie place",
+              "Très bondé en milieu de journée"
+            ],
+            [
+              "**Corniglia**",
+              "Ruelles calmes et vues d'en haut",
+              "Perché sur une falaise, des centaines de marches ; pas de plage pour les petits"
+            ],
+            [
+              "**Manarola**",
+              "La vue classique",
+              "En pente, des rochers plutôt qu'une plage"
+            ],
+            [
+              "**Riomaggiore**",
+              "Port coloré",
+              "Plage de gros galets sans surveillance, dangereuse par mer agitée"
+            ]
           ]
         },
         {
           "type": "p",
-          "text": "La mer est la plus chaude de juillet à septembre, autour de 25–26 °C en juillet et août, et environ 22–23 °C en juin. Notre guide de [la meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre) donne le détail mois par mois, et [comment éviter la foule](/guides/cinque-terre-without-crowds) vous aide à choisir le bon moment."
-        },
-        {
-          "type": "tip",
-          "title": "Le conseil de Marco",
-          "text": "Avec de jeunes enfants, choisissez la Demi-journée du matin (9 h 30–13 h 30). La chaleur n'est pas encore montée, les enfants sont en forme, et vous êtes de retour à terre à temps pour le déjeuner et la sieste."
+          "text": "Lors de notre journée aux Cinque Terre, vous avez la possibilité de descendre à terre à Vernazza et Monterosso : le temps d'une glace sur la place, puis retour à bord, à l'ombre, avant que quiconque ne soit fatigué. Pour les criques accessibles seulement par la mer, lisez notre guide des [plages des Cinque Terre en bateau](/guides/cinque-terre-beaches-by-boat)."
         }
       ]
     },
     {
-      "id": "que-prendre",
-      "h2": "Que prendre pour les enfants sur un bateau ?",
+      "id": "stroller",
+      "h2": "Peut-on venir aux Cinque Terre avec une poussette ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Moins que vous ne le pensez, car serviettes, matériel de snorkeling et gilets de sauvetage sont à bord. Prévoyez :"
+          "text": "Oui, mais vous la porterez plus que vous ne la pousserez. Presque tout, au-delà des rues principales, n'est qu'escaliers, et les ruelles sont étroites et bondées l'été. Un porte-bébé est bien plus pratique, et Corniglia, perchée sur sa falaise, est le village le plus difficile avec de jeunes enfants."
+        },
+        {
+          "type": "p",
+          "text": "C'est là que le bateau simplifie tout. Vous embarquez à Porto Mirabello, à La Spezia, où nous disposons de deux places de parking gratuites à côté du bateau, ou nous vous retrouvons à Portovenere ou à Lerici. Notre guide du [parking aux Cinque Terre](/guides/cinque-terre-parking) explique pourquoi c'est bien plus simple que de rouler jusqu'aux villages."
+        }
+      ]
+    },
+    {
+      "id": "walks-with-kids",
+      "h2": "Faut-il randonner sur les sentiers des Cinque Terre avec des enfants ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Seulement de courtes portions, et pas sous la chaleur de l'été. Les sentiers entre les villages sont raides, étroits et fréquentés en saison, des chaussures adaptées sont obligatoires et les chemins ferment après le mauvais temps. Avec de jeunes enfants, l'effort l'emporte sur le plaisir."
+        },
+        {
+          "type": "p",
+          "text": "Depuis le bateau, les enfants voient quand même les terrasses, les sentiers accrochés aux falaises et chaque village, et ils se baignent à la clé. Les plus grands qui aiment marcher peuvent faire une courte portion un autre jour ; pour les petits, la mer est un bien meilleur terrain de jeu."
+        }
+      ]
+    },
+    {
+      "id": "plan-the-day",
+      "h2": "Comment organiser une journée en famille entre siestes, chaleur et mer ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La mer le matin, le repos l'après-midi. Un rythme qui fonctionne pour beaucoup de familles :"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Le matin** : la demi-journée en mer à la fraîche, avant que les villages ne se remplissent.",
+            "**À midi** : retour à terre pour déjeuner, puis sieste à l'hébergement.",
+            "**En fin d'après-midi** : une glace et une courte balade, quand les visiteurs à la journée repartent."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La mer est la plus chaude de juillet à septembre, environ 25–26 °C en juillet et août, et environ 22–23 °C en juin. Notre guide de la [meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre) donne le tableau mois par mois."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Avec de jeunes enfants, choisissez la demi-journée du matin (9 h 30–13 h 30). La chaleur ne s'est pas encore installée, les enfants sont en forme et vous êtes de retour à terre à temps pour le déjeuner et la sieste."
+        }
+      ]
+    },
+    {
+      "id": "what-to-pack",
+      "h2": "Que prévoir pour les enfants sur un bateau ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Moins que vous ne le pensez, car serviettes, équipement de snorkeling et gilets de sauvetage sont à bord. Apportez :"
         },
         {
           "type": "list",
           "items": [
             "Chapeaux, lunettes de soleil et crème solaire à indice élevé.",
-            "Maillot de bain sur soi, plus des vêtements de rechange secs et un sweat pour le retour.",
-            "Des chaussures d'eau pour les plages de galets et les rochers.",
+            "Les maillots déjà enfilés, avec des vêtements secs de rechange et un sweat pour le retour.",
             "Des couches et des couches de bain pour les bébés.",
             "Un jouet ou un livre préféré pour les moments calmes au mouillage."
           ]
@@ -276,24 +267,24 @@
   ],
   "faq": [
     {
+      "q": "Quelle est la façon la plus simple de découvrir les Cinque Terre avec des enfants ?",
+      "a": "Le bateau privé. Pas d'escaliers, pas de trains bondés, pas de queue : les enfants voient tous les villages depuis la mer, se baignent depuis la plateforme et se reposent à l'ombre. Sea Runner n'impose aucun âge minimum, dispose de gilets de sauvetage pour enfants et de toilettes à bord, et la demi-journée de 4 heures convient très bien aux petits."
+    },
+    {
       "q": "Y a-t-il un âge minimum pour une excursion en bateau privé ?",
-      "a": "Il n'y a pas d'âge minimum chez Sea Runner : bébés, tout-petits et enfants plus grands sont tous les bienvenus. Le bateau est privé, donc la journée suit le rythme de votre famille. Indiquez-nous l'âge des enfants dans votre demande de devis, pour que nous préparions les bons gilets de sauvetage et prévoyions des arrêts baignade adaptés."
+      "a": "Il n'y a pas d'âge minimum chez Sea Runner : bébés, tout-petits et enfants plus grands sont tous les bienvenus. Le bateau est privé, la journée suit donc le rythme de votre famille. Indiquez-nous l'âge des enfants en demandant un devis, pour que nous préparions les bons gilets de sauvetage et prévoyions des baignades adaptées."
     },
     {
       "q": "Y a-t-il des gilets de sauvetage pour enfants à bord ?",
-      "a": "Oui. Le Sea Runner II a des gilets de sauvetage pour enfants ainsi qu'un gilet pour chaque passager, une trousse de premiers secours et l'équipement de sécurité. Le bateau dispose aussi d'un bimini extensible qui ombrage tout le pont arrière, d'une plateforme de bain et de toilettes avec douche d'eau douce, ce qui facilite beaucoup une journée en mer avec de jeunes enfants."
+      "a": "Oui. Le Sea Runner II embarque des gilets de sauvetage pour enfants ainsi qu'un gilet pour chaque passager, une trousse de premiers secours et l'équipement de sécurité. Le bateau dispose aussi d'un bimini extensible qui ombrage tout le pont arrière, d'une plateforme de bain et de toilettes avec douche d'eau douce."
     },
     {
-      "q": "Les Cinque Terre sont-elles accessibles en poussette ?",
-      "a": "Pas vraiment. Les villages sont bâtis sur des ruelles en pente et des escaliers, les ruelles sont bondées en été, et Corniglia se trouve à 377 marches au-dessus de sa gare, même si une navette y monte. Un porte-bébé est bien plus pratique. Si vous prenez une poussette, utilisez-la à La Spezia, à Levanto ou sur le front de mer de Monterosso."
+      "q": "Les Cinque Terre sont-elles adaptées aux poussettes ?",
+      "a": "Pas vraiment. Les villages sont bâtis sur des ruelles en pente et des escaliers, les ruelles sont bondées l'été et Corniglia est perchée au sommet d'une falaise. Un porte-bébé est bien plus pratique. Une journée en bateau évite complètement le problème : vous montez à bord et vous voyez les cinq villages depuis la mer."
     },
     {
-      "q": "Quelle plage des Cinque Terre est la meilleure pour les enfants ?",
-      "a": "La plage de Fegina à Monterosso est le meilleur choix : longue, de sable et proche de la gare, même si l'eau devient vite profonde. Vernazza a une petite plage dans le port, et Levanto, juste à l'extérieur du Parc, une large plage de sable. La plage de Riomaggiore est faite de gros galets, sans surveillance, et dangereuse par mer agitée."
-    },
-    {
-      "q": "Avec de jeunes enfants, vaut-il mieux une demi-journée ou une journée complète ?",
-      "a": "Avec des tout-petits et des moins de cinq ans, la demi-journée est généralement préférable : environ 4 heures, avec arrêts baignade et apéritif à bord, et retour avant la sieste. Les enfants d'âge scolaire qui adorent nager apprécient souvent une journée complète, avec déjeuner à bord et plusieurs baignades. Les deux sont privées : vous pouvez rentrer plus tôt si besoin."
+      "q": "Demi-journée ou journée complète avec de jeunes enfants ?",
+      "a": "Avec des tout-petits et des moins de cinq ans, la demi-journée est généralement préférable : environ 4 heures, avec baignades et apéritif à bord, et retour avant la sieste. Les enfants d'âge scolaire qui adorent nager apprécient souvent la journée complète, avec déjeuner à bord et plusieurs baignades. Les deux sont privées : vous pouvez rentrer plus tôt si besoin."
     }
   ],
   "relatedTours": [

@@ -2,290 +2,203 @@
   "slug": "ile-palmaria-guide",
   "translationOf": "palmaria-island-guide",
   "category": "Guide destination",
-  "title": "Île Palmaria : plages, sentiers et comment s'y rendre",
-  "seoTitle": "Île Palmaria : plages, sentier et comment y aller",
-  "metaDescription": "Palmaria, à quelques minutes de Portovenere : y aller en ferry, bateau-taxi ou bateau privé, où se baigner, le sentier en boucle, et les îles Tino et Tinetto.",
-  "excerpt": "Tout sur l'île Palmaria : ferries et bateaux-taxis depuis Portovenere, les plus belles plages et criques, le sentier en boucle, la Grotte Bleue, le Tino et le Tinetto.",
-  "readMinutes": 7,
+  "title": "L'île Palmaria en bateau : criques, forts et Grotte Bleue",
+  "seoTitle": "Île Palmaria : criques, baignades et îles du golfe",
+  "metaDescription": "L'île Palmaria, face à Portovenere, en bateau privé : criques accessibles seulement par la mer, baignade et snorkeling, Grotte Bleue, Tino et Tinetto.",
+  "excerpt": "L'île Palmaria depuis la mer : criques sans sentier depuis la terre, carrières de marbre et forts, Grotte Bleue, Tino et Tinetto, et une journée baignade en bateau privé.",
+  "readMinutes": 6,
   "updated": "2026-12-10",
   "heroImage": "golfo-poeti",
   "heroAlt": "L'île Palmaria et Portovenere vues depuis un bateau privé dans le Golfe des Poètes",
-  "quickAnswer": "Palmaria est la plus grande des trois îles au large de Portovenere et la seule habitée, sans voitures ni pont. On y va en bateau-taxi depuis Portovenere, en ferry saisonnier depuis La Spezia ou Lerici, ou en bateau privé. À la clé : plages de galets, criques accessibles par la mer et sentier en boucle de 6 km.",
+  "quickAnswer": "Palmaria est la plus grande des trois îles face à Portovenere, sans voitures ni pont, entourée d'une eau limpide. Le mieux est d'en profiter en bateau privé : baignade et snorkeling dans des criques sans sentier depuis la terre, la Grotte Bleue, puis le Tino et le Tinetto, avec votre groupe seul à bord.",
   "keyFacts": [
     {
-      "label": "Accès",
-      "value": "Bateau-taxi, ferry ou bateau"
+      "label": "Meilleure façon de la découvrir",
+      "value": "Depuis la mer, en bateau privé"
     },
     {
       "label": "Point culminant",
       "value": "Environ 188 m"
     },
     {
-      "label": "Sentier en boucle",
-      "value": "6 km, environ 2 heures"
+      "label": "Sur nos parcours",
+      "value": "Golfo dei Poeti, demi-journée, coucher de soleil"
     },
     {
-      "label": "UNESCO depuis",
+      "label": "Patrimoine UNESCO depuis",
       "value": "1997"
     }
   ],
   "intro": [
-    "Palmaria se trouve juste de l'autre côté d'un étroit chenal face à Portovenere, si près qu'on voit ses maisons depuis le port. Pourtant, une fois sur place, on se sent à mille lieues : pas de voitures, d'anciennes carrières de marbre, des forts dans les bois et une eau limpide tout autour.",
-    "Ce guide est consacré à l'île elle-même : comment s'y rendre, où se baigner, où marcher et que voir. Si vous cherchez une sortie en bateau autour de Palmaria, du Tino et du Tinetto, notre [guide de l'excursion en bateau à Portovenere](/guides/portovenere-boat-tour) détaille les itinéraires."
+    "Palmaria se trouve juste de l'autre côté d'un étroit chenal face à Portovenere, assez près pour en voir les maisons depuis le port. Pourtant, sur l'eau, elle semble à mille lieues : pas de voitures, d'anciennes carrières de marbre, des forts dans les bois et une mer limpide dans toutes les directions.",
+    "Nous sommes le capitaine Marco et Paola, et Palmaria est l'un de nos arrêts baignade préférés. Ce guide présente ce qui rend l'île si particulière, où se trouve la plus belle eau, et pourquoi la mer est la façon d'en profiter. Pour les environs, notre [guide de l'excursion en bateau depuis Portovenere](/guides/portovenere-boat-tour) détaille les parcours."
   ],
   "sections": [
     {
-      "id": "pourquoi-visiter-palmaria",
+      "id": "why-visit-palmaria",
       "h2": "Où se trouve Palmaria et pourquoi la visiter ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Palmaria est l'île qui fait face à Portovenere, à la pointe ouest du golfe de La Spezia, et elle mérite la visite pour ses plages, ses balades et la vue sur le village. C'est la plus grande d'un petit chapelet de trois îles, suivie du Tino et du minuscule Tinetto, et la seule habitée."
+          "text": "Palmaria est l'île qui fait face à Portovenere, à la pointe ouest du golfe de La Spezia, et elle vaut le détour pour son eau, ses falaises sauvages et la vue sur le village. C'est la plus grande des trois îles d'un court chapelet, suivie du Tino et du minuscule Tinetto, et la seule habitée."
         },
         {
           "type": "p",
-          "text": "L'île fait partie du site inscrit au patrimoine mondial de l'UNESCO « Portovenere, Cinque Terre et les îles (Palmaria, Tino et Tinetto) », depuis 1997. Ses falaises ouest culminent à environ 188 m, tandis que le versant tourné vers Portovenere est doux, verdoyant et parsemé de maisons."
+          "text": "L'île fait partie du site du patrimoine mondial de l'UNESCO « Portovenere, Cinque Terre et les îles (Palmaria, Tino et Tinetto) », inscrit en 1997. Ses falaises ouest s'élèvent à environ 188 m au-dessus du large, tandis que le côté face à Portovenere est doux, verdoyant et parsemé de maisons."
         },
         {
           "type": "list",
           "items": [
-            "**Les carrières de marbre portoro** du Pozzale, où l'on taillait autrefois cette pierre noire veinée d'or.",
+            "**Les carrières de marbre portoro** à Pozzale, où l'on taillait autrefois la pierre noire veinée d'or.",
             "**La Fortezza Umberto I** et le **Forte Cavour**, deux des forts construits pour défendre le golfe.",
-            "**La Grotta dei Colombi**, une grotte connue pour ses vestiges préhistoriques, accessible à pied.",
-            "**La Grotta Azzurra**, la Grotte Bleue, accessible par la mer."
+            "**La Grotta dei Colombi**, une grotte connue pour ses découvertes préhistoriques.",
+            "**La Grotte Bleue (Grotta Azzurra)**, du côté de l'île tourné vers le large."
           ]
         }
       ]
     },
     {
-      "id": "comment-aller-a-palmaria",
-      "h2": "Comment aller à Palmaria depuis Portovenere ou La Spezia ?",
+      "id": "how-to-see-palmaria",
+      "h2": "Quelle est la meilleure façon de visiter Palmaria ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Depuis Portovenere, le plus simple est le bateau-taxi des bateliers au départ du Molo Doria, qui fonctionne toute l'année. Depuis La Spezia et Lerici, des ferries saisonniers desservent directement l'île. Il n'y a ni pont ni bac pour les voitures."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Option",
-            "Départ",
-            "Quand (2026)",
-            "Arrivée"
-          ],
-          "rows": [
-            [
-              "Bateau-taxi",
-              "Portovenere, Molo Doria",
-              "Toute l'année, environ toutes les 30 minutes, à peu près de 9 h à 18 h 45 ; retours tardifs jusqu'à 0 h 10 environ en juillet et août ; moins de rotations en hiver",
-              "Punta Secco, Terrizzo ou Pozzale (Pozzale à partir de 4 passagers)"
-            ],
-            [
-              "Ferry public",
-              "La Spezia",
-              "Terrizzo : week-ends, du 28 mars au 31 mai et du 14 sept. au 1er nov. Pozzale : du vendredi au dimanche du 5 juin au 12 juil., tous les jours du 13 juil. au 6 sept.",
-              "Terrizzo ou Pozzale"
-            ],
-            [
-              "Ferry Giro del Golfo",
-              "Lerici, via Portovenere",
-              "Du 29 juin au 30 août",
-              "Palmaria"
-            ],
-            [
-              "Bateau privé",
-              "La Spezia, Portovenere, Lerici",
-              "Du printemps à l'automne, le jour de votre choix",
-              "Arrêts baignade dans les criques autour de l'île"
-            ]
-          ]
+          "text": "En bateau, avec nous. Palmaria est une île qui montre son plus beau visage à la mer : les falaises, les carrières et les criques bordent le rivage, et l'eau la plus claire se trouve loin des points de débarquement. Des bateaux publics circulent en saison, mais ils se contentent de vous déposer aux endroits les plus fréquentés de l'île."
         },
         {
           "type": "p",
-          "text": "Les horaires des ferries changent chaque année et les bateaux sautent certains pontons par mer agitée : consultez le [calendrier de Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) avant de partir. Le ferry quotidien « Giro 3 Isole » fait le tour de Palmaria, du Tino et du Tinetto."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner est une société d'excursions en bateau privé basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 passagers maximum : un seul groupe, jamais partagé. Nos itinéraires Golfo dei Poeti et Demi-journée s'arrêtent à Palmaria pour la baignade et le snorkeling, et nous pouvons venir vous chercher à Portovenere."
+          "text": "Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola pour 8 personnes au maximum : un seul groupe, jamais partagé. Sur nos parcours Golfo dei Poeti et demi-journée, Palmaria est l'arrêt baignade et snorkeling, avec la Grotte Bleue. Nous pouvons venir vous chercher à Portovenere, à Porto Mirabello à La Spezia, à Lerici ou à 5 minutes à pied du terminal de croisière."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Si vous voulez marcher sur l'île et vous baigner, prenez le bateau-taxi le matin et revenez en fin d'après-midi. Si vous voulez surtout vous baigner, un bateau rejoint des criques comme Cala dello Schenello et Cala Fornace, qu'aucun sentier ne dessert."
+          "text": "Les criques de l'autre côté de Palmaria, comme Cala dello Schenello et Cala Fornace, n'ont aucun sentier depuis la terre. Par une matinée calme, l'eau y est si claire que l'on voit les rochers plusieurs mètres sous la plateforme de bain."
         }
       ]
     },
     {
-      "id": "plages-palmaria",
-      "h2": "Quelles sont les plus belles plages et les meilleurs coins baignade de Palmaria ?",
+      "id": "palmaria-swimming",
+      "h2": "Où se trouvent les plus beaux coins de baignade autour de Palmaria ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Les plus belles plages de Palmaria sont Pozzale et Punta Secco, toutes deux de galets, plus deux petites criques accessibles uniquement par la mer. Il n'y a pas de plage de sable : prévoyez des chaussures d'eau."
+          "text": "Les plus belles baignades se font dans les petites criques accessibles seulement par la mer. Les plages de galets de l'île sont fréquentées l'été ; depuis un bateau privé, vous choisissez l'eau la plus tranquille du jour."
         },
         {
           "type": "table",
           "head": [
-            "Plage",
-            "Type",
-            "Comment y aller",
+            "Lieu",
+            "À quoi ça ressemble",
             "Bon à savoir"
           ],
           "rows": [
             [
-              "Punta Secco",
-              "Plage publique de galets",
-              "Bateau-taxi ou à pied",
-              "Face à Portovenere, à côté d'un établissement de plage équipé"
-            ],
-            [
-              "Pozzale",
-              "Galets lisses",
-              "Ferry en été, bateau-taxi ou sentier",
-              "Bar-restaurant à l'entrée de la plage ; chaussures d'eau conseillées"
-            ],
-            [
               "Cala dello Schenello",
-              "Petite crique",
-              "Par la mer uniquement",
-              "Calme et sauvage"
+              "Petite crique sauvage",
+              "Uniquement par la mer"
             ],
             [
               "Cala Fornace",
-              "Petite crique",
-              "Par la mer uniquement",
-              "Calme et sauvage"
+              "Petite crique tranquille",
+              "Uniquement par la mer"
             ],
             [
-              "Spiaggia dei Gabbiani",
-              "Plage de galets",
-              "Fermée",
-              "Fermée en raison du risque d'éboulement"
+              "Pozzale",
+              "Galets lisses sous les anciennes carrières",
+              "Fréquentée en haute saison"
+            ],
+            [
+              "Punta Secco",
+              "Galets face à Portovenere",
+              "Fréquentée en haute saison"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Deux plages de la Marine militaire près de Terrizzo sont à accès réservé : ne prévoyez pas de vous y baigner. L'accès aux plages change après les tempêtes et les chutes de pierres ; renseignez-vous sur place avant de partir."
-        },
-        {
-          "type": "p",
-          "text": "Pour d'autres coins baignade le long de la côte, de Palmaria à Monterosso, consultez notre guide des [plus belles plages des Cinque Terre en bateau](/guides/cinque-terre-beaches-by-boat)."
+          "text": "L'équipement de snorkeling, les serviettes et les boissons sont toujours à bord, avec des toilettes et une douche d'eau douce pour se rincer du sel. Pour d'autres coins de baignade le long de la côte, lisez notre guide des [plus belles plages des Cinque Terre en bateau](/guides/cinque-terre-beaches-by-boat)."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
-          "title": "Baignade autour de Palmaria",
+          "title": "Baignez-vous autour de Palmaria",
           "text": "Notre demi-journée de 4 heures dans le Golfe des Poètes s'arrête à Palmaria pour la baignade et le snorkeling, puis continue vers Lerici et Tellaro, avec un apéritif à l'italienne à bord."
         }
       ]
     },
     {
-      "id": "sentier-palmaria",
-      "h2": "Peut-on faire le tour de Palmaria à pied ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Oui. Le sentier 510 fait le tour de l'île en 6 km et 2 heures environ, classé E (sentier de randonnée classique). Portez de bonnes chaussures et emportez de l'eau, surtout en été."
-        },
-        {
-          "type": "steps",
-          "items": [
-            "Partez de **Terrizzo**, où accostent les ferries.",
-            "Suivez la côte jusqu'à la **Punta della Maiella**.",
-            "Continuez jusqu'au **Pozzale** et aux anciennes carrières de marbre portoro.",
-            "Montez jusqu'au **col, à 186 m**, avec vue sur le large.",
-            "Redescendez vers **Punta Secco** et revenez à **Terrizzo**."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Deux petits détours valent la peine. Le sentier 511, la « Strada dei condannati », monte sur 1,5 km et environ 150 m de dénivelé par des marches de pierre du XIXe siècle jusqu'au Forte Cavour. Le sentier 510C est une bretelle de 15 minutes vers la Grotta dei Colombi, à environ 30 m au-dessus de la mer."
-        }
-      ]
-    },
-    {
-      "id": "grotte-bleue",
+      "id": "blue-grotto",
       "h2": "Qu'est-ce que la Grotte Bleue de Palmaria ?",
       "blocks": [
         {
           "type": "p",
-          "text": "La Grotte Bleue (Grotta Azzurra) est une grotte marine de Palmaria que l'on atteint par la mer, et non par les sentiers. Elle ne doit pas être confondue avec la Grotta dei Colombi, la grotte aux vestiges préhistoriques accessible à pied."
+          "text": "La Grotte Bleue (Grotta Azzurra) est une grotte marine de Palmaria, du côté de l'île tourné vers la mer. Elle ne doit pas être confondue avec la Grotta dei Colombi, la grotte aux vestiges préhistoriques située plus haut dans les falaises."
         },
         {
           "type": "p",
-          "text": "Sur nos itinéraires [Golfo dei Poeti](/booking/golfo-dei-poeti) et [Demi-journée](/booking/half-day), Palmaria est l'étape baignade et snorkeling, avec la Grotte Bleue. Comme tout l'itinéraire, cela dépend de l'état de la mer le jour même."
+          "text": "Sur nos parcours [Golfo dei Poeti](/booking/golfo-dei-poeti) et [demi-journée](/booking/half-day), Palmaria est l'arrêt baignade et snorkeling, avec la Grotte Bleue. Comme chaque étape de l'itinéraire, cela dépend de la mer du jour."
+        }
+      ]
+    },
+    {
+      "id": "tino-and-tinetto",
+      "h2": "Peut-on voir le Tino et le Tinetto ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oui, et la mer est le seul moyen de bien les voir. On ne peut accoster au Tino que quelques jours par an, et jamais au Tinetto : ce sont deux îles à admirer depuis un bateau."
+        },
+        {
+          "type": "p",
+          "text": "Le **Tino**, à environ 500 m de Palmaria, est une zone militaire de la Marine italienne : l'île du phare et de l'ancien monastère, avec le phare de San Venerio et les ruines d'un monastère du XIe siècle. Le **Tinetto**, à peine plus d'un demi-hectare, conserve les vestiges d'un ancien ermitage. Lors de la journée dans le Golfe des Poètes, nous faisons le tour de la plus petite des trois îles."
         },
         {
           "type": "tourCta",
           "tourId": "golfo-poeti",
           "title": "Les trois îles en une journée",
-          "text": "Notre excursion Golfo dei Poeti passe par Portovenere, Palmaria, le Tino et le Tinetto, puis San Terenzo, Lerici et Tellaro, avec déjeuner à bord et matériel de snorkeling prêt à l'emploi."
+          "text": "Notre excursion dans le Golfe des Poètes réunit Portovenere, Palmaria, le Tino et le Tinetto, puis San Terenzo, Lerici et Tellaro, avec déjeuner à bord et équipement de snorkeling prêt."
         }
       ]
     },
     {
-      "id": "tino-et-tinetto",
-      "h2": "Peut-on visiter le Tino et le Tinetto ?",
+      "id": "when-to-go",
+      "h2": "Quelle est la meilleure période pour visiter Palmaria ?",
       "blocks": [
         {
           "type": "p",
-          "text": "On ne peut débarquer sur le Tino que deux fois par an, et jamais sur le Tinetto. Le mieux est de les voir depuis un bateau."
+          "text": "Juin et septembre sont l'idéal : la mer est chaude (environ 22,5 °C en juin et 24 °C en septembre) et les criques plus calmes qu'en août. Notre saison va de mars à novembre."
         },
         {
           "type": "p",
-          "text": "**Le Tino**, à environ 500 m de Palmaria, est une zone militaire gérée par la Marine italienne. C'est l'île du phare et de l'ancien monastère : le phare de San Venerio et les ruines d'un monastère du XIe siècle. Le public ne peut y débarquer que le 13 septembre, fête de San Venerio, et le dimanche suivant ; le reste de l'année, les bateaux doivent garder une distance de sécurité."
+          "text": "En fin de journée, les falaises ouest de Palmaria captent les derniers rayons du soleil. Notre [excursion au coucher du soleil](/booking/sunset) longe l'île au moment où le soleil se couche, avant un apéritif avec vue sur le château de Lerici. Nos guides de [Lerici, San Terenzo et Tellaro](/guides/lerici-boat-tour) et du [coucher de soleil depuis la mer](/guides/sunset-boat-tour-la-spezia) donnent d'autres idées."
         },
         {
           "type": "p",
-          "text": "**Le Tinetto** fait à peine plus d'un demi-hectare et 17 m de haut, à environ 100 m du Tino. On y trouve les vestiges d'un ermitage du VIe siècle, l'un des plus anciens de la région. Nous en faisons le tour en bateau."
-        }
-      ]
-    },
-    {
-      "id": "manger-et-quand-venir",
-      "h2": "Où manger à Palmaria, et quand y aller ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "La table la plus connue de l'île est la **Locanda Lorena**, un restaurant de poisson qui assure sa propre navette depuis Portovenere à 12 h et 19 h ; vérifiez les horaires en réservant. Le Pozzale a un bar-restaurant à l'entrée de la plage. Goûtez les moules locales : on les élève entre Portovenere, Palmaria et Lerici depuis 1887."
-        },
-        {
-          "type": "p",
-          "text": "Juin et septembre sont les meilleurs mois : la mer est chaude (environ 22,5 °C en juin et 24 °C en septembre) et l'île plus calme qu'en août. En été, venez tôt pour les plages et le sentier. La mi-septembre est un moment à part, quand le Tino ouvre pour la San Venerio."
-        },
-        {
-          "type": "tip",
-          "title": "Le conseil de Marco",
-          "text": "Les falaises ouest de Palmaria font face au large et captent les derniers rayons du soleil. Si vous le pouvez, voyez l'île en fin de journée : notre itinéraire du coucher du soleil longe Palmaria au moment où le soleil se couche, avant un apéritif avec vue sur le château à Lerici."
-        },
-        {
-          "type": "p",
-          "text": "Palmaria se combine bien avec un après-midi à Portovenere ou à Lerici. Nos guides sur [Lerici, San Terenzo et Tellaro](/guides/lerici-boat-tour) et sur [le coucher de soleil depuis la mer](/guides/sunset-boat-tour-la-spezia) donnent d'autres idées, et la page du [Coucher du soleil](/booking/sunset) présente l'itinéraire."
+          "text": "Goûtez les moules locales une fois revenus à terre : on les élève entre Portovenere, Palmaria et Lerici depuis 1887."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "Comment aller sur l'île Palmaria ?",
-      "a": "Depuis Portovenere, le bateau-taxi des bateliers part du Molo Doria environ toutes les 30 minutes toute l'année et dessert Punta Secco, Terrizzo ou Pozzale. En saison, des ferries publics partent aussi de La Spezia, et en plein été de Lerici. Le bateau privé est la troisième option, avec des arrêts baignade autour de l'île."
+      "q": "Quelle est la meilleure façon de rejoindre l'île Palmaria ?",
+      "a": "Le bateau privé. Palmaria est à une courte traversée de Portovenere, et en bateau vous rejoignez des criques sans sentier depuis la terre, vous vous baignez et faites du snorkeling dans une eau limpide, et vous voyez la Grotte Bleue, le Tino et le Tinetto dans la même sortie. Sea Runner peut venir vous chercher à Portovenere, à La Spezia ou à Lerici."
     },
     {
-      "q": "L'île Palmaria vaut-elle la visite ?",
-      "a": "Oui, surtout si vous êtes déjà à Portovenere. Palmaria offre une eau limpide, des plages de galets, des criques accessibles uniquement par la mer, d'anciennes carrières de marbre et un sentier en boucle de 6 km avec vue sur le golfe et le large. Elle fait partie du même site UNESCO que Portovenere et les Cinque Terre."
+      "q": "Palmaria vaut-elle la visite ?",
+      "a": "Oui, surtout depuis la mer. Palmaria offre une eau limpide, des falaises sauvages face au large, d'anciennes carrières de marbre, des forts et des criques tranquilles. Elle fait partie du même site UNESCO que Portovenere et les Cinque Terre, et c'est l'arrêt baignade des parcours Golfo dei Poeti et demi-journée de Sea Runner."
     },
     {
       "q": "Y a-t-il des plages de sable à Palmaria ?",
-      "a": "Non. Les plages de Palmaria sont de galets ou de rochers : Punta Secco est une plage publique de galets face à Portovenere, et le Pozzale a des galets lisses. Les chaussures d'eau sont une bonne idée. La Spiaggia dei Gabbiani est fermée en raison du risque d'éboulement, et deux plages de la Marine près de Terrizzo sont à accès réservé."
+      "a": "Non. Les plages de Palmaria sont de galets ou de rochers, et les plus connues sont fréquentées l'été. Les plus belles baignades se font dans de petites criques comme Cala dello Schenello et Cala Fornace, sans sentier depuis la terre et accessibles en bateau."
     },
     {
-      "q": "Combien de temps faut-il pour faire le tour de Palmaria à pied ?",
-      "a": "Le sentier en boucle, numéro 510, fait environ 6 km et se parcourt en 2 heures environ. Il part de Terrizzo, passe par la Punta della Maiella et le Pozzale, monte jusqu'à un col à 186 m et revient par Punta Secco. Portez des chaussures de randonnée et emportez de l'eau, surtout en été."
+      "q": "Peut-on voir le Tino et le Tinetto lors d'une excursion en bateau ?",
+      "a": "Oui. Le Tino, l'île du phare et de l'ancien monastère, est une zone de la Marine où l'on ne peut accoster que quelques jours par an, et le Tinetto ne se visite pas du tout. Lors de la journée Golfo dei Poeti de Sea Runner, nous faisons le tour du Tinetto et voyons le Tino depuis l'eau."
     },
     {
-      "q": "Peut-on combiner Palmaria et Portovenere dans la même journée ?",
-      "a": "Oui, facilement. Le bateau-taxi depuis Portovenere passe environ toutes les 30 minutes : vous pouvez passer la matinée sur l'île et l'après-midi au village. Une excursion en bateau privé au départ de Portovenere combine aussi les deux, avec une baignade à Palmaria et une vue sur le Tino et le Tinetto."
+      "q": "Peut-on combiner Palmaria et Portovenere en une journée ?",
+      "a": "Oui, facilement, et le bateau est le moyen le plus simple. Les parcours Golfo dei Poeti et demi-journée de Sea Runner commencent par Portovenere, avec possibilité de descendre à terre, puis s'arrêtent à Palmaria pour la baignade et le snorkeling, avec la Grotte Bleue. Portovenere est aussi l'un de nos points de prise en charge."
     }
   ],
   "relatedTours": [

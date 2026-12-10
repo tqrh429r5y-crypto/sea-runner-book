@@ -42,6 +42,10 @@
           "text": "There are six: three full days, a half day, a sunset tour and a tailored tour. Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared."
         },
         {
+          "type": "p",
+          "text": "Whichever you pick, the reason to choose the sea is the same. Trains are often very crowded in season and run largely through tunnels, public ferries simply stop at the villages on a fixed schedule, and the villages themselves are packed at midday. From a boat of your own you see the Cinque Terre the way they were built to be seen, from the water, and swim in coves you can't reach by land."
+        },
+        {
           "type": "table",
           "head": [
             "Tour",
@@ -289,7 +293,7 @@
         },
         {
           "type": "p",
-          "text": "Not sure yet whether a private boat is right for you? Our comparison of [private and shared boat tours](/guides/private-vs-shared-boat-tour-cinque-terre) and [boat, train or hike](/guides/cinque-terre-boat-or-train) may help."
+          "text": "Still weighing up a private boat against the alternatives? Our comparison of [private and shared boat tours](/guides/private-vs-shared-boat-tour-cinque-terre) and our guide to [why the sea beats the train](/guides/cinque-terre-boat-or-train) explain why a day of your own on the water is the best way to see this coast."
         }
       ]
     }

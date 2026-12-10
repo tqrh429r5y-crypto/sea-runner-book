@@ -9,7 +9,7 @@
   "updated": "2026-12-10",
   "heroImage": "golfo-poeti",
   "heroAlt": "Portovenere boat tour: the church of San Pietro and Palmaria island seen from a private boat in the Gulf of Poets",
-  "quickAnswer": "A Portovenere boat tour usually circles Palmaria, Tino and Tinetto, then heads into the Gulf of Poets (Lerici, Tellaro) or north-west to the Cinque Terre. Allow about 3.5–4 hours for the islands and part of the gulf, or about 7 hours for a full day with lunch on board. Sea Runner picks up guests directly in Portovenere.",
+  "quickAnswer": "The best Portovenere boat tour is a private one that circles Palmaria, Tino and Tinetto, then heads into the Gulf of Poets (Lerici, Tellaro) or to the Cinque Terre. Allow about 4 hours for the islands and part of the gulf, or 7 for a full day with lunch on board. Sea Runner picks you up in Portovenere.",
   "keyFacts": [
     {
       "label": "Islands",
@@ -30,7 +30,7 @@
   ],
   "intro": [
     "Portovenere is where the Gulf of La Spezia meets the open sea, and it is the best seat in the house for a day on the water. Within a few minutes of leaving the harbour you are among three islands, a lighthouse, an early Christian hermitage and some of the clearest water on this coast.",
-    "It is also our most popular departure point. This Portovenere boat tour guide covers what you can see, which islands you can actually set foot on, how the different boats compare, and how to time your trip."
+    "It is also our most popular departure point. This Portovenere boat tour guide covers what you can see, which islands you can actually set foot on, why a private boat is the best way to explore them, and how to time your trip."
   ],
   "sections": [
     {
@@ -92,7 +92,7 @@
             [
               "Palmaria",
               "The largest of the three and the only one inhabited, with cliffs rising to 188 m (617 ft)",
-              "Yes: public ferries land at Terrizzo",
+              "Yes: it is the only inhabited island of the three",
               "Yes: swimming and snorkelling, with the Blue Grotto"
             ],
             [
@@ -125,15 +125,15 @@
     },
     {
       "id": "ferry-or-private-boat",
-      "h2": "Should you take the ferry, a group boat or a private boat from Portovenere?",
+      "h2": "Why see Portovenere and the islands on a private boat?",
       "blocks": [
         {
           "type": "p",
-          "text": "In season, the public ferry company runs a daily three-islands tour (“Giro 3 Isole”), and line 01 connects Portovenere with La Spezia in about 45 minutes. It is a good, simple way to see the islands from the deck. You follow a fixed timetable, though, and you do not stop to swim."
+          "text": "Because the islands are made for slowing down. Public ferries and big shared boats simply circle them on a fixed schedule, with a crowded deck and no swim stop, and land you back in Portovenere's busy harbour at the same time as everyone else. On a private boat you stop where the water is clearest, swim and snorkel off Palmaria, and linger under the cliffs for as long as you like."
         },
         {
           "type": "p",
-          "text": "Shared group boats add a swim stop, but you share the boat, the music and the timing with strangers. A private boat is the only option where the route, the pace and the stops are decided by you."
+          "text": "There are no strangers on board, no shared music and no fixed timing: the route, the pace and the stops are decided by you, with Captain Marco suggesting the best spots for the day's sea. Drinks from the open bar, snorkelling gear and towels are always part of the day, with an aperitivo on board on the half day and sunset tours and lunch on board on the full day."
         },
         {
           "type": "p",
@@ -216,7 +216,7 @@
         },
         {
           "type": "p",
-          "text": "Getting there from La Spezia is easy: ATC buses 11 and P run from the city centre (buy the ticket before boarding), the drive along the SP530 takes under 25 minutes, and ferries run from late March to early November. If you are based in the city, our guide to [things to do in La Spezia](/guides/la-spezia-boat-tour) covers the rest."
+          "text": "If you are staying in Portovenere, we pick you up right in the village. If you are based in La Spezia, we can start from Porto Mirabello, where you have 2 free parking spaces next to the boat, and bring you to Portovenere by sea: the best way to arrive. Our guide to [things to do in La Spezia](/guides/la-spezia-boat-tour) covers the rest of the city."
         }
       ]
     },
@@ -230,7 +230,7 @@
         },
         {
           "type": "p",
-          "text": "For a memorable dinner, **Locanda Lorena** on Palmaria is a well-regarded fish restaurant that runs its own boat across from Portovenere. Check its current timetable when you book."
+          "text": "For a memorable dinner, **Locanda Lorena** on Palmaria is a well-regarded fish restaurant that brings its guests across from Portovenere by its own boat. Ask about it when you book your table."
         },
         {
           "type": "p",
@@ -260,7 +260,7 @@
     },
     {
       "q": "Can I go from Portovenere to the Cinque Terre by boat?",
-      "a": "Yes. The public ferry stops at Portovenere on its way to Riomaggiore, Manarola, Vernazza and Monterosso from late March to early November. A private boat from Portovenere follows the same coast at your own pace, with swim stops along the Tramonti coast and the option to go ashore in Vernazza or Monterosso."
+      "a": "Yes, and it is the most beautiful way to see them. A private boat from Portovenere follows the wild Tramonti coast to Monesteroli for a swim, then passes all five villages from the sea, with the option to go ashore in Vernazza or Monterosso and lunch on board on the full day."
     },
     {
       "q": "Where do private boat tours from Portovenere depart?",

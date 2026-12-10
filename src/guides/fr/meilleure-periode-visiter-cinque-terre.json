@@ -2,15 +2,15 @@
   "slug": "meilleure-periode-visiter-cinque-terre",
   "translationOf": "best-time-to-visit-cinque-terre",
   "category": "Préparer son voyage",
-  "title": "Quand partir aux Cinque Terre ? Le guide mois par mois",
+  "title": "Quand partir aux Cinque Terre : le guide mois par mois",
   "seoTitle": "Quand partir aux Cinque Terre ? Guide mois par mois",
-  "metaDescription": "Quand visiter les Cinque Terre ? Météo, température de la mer, affluence, saisons des ferries et bateaux mois par mois, et notre choix : juin et septembre.",
-  "excerpt": "Météo, température de la mer, affluence, coucher du soleil et saisons des ferries et des bateaux, mois par mois, avec un avis sincère vu depuis la barre.",
+  "metaDescription": "Quand partir aux Cinque Terre ? Température de l'air et de la mer, affluence, notre saison en bateau et notre choix mois par mois : fin mai–juin et septembre.",
+  "excerpt": "Météo, température de la mer, affluence et heure du coucher du soleil pour chaque mois, avec le choix honnête d'un skipper pour les plus belles journées en mer.",
   "readMinutes": 11,
   "updated": "2026-12-10",
   "heroImage": "cinque-terre",
-  "heroAlt": "Meilleure période pour visiter les Cinque Terre : un village et une mer calme par une belle journée de début d'été, vus depuis un bateau",
-  "quickAnswer": "La meilleure période pour visiter les Cinque Terre : fin mai–juin et septembre–début octobre, avec des journées chaudes, une mer à 18–24 °C environ et trains, ferries et bateaux en pleine saison. Ces mois sont aussi fréquentés : partez tôt. Pour moins de monde, fin avril ou fin octobre ; pour la mer la plus chaude, août.",
+  "heroAlt": "Meilleure période pour visiter les Cinque Terre : un village et une mer calme par une claire journée de début d'été, vus depuis un bateau",
+  "quickAnswer": "La meilleure période pour les Cinque Terre va de fin mai à juin, ou de septembre à début octobre : des journées chaudes et une mer à environ 18–24 °C, idéales pour découvrir les villages en bateau privé avec des baignades. Pour le moins de monde, choisissez fin avril ou fin octobre ; pour la mer la plus chaude, août.",
   "keyFacts": [
     {
       "label": "Meilleure période",
@@ -21,21 +21,21 @@
       "value": "Environ 26 °C, en août"
     },
     {
-      "label": "Le plus calme",
+      "label": "Plus calme",
       "value": "Fin avril, fin octobre"
     },
     {
-      "label": "Ferries en service complet (2026)",
-      "value": "28 mars – 1er novembre"
+      "label": "Notre saison en bateau",
+      "value": "De mars à novembre"
     }
   ],
   "intro": [
-    "Il n'y a pas de mauvais mois pour découvrir les Cinque Terre (les « Cinq Terres »), mais il y en a de très différents. En août, la mer est à son plus chaud et les trains sont bondés. En novembre, les villages sont paisibles, la saison des pluies bat son plein et de nombreux restaurants ferment. Fin mai, la saison des baignades ne fait que commencer.",
-    "Nous sommes le capitaine Marco et Paola. Nous proposons des excursions privées en bateau le long de cette côte de mars à novembre : nous voyons donc la mer, la météo et l'affluence évoluer au fil de la saison. Ce guide vous donne le tableau mois par mois, y compris les données sur la mer que la plupart des guides oublient, et notre avis sincère."
+    "Il n'y a pas de mauvais mois pour découvrir les Cinque Terre (les « Cinq Terres »), mais il y en a de très différents. En août, la mer est à son plus chaud et les trains sont pleins. En novembre, les villages sont calmes, la saison des pluies bat son plein et beaucoup de restaurants ferment. Fin mai, la saison des baignades commence tout juste.",
+    "Nous sommes le capitaine Marco et Paola. Nous proposons des excursions en bateau privé le long de cette côte de mars à novembre : nous voyons la mer, la météo et l'affluence évoluer au fil de la saison. Ce guide vous donne le tableau mois par mois, y compris les données sur la mer que la plupart des guides oublient, et notre choix honnête."
   ],
   "sections": [
     {
-      "id": "reponse-courte",
+      "id": "short-answer",
       "h2": "Quelle est la meilleure période pour visiter les Cinque Terre ?",
       "blocks": [
         {
@@ -45,25 +45,25 @@
         {
           "type": "list",
           "items": [
-            "**Météo** : il fait chaud, sans les pics de chaleur de juillet et août, quand les maximales peuvent atteindre 32–33 °C.",
+            "**Météo** : chaude, sans les pics de chaleur de juillet et août, quand les maximales peuvent atteindre 32–33 °C.",
             "**Mer** : environ 22,5 °C en juin et 24 °C en septembre, assez chaude pour de longues baignades.",
-            "**Services** : les trains (y compris les départs supplémentaires du Cinque Terre Express), le ferry public et les excursions en bateau fonctionnent à plein.",
+            "**Journées en bateau** : la côte sous sa plus belle lumière, des matinées calmes et des baignades dans une eau claire et chaude.",
             "**Soirées** : longues, avec un coucher du soleil après 20 h 45 de fin mai à juillet."
           ]
         },
         {
           "type": "p",
-          "text": "Le revers : mai, juin et septembre comptent aussi parmi les mois les plus fréquentés, juillet et août n'étant pas loin derrière. Si la foule vous inquiète davantage que la météo, **fin avril et fin octobre** sont les périodes les plus calmes, alors que trains et ferries assurent encore leur pleine saison."
+          "text": "Le revers, c'est que mai, juin et septembre comptent aussi parmi les mois les plus fréquentés à terre, juillet et août suivant de près : les trains sont souvent bondés et les villages pleins à midi. C'est précisément là que la mer prend tout son sens. Si la foule vous inquiète plus que la météo, **fin avril et fin octobre** sont les périodes les plus calmes, et notre saison en bateau bat alors son plein."
         }
       ]
     },
     {
-      "id": "mois-par-mois",
+      "id": "month-by-month",
       "h2": "Quel temps fait-il aux Cinque Terre mois par mois ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Le premier tableau porte sur la météo et la mer. Les températures de la mer sont des moyennes de long terme pour La Spezia (2011–2025) ; les heures de coucher du soleil sont celles du 21 de chaque mois, en heure locale."
+          "text": "Le premier tableau présente la météo et la mer. Les températures de la mer sont des moyennes de long terme pour La Spezia (2011–2025) ; les heures de coucher du soleil sont celles du 21 de chaque mois, en heure locale."
         },
         {
           "type": "table",
@@ -130,7 +130,7 @@
             ],
             [
               "Octobre",
-              "Doux ; début de la saison des pluies",
+              "Doux ; la saison des pluies commence",
               "21 °C",
               "18 h 27"
             ],
@@ -142,7 +142,7 @@
             ],
             [
               "Décembre",
-              "Frais et humide ; villages paisibles",
+              "Frais et humide ; villages tranquilles",
               "16 °C",
               "16 h 45"
             ]
@@ -150,116 +150,116 @@
         },
         {
           "type": "p",
-          "text": "Le second tableau porte sur l'affluence et les transports. Les dates de service sont celles des calendriers 2026."
+          "text": "Le second tableau présente l'affluence et ce qu'est une journée en mer avec nous."
         },
         {
           "type": "table",
           "head": [
             "Mois",
             "Affluence",
-            "Ferries et excursions en bateau",
+            "À bord d'un bateau Sea Runner",
             "Notre avis"
           ],
           "rows": [
             [
               "Janvier",
               "Calme",
-              "Pas de ferry régulier ; pas d'excursions en bateau",
-              "Balades tranquilles dans les villages"
+              "Pas d'excursions en bateau",
+              "Promenades tranquilles dans les villages"
             ],
             [
               "Février",
               "Calme",
-              "Pas de ferry régulier ; pas d'excursions en bateau",
+              "Pas d'excursions en bateau",
               "Hors saison"
             ],
             [
               "Mars",
               "Calme, plus animé si Pâques tombe tôt",
-              "Ferry réduit dès le 1er mars, service complet dès le 28 mars ; début de notre saison en bateau",
+              "Début de notre saison ; air frais, prévoyez une veste",
               "Début du printemps"
             ],
             [
               "Avril",
-              "Animé autour de Pâques et du 25 avril ; calme en fin de mois",
-              "Ferry en service complet ; excursions en bateau",
-              "Idéal pour la randonnée"
+              "Chargé autour de Pâques et du 25 avril ; calme en fin de mois",
+              "Terrasses vertes, lumière douce, criques tranquilles",
+              "Bien pour une journée panoramique en mer"
             ],
             [
               "Mai",
-              "Animé, surtout le 1er mai et les week-ends de fête",
-              "Service complet",
+              "Chargé, surtout le 1er mai et les week-ends de fête",
+              "Premières baignades pour les courageux, longues soirées",
               "Très bien"
             ],
             [
               "Juin",
-              "Animé ; le 2 juin est férié",
-              "Service complet",
+              "Chargé ; le 2 juin est férié",
+              "Mer chaude, les plus longues journées",
               "Excellent"
             ],
             [
               "Juillet",
-              "Animé",
-              "Service complet",
+              "Chargé",
+              "Eau chaude, les baignades sont le temps fort",
               "Le meilleur pour la mer, si vous supportez la chaleur"
             ],
             [
               "Août",
-              "Animé, pic autour du 15 août",
-              "Service complet",
+              "Chargé, pic autour du 15 août",
+              "La mer la plus chaude de l'année",
               "Mer la plus chaude, journées les plus chaudes"
             ],
             [
               "Septembre",
-              "Animé",
-              "Service complet",
+              "Chargé",
+              "Mer chaude, lumière dorée",
               "Excellent"
             ],
             [
               "Octobre",
-              "Animé en début de mois, calme en fin de mois",
-              "Ferry en service complet jusqu'au 1er novembre",
+              "Chargé au début, calme en fin de mois",
+              "Baignade encore possible par mer calme",
               "Très bien"
             ],
             [
               "Novembre",
               "Calme",
-              "Ferry réduit jusqu'au 8 décembre ; fin de notre saison en bateau",
+              "Fin de notre saison",
               "Calme, souvent pluvieux"
             ],
             [
               "Décembre",
-              "Calme ; la crèche de Manarola est illuminée",
-              "Ferry réduit jusqu'au 8 décembre",
-              "Villages paisibles"
+              "Calme ; la crèche de Manarola s'illumine",
+              "Pas d'excursions en bateau",
+              "Villages tranquilles"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Les dates changent légèrement chaque année : consultez le [calendrier de service de Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) et le site du [Parc national des Cinque Terre](https://www.parconazionale5terre.it) avant votre départ."
+          "text": "Les dates et les conditions varient un peu chaque année. Indiquez-nous vos dates en demandant un devis et nous vous dirons honnêtement à quoi vous attendre en mer."
         }
       ]
     },
     {
-      "id": "printemps",
-      "h2": "Le printemps est-il une bonne saison pour les Cinque Terre ?",
+      "id": "spring",
+      "h2": "Le printemps est-il une bonne période pour les Cinque Terre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, surtout pour la randonnée. **Avril** apporte des journées douces et une mer à environ 15 °C, encore trop fraîche pour la plupart des baigneurs, mais parfaite pour une journée en bateau avec une veste à bord."
+          "text": "Oui. **Avril** apporte des journées douces et une mer à environ 15 °C, encore trop fraîche pour la plupart des nageurs, mais parfaite pour une journée en bateau avec une veste à bord."
         },
         {
           "type": "p",
-          "text": "Attention aux week-ends fériés. Pâques, le 25 avril et le 1er mai attirent les visiteurs italiens en grand nombre (en 2027, Pâques tombe tôt, le 28 mars), et en avril 2025 la presse locale décrivait un « mur de touristes » attendant les trains vers les villages. Les jours de pointe au printemps, le Parc a rendu le sentier Vernazza–Monterosso à sens unique (Monterosso → Vernazza) de 9 h à 14 h, une règle appliquée chaque année depuis 2023."
+          "text": "Attention aux week-ends fériés. Pâques, le 25 avril et le 1er mai attirent les visiteurs italiens en grand nombre (en 2027, Pâques tombe tôt, le 28 mars) : les trains vers les villages sont bondés et les ruelles se remplissent dès le milieu de matinée. Ces jours-là, c'est en mer que l'on trouve le calme."
         },
         {
           "type": "p",
-          "text": "L'état des sentiers change au fil de l'année. Fin 2026, la Via dell'Amore (Riomaggiore → Manarola) était ouverte dans un seul sens, avec un créneau horaire réservé vendu avec une Cinque Terre Card ; Corniglia–Vernazza et Vernazza–Monterosso étaient ouverts ; Manarola–Corniglia était fermé à cause des glissements de terrain."
+          "text": "Depuis l'eau, le printemps est une saison superbe : les terrasses de vigne sont à leur plus vert, la lumière est douce et les criques sont tranquilles. Les baignades sont réservées aux nageurs motivés, mais la vue des cinq villages depuis la mer n'a jamais été aussi fraîche."
         },
         {
           "type": "p",
-          "text": "**Mai**, c'est le moment où la côte s'éveille. La mer atteint environ 18 °C, les soirées se prolongent au-delà de 20 h 45, et Monterosso célèbre sa Fête du citron, organisée depuis 1967 (les 16 et 17 mai en 2026)."
+          "text": "**Mai**, c'est le moment où la côte s'éveille. La mer atteint environ 18 °C, les soirées s'étirent au-delà de 20 h 45, et Monterosso célèbre sa Fête du citron, organisée depuis 1967 (les 16 et 17 mai en 2026)."
         },
         {
           "type": "p",
@@ -268,27 +268,27 @@
       ]
     },
     {
-      "id": "ete",
-      "h2": "Juillet et août sont-ils trop chauds et trop fréquentés ?",
+      "id": "summer",
+      "h2": "Juillet et août sont-ils trop chauds et trop fréquentés pour les Cinque Terre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Il fait chaud et il y a du monde, mais c'est aussi la meilleure période de l'année pour profiter de la mer. **Juillet** affiche environ 25 °C en moyenne, avec des pics à 32–33 °C, et c'est le mois le plus sec, avec environ 35 mm de pluie. **Août** offre la mer la plus chaude de l'année, environ 26 °C."
+          "text": "Il fait chaud et il y a du monde, mais c'est aussi la meilleure période de l'année pour se baigner. **Juillet** affiche environ 25 °C en moyenne, avec des pics à 32–33 °C, et c'est le mois le plus sec, avec environ 35 mm de pluie. **Août** offre la mer la plus chaude de l'année, environ 26 °C."
         },
         {
           "type": "p",
-          "text": "L'affluence suit un rythme quotidien. Les villages et les sentiers sont les plus chargés de la fin de matinée à la fin d'après-midi, quand arrivent les visiteurs à la journée et les groupes de croisiéristes. Le 30 juin 2025, trois navires de croisière ont débarqué plus de 12 000 passagers à La Spezia en une seule journée."
+          "text": "La foule suit un rythme quotidien. Les villages et les sentiers sont au plus chargé de la fin de matinée à la fin d'après-midi, à l'arrivée des visiteurs à la journée et des groupes de croisiéristes. Le 30 juin 2025, trois navires de croisière ont amené plus de 12 000 passagers à La Spezia en une seule journée."
         },
         {
           "type": "p",
-          "text": "L'été est plus facile si l'on joue avec l'horloge :"
+          "text": "L'été est plus agréable si l'on joue avec l'horloge :"
         },
         {
           "type": "list",
           "items": [
-            "**Partez tôt.** Les premières heures de la journée sont les plus calmes dans les villages et sur les sentiers.",
+            "**Commencez tôt.** Les premières heures de la journée sont les plus calmes dans les villages et sur les sentiers.",
             "**Restez tard.** Les villages se vident après le coucher du soleil, et les soirées sont longues : le soleil se couche vers 20 h 57 fin juillet.",
-            "**Découvrez la côte depuis la mer.** Une [excursion privée en bateau aux Cinque Terre](/booking/cinque-terre) évite les quais de gare et les ruelles étroites, et ajoute des baignades dans une eau à 25–26 °C."
+            "**Découvrez la côte depuis la mer.** Une [excursion privée en bateau aux Cinque Terre](/booking/cinque-terre) vous épargne les trains bondés et les ruelles étroites, et vous offre des baignades dans une eau à 25–26 °C."
           ]
         },
         {
@@ -298,122 +298,122 @@
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "En juillet et en août, si vous avez une demi-journée pour la mer, choisissez le créneau du matin (9 h 30–13 h 30) ou celui du soir (17 h–21 h). Vous évitez les heures les plus chaudes, et le créneau du soir se termine avec le coucher du soleil sur l'eau."
+          "text": "En juillet et août, si vous avez une demi-journée pour la mer, choisissez le créneau du matin (9 h 30–13 h 30) ou celui du soir (17 h–21 h). Vous évitez les heures les plus chaudes, et le créneau du soir se termine avec le coucher du soleil sur l'eau."
         }
       ]
     },
     {
-      "id": "automne",
-      "h2": "Septembre et octobre sont-ils une bonne période pour les Cinque Terre ?",
+      "id": "autumn",
+      "h2": "Septembre ou octobre sont-ils de bons mois pour les Cinque Terre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui. **Septembre** est l'un des meilleurs mois de l'année : la mer est encore à environ 24 °C, la première quinzaine est particulièrement agréable et le soleil se couche vers 19 h 15."
+          "text": "Oui. **Septembre** est l'un des plus beaux mois de l'année : la mer est encore à environ 24 °C, la première quinzaine est particulièrement agréable et le soleil se couche vers 19 h 15."
         },
         {
           "type": "p",
-          "text": "C'est aussi le temps des vendanges. Les raisins du vin blanc Cinque Terre DOC et du **Sciacchetrà**, le vin doux local, sont cueillis en septembre et en octobre sur des terrasses abruptes, entièrement à la main. Les raisins du Sciacchetrà sèchent ensuite plus de 70 jours avant de devenir du vin."
+          "text": "C'est aussi le temps des vendanges. Les raisins du vin blanc Cinque Terre DOC et du **Sciacchetrà**, le vin de dessert local, sont cueillis en septembre et en octobre sur des terrasses abruptes, entièrement à la main. Les raisins du Sciacchetrà sèchent ensuite plus de 70 jours avant de devenir du vin."
         },
         {
           "type": "p",
-          "text": "Deux dates de septembre sont à retenir. Lerici accueille la **Mytiliade**, une fête des moules du golfe (du 11 au 13 septembre en 2026). Le **13 septembre**, fête de San Venerio, et le dimanche suivant, l'île du Tino ouvre au public : ce sont les seuls jours de l'année où l'on peut y débarquer."
+          "text": "Deux dates de septembre sont à connaître. Lerici organise la **Mytiliade**, une fête des moules du golfe (du 11 au 13 septembre en 2026). Le **13 septembre**, fête de San Venerio, et le dimanche suivant, l'île du Tino ouvre au public : ce sont les seuls jours de l'année où l'on peut y accoster."
         },
         {
           "type": "p",
-          "text": "**Octobre** est plus calme, surtout en seconde quinzaine. La mer est encore à environ 21 °C, une baignade reste donc possible par temps calme, mais la saison humide commence et les journées raccourcissent vite. On passe à l'heure d'hiver en fin de mois (le 25 octobre en 2026), et le service complet du ferry public s'arrête le 1er novembre."
+          "text": "**Octobre** est plus calme, surtout dans la seconde quinzaine. La mer est encore à environ 21 °C, une baignade reste donc possible par mer calme, mais la saison humide commence et les jours raccourcissent vite. On passe à l'heure d'hiver à la fin du mois (le 25 octobre en 2026), et notre saison en bateau se poursuit jusqu'en novembre, si la météo le permet."
         }
       ]
     },
     {
-      "id": "hiver",
+      "id": "winter",
       "h2": "À quoi ressemblent les Cinque Terre en hiver ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Calmes, souvent humides, et très différentes. Novembre compte parmi les mois les plus pluvieux, avec environ 150 mm de pluie, et janvier affiche environ 9 °C en moyenne."
+          "text": "Calmes, souvent pluvieuses et très différentes. Novembre compte parmi les mois les plus pluvieux, avec environ 150 mm de pluie, et janvier affiche environ 9 °C en moyenne."
         },
         {
           "type": "p",
-          "text": "Les services se réduisent. En 2026, le service complet du ferry a pris fin le 1er novembre, avec un service réduit jusqu'au 8 décembre ; le Cinque Terre Express s'arrête et les trains régionaux sont moins fréquents. Certaines dates d'hiver prévoient aussi des interruptions de circulation entre Corniglia et La Spezia (les 19 et 20 décembre 2026, par exemple). De nombreux restaurants et commerces ferment pour la saison."
+          "text": "Beaucoup de restaurants et de commerces ferment pour la saison, et les villages tournent au ralenti. Les tempêtes d'hiver, les **mareggiate**, peuvent agiter la mer pendant plusieurs jours."
         },
         {
           "type": "p",
-          "text": "Les tempêtes d'hiver, les **mareggiate**, entraînent davantage de fermetures de sentiers. Une alerte météo orange ou rouge ferme **tous** les sentiers, et la Via dell'Amore ferme aussi en cas d'alerte jaune. Ses horaires d'hiver étaient de 9 h à 18 h, de fin octobre 2026 à fin mars 2027."
+          "text": "C'est une saison pour les promenades dans les villages et les longs déjeuners plutôt que pour la mer : la côte est belle, mais les baignades et la vue depuis l'eau appartiennent aux mois de mars à novembre."
         },
         {
           "type": "p",
-          "text": "La récompense : des villages presque pour vous seuls. Du 8 décembre environ au 6 janvier, Manarola illumine une immense crèche sur la colline au-dessus du village, et le 19 mars, La Spezia accueille la **Fiera di San Giuseppe**, une foire urbaine de plus de 600 stands."
+          "text": "La récompense, ce sont des villages presque rien qu'à vous. D'environ le 8 décembre au 6 janvier, Manarola illumine une immense crèche sur la colline qui domine le village, et le 19 mars La Spezia accueille la **Fiera di San Giuseppe**, une foire de plus de 600 stands."
         },
         {
           "type": "p",
-          "text": "Notre saison en bateau va de mars à novembre : en hiver, c'est en train et à pied que l'on se déplace."
+          "text": "Notre saison en bateau va de mars à novembre. Si vous venez en hiver, pensez à revenir au printemps ou à l'automne : découvrir les cinq villages depuis la mer, c'est un tout autre voyage."
         }
       ]
     },
     {
-      "id": "mer-et-bateau",
-      "h2": "Quand la mer est-elle idéale pour le bateau et la baignade ?",
+      "id": "sea-and-boat-days",
+      "h2": "Quand la mer est-elle idéale pour les excursions en bateau et la baignade ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Pour la baignade, **de juin à septembre** est la période sûre, avec une mer de 22,5 à 26 °C en moyenne. Fin mai (environ 18 °C) et octobre (environ 21 °C) sont pour les baigneurs aguerris. De novembre à avril, la mer reste entre 13 et 18,5 °C."
+          "text": "Pour la baignade, **juin à septembre** est la période sûre, avec une mer de 22,5 à 26 °C en moyenne. Fin mai (environ 18 °C) et octobre (environ 21 °C) conviennent aux nageurs motivés. De novembre à avril, la mer reste entre 13 et 18,5 °C."
         },
         {
           "type": "p",
-          "text": "Pour une journée en bateau, toute la saison de mars à novembre convient, avec ou sans baignade. L'Aire marine protégée des Cinque Terre, créée en 1997, couvre cette côte, et nous disposons de toutes les autorisations officielles nécessaires pour y naviguer et y mouiller."
+          "text": "Pour les journées en bateau, toute la saison de mars à novembre convient, avec ou sans baignade. L'Aire marine protégée des Cinque Terre, créée en 1997, couvre cette côte, et nous disposons de toutes les autorisations officielles pour y naviguer et y mouiller."
         },
         {
           "type": "p",
-          "text": "La mer décide du reste. Par mer agitée, le ferry public supprime des escales ou annule ses traversées, avec des mises à jour publiées chaque jour dès 8 h. Sur notre bateau, le capitaine Marco suit les prévisions avec beaucoup d'attention et prend la décision finale. Si la sortie n'est ni sûre ni agréable, nous la reportons à une autre date qui vous convient ou vous remboursons intégralement."
+          "text": "La mer décide du reste. Sur notre bateau, le capitaine Marco suit les prévisions avec une grande attention et prend la décision finale. Si les conditions ne sont ni sûres ni agréables, nous reportons à une autre date qui vous convient ou nous vous remboursons intégralement, sans pénalité."
         },
         {
           "type": "p",
-          "text": "Sea Runner est une société d'excursions privées en bateau basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 personnes maximum : un seul groupe à bord, jamais d'inconnus."
+          "text": "Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola, pour 8 personnes au maximum : un seul groupe à bord, jamais d'inconnus."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Si vos dates sont flexibles, dites-le-nous dans votre demande de devis. Cela nous laisse plus de latitude pour nous organiser selon les prévisions."
+          "text": "Si vos dates sont flexibles, dites-le-nous en demandant un devis. Cela nous laisse plus de marge pour organiser la journée selon les prévisions."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Vérifiez vos dates avec nous",
-          "text": "Les cinq villages depuis la mer en 7 heures environ, avec baignades et déjeuner à bord. Indiquez-nous vos dates : Marco et Paola répondent sous 24 heures, sans aucun paiement pour la demande."
+          "text": "Les cinq villages depuis la mer en environ 7 heures, avec baignades et déjeuner à bord. Indiquez-nous vos dates : Marco et Paola vous répondent sous 24 heures, aucun paiement pour demander un devis."
         }
       ]
     },
     {
-      "id": "dates-a-retenir",
-      "h2": "Quelles dates éviter ou au contraire viser ?",
+      "id": "dates-to-plan-around",
+      "h2": "Quelles dates éviter ou anticiper ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Certaines dates sont chargées à cause des jours fériés, d'autres méritent qu'on organise son voyage autour. Voici celles que nous surveillons :"
+          "text": "Certaines dates sont chargées à cause des jours fériés, d'autres valent le voyage. Voici celles que nous surveillons :"
         },
         {
           "type": "list",
           "items": [
-            "**Week-ends fériés italiens** : Pâques, le 25 avril, le 1er mai, le 2 juin et le 15 août (Ferragosto) attirent la plus forte affluence italienne.",
-            "**Grands jours de croisière** : La Spezia a connu un record de 195 escales et plus de 736 000 passagers en 2025, la plupart en visite à la journée. Consultez le calendrier du port si vous pouvez choisir entre plusieurs jours.",
-            "**19 mars** : Fiera di San Giuseppe, la foire de La Spezia.",
+            "**Week-ends fériés italiens** : Pâques, le 25 avril, le 1er mai, le 2 juin et le 15 août (Ferragosto) attirent le plus de visiteurs italiens.",
+            "**Grands jours de croisière** : La Spezia a accueilli un record de 195 escales et plus de 736 000 passagers en 2025, pour la plupart des visiteurs à la journée. Consultez le calendrier du port si vous pouvez choisir entre plusieurs jours.",
+            "**19 mars** : Fiera di San Giuseppe, la grande foire de La Spezia.",
             "**Mi-mai** : Fête du citron, à Monterosso.",
             "**Juin** : Fête de l'anchois, à Monterosso.",
-            "**Premier dimanche d'août** : Palio del Golfo, une course d'aviron entre 13 villages du golfe devant le front de mer de La Spezia. L'édition 2026 était la 101e.",
-            "**17 août** : Festa della Madonna Bianca à Portovenere (Porto Venere), une procession nocturne éclairée par des milliers de flambeaux.",
-            "**Mi-septembre** : la Mytiliade à Lerici, et la San Venerio (13 septembre), quand le Tino ouvre aux visiteurs.",
-            "**Du 8 décembre environ au 6 janvier** : la crèche illuminée de Manarola."
+            "**Premier dimanche d'août** : Palio del Golfo, une course d'aviron entre 13 villages du golfe face au front de mer de La Spezia. L'édition 2026 était la 101e.",
+            "**17 août** : Festa della Madonna Bianca à Portovenere (Porto Venere), une procession du soir éclairée par des milliers de flambeaux.",
+            "**Mi-septembre** : Mytiliade à Lerici, et San Venerio (13 septembre), quand le Tino ouvre aux visiteurs.",
+            "**D'environ le 8 décembre au 6 janvier** : la crèche illuminée de Manarola."
           ]
         },
         {
           "type": "p",
-          "text": "Vous arrivez en croisière ? Notre guide [escale à La Spezia et Cinque Terre](/guides/la-spezia-cruise-port-cinque-terre) explique comment organiser une journée selon les horaires de votre navire. Et si vous hésitez encore entre train, ferry et bateau, lisez [comment visiter les Cinque Terre : bateau ou train](/guides/cinque-terre-boat-or-train)."
+          "text": "Vous arrivez en croisière ? Notre guide des [Cinque Terre depuis le port de croisière de La Spezia](/guides/la-spezia-cruise-port-cinque-terre) explique comment organiser la journée selon les horaires de votre navire. Et pour comprendre pourquoi la mer vaut mieux que le train en toute saison, lisez [pourquoi découvrir les Cinque Terre en bateau plutôt qu'en train](/guides/cinque-terre-boat-or-train)."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Vous venez à une date chargée ?",
-          "text": "Quatre heures en mer le matin, l'après-midi ou le soir, Cinque Terre ou Golfo dei Poeti, avec un apéritif italien à bord. Laissez les heures de pointe aux trains."
+          "text": "Quatre heures sur l'eau le matin, l'après-midi ou en soirée, Cinque Terre ou Golfe des Poètes, avec un apéritif à l'italienne à bord. Passez les heures les plus chargées en mer, loin de la foule."
         }
       ]
     }
@@ -421,23 +421,23 @@
   "faq": [
     {
       "q": "Quel est le meilleur mois pour visiter les Cinque Terre ?",
-      "a": "Juin et septembre sont les meilleurs mois dans l'ensemble. Tous deux offrent un temps chaud sans les pics de chaleur de juillet et août, une mer à environ 22,5–24 °C, de longues soirées et des trains, ferries et bateaux en pleine saison. Ils sont aussi fréquentés : commencez votre journée tôt ou découvrez la côte depuis la mer."
+      "a": "Juin et septembre sont les meilleurs mois pour les Cinque Terre. Ils offrent un temps chaud sans les pics de chaleur de juillet et août, une mer à environ 22,5–24 °C et de longues soirées. Ils sont aussi fréquentés à terre : la meilleure façon d'en profiter est depuis la mer, en bateau privé avec des baignades."
     },
     {
-      "q": "Les Cinque Terre valent-elles le détour en octobre ou en novembre ?",
-      "a": "Octobre en vaut vraiment la peine : la mer est encore à environ 21 °C, la seconde quinzaine est calme et le ferry fonctionne en service complet jusqu'au 1er novembre (dates 2026). Novembre est encore plus calme mais compte parmi les mois les plus pluvieux, avec environ 150 mm de pluie, des ferries et des trains réduits et de nombreux restaurants fermés."
+      "q": "Les Cinque Terre valent-elles le voyage en octobre ou en novembre ?",
+      "a": "Octobre vaut vraiment le voyage : la mer est encore à environ 21 °C, la seconde quinzaine est calme et notre saison en bateau se poursuit. Novembre est encore plus calme, mais c'est l'un des mois les plus pluvieux, avec environ 150 mm de pluie et beaucoup de restaurants fermés ; notre saison s'achève au cours du mois."
     },
     {
       "q": "Quand peut-on se baigner aux Cinque Terre ?",
-      "a": "La mer est assez chaude pour la plupart des baigneurs de juin à septembre, avec 22,5 à 26 °C en moyenne à La Spezia. Août est le mois le plus chaud, à environ 26 °C. Fin mai (environ 18 °C) et en octobre (environ 21 °C), seuls les baigneurs aguerris se lancent ; de novembre à avril, la mer est entre 13 et 18,5 °C."
+      "a": "La mer est assez chaude pour la plupart des nageurs de juin à septembre, avec une moyenne de 22,5 à 26 °C à La Spezia. Août est le mois le plus chaud, avec environ 26 °C. Fin mai (environ 18 °C) et en octobre (environ 21 °C), seuls les nageurs motivés se baignent ; de novembre à avril, la mer est à 13–18,5 °C."
     },
     {
-      "q": "Quand commence et finit la saison des ferries et des bateaux aux Cinque Terre ?",
-      "a": "En 2026, le ferry public a fonctionné en service complet du 28 mars au 1er novembre, avec un service réduit en mars et jusqu'au 8 décembre. Les trains Cinque Terre Express ont circulé du 14 mars au 1er novembre. Les excursions privées en bateau de Sea Runner ont lieu de mars à novembre, si la météo le permet. Les dates changent légèrement chaque année."
+      "q": "Quand commence et finit la saison des bateaux aux Cinque Terre ?",
+      "a": "Les excursions en bateau privé de Sea Runner ont lieu de mars à novembre, si la météo le permet. Juin à septembre est la meilleure période pour la baignade, tandis que le printemps et l'automne offrent des criques plus calmes et une lumière plus douce. Indiquez-nous vos dates en demandant un devis et nous vous proposerons l'excursion la mieux adaptée à la saison."
     },
     {
       "q": "Faut-il visiter les Cinque Terre en hiver ?",
-      "a": "Oui, si vous aimez les villages paisibles et que la pluie ne vous effraie pas. L'hiver est frais et souvent humide : le Cinque Terre Express et le service complet du ferry s'arrêtent, les trains régionaux sont moins fréquents et beaucoup de restaurants ferment. Les tempêtes peuvent fermer les sentiers sans préavis. Du 8 décembre environ au 6 janvier, Manarola illumine son immense crèche sur la colline."
+      "a": "Oui, si vous cherchez des villages calmes et que la pluie ne vous dérange pas. L'hiver est frais et souvent humide, beaucoup de restaurants ferment et les tempêtes peuvent agiter la mer pendant des jours. Il n'y a pas d'excursions en bateau de décembre à février. D'environ le 8 décembre au 6 janvier, Manarola illumine son immense crèche sur la colline."
     }
   ],
   "relatedTours": [

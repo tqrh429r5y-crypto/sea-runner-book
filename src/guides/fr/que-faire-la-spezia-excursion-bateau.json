@@ -3,53 +3,53 @@
   "translationOf": "la-spezia-boat-tour",
   "category": "Guide destination",
   "title": "Que faire à La Spezia : pourquoi la plus belle journée se passe en mer",
-  "seoTitle": "Que faire à La Spezia : les conseils d'un skipper",
-  "metaDescription": "Vous séjournez à La Spezia ? Les plus beaux sites de la ville, puis une journée en mer : Portovenere, les îles et les Cinque Terre depuis Porto Mirabello.",
-  "excerpt": "Bien plus qu'un changement de train : le meilleur de La Spezia en une demi-journée, les grandes excursions comparées, et une journée en mer au départ du centre-ville.",
+  "seoTitle": "Que faire à La Spezia : la liste d'un skipper local",
+  "metaDescription": "Vous logez à La Spezia ? Les plus beaux sites de la ville, puis une journée en mer vers Portovenere, les îles et les Cinque Terre, parking à côté du bateau.",
+  "excerpt": "Bien plus qu'un point de passage : le meilleur de La Spezia en une demi-journée, les plus belles sorties en mer et une journée en bateau privé qui part du centre-ville.",
   "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "boat-1",
-  "heroAlt": "Bateau privé à la marina de Porto Mirabello à La Spezia, prêt pour une journée en mer vers Portovenere et les Cinque Terre",
-  "quickAnswer": "Que faire à La Spezia ? La vieille ville et la Via del Prione, le musée Amedeo Lia, le Castello San Giorgio, le Musée naval et la Passeggiata Morin. Puis faites de la ville votre base : depuis Porto Mirabello, un bateau privé rejoint Portovenere, les îles et les cinq villages des Cinque Terre en une journée.",
+  "heroAlt": "Bateau privé à la marina de Porto Mirabello, à La Spezia, prêt pour une journée en mer vers Portovenere et les Cinque Terre",
+  "quickAnswer": "Les incontournables de La Spezia : la vieille ville autour de la Via del Prione, le musée Amedeo Lia, le Castello San Giorgio, le Musée naval et la Passeggiata Morin. Puis faites de la ville votre base pour la mer : depuis Porto Mirabello, un bateau privé rejoint Portovenere, les îles et les cinq villages des Cinque Terre en une journée.",
   "keyFacts": [
     {
-      "label": "Train vers les Cinque Terre",
-      "value": "10–20 minutes"
+      "label": "À bord",
+      "value": "Votre groupe seul, jusqu'à 8"
     },
     {
       "label": "Départ des bateaux",
       "value": "Porto Mirabello"
     },
     {
-      "label": "Stationnement",
+      "label": "Parking",
       "value": "2 places gratuites à côté du bateau"
     },
     {
-      "label": "Par la mer jusqu'à Portofino",
-      "value": "35,4 milles nautiques"
+      "label": "Portofino par la mer",
+      "value": "Environ 65 km"
     }
   ],
   "intro": [
-    "La plupart des voyageurs découvrent La Spezia à travers la vitre d'un train : une correspondance rapide à Centrale en route vers les Cinque Terre. C'est dommage, car la ville est la base la plus pratique de cette côte et a bien plus à offrir que ne le laisse penser sa réputation de port militaire.",
-    "Nous sommes basés ici, et notre bateau est amarré à quelques pas de la vieille ville. Ce guide présente que faire à La Spezia même, les meilleures excursions, et pourquoi, selon nous, la plus belle journée que l'on puisse passer ici se vit en mer."
+    "La plupart des gens ne font que traverser La Spezia en route vers les Cinque Terre. C'est dommage, car la ville est la base la plus pratique de cette côte, offre bien plus que sa réputation de port militaire ne le laisse croire, et donne directement sur la mer qui mène aux plus beaux endroits.",
+    "Nous sommes basés ici, et notre bateau est amarré à quelques pas de la vieille ville. Ce guide présente que faire à La Spezia, les plus belles excursions à la journée, et pourquoi, selon nous, la plus belle journée que vous puissiez passer ici se vit sur l'eau."
   ],
   "sections": [
     {
-      "id": "la-spezia-vaut-le-detour",
-      "h2": "La Spezia vaut-elle le détour ?",
+      "id": "is-la-spezia-worth-visiting",
+      "h2": "La Spezia vaut-elle la visite ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, à condition de la voir pour ce qu'elle est : une ville italienne vivante et active, au fond de l'un des plus beaux golfes de la Méditerranée. Ce n'est pas un village de carte postale. C'est d'ici que partent les trains vers les Cinque Terre et les ferries vers Portovenere (aussi écrit Porto Venere), et c'est ici que les habitants font leurs courses, mangent et se promènent le soir."
+          "text": "Oui, à condition de la prendre pour ce qu'elle est : une ville italienne vivante et active, au fond de l'un des plus beaux golfes de la Méditerranée. Ce n'est pas un village de carte postale. C'est là que les gens d'ici font leurs courses, mangent et se promènent le soir, et c'est là que commence la route maritime vers Portovenere et les Cinque Terre."
         },
         {
           "type": "p",
-          "text": "La ville gagne aussi en reconnaissance. En octobre 2025, La Spezia a été désignée **Ville créative UNESCO pour le design**. Et sa situation est imbattable : Riomaggiore, le premier village des Cinque Terre (les « Cinq Terres »), est à environ 10 minutes de train, Monterosso à environ 20."
+          "text": "La ville gagne aussi en reconnaissance. En octobre 2025, La Spezia a été nommée **Ville créative UNESCO pour le design**. Et sa position est imbattable : Portovenere, les îles et les cinq villages des Cinque Terre (les « Cinq Terres ») sont tous facilement accessibles en bateau depuis la marina de la ville."
         }
       ]
     },
     {
-      "id": "que-faire-en-ville",
+      "id": "things-to-do-in-town",
       "h2": "Que faire à La Spezia en une demi-journée ?",
       "blocks": [
         {
@@ -59,104 +59,94 @@
         {
           "type": "steps",
           "items": [
-            "**Via del Prione.** La rue piétonne principale et l'axe le plus ancien de la ville, surnommée « Carugio Drito » (la ruelle droite). Commencez ici pour les cafés et les boutiques.",
-            "**Musée Amedeo Lia.** Sur la Via del Prione, avec plus de 1 000 œuvres d'art de l'Antiquité au XVIIIe siècle. Une collection étonnamment riche pour une ville de cette taille.",
-            "**Castello San Giorgio.** Un château construit en 1252 qui abrite aujourd'hui le musée archéologique. Deux ascenseurs publics gratuits y montent : le premier part de la Via Indipendenza, juste à côté de la Via del Prione, le second monte de la Via XX Settembre jusqu'à la porte du château. La vue sur le golfe vaut à elle seule le détour.",
-            "**Le marché couvert.** Sur la Piazza Cavour, pour les poissons, les fruits et légumes et les fromages. Il est ouvert le matin, du lundi au samedi.",
-            "**Le Musée naval (Museo Tecnico Navale).** À côté de l'entrée principale de l'Arsenal de la Marine, avec plus de 150 maquettes de navires et une collection de figures de proue en bois. Vérifiez les horaires sur la page du musée.",
+            "**Via del Prione.** La grande rue piétonne et l'axe le plus ancien de la ville, surnommée « Carugio Drito » (la ruelle droite). Commencez ici pour les cafés et les boutiques.",
+            "**Museo Amedeo Lia.** Sur la Via del Prione, avec plus de 1 000 œuvres d'art de l'Antiquité au XVIIIe siècle. Une collection étonnamment riche pour une ville de cette taille.",
+            "**Castello San Giorgio.** Un château construit en 1252, qui abrite aujourd'hui le musée archéologique. Deux ascenseurs publics gratuits vous y montent : le premier part de la Via Indipendenza, juste à côté de la Via del Prione, le second grimpe de la Via XX Settembre jusqu'à la porte du château. La vue sur le golfe vaut à elle seule le détour.",
+            "**Le marché couvert.** Sur la Piazza Cavour, pour les poissons, les fruits et légumes et les fromages. Il ouvre le matin, du lundi au samedi.",
+            "**Le Musée naval (Museo Tecnico Navale).** À côté de l'entrée principale de l'Arsenal de la Marine, avec plus de 150 maquettes de navires et une collection de figures de proue en bois. Vérifiez les horaires sur le site du musée.",
             "**Passeggiata Morin.** Terminez sur la promenade du front de mer bordée de palmiers, à côté des jardins publics, avec vue sur le golfe jusqu'aux Alpes apuanes."
           ]
         },
         {
           "type": "p",
-          "text": "Depuis la promenade, la passerelle Thaon di Revel mène à **Porto Mirabello**, la marina où est amarré notre bateau. Un lieu agréable pour une balade du soir, même si vous ne prenez pas la mer."
+          "text": "Depuis la promenade, la passerelle Thaon di Revel mène à **Porto Mirabello**, la marina où est amarré notre bateau. C'est une agréable balade du soir, même si vous ne partez pas en mer."
         }
       ]
     },
     {
-      "id": "excursions",
-      "h2": "Quelles sont les meilleures excursions au départ de La Spezia ?",
+      "id": "day-trips",
+      "h2": "Quelles sont les plus belles excursions en mer depuis La Spezia ?",
       "blocks": [
         {
           "type": "p",
-          "text": "La Spezia se trouve au centre de tout ce qui vaut la peine d'être vu sur cette portion de la Riviera italienne. Voici quatre excursions classiques, et comment chacune fonctionne."
+          "text": "La Spezia est au centre de tout ce qui mérite d'être vu sur cette portion de la Riviera italienne, et le meilleur moyen de tout rejoindre, c'est la mer : pas de trains bondés, pas de ferries qui s'arrêtent dans chaque port, seulement la côte qui se déroule depuis le pont. Voici les quatre grandes sorties classiques."
         },
         {
           "type": "table",
           "head": [
             "Excursion",
-            "En train ou en bus",
-            "En ferry public",
-            "En bateau privé"
+            "À bord d'un bateau privé Sea Runner"
           ],
           "rows": [
             [
               "Cinque Terre",
-              "Train depuis Centrale : environ 10 min jusqu'à Riomaggiore, 20 jusqu'à Monterosso",
-              "Ligne 02 depuis la Passeggiata Morin ; plus de 2 heures jusqu'à Monterosso ; pas d'arrêt à Corniglia",
-              "Journée d'environ 7 heures, les cinq villages, baignades et déjeuner à bord"
+              "Journée complète d'environ 7 heures : les cinq villages depuis la mer, baignades, déjeuner à bord, possibilité de descendre à terre à Vernazza et Monterosso"
             ],
             [
               "Portovenere et les îles",
-              "Bus ATC 11 ou P ; moins de 25 min en voiture",
-              "Ligne 01, environ 45 min",
-              "Première étape de presque tous nos itinéraires ; les îles et une baignade à Palmaria"
+              "Premier arrêt de presque tous nos parcours ; Palmaria pour la baignade et le snorkeling, le Tino et le Tinetto"
             ],
             [
               "Lerici et Tellaro",
-              "Par la route le long de la rive est du golfe",
-              "Le ferry dessert Lerici en saison",
-              "Au programme de la journée Golfo dei Poeti, avec San Terenzo et Tellaro"
+              "Au programme de la journée dans le Golfe des Poètes, avec San Terenzo et déjeuner à bord"
             ],
             [
               "Portofino",
-              "Une longue journée par la terre",
-              "Pas sur la ligne des Cinque Terre",
-              "35,4 milles nautiques (environ 65 km) par la mer ; environ 10 heures avec San Fruttuoso"
+              "Environ 65 km par la mer ; environ 10 heures avec San Fruttuoso et les Cinque Terre au retour"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Les ferries publics circulent environ de fin mars à début novembre : vérifiez les horaires en vigueur avant de vous organiser. Pour une comparaison honnête de chaque option, lisez notre guide [Cinque Terre : bateau ou train](/guides/cinque-terre-boat-or-train). Pour la grande journée vers l'ouest, consultez [Portofino en bateau depuis La Spezia](/guides/portofino-by-boat-from-la-spezia)."
+          "text": "Pourquoi la mer ? Les trains vers les villages sont souvent très bondés et roulent surtout en tunnel, et les villages eux-mêmes sont pleins à midi. Depuis un bateau, vous voyez la côte telle qu'elle a été pensée pour être vue. Notre guide [pourquoi découvrir les Cinque Terre en bateau plutôt qu'en train](/guides/cinque-terre-boat-or-train) en dit plus, et pour la longue journée vers l'ouest, lisez [Portofino en bateau depuis La Spezia](/guides/portofino-by-boat-from-la-spezia)."
         }
       ]
     },
     {
-      "id": "journee-en-mer",
-      "h2": "Comment se passe une journée en mer au départ du centre de La Spezia ?",
+      "id": "a-day-at-sea",
+      "h2": "Comment se passe une journée en mer depuis le centre de La Spezia ?",
       "blocks": [
         {
           "type": "p",
-          "text": "C'est là que séjourner à La Spezia prend tout son sens. Pas de train à prendre ni de transfert à organiser : vous venez à pied ou en voiture jusqu'à Porto Mirabello, et le bateau vous attend au ponton."
+          "text": "C'est là que loger à La Spezia prend tout son sens. Aucune correspondance à attraper : vous rejoignez Porto Mirabello à pied ou en voiture, et le bateau vous attend au ponton."
         },
         {
           "type": "p",
-          "text": "Porto Mirabello a ouvert en 2010 sur une presqu'île artificielle et est relié au centre historique par la passerelle Thaon di Revel, inaugurée en 2014. Si vous venez en voiture, nous disposons de **deux places de parking gratuites juste à côté du bateau**, ce qui règle l'un des plus gros casse-têtes d'une journée sur cette côte."
+          "text": "Porto Mirabello a ouvert en 2010 sur une presqu'île artificielle et est relié au centre historique par la passerelle Thaon di Revel, inaugurée en 2014. Si vous venez en voiture, nous disposons de **deux places de parking gratuites juste à côté du bateau**, ce qui supprime l'un des plus gros casse-têtes d'une journée sur cette côte."
         },
         {
           "type": "p",
-          "text": "Sea Runner est une société d'excursions privées en bateau basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 personnes maximum : un seul groupe, jamais partagé avec des inconnus. Notre bateau, le **Sea Runner II**, est un Jeanneau Cap Camarat 9.0 WA d'environ 9 mètres, avec un bimini qui ombrage tout le pont arrière, des toilettes avec douche d'eau douce et des panneaux solaires qui font tourner les réfrigérateurs en silence au mouillage. Découvrez [le Sea Runner II en détail](/boat) sur la page de notre bateau."
+          "text": "Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola, pour 8 personnes au maximum : un seul groupe, jamais partagé avec des inconnus. Notre bateau, le **Sea Runner II**, est un Jeanneau Cap Camarat 9.0 WA d'environ 9 mètres, avec un bimini qui ombrage tout le pont arrière, des toilettes avec douche d'eau douce et des panneaux solaires qui font tourner les réfrigérateurs en silence au mouillage. Découvrez le [Sea Runner II en détail](/boat) sur la page de notre bateau."
         },
         {
           "type": "p",
-          "text": "Depuis Mirabello, les deux grandes journées classiques partent dans des directions opposées. L'[excursion en bateau aux Cinque Terre](/booking/cinque-terre) longe Portovenere jusqu'à Monesteroli pour une première baignade, puis rejoint les cinq villages. L'[excursion Golfo dei Poeti](/booking/golfo-dei-poeti) reste dans le golfe : Portovenere, Palmaria, le Tino, le Tinetto, San Terenzo, Lerici et Tellaro."
+          "text": "Depuis Mirabello, les deux grandes journées classiques partent dans des directions opposées. L'[excursion en bateau aux Cinque Terre](/booking/cinque-terre) passe Portovenere jusqu'à Monesteroli pour une première baignade, puis rejoint les cinq villages. L'[excursion dans le Golfe des Poètes](/booking/golfo-dei-poeti) reste dans le golfe : Portovenere, Palmaria, le Tino, le Tinetto, San Terenzo, Lerici et Tellaro."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "Vous séjournez à La Spezia ? Partez de la marina",
-          "text": "Rejoignez Porto Mirabello, garez-vous à côté du bateau et passez la journée le long des cinq villages des Cinque Terre, avec baignades et déjeuner à bord. Marco et Paola répondent à chaque demande de devis sous 24 heures."
+          "title": "Vous logez à La Spezia ? Partez de la marina",
+          "text": "Rejoignez Porto Mirabello à pied, garez-vous à côté du bateau et passez la journée le long des cinq villages des Cinque Terre, avec baignades et déjeuner à bord. Marco et Paola répondent à chaque demande de devis sous 24 heures."
         }
       ]
     },
     {
-      "id": "la-spezia-comme-base",
-      "h2": "La Spezia est-elle une bonne base pour visiter les Cinque Terre ?",
+      "id": "la-spezia-as-a-base",
+      "h2": "La Spezia est-elle une bonne base pour les Cinque Terre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Pour la plupart des voyageurs, oui. Dormir dans l'un des cinq villages est romantique, et les soirées y sont paisibles une fois les visiteurs de la journée repartis. Mais les villages sont petits, escarpés et difficiles d'accès avec des bagages, alors que La Spezia offre choix et connexions."
+          "text": "Pour la plupart des voyageurs, oui. Dormir dans l'un des cinq villages est romantique, et les soirées y sont calmes une fois les visiteurs à la journée partis. Mais les villages sont petits, escarpés et difficiles d'accès avec des bagages, alors que La Spezia vous offre du choix, une vraie ville le soir et la mer à votre porte."
         },
         {
           "type": "table",
@@ -167,14 +157,14 @@
           ],
           "rows": [
             [
-              "Se déplacer",
-              "Trains, ferries et bus partent tous d'ici",
-              "Train ou ferry pour chaque sortie"
+              "Partir en mer",
+              "Notre bateau part de Porto Mirabello, à quelques pas de la vieille ville",
+              "Ruelles raides et escaliers, avec les bagages"
             ],
             [
               "Arriver en voiture",
-              "Stationnement possible ; parking gratuit à côté de notre bateau à Mirabello",
-              "Trains et ferries font l'essentiel"
+              "2 places de parking gratuites à côté de notre bateau à Porto Mirabello",
+              "Stationnement rare et loin du centre"
             ],
             [
               "Soirées",
@@ -183,24 +173,24 @@
             ],
             [
               "Excursions",
-              "Portovenere, Lerici et Portofino faciles d'accès",
-              "Idéal pour les cinq villages et les sentiers"
+              "Par la mer vers Portovenere, Lerici, les Cinque Terre et Portofino",
+              "Idéal pour les cinq villages"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Vous arrivez en croisière plutôt que de séjourner ? Commencez par notre [guide escale croisière à La Spezia](/guides/la-spezia-cruise-port-cinque-terre), qui organise la journée selon votre heure de retour à bord."
+          "text": "Vous arrivez en croisière plutôt que pour un séjour ? Commencez par notre [guide du port de croisière de La Spezia](/guides/la-spezia-cruise-port-cinque-terre), qui organise la journée en fonction de votre heure de retour à bord."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Consultez le calendrier des croisières avant de choisir votre journée aux Cinque Terre. Quand deux ou trois navires sont au port, les trains au départ de Centrale se remplissent tôt. C'est le bon jour pour découvrir La Spezia ou Portovenere, et garder les villages pour le lendemain matin."
+          "text": "Consultez le calendrier des croisières avant de choisir votre journée aux Cinque Terre. Quand deux ou trois navires sont au port, les villages sont au plus chargé dès la fin de matinée : le jour idéal pour les voir depuis la mer, vous baigner dans une crique tranquille aux heures de pointe, ou mettre plutôt le cap sur le Golfe des Poètes, plus paisible."
         }
       ]
     },
     {
-      "id": "manger-comme-un-spezzino",
+      "id": "eat-like-a-spezzino",
       "h2": "Que manger à La Spezia ?",
       "blocks": [
         {
@@ -210,58 +200,58 @@
         {
           "type": "list",
           "items": [
-            "**La mesciua.** La soupe emblématique de la ville, à base de pois chiches, de haricots et de blé ou d'épeautre, relevée d'huile d'olive. Son nom signifie « mélange », et selon la légende elle est née des grains tombés des sacs sur les quais.",
-            "**Les muscoli ripieni.** Des moules farcies. En dialecte local, les moules s'appellent muscoli, et elles sont élevées dans le golfe depuis 1887.",
-            "**La farinata.** Une fine galette de farine de pois chiches cuite au feu de bois. La référence en ville est La Pia, en activité depuis 1887 et aujourd'hui Via Magenta."
+            "**Mesciua.** La soupe emblématique de la ville, à base de pois chiches, de haricots et de blé ou d'épeautre, finie à l'huile d'olive. Son nom signifie « mélange », et la légende raconte qu'elle est née des grains tombés des sacs sur les quais.",
+            "**Muscoli ripieni.** Des moules farcies. En dialecte local, les moules s'appellent muscoli, et on les élève dans le golfe depuis 1887.",
+            "**Farinata.** Une fine galette de farine de pois chiches cuite au feu de bois. La référence en ville est La Pia, ouverte depuis 1887 et aujourd'hui sur la Via Magenta."
           ]
         },
         {
           "type": "p",
-          "text": "Pour un dîner attablé, l'Osteria della Corte figure au Guide Michelin. Pour tout savoir sur les plats, les vins et les restaurants que nous recommandons souvent le long de la côte, consultez notre guide [que manger aux Cinque Terre et à La Spezia](/guides/food-cinque-terre-la-spezia)."
+          "text": "Pour un vrai dîner, l'Osteria della Corte figure au Guide Michelin. Pour un panorama complet des plats, des vins et des restaurants que nous recommandons souvent sur la côte, lisez notre guide [que manger aux Cinque Terre et à La Spezia](/guides/food-cinque-terre-la-spezia)."
         }
       ]
     },
     {
-      "id": "quand-venir",
+      "id": "when-to-come",
       "h2": "Quand La Spezia est-elle la plus animée ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Le grand jour de la ville est le **Palio del Golfo**, le premier dimanche d'août : une course d'aviron entre 13 villages du golfe, devant la Passeggiata Morin, précédée d'une semaine de festivités. Il est né de la Festa del Mare, attestée depuis 1923, et la course 2026 était la 101e édition."
+          "text": "Le grand jour de la ville, c'est le **Palio del Golfo**, le premier dimanche d'août : une course d'aviron entre 13 villages du golfe, face à la Passeggiata Morin, précédée d'une semaine de festivités. Elle est née de la Festa del Mare, attestée depuis 1923, et la course de 2026 était la 101e édition."
         },
         {
           "type": "p",
-          "text": "Plus tôt dans l'année, le 19 mars, la Fiera di San Giuseppe remplit le centre de centaines de stands. Côté mer, les mois les plus chauds sont juillet et août, et l'eau est encore à environ 24 °C en septembre."
+          "text": "Plus tôt dans l'année, le 19 mars, la Fiera di San Giuseppe remplit le centre de centaines de stands. Côté mer, les mois les plus chauds sont juillet et août, avec une eau encore autour de 24 °C en septembre."
         },
         {
           "type": "tourCta",
           "tourId": "golfo-poeti",
-          "title": "Le golfe depuis la mer",
-          "text": "Portovenere, Palmaria et les îles, puis Lerici et Tellaro : l'excursion Golfo dei Poeti part de Porto Mirabello, avec baignades et déjeuner à bord."
+          "title": "Le golfe depuis l'eau",
+          "text": "Portovenere, Palmaria et les îles, puis Lerici et Tellaro : l'excursion dans le Golfe des Poètes part de Porto Mirabello, avec baignades et déjeuner à bord."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "La Spezia vaut-elle le détour ?",
-      "a": "Oui. La Spezia offre une vieille ville à parcourir à pied autour de la Via del Prione, le musée Amedeo Lia, le Castello San Giorgio, le Musée naval et un front de mer bordé de palmiers. Elle a été désignée Ville créative UNESCO pour le design en 2025. Surtout, c'est la base la plus pratique pour les Cinque Terre, Portovenere et le Golfe des Poètes."
+      "q": "La Spezia vaut-elle la visite ?",
+      "a": "Oui. La Spezia offre une vieille ville à parcourir à pied autour de la Via del Prione, le musée Amedeo Lia, le Castello San Giorgio, le Musée naval et un front de mer bordé de palmiers. Elle a été nommée Ville créative UNESCO pour le design en 2025. Surtout, c'est la base la plus pratique pour les Cinque Terre, Portovenere et le Golfe des Poètes."
     },
     {
       "q": "La Spezia est-elle une bonne base pour les Cinque Terre ?",
-      "a": "Pour la plupart des voyageurs, c'est la meilleure base. Le train rejoint Riomaggiore en 10 minutes environ et Monterosso en 20 environ, les ferries partent de la Passeggiata Morin et les excursions en bateau privé de Porto Mirabello. Le soir, vous profitez d'une vraie ville, avec plus de choix pour manger et dormir que dans les villages."
+      "a": "Pour la plupart des voyageurs, c'est la meilleure. Les excursions en bateau privé partent de Porto Mirabello, à quelques pas de la vieille ville, avec deux places de parking gratuites à côté du bateau, et rejoignent par la mer Portovenere, les îles et les cinq villages. Le soir, vous profitez d'une vraie ville, avec plus de choix pour manger et dormir que dans les villages."
     },
     {
-      "q": "Comment aller de La Spezia à Portovenere ?",
-      "a": "Prenez le bus ATC 11 ou P depuis le centre-ville (achetez le billet avant de monter), suivez la SP530 en voiture en moins de 25 minutes, ou prenez le ferry public, qui met environ 45 minutes et circule de fin mars à début novembre. Un bateau privé au départ de Porto Mirabello rejoint rapidement Portovenere et continue vers les îles."
+      "q": "Quelle est la meilleure façon d'aller de La Spezia à Portovenere ?",
+      "a": "Par la mer. Un bateau privé au départ de Porto Mirabello rejoint Portovenere en longeant le golfe, et la vue sur ses façades colorées et l'église San Pietro depuis l'eau est la plus belle qui soit. La journée se poursuit ensuite vers Palmaria pour une baignade, puis Lerici et Tellaro ou les Cinque Terre."
     },
     {
       "q": "Combien de jours faut-il prévoir à La Spezia ?",
-      "a": "Trois jours sont un minimum confortable : un pour la ville et Portovenere, un en mer le long des Cinque Terre, et un pour une randonnée ou une seconde journée en bateau dans le Golfe des Poètes. Avec deux jours, associez la vieille ville à une demi-journée en bateau et consacrez le second jour aux Cinque Terre."
+      "a": "Trois jours, c'est un minimum confortable : un pour la ville et Portovenere, un en mer le long des Cinque Terre, et une deuxième journée en bateau dans le Golfe des Poètes ou une sortie au coucher du soleil. Avec deux jours, associez la vieille ville à une demi-journée en bateau et passez le second jour en mer le long des Cinque Terre."
     },
     {
       "q": "Où se garer à La Spezia pour une sortie en bateau ?",
-      "a": "Les excursions Sea Runner partent de la marina de Porto Mirabello, où nos hôtes disposent de deux places de parking gratuites à côté du bateau. La marina est reliée au centre-ville par la passerelle Thaon di Revel : vous pouvez donc aussi venir à pied depuis la vieille ville ou la Passeggiata Morin."
+      "a": "Les excursions Sea Runner partent de la marina de Porto Mirabello, où nos hôtes disposent de deux places de parking gratuites à côté du bateau. La marina est reliée au centre-ville par la passerelle Thaon di Revel : vous pouvez aussi venir à pied depuis la vieille ville ou la Passeggiata Morin."
     }
   ],
   "relatedTours": [

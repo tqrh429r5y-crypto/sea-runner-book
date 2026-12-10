@@ -2,23 +2,23 @@
   "slug": "portofino-in-barca-da-la-spezia",
   "translationOf": "portofino-by-boat-from-la-spezia",
   "category": "Guida alla destinazione",
-  "title": "Da La Spezia a Portofino in barca, con San Fruttuoso in un giorno",
-  "seoTitle": "Portofino in barca da La Spezia: la gita in un giorno",
-  "metaDescription": "Come andare da La Spezia a Portofino: treno, traghetto o barca privata a confronto, e come aggiungere San Fruttuoso e le Cinque Terre nella stessa giornata.",
-  "excerpt": "Distanza, tempi e le vere alternative per andare da La Spezia a Portofino, più come inserire San Fruttuoso e le Cinque Terre nella stessa giornata.",
+  "title": "Da La Spezia a Portofino in barca: Portofino e San Fruttuoso in un giorno",
+  "seoTitle": "Da La Spezia a Portofino in barca: la gita in giornata",
+  "metaDescription": "Da La Spezia a Portofino in barca privata: San Fruttuoso, Portofino e le Cinque Terre dal mare in un giorno, con bagni e pranzo a bordo. Senza cambi di mezzo.",
+  "excerpt": "Distanza, tempo in mare e perché il modo migliore per andare da La Spezia a Portofino è in barca, con San Fruttuoso e le Cinque Terre nella stessa giornata.",
   "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "portofino-v2",
   "heroAlt": "Da La Spezia a Portofino in barca: il porto di Portofino visto dal mare durante una gita in barca privata",
-  "quickAnswer": "Portofino dista da La Spezia circa 35 miglia nautiche (65 km): in barca servono da 1 ora e 10 a 1 ora e 45, a seconda della velocità. Il traghetto delle Cinque Terre non ci arriva, quindi via terra servono treno e collegamento locale. Una giornata in barca privata può unire San Fruttuoso, Portofino e le Cinque Terre.",
+  "quickAnswer": "Il modo migliore per andare da La Spezia a Portofino è via mare. Sono circa 35 miglia nautiche (65 km), da 1 ora e 10 a 1 ora e 45 in barca, lungo tutta la costa delle Cinque Terre. Una giornata in barca privata unisce San Fruttuoso, Portofino e i cinque borghi, con bagni e pranzo a bordo.",
   "keyFacts": [
     {
       "label": "Distanza via mare",
-      "value": "Circa 35 miglia (65 km)"
+      "value": "Circa 35 miglia nautiche (65 km)"
     },
     {
       "label": "Tempo in barca",
-      "value": "Circa 1 h 10 – 1 h 45"
+      "value": "Circa 1 ora e 10 – 1 ora e 45"
     },
     {
       "label": "La nostra giornata a Portofino",
@@ -26,12 +26,12 @@
     },
     {
       "label": "San Fruttuoso",
-      "value": "Solo a piedi o dal mare"
+      "value": "Raggiungibile solo a piedi o dal mare"
     }
   ],
   "intro": [
-    "Sulla cartina Portofino sembra vicina a La Spezia. In realtà sta in fondo al suo promontorio, dall'altra parte delle Cinque Terre, e arrivarci senza barca richiede un po' di organizzazione.",
-    "Siamo il Capitano Marco e Paola, e questo viaggio lo facciamo via mare partendo da La Spezia. In questa guida confrontiamo i modi per andare da La Spezia a Portofino, spieghiamo come aggiungere San Fruttuoso e le Cinque Terre nella stessa giornata e vi diciamo con sincerità quando il mare rende sconsigliabile la traversata lunga."
+    "Sulla mappa Portofino sembra vicina a La Spezia. In realtà sta in fondo al suo promontorio, dall'altra parte delle Cinque Terre, e via terra è un viaggio lungo e spezzettato. Via mare è uno dei tragitti più belli della Riviera ligure.",
+    "Siamo il Capitano Marco e Paola, e facciamo questo viaggio via mare da La Spezia. Questa guida spiega perché la barca è il modo giusto, come San Fruttuoso e le Cinque Terre entrano nella stessa giornata e quando il mare rende sconsigliabile la traversata lunga."
   ],
   "sections": [
     {
@@ -40,70 +40,37 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Via mare, Portofino è a **35,4 miglia nautiche** (circa 65 km) da La Spezia e a **33,7 miglia nautiche** da Portovenere. Una barca che naviga a 20 nodi ci mette circa 1 ora e 45 minuti; a 30 nodi, circa 1 ora e 10."
+          "text": "Via mare, Portofino è a **35,4 miglia nautiche** (circa 65 km) da La Spezia e a **33,7 miglia nautiche** da Portovenere. Una barca che naviga a 20 nodi le percorre in circa 1 ora e 45 minuti; a 30 nodi, in circa 1 ora e 10."
         },
         {
           "type": "p",
-          "text": "La rotta sale verso nord-ovest lungo tutta la costa delle Cinque Terre, oltre Punta Mesco e Levanto, poi lungo la Riviera fino al promontorio di Portofino. È questo il vero bello di andarci via mare: il viaggio è già metà della gita."
+          "text": "La rotta sale verso nord-ovest lungo tutta la costa delle Cinque Terre, oltre Punta Mesco e Levanto, poi lungo la Riviera fino al promontorio di Portofino. È questo il vero fascino del viaggio via mare: il tragitto è già metà della scoperta."
         }
       ]
     },
     {
       "id": "options-compared",
-      "h2": "Come andare da La Spezia a Portofino: treno, traghetto o barca?",
+      "h2": "Perché andare da La Spezia a Portofino in barca?",
       "blocks": [
         {
           "type": "p",
-          "text": "Le alternative realistiche sono tre. Più che per la distanza, si distinguono per quanti cambi fate e per cosa vedete lungo il tragitto."
+          "text": "Perché via terra la giornata si passa ad arrivarci. Il treno corre quasi sempre in galleria e in stagione è spesso molto affollato, e Portofino non è sulla ferrovia, quindi serve comunque un'altra coincidenza per l'ultimo tratto. I traghetti di linea da La Spezia non arrivano affatto a Portofino."
         },
         {
-          "type": "table",
-          "head": [
-            "",
-            "Treno + collegamento locale",
-            "Traghetto di linea",
-            "Barca privata"
-          ],
-          "rows": [
-            [
-              "**Come funziona**",
-              "Treno lungo la costa fino a Santa Margherita Ligure, poi autobus 82 o battello del Tigullio per l'ultimo tratto",
-              "La linea Cinque Terre da La Spezia serve Portovenere, i borghi, Lerici e Levanto, non Portofino",
-              "Un'unica tratta via mare dal punto d'incontro che preferite"
-            ],
-            [
-              "**Cambi**",
-              "Almeno uno",
-              "Non è un'opzione diretta",
-              "Nessuno"
-            ],
-            [
-              "**Cosa vedete**",
-              "Poco della costa dal treno",
-              "Le Cinque Terre dal mare, su un battello condiviso",
-              "La costa delle Cinque Terre e il promontorio di Portofino"
-            ],
-            [
-              "**San Fruttuoso**",
-              "Una gita a parte, a piedi o in battello",
-              "Non è sul percorso",
-              "Nello stesso giorno, via mare"
-            ],
-            [
-              "**Ideale per**",
-              "Chi viaggia da solo e ha tempo a disposizione",
-              "Portovenere e i borghi delle Cinque Terre",
-              "Portofino, San Fruttuoso e le Cinque Terre in un giorno"
-            ]
+          "type": "p",
+          "text": "Via mare c'è un solo tragitto, dal punto d'incontro che preferite, e il viaggio è già metà della scoperta: tutta la costa delle Cinque Terre, Punta Mesco, la Riviera e infine il verde promontorio di Portofino. San Fruttuoso, che non ha strade, diventa una semplice tappa lungo il percorso."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Nessun cambio.** Salite a bordo a La Spezia, Portovenere o Lerici e scendete a fine giornata nello stesso punto.",
+            "**Tre meraviglie in un giorno.** San Fruttuoso, Portofino e i cinque borghi dal mare.",
+            "**I vostri ritmi.** Un solo gruppo a bordo, un percorso su misura, pranzo a bordo così il tempo a Portofino è tutto per passeggiare."
           ]
         },
         {
           "type": "p",
-          "text": "Gli orari di treni e mezzi locali cambiano con la stagione, quindi controllateli prima di partire, soprattutto fuori dall'estate. Calendario e fermate dei traghetti di linea sono pubblicati ogni anno da [Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/)."
-        },
-        {
-          "type": "p",
-          "text": "Se state ancora decidendo come visitare le Cinque Terre, la nostra guida su [come visitare le Cinque Terre: barca o treno](/guides/cinque-terre-boat-or-train) confronta ogni opzione nel dettaglio."
+          "text": "Per le Cinque Terre in sé, la nostra guida su [perché vedere le Cinque Terre in barca e non in treno](/guides/cinque-terre-boat-or-train) spiega la stessa idea."
         }
       ]
     },
@@ -113,11 +80,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei, con una valutazione di 5,0 su Google da oltre 100 ospiti."
+          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei, con una valutazione di 5.0 su Google da oltre 100 ospiti."
         },
         {
           "type": "p",
-          "text": "Il nostro [tour privato in barca a Portofino da La Spezia](/booking/portofino) dura circa 10 ore, indicativamente dalle 9:00 alle 19:00, e segue questo itinerario standard:"
+          "text": "Il nostro [tour privato in barca a Portofino da La Spezia](/booking/portofino) dura circa 10 ore, indicativamente dalle 9:00 alle 19:00, e segue questo percorso standard:"
         },
         {
           "type": "steps",
@@ -125,47 +92,47 @@
             "**Partenza** dal punto d'incontro che preferite: Porto Mirabello a La Spezia (2 posti auto gratuiti accanto alla barca), Portovenere, Lerici o un altro punto su richiesta.",
             "**La costa ligure**: navighiamo lungo la Riviera verso Portofino.",
             "**San Fruttuoso**: l'abbazia nella baia, per un bagno e una visita.",
-            "**Portofino**: sosta per visitare il borgo.",
-            "**L'area marina protetta**: snorkeling in acque cristalline.",
-            "**Le Cinque Terre**: i cinque borghi dal mare, sulla via del ritorno.",
+            "**Portofino**: una sosta per visitare il borgo.",
+            "**La riserva marina**: snorkeling in acque cristalline.",
+            "**Le Cinque Terre**: i cinque borghi dal mare, al rientro.",
             "**Rientro** al punto di partenza."
           ]
         },
         {
           "type": "p",
-          "text": "Pranzo a bordo con specialità liguri, open bar (acqua, bibite, birra, vini locali e Prosecco), attrezzatura per lo snorkeling e teli fanno tutti parte della giornata. Questo è l'itinerario standard; può variare in base al meteo e alle vostre preferenze."
+          "text": "Pranzo a bordo con specialità liguri, open bar (acqua, bibite, birra, vini locali e Prosecco), attrezzatura da snorkeling e teli mare fanno tutti parte della giornata. Questo è l'itinerario standard; può cambiare in base al meteo e ai vostri desideri."
         },
         {
           "type": "tourCta",
           "tourId": "portofino",
           "title": "Portofino, San Fruttuoso e le Cinque Terre in un giorno",
-          "text": "Una barca, solo il vostro gruppo, circa 10 ore con pranzo a bordo. Diteci la data e dove alloggiate: Marco e Paola rispondono entro 24 ore."
+          "text": "Una barca, solo il vostro gruppo, circa 10 ore con pranzo a bordo. Diteci la vostra data e dove alloggiate: Marco e Paola rispondono entro 24 ore."
         },
         {
           "type": "p",
-          "text": "Alloggiate a Firenze, Pisa o Lucca? La giornata a Portofino funziona anche partendo da lì, se vi mettete in viaggio presto: leggete la nostra guida alle [Cinque Terre dalla Toscana](/guides/cinque-terre-day-trip-from-tuscany). Possiamo organizzare il vostro trasferimento con aziende di transfer locali di fiducia con cui lavoriamo spesso."
+          "text": "Alloggiate a Firenze, Pisa o Lucca? La giornata a Portofino funziona anche da lì se partite presto: leggete la nostra guida alle [Cinque Terre dalla Toscana](/guides/cinque-terre-day-trip-from-tuscany). Possiamo organizzare il vostro transfer con società di transfer locali di fiducia con cui lavoriamo abitualmente."
         }
       ]
     },
     {
       "id": "san-fruttuoso",
-      "h2": "Come si arriva a San Fruttuoso?",
+      "h2": "Perché San Fruttuoso si raggiunge meglio dal mare?",
       "blocks": [
         {
           "type": "p",
-          "text": "Solo a piedi o dal mare: non c'è una strada. L'abbazia si trova in fondo a una piccola baia tra Portofino e Camogli, e arrivando in barca vedete tutta la baia aprirsi davanti a voi."
+          "text": "Non ci sono strade: l'abbazia sta in fondo a una piccola baia tra Portofino e Camogli, raggiungibile solo con un lungo sentiero o dall'acqua. Arrivando in barca vedete tutta la baia aprirsi davanti a voi, ed è una delle soste per il bagno più belle della giornata."
         },
         {
           "type": "p",
-          "text": "La chiesa risale all'VIII secolo e fu ricostruita come monastero benedettino nel X. All'interno si trovano le **tombe della famiglia Doria** del Duecento e del Trecento. Dal 1983 l'abbazia appartiene al FAI, il Fondo per l'Ambiente Italiano: controllate orari e biglietti sul [sito del FAI](https://fondoambiente.it/luoghi/abbazia-di-san-fruttuoso) prima di andare."
+          "text": "La chiesa risale all'VIII secolo e fu ricostruita come monastero benedettino nel X. All'interno si trovano le **tombe della famiglia Doria** del XIII e XIV secolo. Dal 1983 l'abbazia appartiene al FAI, il Fondo per l'Ambiente Italiano: verificate gli orari di apertura sul [sito del FAI](https://fondoambiente.it/luoghi/abbazia-di-san-fruttuoso?lang=en) prima di andare."
         },
         {
           "type": "p",
-          "text": "Sott'acqua, nella baia, a circa 15–17 m di profondità, si trova il **Cristo degli Abissi**, posato nel 1954 in memoria di chi ha perso la vita in mare. I subacquei visitano anche il relitto della Mohawk Deer, una nave da carico affondata davanti a San Fruttuoso nel 1967 e che oggi giace tra i 20 e i 50 m."
+          "text": "Sott'acqua, nella baia, a una profondità di circa 15–17 m, si trova il **Cristo degli Abissi**, posato nel 1954 in memoria dei caduti del mare. I subacquei visitano anche il relitto della Mohawk Deer, un mercantile affondato al largo di San Fruttuoso nel 1967 che oggi giace tra i 20 e i 50 m."
         },
         {
           "type": "p",
-          "text": "San Fruttuoso si trova all'interno dell'**Area Marina Protetta di Portofino**, istituita nel 1999. In gran parte della riserva valgono limiti di velocità e regole di ancoraggio, quindi l'avvicinamento è lento, ed è parte del piacere."
+          "text": "San Fruttuoso è all'interno dell'**Area Marina Protetta di Portofino**, istituita nel 1999. In gran parte della riserva valgono limiti di velocità e regole di ancoraggio, quindi l'avvicinamento è lento, ed è parte del piacere."
         }
       ]
     },
@@ -175,20 +142,20 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Portofino è piccola: un porto riparato con la Piazzetta affacciata sull'acqua e il borgo raccolto intorno. Vista dal ponte mentre si entra, è la cartolina che tutti conoscono."
+          "text": "Portofino è piccola: un porto riparato con la Piazzetta sul lungomare e il borgo raccolto intorno. Vista dal ponte mentre entrate, è la cartolina che tutti conoscono."
         },
         {
           "type": "p",
-          "text": "Ed è anche molto frequentata. Nel weekend di Pasqua 2023 sono arrivati circa 6.000–7.000 visitatori, e oggi il comune usa le “zone rosse” per far defluire le persone. Nel 2026, dal 20 aprile al 15 ottobre, i gruppi non potevano sostare in Piazzetta e sulla banchina del Molo Umberto I indicativamente tra le 10:30 e le 18:00. Aspettatevi regole simili anche nelle prossime stagioni e verificate gli aggiornamenti prima di andare."
+          "text": "È anche molto frequentata. Nel weekend di Pasqua 2023 sono arrivati circa 6.000–7.000 visitatori, e oggi il borgo usa \"zone rosse\" per far scorrere i flussi. Nel 2026, dal 20 aprile al 15 ottobre, i gruppi non potevano sostare in Piazzetta e sul Molo Umberto I tra le 10:30 e le 18:00 circa. Aspettatevi regole simili nelle prossime stagioni e verificate gli aggiornamenti prima di partire."
         },
         {
           "type": "p",
-          "text": "Arrivare in barca privata significa niente parcheggio dei pullman e nessun gruppo da seguire. Facciamo sosta perché possiate visitare il borgo con i vostri tempi, e visto che il pranzo è servito a bordo, il tempo a Portofino resta tutto per passeggiare."
+          "text": "Arrivare in barca privata significa niente parcheggio dei pullman e nessun gruppo da seguire. Ci fermiamo per farvi visitare il borgo con i vostri ritmi, e poiché il pranzo è servito a bordo, il tempo a Portofino è tutto per passeggiare."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Se alloggiate a Portovenere, partite da lì. Sono 33,7 miglia nautiche fino a Portofino, un po' meno che da La Spezia, e vi evitate il tragitto in città all'inizio di una giornata lunga."
+          "text": "Se alloggiate a Portovenere, partite da lì. Sono 33,7 miglia nautiche fino a Portofino, un po' meno che da La Spezia, e vi risparmiate il tragitto in città all'inizio di una lunga giornata."
         }
       ]
     },
@@ -202,11 +169,11 @@
         },
         {
           "type": "p",
-          "text": "Con treno e collegamenti locali diventa una giornata lunghissima con diversi cambi, e finireste per dover scegliere tra girare i borghi a piedi e vedere Portofino. Se volete anche passeggiare nei carruggi, dividete: un giorno in mare per Portofino e San Fruttuoso, un altro tra treno e sentieri."
+          "text": "Via terra sarebbe una giornata lunghissima di coincidenze, e finireste per dover scegliere tra i borghi e Portofino. Via mare non c'è nessuna scelta da fare: la costa si svela in ordine, e la vista più bella di ogni borgo è proprio quella dall'acqua. Se volete anche passeggiare nei carruggi, il nostro [tour di giornata intera alle Cinque Terre](/booking/cinque-terre) comprende la possibilità di scendere a terra a Vernazza e Monterosso."
         },
         {
           "type": "p",
-          "text": "Restate qualche giorno a La Spezia? La nostra guida su [cosa fare a La Spezia](/guides/la-spezia-boat-tour) ha idee per i giorni prima e dopo."
+          "text": "Restate a La Spezia qualche giorno? La nostra guida a [cosa fare a La Spezia](/guides/la-spezia-boat-tour) ha idee per i giorni prima e dopo."
         }
       ]
     },
@@ -216,30 +183,30 @@
       "blocks": [
         {
           "type": "p",
-          "text": "È una giornata lunga, circa 10 ore, ma la maggior parte la passate in mare e non in trasferimento: due tratte di circa 35 miglia nautiche ciascuna, intervallate da bagni, due soste e il pranzo a bordo."
+          "text": "È una giornata lunga, circa 10 ore, ma la maggior parte la passate in mare e non in trasferimento: due tratte di circa 35 miglia nautiche ciascuna, intervallate da bagni, due soste e pranzo a bordo."
         },
         {
           "type": "p",
-          "text": "La nostra barca, Sea Runner II, è un Jeanneau Cap Camarat 9.0 WA di circa 9 metri, con un sistema di flap intelligente per una navigazione morbida, un bimini che copre tutto il pozzetto di poppa e un bagno con doccia di acqua dolce. È pensata per passare una giornata intera in mare."
+          "text": "La nostra barca, Sea Runner II, è una Jeanneau Cap Camarat 9.0 WA di circa 9 metri, con un sistema di flap intelligente per una navigazione morbida, un bimini che copre tutto il ponte di poppa e un bagno con doccia di acqua dolce. È pensata per una giornata intera in mare."
         },
         {
           "type": "p",
-          "text": "L'unica vera condizione è il mare. A differenza di una giornata dentro il Golfo dei Poeti, la traversata verso Portofino è in mare aperto. Il Capitano Marco segue con grande attenzione le previsioni e prende la decisione finale: se le condizioni non sono quelle giuste, spostiamo l'uscita a un'altra data a vostra scelta o vi rimborsiamo per intero. Se preferite, possiamo invece proporvi un percorso più breve nello stesso giorno, oppure organizzare un [tour su misura](/booking/tailored) in un'altra occasione."
+          "text": "L'unica vera condizione è il mare. A differenza di una giornata dentro il Golfo dei Poeti, la traversata verso Portofino si fa in mare aperto. Il Capitano Marco controlla le previsioni con grande attenzione e prende la decisione finale: se le condizioni non sono adatte, spostiamo l'uscita a un'altra data a vostra scelta oppure vi rimborsiamo per intero. Se preferite, possiamo invece proporvi un percorso più breve per lo stesso giorno, o organizzare un [tour su misura](/booking/tailored) un'altra volta."
         },
         {
           "type": "p",
-          "text": "Per bagni caldi a San Fruttuoso e nella riserva, da giugno a settembre è il periodo ideale, con il mare di questa costa in media sui 22–26 °C. La nostra guida sul [periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre) offre il quadro mese per mese."
+          "text": "Per bagni in acqua calda a San Fruttuoso e nella riserva, da giugno a settembre è il periodo ideale, con il mare su questa costa in media intorno ai 22–26 °C. La nostra guida al [periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre) offre il quadro mese per mese."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Non lasciate Portofino per l'ultimo giorno. Prenotatela all'inizio della vacanza e tenetevi libera una seconda data: così, se le previsioni non sono buone per la tratta in mare aperto, possiamo spostarla invece di accorciarla."
+          "text": "Non lasciate Portofino all'ultimo giorno. Prenotatela all'inizio del soggiorno e tenete libera una seconda data, così se le previsioni per la tratta in mare aperto non sono buone possiamo spostarla invece di accorciarla."
         },
         {
           "type": "tourCta",
           "tourId": "custom",
-          "title": "Volete una versione diversa della giornata?",
-          "text": "Solo Portofino, un orario di partenza diverso o un altro punto d'incontro: il nostro tour su misura è costruito intorno a voi. Richiedete un preventivo gratuito, senza alcun pagamento."
+          "title": "Desiderate una versione diversa della giornata?",
+          "text": "Solo Portofino, un altro orario di partenza o un altro punto d'incontro: il nostro tour su misura è costruito intorno a voi. Richiedete un preventivo gratuito, senza alcun pagamento."
         }
       ]
     }
@@ -247,23 +214,23 @@
   "faq": [
     {
       "q": "Quanto dista Portofino da La Spezia?",
-      "a": "Via mare, Portofino è a 35,4 miglia nautiche (circa 65 km) da La Spezia e a 33,7 miglia nautiche da Portovenere. Una barca che naviga a 20 nodi impiega circa 1 ora e 45 minuti, a 30 nodi circa 1 ora e 10. La rotta segue tutta la costa delle Cinque Terre prima di raggiungere il promontorio di Portofino."
+      "a": "Via mare, Portofino è a 35,4 miglia nautiche (circa 65 km) da La Spezia e a 33,7 miglia nautiche da Portovenere. Una barca che naviga a 20 nodi impiega circa 1 ora e 45 minuti, a 30 nodi circa 1 ora e 10. La rotta via mare segue tutta la costa delle Cinque Terre prima di raggiungere il promontorio di Portofino."
     },
     {
-      "q": "C'è un traghetto da La Spezia a Portofino?",
-      "a": "Non sulla linea principale. Il traghetto delle Cinque Terre da La Spezia, gestito da Navigazione Golfo dei Poeti, serve Portovenere, i borghi, Lerici e Levanto, ma non Portofino. In alternativa prendete il treno fino a Santa Margherita Ligure e proseguite con l'autobus locale (linea 82) o con un battello del Servizio Marittimo del Tigullio, che serve anche San Fruttuoso, oppure andate direttamente in barca privata."
+      "q": "Qual è il modo migliore per andare da La Spezia a Portofino?",
+      "a": "In barca. Via terra significa treni affollati e almeno un'altra coincidenza, e i traghetti di linea da La Spezia non arrivano a Portofino. Una barca privata vi porta lì in un solo tragitto lungo la costa delle Cinque Terre, e vi permette di aggiungere San Fruttuoso e i cinque borghi nella stessa giornata."
     },
     {
       "q": "Si possono fare Cinque Terre e Portofino in un giorno?",
-      "a": "Sì, in barca. Le Cinque Terre si trovano sulla rotta tra La Spezia e Portofino. Il tour privato a Portofino di Sea Runner dura circa 10 ore, indicativamente dalle 9:00 alle 19:00, con San Fruttuoso, una sosta a Portofino, snorkeling nell'area marina protetta, pranzo a bordo e i cinque borghi visti dal mare al ritorno."
+      "a": "Sì, in barca. Le Cinque Terre si trovano sulla rotta via mare tra La Spezia e Portofino. Il tour privato a Portofino di Sea Runner dura circa 10 ore, indicativamente dalle 9:00 alle 19:00, con San Fruttuoso, una sosta a Portofino, snorkeling nella riserva marina, pranzo a bordo e i cinque borghi visti dal mare al rientro."
     },
     {
       "q": "Come si arriva a San Fruttuoso?",
-      "a": "San Fruttuoso si raggiunge solo a piedi o dal mare, perché non c'è una strada. L'abbazia si trova in una piccola baia tra Portofino e Camogli, all'interno dell'Area Marina Protetta di Portofino. La statua del Cristo degli Abissi, posata nel 1954, si trova a circa 15–17 m di profondità nella baia."
+      "a": "San Fruttuoso si raggiunge solo a piedi o dal mare, perché non ci sono strade. L'abbazia si trova in una piccola baia tra Portofino e Camogli, all'interno dell'Area Marina Protetta di Portofino. La statua del Cristo degli Abissi, posata nel 1954, si trova a circa 15–17 m sott'acqua nella baia."
     },
     {
       "q": "Vale la pena visitare Portofino?",
-      "a": "Sì, soprattutto se ci arrivate dal mare e la abbinate a San Fruttuoso. Il borgo è piccolo e affollato in alta stagione: nel 2026 ha adottato “zone rosse” che dal 20 aprile al 15 ottobre impedivano ai gruppi di sostare in Piazzetta. Una barca privata vi permette di evitare pullman e gruppi e di visitare il borgo con i vostri tempi."
+      "a": "Sì, soprattutto se ci arrivate dal mare e la abbinate a San Fruttuoso. Il borgo è piccolo e molto frequentato in alta stagione: nel 2026 ha adottato \"zone rosse\" che impedivano ai gruppi di sostare in Piazzetta dal 20 aprile al 15 ottobre. Una barca privata vi evita la folla di pullman e gruppi e vi lascia visitare il borgo con i vostri ritmi."
     }
   ],
   "relatedTours": [

@@ -14,7 +14,7 @@ import {
 import { useLang, LANGS, getLangFromPath } from '../i18n/index.js';
 import {
   getGuides, getGuide, getLoadedGuide, loadGuide, guideImage, guideHeroKey, guideOgImage, imageAlt, guideKey,
-  guideInLang, guideVersions, resolveGuide, hasGuides, guidePath, parseGuidePath, tourPhotoKey,
+  guideInLang, guideVersions, resolveGuide, hasGuides, guidePath, parseGuidePath, planGuidePhotos, imageCaption,
   TOUR_PATHS, formatGuideDate, plainText, GUIDE_LANGS,
 } from './index.js';
 
@@ -40,7 +40,7 @@ function GuideImg({ imageKey, lang, sizes, eager = false, className = '', alt })
   const srcSet = img.small ? `${img.small} ${img.smallW}w, ${img.src} ${img.w}w` : undefined;
   return (
     <img src={img.small || img.src} srcSet={srcSet} sizes={srcSet ? sizes : undefined} alt={alt ?? imageAlt(imageKey, lang)}
-      width={img.w} height={img.h} className={className} style={img.pos ? { objectPosition: img.pos } : undefined}
+      width={img.w} height={img.h} className={`bg-slate-800 ${className}`} style={img.pos ? { objectPosition: img.pos } : undefined}
       loading={eager ? 'eager' : 'lazy'} decoding={eager ? undefined : 'async'}
       {...(eager ? { fetchpriority: 'high' } : {})} />
   );
@@ -104,12 +104,11 @@ function RichLinks({ text, plain }) {
 const P_CLS = 'text-slate-200 text-[17px] sm:text-[18px] leading-[1.8]';
 
 // riquadro "tour" dentro l'articolo: tutto il riquadro è un link → il testo non contiene altri link (plain)
-function TourCta({ block, heroKey }) {
+function TourCta({ block, photo }) {
   const { t, p, tr } = useLang();
   const base = initialTours.find(x => x.id === block.tourId);
   if (!base) return null;
   const tour = tr(base);
-  const photo = tourPhotoKey(base.id, heroKey);
   return (
     <aside className="my-12">
       <Link to={p(TOUR_PATHS[base.id] || '/booking')}
@@ -188,7 +187,41 @@ function GuideTable({ block }) {
   );
 }
 
-function Block({ block, heroKey }) {
+// foto tra un paragrafo e l'altro (per far respirare il testo): una foto larga oppure due verticali affiancate.
+// Su telefono sempre a tutta larghezza (da bordo a bordo). Caricamento "lazy" del browser, niente effetti in JS:
+// misure fisse (aspect-ratio) e fondo scuro → nessun salto e nessun buco bianco mentre la foto arriva.
+const CAPTION_CLS = 'mt-3 px-4 sm:px-0 text-[10px] tracking-[0.3em] uppercase text-slate-500 flex items-center gap-3';
+function PhotoCaption({ imageKey }) {
+  const { lang } = useLang();
+  const c = imageCaption(imageKey, lang);
+  return c ? <figcaption className={CAPTION_CLS}><span className="w-6 h-px bg-amber-400/60 flex-shrink-0" aria-hidden="true"></span>{c}</figcaption> : null;
+}
+function InlinePhotos({ slot }) {
+  const { lang } = useLang();
+  if (slot.layout === 'pair') {
+    return (
+      <div className="my-10 sm:my-12 -mx-4 sm:mx-0 grid sm:grid-cols-2 gap-6 sm:gap-4">
+        {slot.keys.map((k, n) => (
+          <figure key={k} className={n === 1 ? 'sm:mt-10' : ''}>
+            <GuideImg imageKey={k} lang={lang} sizes="(min-width: 1024px) 350px, (min-width: 640px) 50vw, 100vw"
+              className="block w-full aspect-[4/3] sm:aspect-[4/5] object-cover" />
+            <PhotoCaption imageKey={k} />
+          </figure>
+        ))}
+      </div>
+    );
+  }
+  const k = slot.keys[0];
+  return (
+    <figure className="my-10 sm:my-12 -mx-4 sm:mx-0">
+      <GuideImg imageKey={k} lang={lang} sizes="(min-width: 1024px) 704px, 100vw"
+        className="block w-full aspect-[4/3] sm:aspect-[16/10] object-cover" />
+      <PhotoCaption imageKey={k} />
+    </figure>
+  );
+}
+
+function Block({ block, photo }) {
   const { t } = useLang();
   switch (block.type) {
     case 'p':
@@ -235,7 +268,7 @@ function Block({ block, heroKey }) {
         </figure>
       );
     case 'tourCta':
-      return <TourCta block={block} heroKey={heroKey} />;
+      return <TourCta block={block} photo={photo} />;
     default:
       return null;
   }
@@ -307,7 +340,7 @@ function GuideCard({ guide, featured = false }) {
   );
 }
 
-function TourCard({ tourId, heroKey }) {
+function TourCard({ tourId, photo }) {
   const { t, p, tr } = useLang();
   const base = initialTours.find(x => x.id === tourId);
   if (!base) return null;
@@ -316,7 +349,7 @@ function TourCard({ tourId, heroKey }) {
     <Link to={p(TOUR_PATHS[base.id] || '/booking')}
       className={`group bg-slate-900 border border-slate-800 hover:border-amber-400/70 transition-colors flex flex-col ${focusCls}`}>
       <div className="overflow-hidden">
-        <GuideImg imageKey={tourPhotoKey(base.id, heroKey)} alt="" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
+        <GuideImg imageKey={photo} alt="" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
           className="w-full aspect-[3/2] object-cover group-hover:scale-[1.03] transition-transform duration-500" />
       </div>
       <div className="p-5 flex flex-col flex-1">
@@ -330,7 +363,7 @@ function TourCard({ tourId, heroKey }) {
 }
 
 // blocco finale "Chiedi a un locale": foto vera della barca a sinistra, testo e pulsanti a destra
-function FinalCta({ title, text, waMessage }) {
+function FinalCta({ title, text, waMessage, photo = 'boat-2' }) {
   const { t, p } = useLang();
   const points = t('guides.ctaPoints');
   return (
@@ -338,7 +371,7 @@ function FinalCta({ title, text, waMessage }) {
       <div className="relative grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] border border-slate-800 bg-slate-900 overflow-hidden">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-400 to-transparent z-10" aria-hidden="true"></div>
         <figure className="relative min-h-[14rem] sm:min-h-[18rem]">
-          <GuideImg imageKey="boat-2" alt="" sizes="(min-width: 1024px) 460px, 100vw"
+          <GuideImg imageKey={photo} alt="" sizes="(min-width: 1024px) 460px, 100vw"
             className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/10 to-transparent" aria-hidden="true"></div>
           <div className="hidden lg:block absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-slate-900" aria-hidden="true"></div>
@@ -528,6 +561,12 @@ export function GuidePage() {
   const relatedTourIds = (guide.relatedTours || []).filter(id => initialTours.some(x => x.id === id));
   const relatedGuides = (guide.relatedGuides || []).map(ref => resolveGuide(lang, ref)).filter(g => g && g.slug !== guide.slug);
   const waMessage = t('guides.waArticle', guide.title);
+  // tutte le foto della pagina, senza ripetizioni (vedi planGuidePhotos in images.js)
+  const ctaIds = sections.flatMap(s => s.blocks.filter(b => b.type === 'tourCta').map(b => b.tourId));
+  const photos = planGuidePhotos({ enSlug: guideKey(guide), heroKey, sectionCount: sections.length, tourCtaIds: ctaIds, relatedTourIds,
+    reserved: relatedGuides.slice(0, 3).map(guideHeroKey) });
+  let ctaN = 0;
+  const ctaPhoto = sections.map(s => s.blocks.map(b => (b.type === 'tourCta' ? photos.tourCta[ctaN++] : null)));
   const versions = guideVersions(guide).map(v => ({ lang: v.lang, path: guidePath(v.lang, v.guide.slug) }));
   const enVersion = lang !== 'en' ? guideInLang(guide, 'en') : null;
   const hubUrl = abs(guidePath(lang));
@@ -611,9 +650,9 @@ export function GuidePage() {
                   sizes="(min-width: 1280px) 440px, (min-width: 1024px) 38vw, 100vw"
                   className={`relative w-full aspect-[3/2] sm:aspect-[16/10] ${hero.h > hero.w ? 'lg:aspect-[4/5]' : 'lg:aspect-[4/3]'} object-cover`} />
               </div>
-              {hero.caption && (
+              {imageCaption(heroKey, lang) && (
                 <figcaption className="mt-3 lg:mt-7 text-[10px] tracking-[0.3em] uppercase text-slate-500 flex items-center gap-3">
-                  <span className="w-6 h-px bg-amber-400/60" aria-hidden="true"></span>{hero.caption}
+                  <span className="w-6 h-px bg-amber-400/60" aria-hidden="true"></span>{imageCaption(heroKey, lang)}
                 </figcaption>
               )}
             </figure>
@@ -677,7 +716,8 @@ export function GuidePage() {
               <section key={s.id} id={s.id} className="scroll-mt-24 pt-8 sm:pt-10" aria-labelledby={`${s.id}-h`}>
                 <p className="text-amber-400/80 text-xs tracking-[0.3em] mb-2 tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</p>
                 <h2 id={`${s.id}-h`} className="text-[1.6rem] sm:text-[2rem] leading-tight mb-6">{s.h2}</h2>
-                {s.blocks.map((b, j) => <Block key={j} block={b} heroKey={heroKey} />)}
+                {s.blocks.map((b, j) => <Block key={j} block={b} photo={ctaPhoto[i][j]} />)}
+                {photos.slots.filter(sl => sl.after === i).map(sl => <InlinePhotos key={sl.after} slot={sl} />)}
               </section>
             ))}
 
@@ -727,7 +767,7 @@ export function GuidePage() {
           <p className="text-amber-400 text-xs tracking-[0.3em] mb-2">{t('guides.relatedKicker')}</p>
           <h2 id="related-tours" className="text-2xl sm:text-3xl mb-8">{t('guides.relatedTitle')}</h2>
           <div className={`grid gap-5 sm:gap-6 sm:grid-cols-2 ${relatedTourIds.length >= 3 ? 'lg:grid-cols-3' : ''}`}>
-            {relatedTourIds.map(id => <TourCard key={id} tourId={id} heroKey={heroKey} />)}
+            {relatedTourIds.map(id => <TourCard key={id} tourId={id} photo={photos.relatedTours[id]} />)}
           </div>
         </section>
       )}
@@ -748,7 +788,7 @@ export function GuidePage() {
         </section>
       )}
 
-      <FinalCta title={t('guides.ctaArticleTitle')} text={t('guides.ctaArticleText')} waMessage={waMessage} />
+      <FinalCta title={t('guides.ctaArticleTitle')} text={t('guides.ctaArticleText')} waMessage={waMessage} photo={photos.finalCta} />
 
       <SharedFooter />
       <WhatsAppFloatingButton message={waMessage} compact />

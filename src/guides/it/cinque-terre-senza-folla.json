@@ -3,14 +3,14 @@
   "translationOf": "cinque-terre-without-crowds",
   "category": "Consigli locali",
   "title": "Le Cinque Terre senza folla: la guida di uno skipper del posto",
-  "seoTitle": "Cinque Terre senza folla: quando andare e dove",
-  "metaDescription": "Cinque Terre senza folla: orari e giorni da evitare, gli angoli tranquilli che quasi tutti si perdono e perché le ore centrali conviene passarle in mare.",
-  "excerpt": "Quando arriva la folla, dove non arriva mai e come le vivono i locali: orari, angoli tranquilli, vino e cene consigliate dal Capitano Marco e da Paola.",
+  "seoTitle": "Cinque Terre senza folla: quando e dove andare",
+  "metaDescription": "Cinque Terre senza folla: le ore e i giorni da evitare, gli angoli tranquilli che quasi tutti si perdono e perché le ore di punta si passano meglio in mare.",
+  "excerpt": "Quando arriva la folla, dove non arriva mai e come le vivono i locali: orari, angoli tranquilli, vino e consigli per la cena dal Capitano Marco e da Paola.",
   "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
   "heroAlt": "Cinque Terre senza folla: una caletta tranquilla sulla costa selvaggia vicino a Monesteroli vista da una barca privata",
-  "quickAnswer": "Per vedere le Cinque Terre senza folla evitate i borghi più o meno dalle 10:00 alle 17:00, i giorni con molte navi da crociera e i ponti festivi, e scegliete fine aprile o fine ottobre. Dormite nei dintorni per girare i carruggi la mattina presto o dopo il tramonto, e passate le ore centrali in mare.",
+  "quickAnswer": "Il modo migliore per godersi le Cinque Terre senza folla è dal mare. I borghi sono più affollati più o meno dalle 10:00 alle 17:00: passate quelle ore su una barca privata, facendo il bagno in calette tranquille, e scendete a terra quando vi fa comodo. La fine di aprile e la fine di ottobre sono i periodi più calmi.",
   "keyFacts": [
     {
       "label": "Ore di punta",
@@ -30,131 +30,131 @@
     }
   ],
   "intro": [
-    "Le Cinque Terre sono cinque piccoli borghi e circa 2,5 milioni di visitatori l'anno, per lo più in giornata. In un pomeriggio affollato di giugno, i carruggi di Vernazza e Manarola sembrano più l'atrio di una stazione che un paese di pescatori. È la realtà, ed è il motivo per cui oggi in tanti cercano come vedere le Cinque Terre senza folla.",
-    "La buona notizia è che la folla è prevedibile e si muove in una fascia stretta: stessi orari, stesse banchine, stessi belvedere. Lavoriamo su questa costa dalla primavera all'autunno, e in questa guida vi raccontiamo qualche modo per uscire da quella fascia. Per un confronto diretto tra i mezzi di trasporto, leggete la nostra guida su [come visitare le Cinque Terre: barca o treno](/guides/cinque-terre-boat-or-train)."
+    "Le Cinque Terre sono cinque piccoli borghi e una stima di 2,5 milioni di visitatori l'anno, quasi tutti in giornata. In un pomeriggio affollato di giugno, i carruggi di Vernazza e Manarola possono sembrare più una via di città all'ora di punta che un borgo di pescatori. È la verità, ed è per questo che tanti cercano le Cinque Terre senza folla.",
+    "La buona notizia è che la folla è prevedibile e si muove in una fascia stretta: le stesse ore, gli stessi treni, gli stessi belvedere. Lavoriamo su questa costa dalla primavera all'autunno, e in questa guida vi raccontiamo come uscire da quella fascia, a partire dal modo più semplice di tutti: il mare. Per capire perché la barca batte il treno, leggete la nostra guida su [perché vedere le Cinque Terre in barca e non in treno](/guides/cinque-terre-boat-or-train)."
   ],
   "sections": [
     {
       "id": "when-the-crowds-come",
-      "h2": "Quando le Cinque Terre sono più affollate?",
+      "h2": "Quando la folla alle Cinque Terre è al massimo?",
       "blocks": [
         {
           "type": "p",
-          "text": "**Durante il giorno.** Borghi e sentieri sono più affollati da tarda mattinata al tardo pomeriggio, più o meno dalle 10:00 alle 17:00. È quando arrivano in treno e in pullman i visitatori di giornata, e quando gruppi organizzati di decine di persone si dirigono verso gli stessi belvedere. Dopo il tramonto i borghi tornano a svuotarsi."
+          "text": "**Per ora del giorno.** Borghi e sentieri sono più affollati dalla tarda mattinata al tardo pomeriggio, più o meno dalle 10:00 alle 17:00. È quando arrivano i gitanti in treno e in pullman, e quando i gruppi organizzati di decine di persone si dirigono verso gli stessi belvedere. Dopo il tramonto, i borghi si svuotano di nuovo."
         },
         {
           "type": "p",
-          "text": "**Nella settimana.** Le navi da crociera fanno una grande differenza: nel 2025 La Spezia ha registrato il record di 736.312 crocieristi, e il 30 giugno 2025 tre navi hanno sbarcato oltre 12.000 persone in un solo giorno. I ponti e i weekend festivi sono altrettanto pesanti. Nei giorni di maggiore afflusso il Parco rende il sentiero da Monterosso a Vernazza a senso unico la mattina."
+          "text": "**Per giorno.** Le navi da crociera fanno una grande differenza: nel 2025 La Spezia ha accolto il record di 736.312 crocieristi, e il 30 giugno 2025 tre navi hanno sbarcato oltre 12.000 persone in un solo giorno. I ponti festivi italiani pesano altrettanto."
         },
         {
           "type": "p",
-          "text": "**Nell'anno.** Maggio, giugno e settembre sono i mesi più affollati, con luglio e agosto subito dietro. I periodi più tranquilli sono fine aprile e fine ottobre, quando il mare è ancora piacevole: a ottobre intorno ai 21 °C in media. La nostra guida mese per mese sul [periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre) entra nel dettaglio."
+          "text": "**Per mese.** Maggio, giugno e settembre sono i mesi più affollati, con luglio e agosto subito dietro. I periodi più tranquilli sono la fine di aprile e la fine di ottobre, quando il mare è ancora piacevole: in media intorno ai 21 °C a ottobre. Tutti i dettagli nella nostra guida mese per mese al [periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
         }
       ]
     },
     {
       "id": "classic-advice",
-      "h2": "Quali sono i consigli classici per evitare la folla?",
+      "h2": "Qual è il modo più semplice per evitare la folla?",
       "blocks": [
         {
           "type": "p",
-          "text": "Lo scrittore di viaggi americano Rick Steves ne parla da anni, e i suoi consigli di base restano validi. In breve:"
+          "text": "I consigli classici valgono ancora, e si riducono tutti a una questione di orari:"
         },
         {
           "type": "list",
           "items": [
-            "**Andate presto o tardi.** Siate nei borghi prima che arrivino i visitatori di giornata, o restate dopo che sono ripartiti.",
-            "**Dormite sulla costa.** Alloggiare alle Cinque Terre o nei dintorni vi permette di avere i carruggi tutti per voi all'inizio e alla fine della giornata.",
-            "**A mezzogiorno uscite dai borghi.** Usate le ore di punta per altro: un sentiero, una città vicina o il mare."
+            "**Arrivate presto o restate fino a tardi.** Siate nei borghi prima dei gitanti, o restate dopo che se ne sono andati.",
+            "**Dormite sulla costa.** Alloggiare alle Cinque Terre o nel Golfo dei Poeti, o lì vicino, vi regala i carruggi tutti per voi all'inizio e alla fine della giornata.",
+            "**A mezzogiorno uscite dai borghi.** Le ore di punta sono proprio quelle da passare in mare."
           ]
         },
         {
           "type": "p",
-          "text": "Noi aggiungiamo una cosa: le ore centrali, quando i carruggi sono più pieni, sono un ottimo momento per stare in mare."
+          "text": "È su quest'ultimo punto che una barca privata fa tutta la differenza: mentre i carruggi sono al massimo della ressa, voi fate il bagno in una caletta con la costa tutta per voi."
         }
       ]
     },
     {
       "id": "from-the-water",
-      "h2": "Perché vedere le Cinque Terre dal mare?",
+      "h2": "Perché vedere le Cinque Terre dall'acqua?",
       "blocks": [
         {
           "type": "p",
-          "text": "Perché la folla è incanalata. Treni, banchine, carruggi e porticcioli sono stretti per natura, e tutti li usano nello stesso momento. Nell'aprile 2025 la stampa locale ha parlato di un “muro di turisti” in attesa dei treni alla Spezia. Un traghetto di linea può portare circa 400 passeggeri per corsa."
+          "text": "Perché a terra la folla è incanalata. Treni, carruggi e porticcioli sono stretti per natura, e tutti li usano alle stesse ore: in stagione i treni sono spesso molto affollati, e i traghetti di linea fanno semplicemente tappa negli stessi borghi pieni di gente, carico dopo carico di passeggeri."
         },
         {
           "type": "p",
-          "text": "La costa è un'altra storia. È lunga, e buona parte non si raggiunge né in auto, né in treno, né a piedi: baie sotto i terrazzamenti delle vigne, tratti di scogliera tra un borgo e l'altro, la costa selvaggia a sud di Riomaggiore. Una piccola barca può fermarsi alla fonda davanti a una caletta nelle ore di punta, poi entrare in un borgo quando è il momento giusto per voi. È l'idea alla base del nostro [giro in barca privato alle Cinque Terre](/booking/cinque-terre)."
+          "text": "La costa è un'altra storia. È lunga, e gran parte non si raggiunge né in auto né a piedi: baie sotto i vigneti a terrazze, tratti di roccia tra un borgo e l'altro, la costa selvaggia a sud di Riomaggiore. Una piccola barca può ancorare davanti a una caletta nelle ore di punta e poi entrare in un borgo quando il momento è giusto per voi. E la vista dei cinque borghi dal mare è la più bella che ci sia. È questa l'idea alla base del nostro [tour privato in barca alle Cinque Terre](/booking/cinque-terre)."
         },
         {
           "type": "p",
-          "text": "Siamo sinceri: a luglio e agosto lungo la costa vedrete anche altre barche. Ma si distribuiscono, e su una barca privata siete voi a decidere dove fermarvi e per quanto."
+          "text": "Siamo onesti: a luglio e agosto lungo la costa vedrete anche altre barche. Ma si disperdono, e su una barca privata decidete voi dove fermarvi e per quanto."
         },
         {
           "type": "p",
-          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso con estranei. Abbiamo tutte le autorizzazioni ufficiali necessarie per navigare e ancorare nell'Area Marina Protetta delle Cinque Terre."
+          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso con estranei, con open bar, attrezzatura da snorkeling e pranzo a bordo nella giornata intera. Abbiamo tutte le autorizzazioni ufficiali per navigare e ancorare nell'Area Marina Protetta delle Cinque Terre."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "Passate le ore di punta in mare",
-          "text": "Il nostro tour di una giornata alle Cinque Terre inizia con un bagno sulla costa selvaggia di Monesteroli e raggiunge tutti e cinque i borghi, con la possibilità di scendere a terra a Vernazza e Monterosso e pranzo a bordo."
+          "title": "Passate in mare le ore di punta",
+          "text": "Il nostro tour di giornata intera alle Cinque Terre comincia con un bagno sulla costa selvaggia di Monesteroli e raggiunge tutti e cinque i borghi, con possibilità di scendere a terra a Vernazza e Monterosso e pranzo a bordo."
         }
       ]
     },
     {
       "id": "places-most-visitors-miss",
-      "h2": "Quali angoli delle Cinque Terre si perdono quasi tutti?",
+      "h2": "Quali luoghi delle Cinque Terre si perdono quasi tutti i visitatori?",
       "blocks": [
         {
           "type": "p",
-          "text": "Alcuni luoghi restano appena fuori dal circuito dei visitatori di giornata. Certi si apprezzano davvero solo dal mare."
+          "text": "Una manciata di luoghi resta appena fuori dal circuito dei gitanti. Alcuni si possono apprezzare solo dal mare."
         },
         {
           "type": "list",
           "items": [
-            "**Monesteroli.** Un minuscolo borgo, oggi disabitato, sulla costa di Tramonti, dentro il Parco Nazionale, raggiungibile via terra solo con una scalinata di oltre 1.200 gradini tra le vigne. I “Luoghi del Cuore” del FAI hanno contribuito a finanziare il restauro della sua grande scalinata. È la prima sosta per il bagno del nostro itinerario alle Cinque Terre.",
-            "**La costa di Tramonti.** Il tratto ripido tra Portovenere e Riomaggiore, terrazzato per le vigne da cui nasce il Cinque Terre DOC. Nessuna stazione e nessuna strada scende al mare: solo minuscoli borghi come Schiara, Monesteroli e Fossola, raggiungibili con lunghe scalinate dal crinale.",
-            "**Corniglia vista dal basso.** L'unico borgo arroccato in cima alla scogliera, a circa 100 metri d'altezza, senza porticciolo né fermata del traghetto. Dal mare la vedete come è stata costruita: su uno sperone di roccia sopra il mare.",
-            "**La spiaggia di Guvano.** Tra Corniglia e Vernazza. L'accesso da terra è chiuso dal 2016 e lo sbarco dal mare non è consentito per il rischio di frane, quindi è una spiaggia da ammirare dalla barca.",
-            "**Punta Mesco.** Il promontorio oltre Monterosso, una delle zone a tutela integrale dell'Area Marina Protetta.",
+            "**Monesteroli.** Un minuscolo borgo, oggi disabitato, sulla costa di Tramonti, dentro il Parco Nazionale, raggiungibile via terra solo con una scalinata di oltre 1.200 gradini tra i vigneti. Il programma “Luoghi del Cuore” del FAI ha contribuito al restauro della sua grande scalinata. È la prima sosta per il bagno del nostro percorso alle Cinque Terre.",
+            "**La costa di Tramonti.** Il tratto ripido tra Portovenere e Riomaggiore, terrazzato a vigneti che danno il vino Cinque Terre DOC. Non ci sono strade fino al mare: solo minuscoli borghi come Schiara, Monesteroli e Fossola, raggiungibili con lunghe scalinate dal crinale. Dalla barca la vedete tutta.",
+            "**Corniglia vista dal basso.** L'unico borgo arroccato in cima alla scogliera, a circa 100 metri d'altezza, senza porto. Dall'acqua la vedete com'è stata costruita: su una roccia sopra il mare.",
+            "**La spiaggia di Guvano.** Tra Corniglia e Vernazza. L'accesso da terra è chiuso dal 2016 e lo sbarco dal mare non è consentito per il rischio di frane: è una spiaggia da ammirare dalla barca.",
+            "**Punta Mesco.** Il promontorio oltre Monterosso, una delle zone a protezione integrale dell'Area Marina Protetta.",
             "**La Palmaria.** Non fa parte dei cinque borghi, ma dello stesso sito UNESCO: è l'isola più grande del Golfo dei Poeti, davanti a Portovenere. Ne parliamo nella nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour)."
           ]
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Nei giorni affollati, la folla si muove con i treni. Diteci quale borgo vi interessa di più girare a piedi, e cercheremo di organizzare la giornata in modo che siate in mare a fare il bagno nelle sue ore di punta e arriviate quando i carruggi sono più tranquilli. Con una [giornata in barca su misura](/booking/tailored), gli orari li scegliete voi."
+          "text": "Nelle giornate affollate la folla si muove in una sola direzione, alle stesse ore. Diteci quale borgo desiderate di più girare a piedi, e organizzeremo la giornata in modo che siate in mare a fare il bagno nelle sue ore di punta, con la possibilità di scendere a terra quando i carruggi sono più tranquilli. Con una [giornata in barca su misura](/booking/tailored), gli orari li scegliete voi."
         }
       ]
     },
     {
       "id": "taste-like-a-local",
-      "h2": "Come gustare le Cinque Terre come un locale?",
+      "h2": "Come assaggiare le Cinque Terre come un locale?",
       "blocks": [
         {
           "type": "p",
-          "text": "Saltate la coda del gelato e cercate piuttosto un bicchiere di vino. Il bianco **Cinque Terre DOC**, riconosciuto dal 1973, è a base di Bosco (almeno il 40%), con Albarola e Vermentino, coltivati sugli stessi terrazzamenti che vedete dal mare. La Cantina Cinque Terre, cooperativa tra Manarola e Volastra, lo produce dal 1982."
+          "text": "Saltate la coda per il gelato e cercate piuttosto un bicchiere di vino. Il bianco **Cinque Terre DOC**, riconosciuto dal 1973, nasce dall'uva Bosco (almeno il 40%), con Albarola e Vermentino, coltivate sulle stesse terrazze che vedete dal mare. La Cantina Cinque Terre, cooperativa tra Manarola e Volastra, lo produce dal 1982."
         },
         {
           "type": "p",
-          "text": "Poi c'è lo **Sciacchetrà**, il raro vino dolce della costa. Le uve appassiscono per almeno 70 giorni prima della pigiatura, con una resa di poco più di 25 litri di vino ogni 100 kg di uva, e ogni passaggio sui terrazzamenti è fatto a mano. È un Presidio Slow Food, e un finale perfetto per una cena."
+          "text": "Poi c'è lo **Sciacchetrà**, il raro vino dolce della costa. Le uve vengono appassite per almeno 70 giorni prima della pigiatura, con una resa di poco più di 25 litri di vino ogni 100 kg di uva, e ogni passaggio si fa a mano sulle terrazze. È un Presidio Slow Food, e un finale perfetto per una cena."
         },
         {
           "type": "p",
-          "text": "Per cenare quando i visitatori di giornata se ne sono andati, questi sono i ristoranti che conosciamo bene e che consigliamo spesso ai nostri ospiti:"
+          "text": "Per cenare dopo che i gitanti se ne sono andati, ecco i ristoranti che conosciamo bene e che consigliamo spesso ai nostri ospiti:"
         },
         {
           "type": "list",
           "items": [
-            "**Il Ciliegio**, a Beo, sulle colline sopra Monterosso. Una terrazza tra la macchia mediterranea, con vista sulla costa, e quanto di più lontano dalla folla si possa trovare. Chiedete della navetta del ristorante da Monterosso quando prenotate.",
-            "**L'Ancora della Tortuga**, a Monterosso. Ricavato nella scogliera sulla collina di San Cristoforo, a una breve salita dal centro, con un menù di pesce che cambia ogni giorno. È segnalato dalla Guida Michelin.",
-            "**Ristorante Belforte**, a Vernazza. Tre terrazze ricavate nelle antiche fortificazioni accanto alla torre del Belforte, sopra il mare. Un buon tavolo per l'ora del tramonto."
+            "**Il Ciliegio**, a Beo, sulle colline sopra Monterosso. Una terrazza tra la macchia mediterranea, con vista sulla costa, lontana dalla folla quanto è possibile esserlo. Chiedete della navetta del ristorante da Monterosso quando prenotate.",
+            "**L'Ancora della Tortuga**, a Monterosso. Scavata nella scogliera sulla collina di San Cristoforo, a una breve salita dal centro, con un menu di pesce che cambia ogni giorno. È segnalata dalla Guida Michelin.",
+            "**Ristorante Belforte**, a Vernazza. Tre terrazze ricavate nelle antiche fortificazioni accanto alla torre Belforte, sopra il mare. Un ottimo tavolo per l'ora del tramonto."
           ]
         },
         {
           "type": "p",
-          "text": "I periodi di apertura variano e alcuni chiudono d'inverno, quindi prenotate e verificate i giorni di apertura. Nei nostri tour di una giornata intera, il pranzo è servito a bordo con vini locali. Per piatti, altri indirizzi e tutta la tavola ligure, leggete la nostra guida su [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia)."
+          "text": "I periodi di apertura variano e alcuni chiudono d'inverno: prenotate e verificate i giorni di apertura. Nei nostri tour di giornata intera il pranzo è servito a bordo con vini locali. Per piatti, altri indirizzi e tutta la tavola ligure, leggete la nostra guida a [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia)."
         }
       ]
     },
@@ -164,26 +164,26 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Meno folla significa anche come ci comportiamo tutti una volta qui. I borghi sono luoghi abitati e il territorio è fragile. Qualche cosa da sapere prima di partire:"
+          "text": "Meno folla dipende anche da come ci comportiamo tutti una volta qui. I borghi sono luoghi abitati, e sia la terra sia il mare sono fragili. Ecco cosa chiediamo ai nostri ospiti, e a ogni visitatore:"
         },
         {
           "type": "list",
           "items": [
-            "**Per i sentieri costieri a pagamento serve la Cinque Terre Card**, che comprende anche i bus dei borghi e i servizi igienici del Parco. Si acquista dal Parco Nazionale.",
-            "**La Via dell'Amore** tra Riomaggiore e Manarola è a senso unico (Riomaggiore → Manarola), con una fascia oraria prenotata venduta insieme alla Card sul [sito ufficiale](https://www.viadellamore.info/en/method-of-use).",
-            "**Alcuni sentieri chiudono.** Il tratto da Manarola a Corniglia è chiuso dopo alcune frane, e tutti i sentieri chiudono in caso di allerta meteo arancione o rossa. Controllate il sito del Parco prima di partire.",
-            "**Anche il mare è protetto.** L'Area Marina Protetta ha zone a tutela rigorosa intorno a Punta Mesco e Capo Montenero, con regole specifiche per le barche."
+            "**Il mare è protetto.** L'Area Marina Protetta delle Cinque Terre ha zone a tutela integrale intorno a Punta Mesco e Capo Montenero, con regole specifiche per le barche. Abbiamo tutte le autorizzazioni necessarie e sappiamo dove si può ancorare.",
+            "**Lasciate le calette come le avete trovate.** Niente prelevato dal fondale, niente lasciato in acqua.",
+            "**I borghi sono case.** Abbassate la voce nei carruggi la mattina presto e la sera tardi, e fatevi da parte sulle scalinate strette.",
+            "**Portate via i vostri rifiuti.** A bordo pensiamo a tutto noi; a terra, i cestini sono pochi."
           ]
         },
         {
           "type": "p",
-          "text": "Un comportamento discreto fa molto: abbassate la voce nei carruggi la mattina presto e la sera, fatevi da parte sulle scale strette e portate via i vostri rifiuti."
+          "text": "Vedere la costa dal mare è anche uno dei modi più leggeri di visitarla: vi godete i borghi senza aggiungervi alla calca nei carruggi nell'ora di punta."
         },
         {
           "type": "tourCta",
           "tourId": "custom",
-          "title": "Una giornata pensata per la tranquillità",
-          "text": "Volete una giornata più lenta, una partenza all'alba o un percorso che eviti del tutto i borghi più affollati? Diteci cosa avete in mente e Marco e Paola costruiranno una giornata su misura."
+          "title": "Una giornata costruita sulla tranquillità",
+          "text": "Desiderate una giornata più lenta, una partenza presto o un percorso che eviti del tutto i borghi più affollati? Raccontateci cosa avete in mente e Marco e Paola costruiranno su misura la vostra giornata."
         }
       ]
     }
@@ -191,27 +191,23 @@
   "faq": [
     {
       "q": "Come evitare la folla alle Cinque Terre?",
-      "a": "Andate presto o tardi: i borghi sono più tranquilli prima delle 10:00 circa e dopo le 17:00, e dopo il tramonto si svuotano. Evitate i giorni con molte navi da crociera e i ponti festivi, se potete scegliete fine aprile o fine ottobre, e passate le ore centrali in mare, lungo tratti di costa che nessun treno o sentiero raggiunge."
+      "a": "Passate in mare le ore centrali della giornata. I borghi sono più tranquilli prima delle 10:00 circa e dopo le 17:00, quindi una barca privata vi permette di fare il bagno in calette tranquille nelle ore di punta e di vedere i borghi dal mare, dove la vista è più bella. Evitate i giorni con tante navi da crociera e i ponti festivi, e se potete viaggiate a fine aprile o a fine ottobre."
     },
     {
       "q": "Quando le Cinque Terre sono meno affollate?",
-      "a": "I periodi più tranquilli sono fine aprile e fine ottobre, fuori dai ponti festivi e nei giorni senza più navi da crociera alla Spezia. Nell'arco della giornata, i borghi sono più calmi prima delle 10:00 circa e dopo le 17:00, e dopo il tramonto si svuotano. Maggio, giugno e settembre sono i mesi più affollati, con luglio e agosto subito dietro."
+      "a": "I periodi più tranquilli sono la fine di aprile e la fine di ottobre, fuori dai ponti festivi italiani e nei giorni senza più navi da crociera a La Spezia. Nell'arco della giornata, i borghi sono più calmi prima delle 10:00 circa e dopo le 17:00, e si svuotano dopo il tramonto. Maggio, giugno e settembre sono i mesi più affollati, con luglio e agosto subito dietro."
     },
     {
       "q": "Qual è il borgo meno affollato delle Cinque Terre?",
-      "a": "Corniglia di solito è il più tranquillo, perché non ha porticciolo né fermata del traghetto e sta a circa 100 metri sul mare, 377 gradini sopra la stazione (sale anche un piccolo bus navetta). Meno visitatori di giornata affrontano la salita. Qualsiasi borgo è più tranquillo la mattina presto e la sera, quando i visitatori di giornata sono ripartiti."
+      "a": "Di solito Corniglia è il più tranquillo, perché non ha porto e sta a circa 100 metri sul mare, quindi meno gitanti affrontano la salita. Dalla barca la vedete al suo meglio, in piedi sulla sua roccia sopra i vigneti. Ogni borgo è più tranquillo la mattina presto e la sera, quando i visitatori in giornata se ne sono andati."
     },
     {
       "q": "Le Cinque Terre sono troppo turistiche?",
-      "a": "Nelle ore di punta dell'alta stagione i borghi possono sembrare affollati, con circa 2,5 milioni di visitatori l'anno. Ma la folla si concentra più o meno tra le 10:00 e le 17:00 e lungo la linea ferroviaria. Andate presto o tardi, viaggiate in bassa stagione e passate le ore centrali in mare: le Cinque Terre restano autentiche."
+      "a": "Nelle ore di punta dell'alta stagione i borghi possono sembrare affollati, con una stima di 2,5 milioni di visitatori l'anno. Ma la folla si concentra tra le 10:00 e le 17:00 circa e lungo la ferrovia. Passate quelle ore in mare, visitate i borghi presto o tardi, viaggiate in bassa stagione e le Cinque Terre restano autentiche."
     },
     {
       "q": "A che ora arriva la folla alle Cinque Terre?",
-      "a": "I visitatori di giornata iniziano ad arrivare verso le 10:00, in treno, in pullman e con le escursioni delle navi da crociera, e i borghi restano affollati fino alle 17:00 circa. Nei giorni con due o tre navi alla Spezia, treni e carruggi si riempiono prima. Al tramonto la maggior parte dei visitatori di giornata è già ripartita."
-    },
-    {
-      "q": "I sentieri delle Cinque Terre sono affollati?",
-      "a": "Sì, nei momenti di punta. I sentieri costieri sono più frequentati da tarda mattinata al tardo pomeriggio, le stesse ore dei borghi, e nei giorni di maggiore afflusso il Parco rende il sentiero Vernazza–Monterosso a senso unico (Monterosso → Vernazza) dalle 9:00 alle 14:00. Partite presto, camminate in primavera o in autunno e controllate le chiusure sul sito del Parco Nazionale prima di partire."
+      "a": "I gitanti iniziano ad arrivare verso le 10:00, in treno, in pullman e con le escursioni delle crociere, e i borghi restano affollati fino alle 17:00 circa. Nei giorni con due o tre navi da crociera a La Spezia, i carruggi si riempiono prima. Al tramonto la maggior parte dei visitatori in giornata è ripartita. Quelle ore centrali sono il momento migliore per stare in mare."
     }
   ],
   "relatedTours": [

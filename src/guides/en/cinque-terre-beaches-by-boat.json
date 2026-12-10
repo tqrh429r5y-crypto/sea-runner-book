@@ -3,299 +3,128 @@
   "category": "Swimming guide",
   "title": "Best Beaches & Swimming Spots in the Cinque Terre, Seen from a Boat",
   "seoTitle": "Best Beaches in Cinque Terre: A Skipper's Swim Guide",
-  "metaDescription": "Sandy Monterosso, rocky Manarola, coves only a boat can reach: where to swim and snorkel in the Cinque Terre and Gulf of Poets, and the rules at sea.",
-  "excerpt": "Where to swim in the Cinque Terre and the Gulf of Poets: the village beaches, the coves you can only reach by sea, the best snorkelling and the marine park rules.",
-  "readMinutes": 8,
+  "metaDescription": "The best swimming in the Cinque Terre is in coves only a boat can reach. Village beaches, the best snorkelling, sea temperatures and a private swim day.",
+  "excerpt": "Where to swim in the Cinque Terre and the Gulf of Poets: crowded village beaches, the coves you can only reach by sea, the best snorkelling and when the water is warm.",
+  "readMinutes": 7,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
   "heroAlt": "Clear water along the Cinque Terre coastline seen from the sea, with coves reachable only by boat",
-  "quickAnswer": "The Cinque Terre has one long sandy beach, Fegina at Monterosso, and a small one at Vernazza; the rest is pebbles and rock. The best swimming is often in coves reached only by sea, such as Canneto near Riomaggiore and the Tramonti coast below Monesteroli. Guvano beach is closed by land and by sea.",
+  "quickAnswer": "The best swimming in the Cinque Terre is from a boat. The village beaches are small, mostly pebbles and crowded in summer, while the clearest water is in coves reached only by sea, such as Canneto near Riomaggiore and the wild coast below Monesteroli. A private boat takes you there, with snorkelling gear on board.",
   "keyFacts": [
-    {
-      "label": "Sandy beaches",
-      "value": "Monterosso, Vernazza"
-    },
-    {
-      "label": "Warmest sea",
-      "value": "About 26 °C in August"
-    },
-    {
-      "label": "Marine reserve since",
-      "value": "1997"
-    },
-    {
-      "label": "Guvano beach",
-      "value": "Closed, land and sea"
-    }
+    { "label": "Sandy beaches", "value": "Only Monterosso and Vernazza" },
+    { "label": "Best swims", "value": "Coves reached only by sea" },
+    { "label": "Warmest sea", "value": "About 26 °C in August" },
+    { "label": "Guvano beach", "value": "Closed, land and sea" }
   ],
   "intro": [
-    "The Cinque Terre was not built for beach holidays. The villages sit on rock, the trains run through tunnels, and most of the coast drops straight into deep, clear water. That is exactly why the swimming here is so good, if you know where to go.",
-    "This guide covers the village beaches, the coves you can only reach by sea, where to snorkel, when the water is warm, and the rules of the Cinque Terre Marine Protected Area. It also takes in Palmaria and the Gulf of Poets, a short hop south."
+    "The Cinque Terre were not built for beach holidays. The villages sit on rock and most of the coast drops straight into deep, clear water. That is exactly why the swimming here is so good, as long as you come at it from the sea.",
+    "We are Captain Marco and Paola, and choosing the swim stop of the day is one of our favourite parts of the job. This guide covers the village beaches, the coves you can only reach by boat, where to snorkel, when the water is warm, and the rules of the Marine Protected Area."
   ],
   "sections": [
     {
       "id": "sandy-beaches",
       "h2": "Does the Cinque Terre have sandy beaches?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "Only two. Monterosso has the one long sandy beach, Fegina, a mix of sand and pebbles, and Vernazza has a small public sandy beach by the church of Santa Margherita. Everywhere else you swim from pebbles, large stones or rocks."
-        },
-        {
-          "type": "p",
-          "text": "Fegina is mostly lined with equipped lidos, with two public stretches, and the seabed drops within a couple of metres. If you want sand under your feet, our guide to the [Cinque Terre with kids](/guides/cinque-terre-with-kids) looks at the family options in more detail."
-        }
+        { "type": "p", "text": "Only two. Monterosso has the one long beach of sand and pebbles, Fegina, and Vernazza has a small sandy beach by the church of Santa Margherita. Everywhere else you swim from pebbles, large stones or rocks." },
+        { "type": "p", "text": "Both are crowded in July and August, and Fegina is mostly lined with equipped lidos. From a boat you skip the towel-to-towel scramble and swim straight off the platform in clear, deep water." }
       ]
     },
     {
       "id": "best-beach-each-village",
       "h2": "Which is the best beach in each of the five villages?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "Monterosso has the best beach for sunbathing, Riomaggiore and Manarola the best water for swimming from the rocks. Here is how the five compare, from north to south."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Village",
-            "Beach",
-            "What to expect"
-          ],
-          "rows": [
-            [
-              "Monterosso",
-              "Fegina",
-              "Sand and pebbles, mostly equipped with two public stretches; deepens quickly"
-            ],
-            [
-              "Vernazza",
-              "By Santa Margherita church",
-              "Small, public and sandy; busy in summer"
-            ],
-            [
-              "Corniglia",
-              "Marina di Corniglia",
-              "Rocks reached by stairs; the old Spiaggione below the station has eroded away"
-            ],
-            [
-              "Manarola",
-              "The harbour rocks",
-              "No beach, only rocks; clear water for confident swimmers"
-            ],
-            [
-              "Riomaggiore",
-              "Riomaggiore beach",
-              "Large stones, no lifeguard; dangerous in rough sea"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "All of these get crowded in July and August. Our guide to the [Cinque Terre without crowds](/guides/cinque-terre-without-crowds) explains how timing changes the experience."
-        }
+        { "type": "p", "text": "Monterosso is best for sunbathing, Riomaggiore and Manarola have the best water for swimming off the rocks. Here is how the five compare, from north to south." },
+        { "type": "table", "head": ["Village", "Beach", "What to expect"], "rows": [
+          ["Monterosso", "Fegina", "Sand and pebbles, mostly lidos; very busy in summer"],
+          ["Vernazza", "By Santa Margherita church", "Small and sandy; packed at midday"],
+          ["Corniglia", "Marina di Corniglia", "Rocks reached by a long stairway down"],
+          ["Manarola", "The harbour rocks", "No beach; clear water for confident swimmers"],
+          ["Riomaggiore", "Riomaggiore beach", "Large stones, no lifeguard; dangerous in rough sea"]
+        ] },
+        { "type": "p", "text": "The villages are at their most crowded at midday, exactly when you want to be in the water. Our guide to the [Cinque Terre without crowds](/guides/cinque-terre-without-crowds) explains why the sea is the way around that." }
       ]
     },
     {
       "id": "beaches-only-by-boat",
       "h2": "Which Cinque Terre beaches can you only reach by boat?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "The best-known is Canneto, near Riomaggiore, which you can reach only by sea because the path is dangerous. Along the wild coast between Portovenere and Riomaggiore, and around Palmaria, there are more swimming spots that are far easier by boat than on foot."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Canneto** (Riomaggiore): between Punta Castagna and Punta del Cavo, with a freshwater waterfall falling onto the beach. By sea only.",
-            "**Monesteroli and Campiglia** (Tramonti coast): Monesteroli is an abandoned hamlet reached by a stair of more than 1,200 steps through the vineyard terraces. On our Cinque Terre day it is the first stop for a swim.",
-            "**Cala dello Schenello and Cala Fornace** (Palmaria): two small coves with no path from land. See our [Palmaria island guide](/guides/palmaria-island-guide)."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "**Guvano beach is closed.** It lies between Corniglia and Vernazza and was once reached through an old railway tunnel, which closed in 2016. Landing from the sea is also prohibited because of the risk of landslides, so it can only be seen from the water."
-        },
-        {
-          "type": "p",
-          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola for up to 8 guests: one group only, never shared. We hold all the official authorisations required to navigate and anchor within the Cinque Terre Marine Protected Area, and choose each swim stop on the day according to the sea."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "cinque-terre",
-          "title": "Swim where the trains don't go",
-          "text": "Our Cinque Terre full day starts with a swim on the Tramonti coast, adds snorkelling at Manarola and passes all five villages, with lunch on board. Snorkelling gear and towels are ready for you."
-        }
+        { "type": "p", "text": "The best-known is Canneto, near Riomaggiore, reachable only by sea. Along the wild coast between Portovenere and Riomaggiore, and around Palmaria, there are more swimming spots that are simply out of reach on foot." },
+        { "type": "list", "items": [
+          "**Canneto** (Riomaggiore): between Punta Castagna and Punta del Cavo, with a freshwater waterfall falling onto the beach. By sea only.",
+          "**Monesteroli and Campiglia** (Tramonti coast): below an abandoned hamlet reached from above by more than 1,200 steps through the vineyard terraces. On our Cinque Terre day it is the first stop for a swim.",
+          "**Cala dello Schenello and Cala Fornace** (Palmaria): two small coves with no path from land. See our [Palmaria island guide](/guides/palmaria-island-guide)."
+        ] },
+        { "type": "p", "text": "**Guvano beach is closed.** It lies between Corniglia and Vernazza, access from land has been shut since 2016, and landing from the sea is prohibited because of the risk of landslides. We show it to you from the water." },
+        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola for up to 8 guests: one group only, never shared. We hold all the official authorisations required to navigate and anchor within the Cinque Terre Marine Protected Area, and choose each swim stop on the day according to the sea." },
+        { "type": "tourCta", "tourId": "cinque-terre", "title": "Swim where the crowds can't reach", "text": "Our Cinque Terre full day starts with a swim on the Tramonti coast, adds snorkelling at Manarola and passes all five villages, with lunch on board. Snorkelling gear and towels are ready for you." }
       ]
     },
     {
       "id": "best-snorkelling",
       "h2": "Where is the best snorkelling in the Cinque Terre and the Gulf of Poets?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "The best snorkelling is along the rocky stretches between Riomaggiore and Manarola, on the Tramonti coast and around Palmaria."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Manarola**: the snorkelling stop on our Cinque Terre routes, in crystal-clear water off the rocks.",
-            "**The Via dell'Amore wall and \"il Panettone\"**: dive and snorkel sites known for gorgonians and lobsters.",
-            "**Grotta del Pescecane**: about a 10-minute swim from Riomaggiore beach towards Portovenere, near the Lama Crexia rocks.",
-            "**Palmaria**: rocky shores and coves good for snorkelling, a short way from Portovenere.",
-            "**La Caletta, Lerici**: an underwater archaeological park with a 1st-century Roman cargo. It is marked by yellow buoys, and motor boats and anchoring are banned."
-          ]
-        },
-        {
-          "type": "tip",
-          "title": "Marco's tip",
-          "text": "Snorkel in the morning if you can. On many summer days the sea is flatter before the afternoon breeze picks up. Stay close to the rocks rather than out in the open, and keep the boat in sight."
-        },
-        {
-          "type": "p",
-          "text": "Marine life is never guaranteed, and visibility depends on the weather of the previous days. Water shoes help on the rocks, and a rash vest protects your back from the sun on longer snorkels."
-        }
+        { "type": "p", "text": "Along the rocky stretches between Riomaggiore and Manarola, on the Tramonti coast and around Palmaria." },
+        { "type": "list", "items": [
+          "**Manarola**: the snorkelling stop on our Cinque Terre routes, in crystal waters off the rocks.",
+          "**The Via dell'Amore wall and \"il Panettone\"**: sites known for gorgonians and lobsters.",
+          "**Lama Crexia**: rocks between Riomaggiore and Portovenere, near the Grotta del Pescecane.",
+          "**Palmaria**: rocky shores and coves, swimming and snorkelling with the Blue Grotto."
+        ] },
+        { "type": "tip", "title": "Marco's tip", "text": "Snorkel in the morning if you can. On many summer days the sea is flatter before the afternoon breeze picks up. Stay close to the rocks rather than out in the open, and keep the boat in sight." },
+        { "type": "p", "text": "Marine life is never guaranteed, and visibility depends on the weather of the previous days. A rash vest protects your back from the sun on longer snorkels." }
       ]
     },
     {
       "id": "when-to-swim",
       "h2": "When is the sea warm and calm enough to swim?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "The sea is warm enough for most people from June to September, and at its warmest in August. These are average sea temperatures off La Spezia (NOAA, 2011–2025)."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Month",
-            "Sea temperature",
-            "What it feels like"
-          ],
-          "rows": [
-            [
-              "June",
-              "About 22.5 °C (72.5 °F)",
-              "Fresh but pleasant"
-            ],
-            [
-              "July",
-              "About 25.5 °C (78 °F)",
-              "Warm"
-            ],
-            [
-              "August",
-              "About 26 °C (79 °F)",
-              "Warmest of the year"
-            ],
-            [
-              "September",
-              "About 24 °C (75 °F)",
-              "Still warm, fewer people"
-            ],
-            [
-              "October",
-              "About 21 °C (70 °F)",
-              "For keen swimmers"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Calm matters as much as warmth. Rough sea makes beaches like Riomaggiore dangerous and swimming off the rocks unsafe, and ferries skip piers when waves are high. Our season runs from March to November; for a month-by-month view, see [the best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
-        }
+        { "type": "p", "text": "From June to September for most people, and warmest in August. These are average sea temperatures off La Spezia (NOAA, 2011–2025)." },
+        { "type": "table", "head": ["Month", "Sea temperature", "What it feels like"], "rows": [
+          ["June", "About 22.5 °C (72.5 °F)", "Fresh but pleasant"],
+          ["July", "About 25.5 °C (78 °F)", "Warm"],
+          ["August", "About 26 °C (79 °F)", "Warmest of the year"],
+          ["September", "About 24 °C (75 °F)", "Still warm, fewer people"],
+          ["October", "About 21 °C (70 °F)", "For keen swimmers"]
+        ] },
+        { "type": "p", "text": "Calm matters as much as warmth. Rough sea makes beaches like Riomaggiore dangerous; from a boat, Captain Marco picks the sheltered side of the coast for the swim. Our season runs from March to November; for a month-by-month view, see [the best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre)." }
       ]
     },
     {
       "id": "marine-protected-area-rules",
       "h2": "What are the rules for swimmers in the Cinque Terre Marine Protected Area?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "Swimmers, including with mask, snorkel and fins, may swim in zones B and C. Zone A, the strictest, is around Punta Mesco and Capo Montenero, where swimming is allowed only under the Park's quota system and without fins."
-        },
-        {
-          "type": "list",
-          "items": [
-            "The Marine Protected Area was created by decree in December 1997.",
-            "In zone B, motor boats must keep to 5 knots within 300 m of the coast and 10 knots from 300 to 600 m.",
-            "Around 96 mooring buoys are provided for leisure boats, off Vernazza, Canneto, Monterosso, Manarola, Riomaggiore, Corniglia, Lama Crexia and Punta Mesco.",
-            "From a boat on a Park buoy, you swim only around your own boat, with the engine off.",
-            "Red-orange buoys are reserved for dive centres."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Full details are on the [Cinque Terre National Park website](https://www.parconazionale5terre.it/Earea-marina-protetta.php). The simple rule for swimmers: leave everything as you found it."
-        }
+        { "type": "p", "text": "Swimmers, including with mask, snorkel and fins, may swim in zones B and C. Zone A, the strictest, is around Punta Mesco and Capo Montenero, with tight limits on swimming." },
+        { "type": "list", "items": [
+          "The Marine Protected Area was created in December 1997.",
+          "Motor boats keep to low speeds close to the coast.",
+          "From a boat on a Park mooring buoy, you swim around your own boat, with the engine off.",
+          "Leave everything as you found it: no collecting shells, stones or marine life."
+        ] },
+        { "type": "p", "text": "On our boat you do not need to think about any of this: we know where we can anchor and where you can swim, and we tell you on the day." }
       ]
     },
     {
       "id": "what-to-bring",
-      "h2": "What should you bring for a swim day, on land or on a boat?",
+      "h2": "What should you bring for a swim day on a boat?",
       "blocks": [
-        {
-          "type": "p",
-          "text": "Bring water shoes, sun protection and a hat: there is little shade on Cinque Terre beaches, and most are pebbles or rocks. On land, add a beach towel and water; on a boat, much of it is already taken care of."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Water shoes** for pebbles and rocks.",
-            "**Sunscreen, sunglasses and a hat.**",
-            "**A dry bag** for your phone if you are going ashore.",
-            "**A change of clothes** for the walk back through the village."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "On a Sea Runner tour, snorkelling gear, towels and drinks are always included, and there is a bathroom on board with a fresh-water shower to rinse off the salt. The extendable bimini gives shade over the whole rear deck. More about the boat is on the [boat page](/boat)."
-        },
-        {
-          "type": "tip",
-          "title": "Marco's tip",
-          "text": "If you only have a few hours, the half day is the best way to swim in the Cinque Terre: Riomaggiore, snorkelling at Manarola, then the option to go ashore in Vernazza. For calmer water on a windy day, the Gulf of Poets side around Palmaria is often more sheltered."
-        },
-        {
-          "type": "tourCta",
-          "tourId": "half-day-choice",
-          "title": "A swim in four hours",
-          "text": "Choose the Cinque Terre or the Gulf of Poets for a 4-hour half day, with swim stops, snorkelling gear and an Italian aperitivo on board. Morning, afternoon or evening."
-        }
+        { "type": "p", "text": "Very little. Snorkelling gear, towels and drinks are always on board, and there is a bathroom with a fresh-water shower to rinse off the salt. The extendable bimini gives shade over the whole rear deck. More about the boat is on the [boat page](/boat)." },
+        { "type": "list", "items": [
+          "**Sunscreen, sunglasses and a hat.**",
+          "**Swimwear**, plus a dry change of clothes if you plan to go ashore.",
+          "**Water shoes** if you like walking on rocks.",
+          "**A dry bag** for your phone when you go ashore."
+        ] },
+        { "type": "tourCta", "tourId": "half-day-choice", "title": "A swim in four hours", "text": "Choose the Cinque Terre or the Gulf of Poets for a 4-hour half day, with swim stops, snorkelling gear and an Italian aperitivo on board. Morning, afternoon or evening." }
       ]
     }
   ],
   "faq": [
-    {
-      "q": "Is the water in the Cinque Terre good for swimming?",
-      "a": "Yes. The water is clear and deep close to shore, and it is warm enough for most people from June to September, averaging about 26 °C in August. Most beaches are pebbles or rocks rather than sand, and some, like Riomaggiore, have no lifeguard and are dangerous in rough sea, so choose calm days."
-    },
-    {
-      "q": "Which Cinque Terre village has the best beach?",
-      "a": "Monterosso. Fegina is the only long sandy beach in the Cinque Terre, with equipped lidos and two public stretches, though it deepens within a couple of metres. Vernazza has a small public sandy beach by Santa Margherita church. Manarola has rocks only, and Riomaggiore has a beach of large stones."
-    },
-    {
-      "q": "Can you swim at Guvano beach?",
-      "a": "No. Guvano, between Corniglia and Vernazza, is closed. The old railway tunnel that gave access from land closed in 2016, and landing from the sea is also prohibited because of the risk of landslides. You can see the beach from a boat, but you cannot go ashore or swim there."
-    },
-    {
-      "q": "Can you swim off a boat in the Cinque Terre?",
-      "a": "Yes, in most of the Marine Protected Area, which allows swimming with mask, snorkel and fins in zones B and C. Boats moored on a Park buoy must keep the engine off, and guests swim around their own boat. Private boats choose swim stops according to the sea, and Canneto can only be reached by sea."
-    },
-    {
-      "q": "Is snorkelling gear included on a private boat tour?",
-      "a": "On Sea Runner tours, yes. Snorkelling gear and towels are always included, along with drinks on board, Captain Marco and Paola and fuel. Full days include lunch on board, and half days and sunset tours an aperitivo. There is also a bathroom with a fresh-water shower to rinse off after swimming."
-    }
+    { "q": "What is the best way to swim in the Cinque Terre?", "a": "From a boat. The village beaches are small, mostly pebbles and crowded in summer, while the clearest water is in coves you can only reach by sea. On a Sea Runner private tour you swim straight off the platform, with snorkelling gear, towels and a fresh-water shower on board." },
+    { "q": "Which Cinque Terre village has the best beach?", "a": "Monterosso, for sunbathing: Fegina is the only long beach of sand and pebbles, though it is mostly lidos and very busy in summer. Vernazza has a small sandy beach. For swimming, the rocks of Manarola and the coves reached only by boat have the clearest water." },
+    { "q": "Can you swim at Guvano beach?", "a": "No. Guvano, between Corniglia and Vernazza, is closed: access from land has been shut since 2016, and landing from the sea is prohibited because of the risk of landslides. You can see the beach from a boat, but you cannot go ashore or swim there." },
+    { "q": "Can you swim off a boat in the Cinque Terre?", "a": "Yes, in most of the Marine Protected Area, which allows swimming with mask, snorkel and fins in zones B and C. Sea Runner holds all the official authorisations required to navigate and anchor there, and Captain Marco chooses each swim stop on the day according to the sea." },
+    { "q": "Is snorkelling gear part of a private boat tour?", "a": "On Sea Runner tours, yes. Snorkelling gear and towels are always part of the day, along with drinks on board, Captain Marco and Paola and fuel. Full days include lunch on board, and half days and sunset tours an aperitivo. There is a bathroom with a fresh-water shower to rinse off after swimming." }
   ],
-  "relatedTours": [
-    "cinque-terre",
-    "half-day-choice",
-    "golfo-poeti"
-  ],
-  "relatedGuides": [
-    "palmaria-island-guide",
-    "cinque-terre-without-crowds",
-    "best-time-to-visit-cinque-terre",
-    "portovenere-boat-tour"
-  ]
+  "relatedTours": ["cinque-terre", "half-day-choice", "golfo-poeti"],
+  "relatedGuides": ["palmaria-island-guide", "cinque-terre-without-crowds", "best-time-to-visit-cinque-terre", "portovenere-boat-tour"]
 }

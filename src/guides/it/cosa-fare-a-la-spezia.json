@@ -2,22 +2,22 @@
   "slug": "cosa-fare-a-la-spezia",
   "translationOf": "la-spezia-boat-tour",
   "category": "Guida alla destinazione",
-  "title": "Cosa fare a La Spezia: perché la giornata migliore è in mare",
+  "title": "Cosa fare a La Spezia: perché la giornata più bella è in mare",
   "seoTitle": "Cosa fare a La Spezia: i consigli di uno skipper",
-  "metaDescription": "Cosa vedere a La Spezia in mezza giornata, poi un giorno in mare: Portovenere, le isole e le Cinque Terre da Porto Mirabello, parcheggio accanto alla barca.",
-  "excerpt": "Non solo un cambio treno: il meglio di La Spezia in mezza giornata, le gite più belle a confronto e una giornata in barca che parte dal centro.",
+  "metaDescription": "Alloggiate a La Spezia? Il meglio della città, poi una giornata in mare: Portovenere, le isole e le Cinque Terre da Porto Mirabello, l'auto vicino alla barca.",
+  "excerpt": "Molto più di una porta d'accesso: il meglio della Spezia in mezza giornata, le gite più belle via mare e una giornata in barca privata che parte dal centro città.",
   "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "boat-1",
-  "heroAlt": "Barca privata a Porto Mirabello, La Spezia, pronta per una giornata in mare verso Portovenere e le Cinque Terre",
-  "quickAnswer": "Le cose migliori da fare a La Spezia sono il centro storico di via del Prione, il Museo Amedeo Lia, il Castello San Giorgio, il Museo Tecnico Navale e la passeggiata Morin. Poi usate la città come base per il mare: da Porto Mirabello una barca privata raggiunge in un giorno Portovenere, le isole e le Cinque Terre.",
+  "heroAlt": "Barca privata al porto turistico di Porto Mirabello a La Spezia, pronta per una giornata in mare verso Portovenere e le Cinque Terre",
+  "quickAnswer": "Le cose migliori da fare a La Spezia sono il centro storico lungo Via del Prione, il Museo Amedeo Lia, il Castello San Giorgio, il Museo Tecnico Navale e la Passeggiata Morin. Poi usate la città come base per il mare: da Porto Mirabello una barca privata raggiunge in un giorno Portovenere, le isole e le Cinque Terre.",
   "keyFacts": [
     {
-      "label": "Treno per le Cinque Terre",
-      "value": "10–20 minuti"
+      "label": "A bordo",
+      "value": "Solo il vostro gruppo, fino a 8"
     },
     {
-      "label": "Partenza in barca",
+      "label": "Partenza da",
       "value": "Porto Mirabello"
     },
     {
@@ -30,8 +30,8 @@
     }
   ],
   "intro": [
-    "Molti conoscono La Spezia solo dal finestrino del treno: un cambio veloce in Centrale sulla strada per le Cinque Terre. Peccato, perché la città è la base più comoda di questa costa e ha molto più da offrire della sua fama di città militare e portuale.",
-    "Noi abbiamo base qui, e la nostra barca è ormeggiata a pochi passi dal centro storico. In questa guida trovate cosa fare a La Spezia, le gite migliori nei dintorni e perché, secondo noi, la giornata più bella che si possa passare qui è in mare."
+    "Quasi tutti passano da La Spezia solo per andare alle Cinque Terre. Peccato, perché la città è la base più pratica di questa costa, ha molto più da offrire di quanto la sua fama di porto militare lasci pensare e si affaccia proprio sul mare che porta in tutti i posti più belli.",
+    "La nostra base è qui, e la nostra barca è ormeggiata a pochi passi dal centro storico. In questa guida trovate cosa fare a La Spezia, le gite migliori e perché, per noi, la giornata più bella che si possa passare qui è in mare."
   ],
   "sections": [
     {
@@ -40,123 +40,113 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sì, se la si prende per quello che è: una città italiana viva e operosa, affacciata su uno dei golfi più belli del Mediterraneo. Non è un borgo da cartolina. È il punto da cui partono i treni per le Cinque Terre e i traghetti per Portovenere (o Porto Venere), e dove gli spezzini fanno la spesa, mangiano e passeggiano la sera."
+          "text": "Sì, a patto di vederla per quello che è: una città italiana viva e operosa in fondo a uno dei golfi più belli del Mediterraneo. Non è un borgo da cartolina. È il posto dove la gente del posto fa la spesa, mangia e passeggia la sera, e dove comincia la strada del mare verso Portovenere e le Cinque Terre."
         },
         {
           "type": "p",
-          "text": "Negli ultimi anni la città si è fatta notare anche per altro: a ottobre 2025 La Spezia è stata nominata **Città Creativa UNESCO per il Design**. E la posizione è difficile da battere: Riomaggiore, il primo borgo delle Cinque Terre, è a circa 10 minuti di treno, Monterosso a circa 20."
+          "text": "La città sta anche ottenendo riconoscimenti. Nell'ottobre 2025 La Spezia è stata nominata **Città Creativa UNESCO per il Design**. E la sua posizione è difficile da battere: Portovenere, le isole e i cinque borghi delle Cinque Terre sono tutti facilmente raggiungibili in barca dal porto turistico della città."
         }
       ]
     },
     {
       "id": "things-to-do-in-town",
-      "h2": "Cosa vedere a La Spezia in mezza giornata?",
+      "h2": "Cosa fare a La Spezia in mezza giornata?",
       "blocks": [
         {
           "type": "p",
-          "text": "Il centro storico è raccolto e in piano, quindi mezza giornata basta per vedere il meglio. Questo giro a piedi funziona bene:"
+          "text": "Il centro storico è raccolto e pianeggiante, quindi mezza giornata basta per il meglio. Questo giro a piedi funziona bene:"
         },
         {
           "type": "steps",
           "items": [
-            "**Via del Prione.** La via pedonale principale e l'asse più antico della città, detta “Carugio Drito”. Si parte da qui, tra caffè e negozi.",
-            "**Museo Amedeo Lia.** In via del Prione, con oltre 1.000 opere d'arte dall'antichità al Settecento. Una collezione sorprendentemente ricca per una città di queste dimensioni.",
-            "**Castello San Giorgio.** Un castello costruito nel 1252, oggi sede del museo archeologico. Due ascensori pubblici gratuiti aiutano la salita: il primo parte da via Indipendenza, a due passi da via del Prione, il secondo sale da via XX Settembre fino all'ingresso del castello. La vista sul golfo vale da sola la visita.",
-            "**Il mercato coperto.** In piazza Cavour, per pesce, frutta, verdura e formaggi. È aperto la mattina, dal lunedì al sabato.",
-            "**Il Museo Tecnico Navale.** Accanto all'ingresso principale dell'Arsenale della Marina Militare, con oltre 150 modelli di navi e una collezione di polene in legno. Controllate gli orari sul sito del museo.",
-            "**Passeggiata Morin.** Si chiude sul lungomare alberato di palme accanto ai giardini pubblici, con vista sul golfo fino alle Alpi Apuane."
+            "**Via del Prione.** La via pedonale principale e l'asse più antico della città, soprannominata \"Carugio Drito\". Cominciate da qui, tra caffè e negozi.",
+            "**Museo Amedeo Lia.** In Via del Prione, con oltre 1.000 opere d'arte dall'antichità al XVIII secolo. Una collezione sorprendentemente ricca per una città di queste dimensioni.",
+            "**Castello San Giorgio.** Un castello costruito nel 1252 che oggi ospita il museo archeologico. Due ascensori pubblici gratuiti vi portano in alto: il primo parte da Via Indipendenza, appena fuori Via del Prione, il secondo sale da Via XX Settembre fino all'ingresso del castello. La vista sul golfo vale da sola la salita.",
+            "**Il mercato coperto.** In Piazza Cavour, per pesce, frutta, verdura e formaggi. È aperto la mattina, dal lunedì al sabato.",
+            "**Il Museo Tecnico Navale.** Accanto all'ingresso principale dell'Arsenale della Marina, con oltre 150 modelli di navi e una collezione di polene in legno. Verificate gli orari sulla pagina del museo.",
+            "**Passeggiata Morin.** Concludete sul lungomare alberato di palme accanto ai giardini pubblici, con vista sul golfo fino alle Alpi Apuane."
           ]
         },
         {
           "type": "p",
-          "text": "Dalla passeggiata, il ponte Thaon di Revel porta a **Porto Mirabello**, il porto turistico dove è ormeggiata la nostra barca. Merita una passeggiata serale anche se non uscite in mare."
+          "text": "Dalla passeggiata, la passerella Thaon di Revel porta a **Porto Mirabello**, il porto turistico dove è ormeggiata la nostra barca. È un bel posto per una passeggiata serale anche se non uscite in mare."
         }
       ]
     },
     {
       "id": "day-trips",
-      "h2": "Quali sono le gite più belle da fare partendo da La Spezia?",
+      "h2": "Quali sono le gite migliori da La Spezia via mare?",
       "blocks": [
         {
           "type": "p",
-          "text": "La Spezia è al centro di tutto ciò che vale la pena vedere su questo tratto di Riviera ligure. Ecco quattro gite classiche e come si organizzano."
+          "text": "La Spezia è al centro di tutto ciò che vale la pena vedere su questo tratto di Riviera ligure, e il modo migliore per raggiungerlo è via mare: niente treni affollati, niente traghetti che si fermano in ogni porto, solo la costa che si svela dal ponte. Queste sono le quattro gite classiche."
         },
         {
           "type": "table",
           "head": [
             "Gita",
-            "In treno o in autobus",
-            "Con il traghetto di linea",
-            "In barca privata"
+            "Su una barca privata Sea Runner"
           ],
           "rows": [
             [
               "Cinque Terre",
-              "Treno da Centrale: circa 10 min per Riomaggiore, 20 per Monterosso",
-              "Linea 02 da passeggiata Morin; oltre 2 ore fino a Monterosso; nessuna fermata a Corniglia",
-              "Giornata intera di circa 7 ore, tutti e cinque i borghi, bagni e pranzo a bordo"
+              "Giornata intera di circa 7 ore: tutti e cinque i borghi dal mare, bagni, pranzo a bordo, possibilità di scendere a terra a Vernazza e Monterosso"
             ],
             [
               "Portovenere e le isole",
-              "Autobus ATC 11 o P; meno di 25 min in auto",
-              "Linea 01, circa 45 min",
-              "Prima tappa di quasi tutti gli itinerari; isole e bagno alla Palmaria"
+              "Prima tappa di quasi tutti i percorsi; Palmaria per bagno e snorkeling, Tino e Tinetto"
             ],
             [
               "Lerici e Tellaro",
-              "In auto lungo la sponda orientale del golfo",
-              "In stagione il traghetto fa scalo a Lerici",
-              "Parte della giornata nel Golfo dei Poeti, con San Terenzo e Tellaro"
+              "Parte della giornata Golfo dei Poeti, con San Terenzo e pranzo a bordo"
             ],
             [
               "Portofino",
-              "Una giornata lunga via terra",
-              "Non è sulla linea delle Cinque Terre",
-              "35,4 miglia nautiche (circa 65 km) via mare; circa 10 ore con San Fruttuoso"
+              "35,4 miglia nautiche (circa 65 km) via mare; circa 10 ore con San Fruttuoso e le Cinque Terre al rientro"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "I traghetti di linea viaggiano più o meno da fine marzo a inizio novembre: controllate l'orario aggiornato prima di organizzarvi. Per un confronto onesto tra le varie opzioni leggete la nostra guida su [come visitare le Cinque Terre: barca o treno](/guides/cinque-terre-boat-or-train). Per la lunga giornata verso ponente, vedete [Portofino in barca da La Spezia](/guides/portofino-by-boat-from-la-spezia)."
+          "text": "Perché il mare? I treni per i borghi sono spesso molto affollati e corrono quasi sempre in galleria, e i borghi stessi a mezzogiorno sono pieni. Dalla barca vedete la costa come è nata per essere vista. La nostra guida su [perché vedere le Cinque Terre in barca e non in treno](/guides/cinque-terre-boat-or-train) spiega di più, e per la lunga giornata verso ovest leggete [Portofino in barca da La Spezia](/guides/portofino-by-boat-from-la-spezia)."
         }
       ]
     },
     {
       "id": "a-day-at-sea",
-      "h2": "Come funziona una giornata in barca partendo dal centro di La Spezia?",
+      "h2": "Come funziona una giornata in mare partendo dal centro di La Spezia?",
       "blocks": [
         {
           "type": "p",
-          "text": "È qui che dormire a La Spezia ripaga davvero. Nessun treno da prendere e nessun trasferimento da organizzare: arrivate a piedi o in auto a Porto Mirabello e la barca vi aspetta al pontile."
+          "text": "È qui che alloggiare a La Spezia ripaga davvero. Nessuna coincidenza da prendere: arrivate a piedi o in auto a Porto Mirabello, e la barca vi aspetta al pontile."
         },
         {
           "type": "p",
-          "text": "Porto Mirabello è stato inaugurato nel 2010 su una penisola artificiale ed è collegato al centro storico dal ponte Thaon di Revel, aperto nel 2014. Se arrivate in auto, abbiamo **due posti auto gratuiti proprio accanto alla barca**: uno dei problemi più grandi di una giornata su questa costa, risolto."
+          "text": "Porto Mirabello è stato inaugurato nel 2010 su una penisola artificiale ed è collegato al centro storico dalla passerella Thaon di Revel, aperta nel 2014. Se arrivate in auto, abbiamo **due posti auto gratuiti proprio accanto alla barca**, e uno dei grattacapi più grandi di una giornata su questa costa sparisce."
         },
         {
           "type": "p",
-          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso con estranei. La nostra barca, **Sea Runner II**, è un Jeanneau Cap Camarat 9.0 WA di circa 9 metri, con un bimini che ombreggia tutto il pozzetto di poppa, un bagno con doccia di acqua dolce e pannelli solari che tengono accesi i frigoriferi in silenzio alla fonda. Potete vedere [Sea Runner II nel dettaglio](/boat) nella pagina dedicata alla barca."
+          "text": "Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso con estranei. La nostra barca, **Sea Runner II**, è una Jeanneau Cap Camarat 9.0 WA di circa 9 metri, con un bimini che ombreggia tutto il ponte di poppa, un bagno con doccia di acqua dolce e pannelli solari che fanno funzionare i frigoriferi in silenzio all'ancora. Potete vedere [Sea Runner II nel dettaglio](/boat) nella pagina della barca."
         },
         {
           "type": "p",
-          "text": "Da Mirabello, le due giornate intere classiche vanno in direzioni opposte. Il [giro in barca alle Cinque Terre](/booking/cinque-terre) esce oltre Portovenere fino a Monesteroli per il primo bagno, poi prosegue verso tutti e cinque i borghi. Il [tour del Golfo dei Poeti](/booking/golfo-dei-poeti) resta nel golfo: Portovenere, Palmaria, Tino, Tinetto, San Terenzo, Lerici e Tellaro."
+          "text": "Da Mirabello, le due giornate intere classiche vanno in direzioni opposte. Il [tour in barca alle Cinque Terre](/booking/cinque-terre) esce oltre Portovenere fino a Monesteroli per un primo bagno, poi prosegue verso tutti e cinque i borghi. Il [tour del Golfo dei Poeti](/booking/golfo-dei-poeti) resta nel golfo: Portovenere, Palmaria, Tino, Tinetto, San Terenzo, Lerici e Tellaro."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "Dormite a La Spezia? Partite dal porto turistico",
-          "text": "Arrivate a Porto Mirabello, parcheggiate accanto alla barca e passate la giornata lungo tutti e cinque i borghi delle Cinque Terre, con bagni e pranzo a bordo. Marco e Paola rispondono a ogni richiesta di preventivo entro 24 ore."
+          "title": "Alloggiate a La Spezia? Partite dal porto",
+          "text": "Raggiungete Porto Mirabello, parcheggiate accanto alla barca e passate la giornata lungo tutti e cinque i borghi delle Cinque Terre, con bagni e pranzo a bordo. Marco e Paola rispondono a ogni richiesta di preventivo entro 24 ore."
         }
       ]
     },
     {
       "id": "la-spezia-as-a-base",
-      "h2": "La Spezia è una buona base per visitare le Cinque Terre?",
+      "h2": "La Spezia è una buona base per le Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Per la maggior parte dei viaggiatori, sì. Dormire in uno dei cinque borghi è romantico, e la sera, quando i turisti di giornata se ne vanno, c'è una gran pace. Ma i borghi sono piccoli, ripidi e scomodi da raggiungere con le valigie, mentre La Spezia offre scelta e collegamenti."
+          "text": "Per la maggior parte dei viaggiatori, sì. Dormire in uno dei cinque borghi è romantico, e la sera, quando i visitatori in giornata se ne vanno, c'è silenzio. Ma i borghi sono piccoli, ripidi e scomodi con i bagagli, mentre La Spezia vi offre scelta, una vera città la sera e il mare sotto casa."
         },
         {
           "type": "table",
@@ -167,35 +157,35 @@
           ],
           "rows": [
             [
-              "Spostamenti",
-              "Treni, traghetti e autobus partono tutti da qui",
-              "Treno o traghetto per ogni uscita"
+              "Uscire in mare",
+              "La nostra barca parte da Porto Mirabello, a pochi passi dal centro storico",
+              "Salite ripide e scalinate, con i bagagli"
             ],
             [
-              "Arrivo in auto",
-              "Parcheggi disponibili; posti gratuiti accanto alla nostra barca a Mirabello",
-              "Treni e traghetti fanno quasi tutto il lavoro"
+              "Arrivare in auto",
+              "2 posti auto gratuiti accanto alla nostra barca a Porto Mirabello",
+              "I parcheggi dei borghi sono rari e lontani dal centro"
             ],
             [
               "La sera",
-              "Una vera città: ristoranti, lungomare, vita locale",
-              "Tranquilla e suggestiva dopo la partenza dei turisti di giornata"
+              "Una vera città: ristoranti, passeggiata, vita locale",
+              "Tranquilla e suggestiva quando i gitanti se ne vanno"
             ],
             [
               "Gite",
-              "Facile raggiungere anche Portovenere, Lerici e Portofino",
-              "Ideale per i cinque borghi e i sentieri"
+              "Via mare a Portovenere, Lerici, Cinque Terre e Portofino",
+              "Ideale per i cinque borghi"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Arrivate in nave da crociera invece di soggiornare? Partite dalla nostra [guida al porto crociere di La Spezia](/guides/la-spezia-cruise-port-cinque-terre), che organizza la giornata in base all'orario di rientro a bordo."
+          "text": "Arrivate in nave invece di soggiornare? Cominciate dalla nostra [guida al porto crociere di La Spezia](/guides/la-spezia-cruise-port-cinque-terre), che organizza la giornata intorno all'orario di rientro a bordo."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Prima di scegliere il giorno per le Cinque Terre, guardate il calendario delle navi da crociera. Quando in porto ci sono due o tre navi, i treni da Centrale si riempiono presto. È il giorno giusto per scoprire La Spezia o Portovenere, e tenere i borghi per la mattina dopo."
+          "text": "Controllate il calendario delle crociere prima di scegliere il giorno per le Cinque Terre. Quando in porto ci sono due o tre navi, i borghi sono al massimo della folla dalla tarda mattinata: il giorno perfetto per vederli dal mare, fare il bagno in una caletta tranquilla nelle ore di punta o dirigersi invece verso il più calmo Golfo dei Poeti."
         }
       ]
     },
@@ -205,38 +195,38 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La Spezia ha una cucina tutta sua, diversa dal resto della Liguria. Tre cose da assaggiare prima di ripartire:"
+          "text": "La Spezia ha una cucina tutta sua, diversa dal resto della Liguria. Tre cose da provare prima di partire:"
         },
         {
           "type": "list",
           "items": [
-            "**Mesciua.** La zuppa simbolo della città, con ceci, fagioli e grano o farro, completata con olio d'oliva. Il nome significa “mescolanza” e la leggenda vuole che sia nata dai chicchi caduti dai sacchi sulle banchine del porto.",
-            "**Muscoli ripieni.** Le cozze ripiene. In dialetto le cozze si chiamano muscoli, e nel golfo si allevano dal 1887.",
-            "**Farinata.** Una sottile torta di farina di ceci cotta nel forno a legna. Il punto di riferimento in città è La Pia, attiva dal 1887 e oggi in via Magenta."
+            "**Mesciua.** La zuppa simbolo della città, di ceci, fagioli e grano o farro, completata con olio d'oliva. Il nome significa \"mescolanza\", e la leggenda vuole che sia nata dai chicchi caduti dai sacchi sulle banchine del porto.",
+            "**Muscoli ripieni.** Cozze ripiene. Nel dialetto locale le cozze si chiamano muscoli, e nel golfo si allevano dal 1887.",
+            "**Farinata.** Una sottile focaccia di farina di ceci cotta nel forno a legna. Il punto di riferimento in città è La Pia, aperta dal 1887 e oggi in Via Magenta."
           ]
         },
         {
           "type": "p",
-          "text": "Per una cena seduti, l'Osteria della Corte è segnalata dalla Guida Michelin. Per una panoramica completa di piatti, vini e ristoranti che consigliamo spesso lungo la costa, leggete la nostra guida su [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia)."
+          "text": "Per una cena seduti, l'Osteria della Corte è segnalata dalla Guida Michelin. Per una panoramica completa di piatti, vini e dei ristoranti che consigliamo spesso lungo la costa, leggete la nostra guida a [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia)."
         }
       ]
     },
     {
       "id": "when-to-come",
-      "h2": "Quando La Spezia è più viva?",
+      "h2": "Quando La Spezia è più vivace?",
       "blocks": [
         {
           "type": "p",
-          "text": "La grande giornata della città è il **Palio del Golfo**, la prima domenica di agosto: una gara di voga tra 13 borgate del golfo davanti a passeggiata Morin, preceduta da una settimana di festeggiamenti. È nato dalla Festa del Mare, documentata dal 1923, e nel 2026 si è corsa la 101ª edizione."
+          "text": "Il grande giorno della città è il **Palio del Golfo**, la prima domenica di agosto: una regata a remi tra 13 borgate del golfo, davanti alla Passeggiata Morin, preceduta da una settimana di festeggiamenti. È nato dalla Festa del Mare, documentata dal 1923, e la gara del 2026 è stata la 101ª edizione."
         },
         {
           "type": "p",
-          "text": "Prima, il 19 marzo, c'è la Fiera di San Giuseppe, con centinaia di bancarelle che riempiono il centro. Per il mare, i mesi più caldi sono luglio e agosto, e a settembre l'acqua è ancora intorno ai 24 °C."
+          "text": "Prima nell'anno, il 19 marzo porta la Fiera di San Giuseppe, una fiera cittadina con centinaia di bancarelle che riempiono il centro. Per il mare, i mesi più caldi sono luglio e agosto, con l'acqua ancora intorno ai 24 °C a settembre."
         },
         {
           "type": "tourCta",
           "tourId": "golfo-poeti",
-          "title": "Il golfo visto dal mare",
+          "title": "Il golfo visto dall'acqua",
           "text": "Portovenere, la Palmaria e le isole, poi Lerici e Tellaro: il tour del Golfo dei Poeti parte da Porto Mirabello, con soste per il bagno e pranzo a bordo."
         }
       ]
@@ -245,23 +235,23 @@
   "faq": [
     {
       "q": "Vale la pena visitare La Spezia?",
-      "a": "Sì. La Spezia ha un centro storico da girare a piedi intorno a via del Prione, il Museo Amedeo Lia, il Castello San Giorgio, il Museo Tecnico Navale e un lungomare con le palme. Nel 2025 è stata nominata Città Creativa UNESCO per il Design. Soprattutto, è la base più comoda per le Cinque Terre, Portovenere e il Golfo dei Poeti."
+      "a": "Sì. La Spezia ha un centro storico da girare a piedi intorno a Via del Prione, il Museo Amedeo Lia, il Castello San Giorgio, il Museo Tecnico Navale e un lungomare alberato di palme. Nel 2025 è stata nominata Città Creativa UNESCO per il Design. Soprattutto, è la base più pratica per le Cinque Terre, Portovenere e il Golfo dei Poeti."
     },
     {
       "q": "La Spezia è una buona base per le Cinque Terre?",
-      "a": "Per la maggior parte dei viaggiatori è la base migliore. Il treno arriva a Riomaggiore in circa 10 minuti e a Monterosso in circa 20, i traghetti partono da passeggiata Morin e le escursioni in barca private partono da Porto Mirabello. In più, la sera avete una vera città, con più scelta per mangiare e dormire rispetto ai borghi."
+      "a": "Per la maggior parte dei viaggiatori è la base migliore. I tour privati in barca partono da Porto Mirabello, a pochi passi dal centro storico, con due posti auto gratuiti accanto alla barca, e raggiungono via mare Portovenere, le isole e tutti e cinque i borghi. In più, la sera avete una vera città, con più scelta per mangiare e dormire che nei borghi."
     },
     {
-      "q": "Come si va da La Spezia a Portovenere?",
-      "a": "Con l'autobus ATC 11 o P dal centro (il biglietto va comprato prima di salire), in auto lungo la SP530 in meno di 25 minuti, oppure con il traghetto di linea, che impiega circa 45 minuti e viaggia da fine marzo a inizio novembre. Una barca privata da Porto Mirabello raggiunge Portovenere in poco tempo e prosegue verso le isole."
+      "q": "Qual è il modo migliore per andare da La Spezia a Portovenere?",
+      "a": "Via mare. Una barca privata da Porto Mirabello raggiunge Portovenere attraversando il golfo, e la vista del suo lungomare colorato e della chiesa di San Pietro dall'acqua è la più bella che ci sia. Da lì la giornata prosegue verso la Palmaria per un bagno, poi Lerici e Tellaro o le Cinque Terre."
     },
     {
       "q": "Quanti giorni servono a La Spezia?",
-      "a": "Tre giorni sono un minimo comodo: uno per la città e Portovenere, uno in mare lungo le Cinque Terre e uno per un sentiero o una seconda giornata in barca nel Golfo dei Poeti. Con due giorni, abbinate il centro storico a un giro in barca di mezza giornata e dedicate il secondo giorno alle Cinque Terre."
+      "a": "Tre giorni sono un minimo comodo: uno per la città e Portovenere, uno in mare lungo le Cinque Terre e una seconda giornata in barca nel Golfo dei Poeti o un tour al tramonto. Con due giorni, abbinate il centro storico a una mezza giornata in barca e passate il secondo giorno in mare lungo le Cinque Terre."
     },
     {
       "q": "Dove parcheggiare a La Spezia per un giro in barca?",
-      "a": "Le escursioni di Sea Runner partono dal porto turistico di Porto Mirabello, dove gli ospiti hanno due posti auto gratuiti accanto alla barca. Il porto è collegato al centro dal ponte Thaon di Revel, quindi potete arrivare anche a piedi dal centro storico o da passeggiata Morin."
+      "a": "I tour di Sea Runner partono dal porto turistico di Porto Mirabello, dove gli ospiti hanno due posti auto gratuiti accanto alla barca. Il porto è collegato al centro città dalla passerella Thaon di Revel, quindi potete arrivare anche a piedi dal centro storico o dalla Passeggiata Morin."
     }
   ],
   "relatedTours": [

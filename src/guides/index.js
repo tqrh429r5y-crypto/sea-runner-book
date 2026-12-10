@@ -79,8 +79,8 @@ export function preloadGuideForPath(pathname) {
 }
 
 // foto: vedi src/guides/images.js (mappa slug → foto: HERO_BY_SLUG)
-import { GUIDE_IMAGES, HERO_BY_SLUG, guideImage, heroKeyFor, imageAlt, ogImageFor, TOUR_PHOTOS, tourPhotoKey } from './images.js';
-export { GUIDE_IMAGES, HERO_BY_SLUG, guideImage, imageAlt, TOUR_PHOTOS, tourPhotoKey };
+import { GUIDE_IMAGES, HERO_BY_SLUG, GALLERY_BY_SLUG, guideImage, heroKeyFor, imageAlt, imageCaption, ogImageFor, TOUR_PHOTOS, tourPhotoKey, planGuidePhotos } from './images.js';
+export { GUIDE_IMAGES, HERO_BY_SLUG, GALLERY_BY_SLUG, guideImage, imageAlt, imageCaption, TOUR_PHOTOS, tourPhotoKey, planGuidePhotos };
 export const guideHeroKey = (g) => heroKeyFor(guideKey(g), g.heroImage);
 export const guideOgImage = (g) => ogImageFor(guideHeroKey(g));
 

@@ -2,283 +2,226 @@
   "slug": "port-croisiere-la-spezia-cinque-terre",
   "translationOf": "la-spezia-cruise-port-cinque-terre",
   "category": "Guide croisière",
-  "title": "Escale à La Spezia : visiter les Cinque Terre sans stress",
-  "seoTitle": "Escale croisière La Spezia : les Cinque Terre",
-  "metaDescription": "Escale à La Spezia ? Voir les Cinque Terre et Portovenere et rentrer bien avant l'heure limite : train, ferry ou bateau privé à 5 min à pied du port.",
-  "excerpt": "Votre navire fait escale à La Spezia ? Train, ferry, excursion du bord ou bateau privé comparés, avec des horaires réalistes et une règle simple pour rentrer à temps.",
-  "readMinutes": 9,
+  "title": "Du port de croisière de La Spezia aux Cinque Terre : une journée sans stress",
+  "seoTitle": "Port de croisière de La Spezia : Cinque Terre",
+  "metaDescription": "Escale à La Spezia ? Les Cinque Terre depuis la mer en bateau privé, à 5 minutes à pied du terminal de croisière, avec un retour bien avant l'heure à bord.",
+  "excerpt": "Une escale d'une journée à La Spezia ? Comment découvrir les Cinque Terre depuis la mer en bateau privé, avec une journée organisée autour de votre heure de retour à bord.",
+  "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "half-day-v2",
-  "heroAlt": "Bateau privé longeant la côte des Cinque Terre lors d'une escale de croisière à La Spezia",
-  "quickAnswer": "Depuis le port de croisière de La Spezia : 20 à 25 minutes à pied jusqu'à la gare Centrale, puis 10 minutes de train pour Riomaggiore, 20 pour Monterosso. Le ferry met plus de 2 heures jusqu'à Monterosso. Le bateau privé Sea Runner part à 5 minutes à pied du terminal de croisière, selon votre heure de retour à bord.",
+  "heroAlt": "Bateau privé longeant la côte des Cinque Terre lors d'une escale au port de croisière de La Spezia",
+  "quickAnswer": "La façon la plus simple de découvrir les Cinque Terre depuis le port de croisière de La Spezia, c'est le bateau privé. Sea Runner vous retrouve à 5 minutes à pied du terminal de croisière, vous montre les villages depuis la mer avec des baignades, et organise la journée à rebours de votre heure de retour à bord.",
   "keyFacts": [
     {
       "label": "Du terminal à notre bateau",
       "value": "5 minutes à pied"
     },
     {
-      "label": "Du terminal à la gare Centrale",
-      "value": "20–25 min à pied"
+      "label": "Idéal pour la plupart des escales",
+      "value": "Demi-journée, environ 4 heures"
     },
     {
-      "label": "Train jusqu'à Riomaggiore",
-      "value": "Environ 10 minutes"
+      "label": "À bord",
+      "value": "Votre groupe seul, jusqu'à 8"
     },
     {
       "label": "Règle d'or",
-      "value": "De retour 1 h avant l'heure limite"
+      "value": "Partir de l'heure de retour à bord"
     }
   ],
   "intro": [
-    "Votre navire passe la journée à La Spezia, et les Cinque Terre sont juste là : les « Cinq Terres », cinq villages accrochés le long des falaises, le plus proche à une dizaine de minutes de train à peine. La question n'est jamais de savoir si l'on peut y aller. Elle est de bien découvrir ce célèbre voisin du port de croisière de La Spezia, tout en remontant la passerelle avec de la marge.",
-    "Nous sommes le capitaine Marco et Paola, et nous emmenons souvent des croisiéristes en mer. Ce guide reprend ce que nous leur expliquons lorsqu'ils nous écrivent : où vous débarquez, ce qu'implique vraiment chaque moyen de transport, à quoi ressemblent les jours d'affluence et comment s'organiser autour d'un navire qui n'attend pas."
+    "Votre navire fait escale à La Spezia pour la journée, et les Cinque Terre sont juste là : les « Cinq Terres », cinq villages accrochés aux falaises juste au-delà du golfe. La question n'est jamais de savoir si vous pouvez y aller, mais comment découvrir vraiment ce célèbre voisin du port de croisière de La Spezia, sans passer la journée à faire la queue, et remonter la passerelle avec de la marge.",
+    "Nous sommes le capitaine Marco et Paola, et nous emmenons souvent des croisiéristes en mer. Ce guide reprend ce que nous leur disons quand ils nous écrivent : où vous débarquez, pourquoi la mer est la meilleure façon de passer une escale ici, et comment s'organiser autour d'un navire qui n'attendra pas."
   ],
   "sections": [
     {
-      "id": "ou-accoste-le-navire",
-      "h2": "Où accoste votre navire à La Spezia, et comment en sortir ?",
+      "id": "where-your-ship-docks",
+      "h2": "Où accoste votre navire à La Spezia ?",
       "blocks": [
         {
           "type": "p",
-          "text": "La plupart des navires de croisière accostent au **Molo Garibaldi**, à l'intérieur du port commercial. On ne peut pas traverser le port à pied : une **navette gratuite** vous conduit donc du navire au bâtiment du terminal, Largo Michele Fiorillo, sur le Viale Italia. Le trajet est court, 5 à 10 minutes environ, mais les files d'attente s'allongent entre 8 h 30 et 10 h environ, quand tout le monde veut descendre en même temps."
+          "text": "La plupart des navires de croisière accostent au **Molo Garibaldi**, à l'intérieur du port de commerce. On ne peut pas traverser le port à pied : une **navette gratuite** vous conduit du navire au terminal, Largo Michele Fiorillo, sur le Viale Italia. Le trajet est court, environ 5 à 10 minutes, mais les files se forment entre 8 h 30 et 10 h environ, quand tout le monde veut descendre en même temps."
         },
         {
           "type": "p",
-          "text": "Quelques grands navires mouillent plutôt dans la baie et débarquent les passagers en chaloupe. Les transferts en chaloupe s'arrêtent quand le vent se lève : une raison de plus de prévoir de la marge."
+          "text": "Quelques grands navires mouillent plutôt dans la baie et débarquent les passagers en chaloupe. Les chaloupes s'arrêtent quand le vent se lève : une raison de plus de garder de la marge."
         },
         {
           "type": "p",
-          "text": "Une fois sorti du terminal, la ville est à vos pieds. Temps de marche habituels :"
+          "text": "Une fois sorti du terminal, notre point de rendez-vous est **à environ 5 minutes à pied**. Nous vous confirmons le lieu exact avant le jour J : vous allez directement du terminal au bateau."
+        }
+      ]
+    },
+    {
+      "id": "why-by-boat",
+      "h2": "Pourquoi découvrir les Cinque Terre en bateau lors d'une escale ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Parce qu'une escale, c'est le seul jour où vous ne pouvez pas perdre de temps. Partir seul, c'est traverser la ville, puis prendre des trains souvent très bondés les jours de croisière et qui roulent surtout en tunnel : on voit peu de la côte. Les ferries publics se contentent de s'arrêter dans les villages, et les villages eux-mêmes sont au plus chargé précisément à l'heure où arrivent les croisiéristes."
+        },
+        {
+          "type": "p",
+          "text": "Avec un bateau privé, la journée commence à 5 minutes du terminal et chaque minute qui suit fait partie de l'expérience. Vous voyez les cinq villages depuis la mer, l'angle sous lequel ils ont été bâtis pour être vus, vous vous baignez dans des criques inaccessibles par la terre, avec la possibilité de descendre à terre quand cela vous convient. Seul votre groupe est à bord : le rythme est le vôtre."
         },
         {
           "type": "list",
           "items": [
-            "**Point de rendez-vous Sea Runner :** environ 5 minutes à pied.",
-            "**Vieille ville (Via del Prione et Piazza Verdi) :** environ 10 minutes.",
-            "**Embarcadère du ferry public, Passeggiata Morin, près de la passerelle Thaon di Revel :** environ 10 minutes.",
-            "**Gare de La Spezia Centrale :** environ 2 km, 20 à 25 minutes de marche à plat par le Viale Italia et la Via del Prione. Un bus urbain ou un taxi est plus rapide."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "options-comparees",
-      "h2": "Train, ferry, excursion du bord ou bateau privé : que choisir depuis le port ?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Il existe quatre façons réalistes de voir les Cinque Terre pendant une escale, et chacune convient à un type de voyageur différent. Voici comment elles se comparent en pratique."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Option",
-            "Au départ du terminal",
-            "Ce que vous voyez",
-            "Le principal inconvénient"
-          ],
-          "rows": [
-            [
-              "Train",
-              "20–25 min de marche jusqu'à Centrale, puis 10–20 min de train",
-              "Jusqu'à 3 ou 4 villages à pied, sans traîner",
-              "Quais bondés les jours d'affluence ; la ligne passe surtout en tunnel"
-            ],
-            [
-              "Ferry public",
-              "10 min de marche jusqu'à la Passeggiata Morin",
-              "Quatre villages et Portovenere, depuis la mer",
-              "2 heures ou plus jusqu'à Monterosso ; escales supprimées ou traversées annulées par mer agitée ; pas d'arrêt à Corniglia"
-            ],
-            [
-              "Excursion du navire",
-              "Autocar depuis le quai",
-              "Un parcours fixe, souvent autocar plus train ou ferry",
-              "Grands groupes et rythme imposé ; peu de choix sur place"
-            ],
-            [
-              "Bateau privé",
-              "5 min à pied jusqu'au bateau",
-              "Toute la côte, avec baignades et possibilité de descendre à terre",
-              "À réserver à l'avance, les jours d'escale étant limités"
-            ]
+            "**Aucune correspondance.** Nous vous retrouvons près du terminal et vous y ramenons.",
+            "**Une journée construite autour de votre navire.** Nous partons de votre heure de retour à bord et remontons le temps.",
+            "**Baignade, snorkeling et détente.** Équipement de snorkeling, serviettes, open bar et apéritif ou déjeuner à bord font partie de la journée.",
+            "**Ombre et confort.** Un bimini sur tout le pont arrière, des toilettes et une douche d'eau douce à bord."
           ]
         },
         {
           "type": "p",
-          "text": "**Le train** est le choix classique de ceux qui partent seuls. Depuis La Spezia Centrale, il rejoint Riomaggiore en 10 minutes environ et Monterosso en 20 environ, et le Cinque Terre Express ajoute des départs en saison. Le revers : vous voyez la côte depuis les quais et les ruelles, et la ligne passe une grande partie du trajet à l'intérieur de la falaise."
-        },
-        {
-          "type": "p",
-          "text": "**Le ferry public** part de la Passeggiata Morin et dessert Portovenere, Riomaggiore, Manarola, Vernazza et Monterosso. Il est charmant par temps calme, mais lent : en passant par Portovenere, il met plus de 2 heures pour atteindre Monterosso. Corniglia, perché sur sa falaise, n'a aucun embarcadère."
-        },
-        {
-          "type": "p",
-          "text": "Pour une comparaison complète, notre guide [Cinque Terre en bateau, en train ou en ferry](/guides/cinque-terre-boat-or-train) détaille chaque option."
+          "text": "Notre guide [pourquoi découvrir les Cinque Terre en bateau plutôt qu'en train](/guides/cinque-terre-boat-or-train) explique la différence en détail."
         }
       ]
     },
     {
-      "id": "exemples-horaires",
+      "id": "sample-timings",
       "h2": "Que peut-on voir en une journée d'escale ?",
       "blocks": [
         {
           "type": "p",
-          "text": "La plupart des navires restent 8 à 10 heures à La Spezia, mais vérifiez toujours votre propre heure limite de retour à bord : c'est le seul chiffre qui compte. Organisez la journée à rebours à partir de cette heure, pas à partir du petit-déjeuner."
+          "text": "La plupart des navires restent à La Spezia 8 à 10 heures, mais vérifiez toujours votre propre heure de retour à bord : c'est le seul chiffre qui compte. Partez de cette heure pour remonter le temps, pas du petit-déjeuner."
         },
         {
           "type": "p",
-          "text": "**La règle du retour :** visez d'être au terminal au moins **1 heure avant l'heure limite**, et ajoutez environ 30 minutes de marge à chaque étape de la journée. Quittez le navire environ 90 minutes avant le train que vous visez, à cause des files d'attente pour la navette."
+          "text": "**La règle du retour** : prévoyez d'être de retour au terminal avec une marge généreuse avant l'heure de retour à bord, et tenez compte des files pour la navette le matin. Quand vous naviguez avec nous, c'est nous qui faisons ce calcul pour vous."
         },
         {
           "type": "p",
-          "text": "**Une escale type de 8 h à 17 h, en autonomie et en train :**"
-        },
-        {
-          "type": "steps",
-          "items": [
-            "8 h 30–9 h 30 · Navette jusqu'au terminal, puis à pied ou en bus jusqu'à La Spezia Centrale.",
-            "10 h · Train jusqu'à Monterosso, le village le plus éloigné, puis retour progressif vers le sud.",
-            "11 h–14 h 30 · Vernazza et Manarola, avec un déjeuner entre les deux.",
-            "15 h · Train de retour vers La Spezia, en tenant compte des retards et des trains complets.",
-            "15 h 30 au plus tard · Retour au terminal, une heure avant l'heure limite."
-          ]
+          "text": "Notre [demi-journée en bateau](/booking/half-day) dure environ 4 heures, avec un créneau du matin (de 9 h 30 à 13 h 30 environ) qui convient à la plupart des escales : Portovenere, Riomaggiore, Manarola pour du snorkeling dans des eaux cristallines, et Vernazza, avec possibilité de descendre à terre. Vous rentrez avec l'après-midi libre pour découvrir la vieille ville de La Spezia, à environ 10 minutes à pied du terminal."
         },
         {
           "type": "p",
-          "text": "**La même journée en bateau privé** est tout autre. Notre [excursion en bateau d'une demi-journée](/booking/half-day) dure environ 4 heures, avec un créneau du matin (de 9 h 30 à 13 h 30 environ) adapté à la plupart des escales : Portovenere, Riomaggiore, Manarola pour le snorkeling dans des eaux cristallines, et Vernazza, avec possibilité de descendre à terre. Vous rentrez avec l'après-midi libre pour flâner dans la vieille ville de La Spezia."
-        },
-        {
-          "type": "p",
-          "text": "Si votre navire reste jusqu'au soir, l'[excursion en bateau d'une journée aux Cinque Terre](/booking/cinque-terre) passe par les cinq villages, avec une baignade à Monesteroli et un déjeuner italien à bord. Lors d'une courte escale d'environ six heures, le côté du Golfe des Poètes (Golfo dei Poeti), plus proche du port, est souvent le choix le plus judicieux."
+          "text": "Si votre navire reste jusqu'au soir, la [journée complète en bateau aux Cinque Terre](/booking/cinque-terre) couvre les cinq villages, avec une baignade à Monesteroli et un déjeuner italien à bord. Lors d'une courte escale d'environ six heures, le côté du Golfe des Poètes, plus proche du port, est souvent le choix le plus judicieux."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Quand vous nous écrivez, donnez-nous trois informations : le nom du navire, l'heure d'arrivée et l'heure limite de retour à bord indiquée sur votre programme du jour. Pas l'heure à laquelle vous espérez descendre, l'heure officielle. Nous construisons la journée à rebours à partir de là et vous ramenons au port bien avant l'heure limite."
+          "text": "Quand vous nous écrivez, donnez-nous trois informations : le nom du navire, l'heure d'arrivée et l'heure de retour à bord imprimée sur votre programme du jour. Pas l'heure à laquelle vous espérez descendre, l'heure officielle. Nous construisons la journée à rebours à partir de là et vous ramenons au port bien avant l'heure de retour à bord."
         }
       ]
     },
     {
-      "id": "jours-affluence",
+      "id": "busy-days",
       "h2": "Que se passe-t-il quand deux ou trois navires sont au port ?",
       "blocks": [
         {
           "type": "p",
-          "text": "La Spezia n'a jamais été aussi fréquentée. En 2025, le port a accueilli un record de **736 312 croisiéristes en 195 escales**, et la grande majorité sont des visiteurs à la journée qui se dirigent vers les mêmes quelques villages. Le 30 juin 2025, trois navires ont débarqué plus de 12 000 passagers, plus environ 6 000 membres d'équipage, en une seule journée."
+          "text": "La Spezia n'a jamais été aussi fréquentée. En 2025, le port a accueilli un record de **736 312 croisiéristes lors de 195 escales**, et la grande majorité sont des visiteurs à la journée qui se dirigent vers la même poignée de villages. Le 30 juin 2025, trois navires ont débarqué plus de 12 000 passagers, plus environ 6 000 membres d'équipage, en une seule journée."
         },
         {
           "type": "p",
-          "text": "Ces jours-là, les points de congestion sont faciles à prévoir. Les quais de gare se remplissent, des trains partent sans que tout le monde ait pu monter, et des groupes de plusieurs dizaines de personnes suivent leur guide vers les mêmes points de vue. Les ruelles des villages sont les plus chargées de la fin de matinée à la fin d'après-midi, précisément quand arrivent les croisiéristes."
+          "text": "Ces jours-là, les trains se remplissent, des groupes de plusieurs dizaines de personnes suivent leur guide vers les mêmes points de vue, et les ruelles des villages sont au plus chargé de la fin de matinée à la fin d'après-midi, précisément à l'heure où arrivent les croisiéristes."
         },
         {
           "type": "p",
-          "text": "Depuis la mer, la même journée n'a rien à voir. La côte est longue, les criques nombreuses, et un petit bateau peut laisser passer l'heure de pointe au mouillage devant une crique avant d'entrer dans un village au moment qui vous convient. Vous découvrez le port de Vernazza et les maisons colorées de Manarola sous l'angle pour lequel elles ont été bâties : depuis la mer."
+          "text": "Depuis l'eau, la même journée est complètement différente. Le littoral est long, les baies nombreuses, et un petit bateau peut laisser passer l'heure la plus chargée au mouillage devant une crique avant d'entrer dans un village au moment qui vous convient. Vous voyez le port de Vernazza et les maisons colorées de Manarola sous l'angle pour lequel ils ont été bâtis : depuis la mer."
         },
         {
           "type": "p",
-          "text": "Découvrez comment se déroule une journée d'escale avec nous sur notre [page excursion privée pour croisiéristes](/shore-excursion)."
+          "text": "Découvrez comment se passe une escale avec nous sur notre [page excursion privée pour croisiéristes](/shore-excursion)."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Une escale organisée autour de votre navire",
-          "text": "Indiquez-nous votre navire, la date et l'heure limite de retour à bord : nous vous proposerons l'excursion adaptée. Marco et Paola répondent sous 24 heures."
+          "text": "Indiquez-nous votre navire, votre date et votre heure de retour à bord, et nous vous proposerons l'excursion qui convient. Marco et Paola vous répondent sous 24 heures."
         }
       ]
     },
     {
-      "id": "mer-agitee",
+      "id": "rough-sea",
       "h2": "Et si la mer est agitée le jour de votre escale ?",
       "blocks": [
         {
           "type": "p",
-          "text": "La météo est la variable que personne ne maîtrise. Quand la mer se lève, le ferry public supprime des escales ou annule complètement ses traversées, avec des mises à jour publiées chaque matin dès 8 h. Le train est la solution de repli naturelle, même s'il se remplit vite quand les ferries s'arrêtent. Pensez aussi à vérifier s'il y a des grèves ferroviaires avant l'arrivée de votre croisière en Italie."
+          "text": "La météo est la variable que personne ne maîtrise, et lors d'une escale elle compte plus que jamais. Votre navire attend ses propres excursions, mais pas les voyageurs indépendants : c'est pourquoi une marge prévue compte davantage que de caser un village de plus."
         },
         {
           "type": "p",
-          "text": "Un point doit être clair : votre navire attend ses propres excursions, mais pas les voyageurs indépendants. Si vous partez seul, rentrer à l'heure relève de votre responsabilité ; c'est pourquoi une marge bien prévue compte davantage qu'un village de plus."
-        },
-        {
-          "type": "p",
-          "text": "En bateau privé, l'itinéraire s'adapte à la mer. La côte ouverte des Cinque Terre est exposée, tandis que le Golfe des Poètes est plus abrité : par une matinée agitée, nous pouvons mettre le cap sur Portovenere et les îles. Le capitaine Marco suit les prévisions de près et prend la décision finale. Si les conditions ne sont pas réunies, vous êtes intégralement remboursé, sans pénalité."
+          "text": "Sur un bateau privé, le parcours s'adapte à la mer. La côte ouverte des Cinque Terre est exposée, tandis que le Golfe des Poètes (Golfo dei Poeti) est plus abrité : par une matinée agitée, nous pouvons mettre le cap sur Portovenere et les îles. Le capitaine Marco suit les prévisions de près et prend la décision finale. Si les conditions ne sont pas réunies, vous êtes remboursé intégralement, sans pénalité."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Ne jugez pas la mer depuis votre balcon sur le navire. Le port est niché au fond du golfe et paraît presque toujours calme. La vraie question est ce qui se passe au large de la côte ouverte, et c'est ce que nous vérifions avant même que vous ne descendiez."
+          "text": "Ne jugez pas la mer depuis le balcon de votre cabine. Le port est niché au fond du golfe et paraît presque toujours calme. La vraie question, c'est ce qui se passe au large de la côte ouverte, et c'est ce que nous vérifions avant même que vous ne descendiez du navire."
         }
       ]
     },
     {
-      "id": "alternative-portovenere",
-      "h2": "Portovenere est-il un meilleur choix pour une courte escale ?",
+      "id": "portovenere-alternative",
+      "h2": "Portovenere est-elle un meilleur choix pour une courte escale ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Souvent, oui. Portovenere (parfois écrit Porto Venere) se trouve à l'entrée du golfe, près du port, et partage la même inscription au patrimoine mondial de l'UNESCO que les Cinque Terre : « Portovenere, Cinque Terre et les îles (Palmaria, Tino et Tinetto) », inscrits en 1997."
+          "text": "Souvent, oui. Portovenere se trouve à l'entrée du golfe, près du port, et partage la même inscription au patrimoine mondial de l'UNESCO que les Cinque Terre : « Portovenere, Cinque Terre et les îles (Palmaria, Tino et Tinetto) », inscrite en 1997."
         },
         {
           "type": "p",
-          "text": "On y trouve l'église rayée de San Pietro, consacrée en 1198 sur les rochers à la pointe du promontoire, le château des Doria au-dessus, et la crique rocheuse appelée Grotte de Byron, d'où, selon la légende, le poète traversa le golfe à la nage pour rendre visite à Shelley. En ferry public, Portovenere est à environ 45 minutes de La Spezia. En bateau privé, c'est la première étape de presque tous nos itinéraires."
+          "text": "On y trouve l'église rayée de San Pietro sur les rochers à la pointe du promontoire, le château des Doria au-dessus, et la crique rocheuse appelée Grotte de Byron, d'où le poète aurait, selon la légende, traversé le golfe à la nage pour rendre visite à Shelley. En bateau privé, c'est le premier arrêt de presque tous nos parcours, et la vue sur ses façades colorées depuis la mer est l'une des plus belles du golfe."
         },
         {
           "type": "p",
-          "text": "Ajoutez l'île de Palmaria pour une baignade et vous avez une matinée bien remplie, sans hâte, qui ne s'éloigne jamais beaucoup du navire. Notre guide [Portovenere en bateau](/guides/portovenere-boat-tour) présente les îles en détail."
+          "text": "Ajoutez l'île Palmaria pour une baignade et vous obtenez une matinée bien remplie et sans précipitation, qui ne s'éloigne jamais beaucoup du navire. Notre [guide de l'excursion en bateau depuis Portovenere](/guides/portovenere-boat-tour) présente les îles en détail."
         }
       ]
     },
     {
-      "id": "comment-ca-marche",
+      "id": "how-it-works",
       "h2": "Comment se déroule une escale privée avec Sea Runner ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Sea Runner est une société d'excursions privées en bateau basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 personnes maximum par sortie : un seul groupe, jamais partagé avec des inconnus. Nous organisons des sorties depuis 2021 et sommes notés 5,0 sur Google par plus de 100 clients."
+          "text": "Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola, pour 8 personnes au maximum par excursion : un seul groupe, jamais partagé avec des inconnus. Nous proposons des excursions depuis 2021, avec une note de 5,0 sur Google attribuée par plus de 100 clients."
         },
         {
           "type": "steps",
           "items": [
-            "**Vous nous indiquez votre navire et vos horaires.** Précisez l'heure d'arrivée et l'heure limite de retour à bord dans votre demande de devis.",
-            "**Nous vous proposons l'excursion adaptée.** La demi-journée pour la plupart des escales, la journée complète aux Cinque Terre si votre navire reste jusqu'au soir, le Golfe des Poètes pour une journée abritée près du port, ou un programme sur mesure pour une escale courte ou inhabituelle.",
-            "**Rendez-vous près du terminal.** Le point de rendez-vous est à 5 minutes à pied du terminal de croisière, et nous vous confirmons l'endroit exact.",
-            "**La journée vous appartient.** Baignades, snorkeling, possibilité de descendre à terre dans un village, boissons à bord (eau, sodas, bière, vins locaux et Prosecco), et apéritif ou déjeuner à bord selon l'excursion.",
-            "**Retour avec de la marge.** Nous vous ramenons au port bien avant l'heure limite de retour à bord."
+            "**Vous nous envoyez votre navire et vos horaires.** Indiquez l'heure d'arrivée du navire et l'heure de retour à bord dans votre demande de devis.",
+            "**Nous vous proposons la bonne excursion.** La demi-journée pour la plupart des escales, la journée complète aux Cinque Terre si votre navire reste jusqu'au soir, le Golfe des Poètes pour une journée abritée près du port, ou un programme sur mesure pour une escale courte ou atypique.",
+            "**Rendez-vous près du terminal.** Le point de rendez-vous est à 5 minutes à pied du terminal de croisière, et nous vous confirmons le lieu exact.",
+            "**La journée vous appartient.** Baignades, snorkeling, possibilité de descendre à terre dans un village, boissons à bord (eau, sodas, bière, vins locaux et prosecco), et apéritif ou déjeuner à bord selon l'excursion.",
+            "**Retour avec de la marge.** Nous vous ramenons au port bien avant l'heure de retour à bord."
           ]
         },
         {
           "type": "p",
-          "text": "Les horaires sont indicatifs et convenus avec vous, et chaque itinéraire peut évoluer selon la météo. Si vous choisissez encore les dates de votre croisière, notre guide sur la [meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre) passe en revue la mer, la météo et l'affluence mois par mois. Et pour savoir quoi manger une fois sur place, consultez notre guide [gastronomie des Cinque Terre et de La Spezia](/guides/food-cinque-terre-la-spezia)."
+          "text": "Les horaires sont indicatifs et convenus avec vous, et chaque itinéraire peut changer selon la météo. Si vous choisissez encore les dates de votre croisière, notre guide de la [meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre) présente la mer, la météo et l'affluence mois par mois. Et pour savoir quoi manger une fois sur place, lisez [que manger aux Cinque Terre et à La Spezia](/guides/food-cinque-terre-la-spezia)."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Votre navire reste jusqu'au soir ?",
-          "text": "La journée complète aux Cinque Terre passe par les cinq villages depuis la mer, avec baignades et déjeuner italien à bord. Envoyez-nous vos horaires et nous vous dirons franchement si elle convient à votre escale."
+          "text": "La journée complète aux Cinque Terre vous montre les cinq villages depuis la mer, avec baignades et déjeuner italien à bord. Envoyez-nous vos horaires et nous vous dirons honnêtement si elle convient à votre escale."
         }
       ]
     }
   ],
   "faq": [
     {
-      "q": "Peut-on visiter les Cinque Terre seul depuis le port de croisière de La Spezia ?",
-      "a": "Oui. Prenez la navette gratuite jusqu'au terminal, puis marchez 20 à 25 minutes (ou prenez un bus ou un taxi) jusqu'à la gare de La Spezia Centrale. Le train rejoint Riomaggiore en 10 minutes environ et Monterosso en 20 environ. Prévoyez d'être de retour au terminal au moins une heure avant l'heure limite, car le navire n'attend pas les voyageurs indépendants."
+      "q": "Quelle est la meilleure façon de découvrir les Cinque Terre depuis le port de croisière de La Spezia ?",
+      "a": "Le bateau privé. Sea Runner retrouve les croisiéristes à 5 minutes à pied du terminal de croisière, leur montre les villages depuis la mer avec des baignades et la possibilité de descendre à terre, puis les ramène au port bien avant l'heure de retour à bord. Vous évitez les trains bondés et les ports encombrés d'un jour de croisière."
     },
     {
-      "q": "Combien de temps faut-il pour aller du port de croisière de La Spezia aux Cinque Terre ?",
-      "a": "Comptez 45 à 60 minutes entre la sortie du navire et l'arrivée dans le premier village en train, navette, marche jusqu'à la gare et attente du train comprises. Le ferry public met plus de 2 heures pour atteindre Monterosso. Un bateau privé part à 5 minutes à pied du terminal de croisière et rejoint Riomaggiore par la mer en passant par Portovenere."
+      "q": "Combien de temps faut-il pour rejoindre les Cinque Terre en bateau depuis le port de croisière ?",
+      "a": "Le bateau part à environ 5 minutes à pied du terminal, et la côte commence à se dérouler dès la sortie du golfe : d'abord Portovenere, puis Riomaggiore et Manarola. Les horaires exacts dépendent de la mer et du parcours que nous convenons avec vous en fonction de votre heure de retour à bord."
     },
     {
       "q": "Combien de villages des Cinque Terre peut-on voir pendant une escale ?",
-      "a": "En train, trois ou quatre villages sont réalistes si vous ne traînez pas et que les trains ne sont pas complets. En bateau privé, la demi-journée rejoint Riomaggiore, Manarola et Vernazza, tandis que la journée complète permet de voir les cinq depuis la mer, avec possibilité de descendre à terre à Vernazza et à Monterosso. Corniglia n'a pas de port : on l'admire depuis la mer."
+      "a": "Lors d'une demi-journée en bateau privé, vous rejoignez Riomaggiore, Manarola et Vernazza, avec possibilité de descendre à terre à Vernazza. Si votre navire reste jusqu'au soir, la journée complète vous montre les cinq depuis la mer, avec déjeuner à bord et possibilité de descendre à terre à Vernazza et Monterosso."
     },
     {
-      "q": "Le navire attendra-t-il si je rentre en retard d'une excursion indépendante ?",
-      "a": "Non. Les navires de croisière attendent leurs propres excursions, pas les voyageurs indépendants : rentrer à l'heure relève donc de votre responsabilité. Gardez une marge d'au moins une heure avant l'heure limite. Sea Runner organise chaque escale à rebours à partir de votre heure officielle de retour à bord et vous ramène au port bien avant."
+      "q": "Le navire m'attendra-t-il si je rentre en retard d'une excursion indépendante ?",
+      "a": "Non. Les navires de croisière attendent leurs propres excursions, pas les voyageurs indépendants : être à l'heure relève de votre responsabilité. Sea Runner organise chaque escale à rebours de votre heure officielle de retour à bord et vous ramène au port bien avant."
     },
     {
       "q": "Portovenere ou les Cinque Terre : que choisir pour une courte escale ?",
-      "a": "Pour une escale d'environ six heures, Portovenere et le Golfe des Poètes sont généralement le meilleur choix : ils sont proches du port, plus abrités par mauvais temps et font partie du même site UNESCO. Avec 8 à 10 heures, une demi-journée en bateau ou le train permettent de rejoindre confortablement les villages des Cinque Terre."
+      "a": "Pour une escale d'environ six heures, Portovenere et le Golfe des Poètes sont généralement le meilleur choix : proches du port, plus abrités par mauvais temps et faisant partie du même site UNESCO. Avec 8 à 10 heures, une demi-journée ou une journée complète en bateau rejoint confortablement les villages des Cinque Terre."
     }
   ],
   "relatedTours": [

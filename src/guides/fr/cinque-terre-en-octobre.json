@@ -2,15 +2,15 @@
   "slug": "cinque-terre-en-octobre",
   "translationOf": "cinque-terre-in-october",
   "category": "Guide saisonnier",
-  "title": "Les Cinque Terre en octobre : vendanges, mer chaude et villages paisibles",
+  "title": "Les Cinque Terre en octobre : vendanges, mer chaude et villages tranquilles",
   "seoTitle": "Cinque Terre en octobre (et en novembre)",
-  "metaDescription": "Les Cinque Terre en octobre et novembre : météo, température de la mer, vendanges et Sciacchetrà, coucher du soleil, fin des ferries et bateau en automne.",
-  "excerpt": "Octobre et début novembre aux Cinque Terre : une mer encore assez chaude pour se baigner, les vendanges, des villages plus calmes, des couchers de soleil plus tôt et les dernières semaines de la saison en bateau.",
+  "metaDescription": "Les Cinque Terre en octobre et novembre : météo, mer, vendanges et Sciacchetrà, couchers de soleil précoces, et pourquoi l'automne se savoure en bateau privé.",
+  "excerpt": "Octobre et début novembre aux Cinque Terre : une mer encore assez chaude pour se baigner, les vendanges, des villages plus calmes, des couchers de soleil précoces et les dernières semaines de notre saison.",
   "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
-  "heroAlt": "Les Cinque Terre en octobre : le littoral et une mer calme dans la douce lumière d'automne, vus d'en haut",
-  "quickAnswer": "Octobre est l'un des plus beaux mois pour les Cinque Terre. Les journées sont douces, environ 14–21 °C, la mer reste à environ 21 °C pour se baigner les jours calmes, les vendanges battent leur plein et les villages se vident après la mi-octobre. La pluie devient plus fréquente, et fin octobre le soleil se couche avant 18 h 30.",
+  "heroAlt": "Les Cinque Terre en octobre : la côte et une mer calme dans la douce lumière d'automne, vues au-dessus de l'eau",
+  "quickAnswer": "Octobre est l'un des plus beaux mois pour les Cinque Terre. Les journées sont douces, autour de 14–21 °C, la mer est encore à environ 21 °C pour une baignade par temps calme et les vendanges battent leur plein. C'est le mois idéal pour une journée en bateau privé : moins de bateaux, lumière dorée, coucher du soleil avant le dîner.",
   "keyFacts": [
     {
       "label": "Température de la mer",
@@ -21,8 +21,8 @@
       "value": "Dimanche 31 octobre"
     },
     {
-      "label": "Fin du service complet des ferries",
-      "value": "1er novembre (2026)"
+      "label": "Vendanges",
+      "value": "Septembre et octobre"
     },
     {
       "label": "Saison Sea Runner",
@@ -30,17 +30,17 @@
     }
   ],
   "intro": [
-    "Octobre récompense ceux qui viennent en fin de saison. La foule de l'été est rentrée, la mer garde encore la chaleur d'août et les terrasses escarpées s'animent avec les vendanges. En fin de mois, la lumière se fait dorée de bonne heure et les villages retrouvent le calme le soir.",
-    "Nous sommes le capitaine Marco et Paola, et octobre fait partie de notre saison en mer, qui dure jusqu'en novembre. Ce guide détaille octobre et début novembre : météo et mer, vendanges et Sciacchetrà, ce qui fonctionne encore et comment profiter de journées plus courtes. Pour toute l'année en un coup d'œil, consultez notre [guide mois par mois de la meilleure période pour venir](/guides/best-time-to-visit-cinque-terre)."
+    "Octobre récompense ceux qui viennent en fin de saison. La foule de l'été est rentrée, la mer garde la chaleur d'août et les terrasses escarpées s'animent avec les vendanges. En fin de mois, la lumière devient dorée tôt et les villages retrouvent leur calme le soir.",
+    "Nous sommes le capitaine Marco et Paola, et octobre fait partie de notre saison en bateau, qui dure jusqu'en novembre. Ce guide se penche sur octobre et le début de novembre : météo et mer, vendanges et Sciacchetrà, et comment profiter au mieux de journées plus courtes sur l'eau. Pour toute l'année d'un coup d'œil, consultez notre [guide mois par mois de la meilleure période](/guides/best-time-to-visit-cinque-terre)."
   ],
   "sections": [
     {
-      "id": "meteo-en-octobre",
+      "id": "october-weather",
       "h2": "Quel temps fait-il aux Cinque Terre en octobre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Doux, souvent ensoleillé, mais moins stable qu'en été. Octobre affiche en moyenne 14–21 °C, et la saison des pluies commence : environ 125 mm tombent sur une dizaine de jours de pluie."
+          "text": "Doux, souvent ensoleillé, mais moins stable qu'en été. Octobre affiche en moyenne 14–21 °C, et la saison humide commence : environ 125 mm de pluie tombent sur une dizaine de jours."
         },
         {
           "type": "table",
@@ -74,181 +74,151 @@
         },
         {
           "type": "p",
-          "text": "Les températures de l'air sont des moyennes à long terme pour La Spezia ; celles de la mer sont des moyennes NOAA pour 2011–2025. Dix jours de pluie laissent la plus grande partie du mois au sec, mais prévoyez les deux."
+          "text": "Les températures de l'air sont des moyennes de long terme pour La Spezia ; celles de la mer sont des moyennes NOAA 2011–2025. Dix jours de pluie laissent l'essentiel du mois au sec, mais prévoyez les deux."
         },
         {
           "type": "p",
-          "text": "Les alertes météo comptent davantage à cette saison. Une alerte orange ou rouge ferme **tous** les sentiers des Cinque Terre, et la Via dell'Amore ferme aussi en cas d'alerte jaune."
+          "text": "Les alertes météo comptent davantage à cette saison : après de fortes pluies, les sentiers entre les villages ferment. Sur l'eau, le capitaine Marco suit les prévisions chaque jour et choisit pour vous les journées calmes."
         }
       ]
     },
     {
-      "id": "baignade-en-octobre",
+      "id": "swimming-in-october",
       "h2": "Peut-on encore se baigner aux Cinque Terre en octobre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, surtout début octobre. La mer est en moyenne à 21 °C environ sur le mois, plus chaude au début après la chaleur de l'été. C'est plus frais que les 26 °C d'août, mais plus chaud que la mer en mai."
+          "text": "Oui, surtout en début de mois. La mer tourne autour de 21 °C tout au long d'octobre, un peu plus au début, après la chaleur de l'été. C'est plus frais que les 26 °C d'août, mais plus chaud que la mer de mai."
         },
         {
           "type": "p",
-          "text": "C'est l'air qui fait la différence. Par une journée calme et ensoleillée, la baignade est merveilleuse ; par temps venteux, vous voudrez une serviette et une veste à portée de main. En novembre, la mer est à environ 18,5 °C : réservé aux courageux."
+          "text": "C'est l'air qui fait la différence. Par une journée calme et ensoleillée, la baignade est délicieuse ; par temps venté, gardez une serviette et une veste à portée de main. En novembre, la mer est à environ 18,5 °C, réservée aux plus courageux."
         },
         {
           "type": "p",
-          "text": "Depuis un bateau, il est facile de choisir le bon moment : on se baigne quand le soleil est au plus chaud, puis on se sèche sur le pont. Notre guide des [plus belles plages et baignades en bateau](/guides/cinque-terre-beaches-by-boat) vous dit où."
+          "text": "En bateau, il est facile de choisir le bon moment : vous plongez quand le soleil est au plus chaud, puis vous séchez sur le pont. Notre guide des [plus belles plages et baignades en bateau](/guides/cinque-terre-beaches-by-boat) vous dit où."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "En octobre, prévoyez la baignade en milieu de journée, quand le soleil est haut et l'air au plus chaud. Il y a des serviettes à bord et une douche d'eau douce pour se rincer du sel : apportez seulement un maillot de bain et une couche chaude pour après."
+          "text": "En octobre, prévoyez la baignade en milieu de journée, quand le soleil est haut et l'air au plus doux. Il y a des serviettes à bord et une douche d'eau douce pour vous rincer du sel : apportez simplement un maillot et une petite laine pour après."
         }
       ]
     },
     {
-      "id": "vendanges",
+      "id": "harvest",
       "h2": "Quand ont lieu les vendanges aux Cinque Terre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "En septembre et en octobre. La **vendemmia** (les vendanges) du vin blanc Cinque Terre DOC et du Sciacchetrà se déroule sur des terrasses si escarpées que presque tout le travail se fait à la main."
+          "text": "En septembre et en octobre. La **vendemmia** (les vendanges) du vin blanc Cinque Terre DOC et du Sciacchetrà se fait sur des terrasses si abruptes que presque tout le travail se fait à la main."
         },
         {
           "type": "list",
           "items": [
-            "**Cinque Terre DOC** : un blanc sec, protégé depuis 1973, élaboré principalement à partir de raisin Bosco avec de l'Albarola et du Vermentino.",
+            "**Cinque Terre DOC** : un blanc sec, protégé depuis 1973, issu surtout du cépage Bosco avec de l'Albarola et du Vermentino.",
             "**Sciacchetrà** : le célèbre vin de dessert. Les raisins sèchent à l'abri du soleil pendant plus de 70 jours et ne peuvent pas être vinifiés avant le 1er octobre.",
-            "**De petites quantités** : à peine plus de 25 litres de Sciacchetrà pour 100 kg de raisin, d'où sa rareté. C'est une Sentinelle Slow Food."
+            "**De petites quantités** : 100 kg de raisin donnent à peine plus de 25 litres de Sciacchetrà, d'où sa rareté. C'est un Présidium Slow Food."
           ]
         },
         {
           "type": "p",
-          "text": "Le Sciacchetrà n'est mis en vente qu'à partir du 1er octobre de l'année suivant la récolte : c'est donc en automne que les nouvelles bouteilles commencent à apparaître. Depuis la mer, levez les yeux vers les terrasses au-dessus de Monesteroli, Riomaggiore et Vernazza pour mesurer à quel point cette agriculture est verticale. Notre [guide de la gastronomie et des vins](/guides/food-cinque-terre-la-spezia) vous dit quoi goûter et où."
+          "text": "Le Sciacchetrà est commercialisé au plus tôt le 1er octobre de l'année suivant la récolte : c'est donc en automne que les nouvelles bouteilles apparaissent. Depuis la mer, levez les yeux vers les terrasses au-dessus de Monesteroli, Riomaggiore et Vernazza pour mesurer à quel point cette viticulture est verticale. Notre [guide gastronomique](/guides/food-cinque-terre-la-spezia) vous dit quoi goûter et où."
         }
       ]
     },
     {
-      "id": "affluence",
-      "h2": "Y a-t-il du monde aux Cinque Terre en octobre ?",
+      "id": "crowds",
+      "h2": "Y a-t-il beaucoup de monde aux Cinque Terre en octobre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Début octobre, c'est encore animé ; fin octobre est l'une des périodes les plus calmes de la saison. Septembre compte parmi les mois les plus chargés, et cette affluence se prolonge sur les premiers week-ends d'octobre avant de retomber."
+          "text": "Début octobre reste animé ; fin octobre est l'un des moments les plus calmes de la saison. Septembre compte parmi les mois les plus fréquentés, et cette affluence se prolonge sur les premiers week-ends d'octobre avant de retomber."
         },
         {
           "type": "list",
           "items": [
             "**Première quinzaine d'octobre** : chaude, prisée, avec des week-ends encore chargés dans les villages.",
-            "**Seconde quinzaine d'octobre** : des ruelles plus calmes, des trains moins bondés, et des villages qui se vident après le coucher du soleil.",
-            "**Du 30 octobre au 1er novembre 2027** : la Toussaint (1er novembre) tombe un lundi en 2027 ; attendez-vous à un long week-end italien."
+            "**Seconde quinzaine d'octobre** : ruelles plus calmes, criques plus tranquilles, et des villages qui se vident après le coucher du soleil.",
+            "**30 octobre – 1er novembre 2027** : la Toussaint (1er novembre) tombe un lundi en 2027, attendez-vous à un long week-end italien."
           ]
         },
         {
           "type": "p",
-          "text": "Pour d'autres façons de trouver de l'espace, lisez notre guide des [Cinque Terre sans la foule](/guides/cinque-terre-without-crowds)."
+          "text": "Même début octobre, la mer reste le côté paisible des Cinque Terre : depuis un bateau privé, vous voyez les cinq villages sans la foule. Notre guide des [Cinque Terre sans la foule](/guides/cinque-terre-without-crowds) explique pourquoi."
         }
       ]
     },
     {
-      "id": "ce-qui-fonctionne",
-      "h2": "Les ferries et les excursions en bateau fonctionnent-ils en octobre et en novembre ?",
+      "id": "boat-tours-in-autumn",
+      "h2": "Les excursions en bateau ont-elles lieu en octobre et en novembre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "En octobre, oui ; en novembre, moins. En 2026, le ferry public (ligne 02) a assuré son service complet jusqu'au **1er novembre**, puis un « Cinque Terre Trip » réduit jusqu'au 8 décembre. Le calendrier 2027 n'était pas encore publié : consultez le [calendrier de service de Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) avant de partir."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Service",
-            "Dates automne 2026 (à vérifier pour 2027)",
-            "Ce qui change"
-          ],
-          "rows": [
-            [
-              "Ferry public, ligne 02",
-              "Service complet jusqu'au 1er novembre ; réduit jusqu'au 8 décembre",
-              "Moins de bateaux ; pontons sautés par mer agitée"
-            ],
-            [
-              "Trains Cinque Terre Express",
-              "Jusqu'au 1er novembre",
-              "Ensuite, seulement les trains régionaux classiques, moins fréquents"
-            ],
-            [
-              "Via dell'Amore",
-              "Horaires d'hiver 9 h–18 h dès le 26 octobre",
-              "Journée d'ouverture plus courte"
-            ],
-            [
-              "Excursions en bateau privé Sea Runner",
-              "Jusqu'en novembre",
-              "Si la météo le permet ; Marco décide"
-            ]
-          ]
+          "text": "Oui. Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola, pour 8 personnes au maximum : un seul groupe à bord, jamais d'inconnus. Notre saison se poursuit jusqu'en novembre, si la météo le permet."
         },
         {
           "type": "p",
-          "text": "Sea Runner est une société d'excursions en bateau privé basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 passagers maximum : un seul groupe à bord, jamais d'inconnus. Une journée d'automne avec nous ressemble beaucoup à une journée d'été, avec arrêts baignade, matériel de snorkeling, serviettes et déjeuner italien à bord lors de la [journée Cinque Terre](/booking/cinque-terre), avec simplement moins de bateaux alentour et une lumière plus douce."
+          "text": "Une journée d'automne avec nous ressemble beaucoup à une journée d'été, avec baignades, équipement de snorkeling, serviettes et déjeuner italien à bord lors de la [journée complète aux Cinque Terre](/booking/cinque-terre), simplement avec moins de bateaux autour et des teintes plus douces et dorées sur les falaises. Les transports publics se raréfient à cette saison, et les ferries se contentent de s'arrêter dans les villages selon un horaire fixe ; un bateau privé, lui, suit votre journée."
         },
         {
           "type": "p",
-          "text": "La différence, c'est la météo. Le capitaine Marco suit les prévisions de très près et prend la décision finale. Si les conditions ne sont pas bonnes, nous reportons à une autre date qui vous convient ou vous remboursons intégralement."
+          "text": "La différence, c'est la météo. Le capitaine Marco suit les prévisions avec une grande attention et prend la décision finale. Si les conditions ne sont pas réunies, nous reportons à une autre date qui vous convient ou nous vous remboursons intégralement."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "La côte au temps des vendanges",
-          "text": "Les cinq villages depuis la mer en 7 heures environ, avec arrêts baignade, déjeuner à bord et possibilité de débarquer. Indiquez-nous vos dates d'octobre : Marco et Paola répondent sous 24 heures."
+          "text": "Les cinq villages depuis la mer en environ 7 heures, avec baignades, déjeuner à bord et possibilité de descendre à terre. Indiquez-nous vos dates d'octobre : Marco et Paola vous répondent sous 24 heures."
         }
       ]
     },
     {
-      "id": "journees-plus-courtes",
-      "h2": "Qu'est-ce que des journées plus courtes changent à une visite en octobre ?",
+      "id": "shorter-days",
+      "h2": "Que changent les journées plus courtes lors d'un séjour en octobre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Elles avancent le coucher du soleil, une bonne nouvelle si vous voulez le voir. Le soleil se couche vers 19 h le 1er octobre et vers 18 h 15 le 30 octobre. Le **dimanche 31 octobre 2027**, on recule d'une heure, et le coucher passe à environ 17 h 15."
+          "text": "Elles avancent le coucher du soleil, ce qui est une bonne nouvelle si vous voulez le voir. Le soleil se couche vers 19 h le 1er octobre et vers 18 h 15 le 30 octobre. Le **dimanche 31 octobre 2027**, on recule les montres d'une heure, et le coucher du soleil passe à environ 17 h 15."
         },
         {
           "type": "list",
           "items": [
-            "**Partez plus tôt** : vous avez moins d'heures de jour, alors prévoyez balades et visites de villages le matin.",
-            "**Regardez le coucher du soleil depuis l'eau** : il a lieu avant le dîner, pas après, et s'intègre donc facilement à la journée.",
-            "**Vérifiez les derniers trains et bateaux** : les horaires hors saison s'allègent le soir, surtout à partir de novembre."
+            "**Commencez plus tôt** : vous avez moins d'heures de lumière, prévoyez donc la journée en bateau ou les visites le matin et en milieu de journée.",
+            "**Regardez le coucher du soleil depuis l'eau** : il arrive avant le dîner, pas après, et s'intègre facilement à la journée.",
+            "**Restez simple le soir** : en fin de mois, il fait nuit tôt ; restez près de votre point de chute et laissez-nous vous ramener au point de rendez-vous."
           ]
         },
         {
           "type": "p",
-          "text": "Les horaires des excursions sont indicatifs et fixés avec vous. Pour le [Coucher du soleil](/booking/sunset), indiquez-nous votre date et nous conviendrons d'une heure de départ adaptée au coucher du soleil. Notre guide des [excursions au coucher du soleil](/guides/sunset-boat-tour-la-spezia) donne les horaires mois par mois."
+          "text": "Les horaires des excursions sont indicatifs et convenus avec vous. Pour l'[excursion au coucher du soleil](/booking/sunset), indiquez-nous votre date et nous fixerons ensemble une heure de départ adaptée. Notre guide des [excursions en bateau au coucher du soleil](/guides/sunset-boat-tour-la-spezia) donne les horaires mois par mois."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Fin octobre, le soleil se couche vers 18 h 15, bien avant le dîner. Si vous n'avez le temps que pour une seule sortie en mer, choisissez le soir, et prenez une couche chaude : l'air fraîchit vite une fois le soleil couché."
+          "text": "Fin octobre, le soleil se couche vers 18 h 15, bien avant le dîner. Si vous n'avez le temps que pour une sortie en mer, choisissez la soirée, et prenez une petite laine : l'air se rafraîchit vite une fois le soleil couché."
         },
         {
           "type": "tourCta",
           "tourId": "sunset",
           "title": "Un coucher de soleil d'automne en mer",
-          "text": "Environ 3 h 30 avec un apéritif à l'italienne et des vins locaux à bord, le long des Cinque Terre ou dans le Golfe des Poètes. Indiquez-nous votre date et nous fixerons avec vous l'heure de départ."
+          "text": "Environ 3 h 30 avec un apéritif à l'italienne et des vins locaux à bord, le long des Cinque Terre ou du Golfe des Poètes. Indiquez-nous votre date et nous convenons ensemble de l'heure de départ."
         }
       ]
     },
     {
-      "id": "que-mettre-dans-sa-valise",
+      "id": "what-to-pack",
       "h2": "Que mettre dans sa valise pour les Cinque Terre en octobre ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Prévoyez à la fois pour l'été et pour l'automne. Un midi ensoleillé d'octobre peut ressembler à juin, alors qu'une soirée pluvieuse début novembre demande une vraie veste."
+          "text": "Préparez-vous à l'été et à l'automne à la fois. Un midi ensoleillé d'octobre peut ressembler à juin, alors qu'une soirée pluvieuse début novembre demande une vraie veste."
         },
         {
           "type": "list",
           "items": [
             "**Une veste imperméable** et une couche chaude pour les soirées et le bateau.",
-            "**Des chaussures de marche avec une bonne adhérence** : tongs et semelles lisses sont interdites sur les sentiers, et la pierre mouillée est glissante.",
+            "**Des chaussures qui accrochent bien** sur la pierre mouillée des ruelles.",
             "**Un maillot de bain**, au moins début octobre.",
             "**Lunettes de soleil et crème solaire** : le soleil bas d'automne se reflète fortement sur l'eau.",
             "**Un parapluie compact** pour les ruelles des villages."
@@ -256,7 +226,7 @@
         },
         {
           "type": "p",
-          "text": "Vous pensez à une autre saison ? Lisez [les Cinque Terre au printemps](/guides/cinque-terre-in-spring), ou comparez le train, le ferry et le bateau dans [la meilleure façon de découvrir les Cinque Terre](/guides/cinque-terre-boat-or-train)."
+          "text": "Vous pensez à une autre saison ? Lisez [les Cinque Terre au printemps](/guides/cinque-terre-in-spring), ou découvrez pourquoi la mer vaut mieux que le train dans [la meilleure façon de découvrir les Cinque Terre](/guides/cinque-terre-boat-or-train)."
         }
       ]
     }
@@ -264,23 +234,23 @@
   "faq": [
     {
       "q": "Octobre est-il une bonne période pour visiter les Cinque Terre ?",
-      "a": "Oui. Octobre offre des journées douces d'environ 14–21 °C, une mer encore autour de 21 °C, les vendanges et beaucoup moins de monde qu'en septembre, surtout dans la seconde moitié du mois. En contrepartie, il pleut davantage, environ 125 mm sur 10 jours, et les journées raccourcissent, avec un coucher du soleil avant 18 h 30 fin octobre."
+      "a": "Oui. Octobre offre des journées douces d'environ 14–21 °C, une mer encore autour de 21 °C, les vendanges et beaucoup moins de monde qu'en septembre, surtout en seconde quinzaine. En contrepartie, il pleut davantage, environ 125 mm sur 10 jours, et les journées raccourcissent, avec un coucher du soleil avant 18 h 30 fin octobre."
     },
     {
       "q": "Peut-on se baigner aux Cinque Terre en octobre ?",
-      "a": "Oui, par les journées calmes et ensoleillées. La mer est en moyenne à 21 °C environ en octobre, plus chaude en début de mois : la baignade est agréable pour la plupart des gens début octobre. L'air est plus frais qu'en été, alors gardez une serviette et une couche chaude à portée de main. En novembre, la mer est à environ 18,5 °C."
+      "a": "Oui, par temps calme et ensoleillé. La mer est en moyenne à environ 21 °C en octobre, un peu plus en début de mois : la baignade est agréable pour la plupart des gens début octobre. L'air est plus frais qu'en été, gardez donc une serviette et une petite laine à portée de main. En novembre, la mer est à environ 18,5 °C."
     },
     {
-      "q": "Les Cinque Terre valent-elles la visite en novembre ?",
-      "a": "Oui, si vous cherchez des villages tranquilles et que la pluie ne vous dérange pas. Novembre est l'un des mois les plus pluvieux, avec environ 150 mm, et le soleil se couche avant 17 h 15. En 2026, le service complet des ferries a pris fin le 1er novembre et le Cinque Terre Express s'est arrêté. Les excursions en bateau privé de Sea Runner ont lieu jusqu'en novembre, si la météo le permet."
+      "q": "Les Cinque Terre valent-elles le voyage en novembre ?",
+      "a": "Oui, si vous cherchez des villages calmes et que la pluie ne vous dérange pas. Novembre est l'un des mois les plus pluvieux, avec environ 150 mm, et le soleil se couche avant 17 h 15. Les excursions en bateau privé de Sea Runner ont lieu jusqu'en novembre, si la météo le permet, et le capitaine Marco choisit pour vous les journées calmes."
     },
     {
       "q": "Quand ont lieu les vendanges aux Cinque Terre ?",
-      "a": "Les vendanges, ou vendemmia, ont lieu en septembre et en octobre sur les terrasses escarpées au-dessus des villages, presque entièrement à la main. Le raisin donne le vin blanc Cinque Terre DOC et le Sciacchetrà, un vin de dessert rare dont les raisins sèchent plus de 70 jours et ne peuvent être vinifiés avant le 1er octobre."
+      "a": "Les vendanges, ou vendemmia, ont lieu en septembre et en octobre sur les terrasses escarpées au-dessus des villages, presque entièrement à la main. Le raisin donne le vin blanc Cinque Terre DOC et le Sciacchetrà, un vin de dessert rare dont les raisins sèchent plus de 70 jours et ne peuvent pas être vinifiés avant le 1er octobre."
     },
     {
-      "q": "Les ferries des Cinque Terre fonctionnent-ils en octobre ?",
-      "a": "Oui. En 2026, le ferry public (ligne 02) a assuré un service complet jusqu'au 1er novembre, puis un service réduit jusqu'au 8 décembre. Il dessert tous les villages sauf Corniglia, qui n'a pas de ponton. Par mer agitée, le ferry saute des pontons ou annule des traversées : vérifiez chaque matin. Les dates 2027 n'étaient pas publiées au moment de la rédaction."
+      "q": "Une excursion en bateau vaut-elle la peine en octobre ?",
+      "a": "Oui. Octobre est l'un des plus beaux mois sur l'eau : la mer est encore à environ 21 °C, il y a beaucoup moins de bateaux et les falaises s'illuminent sous le soleil d'automne. Les ferries publics se contentent de s'arrêter dans les villages selon un horaire fixe ; avec Sea Runner, le bateau est à vous, avec baignades, déjeuner à bord lors des journées complètes et possibilité de descendre à terre."
     }
   ],
   "relatedTours": [

@@ -2,36 +2,36 @@
   "slug": "parcheggio-cinque-terre",
   "translationOf": "cinque-terre-parking",
   "category": "Guida pratica",
-  "title": "In auto alle Cinque Terre: dove parcheggiare (e dove no)",
-  "seoTitle": "Parcheggio Cinque Terre: dove lasciare l'auto",
-  "metaDescription": "Si entra in auto nei borghi delle Cinque Terre? Dove parcheggiare a La Spezia, Levanto o nei borghi e proseguire in treno o in barca, con posto auto gratis.",
-  "excerpt": "Strade strette, centri chiusi al traffico e parcheggi pieni a metà mattina: dove conviene davvero lasciare l'auto e come proseguire in treno o via mare.",
-  "readMinutes": 7,
+  "title": "Parcheggio alle Cinque Terre: perché il posto migliore è accanto alla barca",
+  "seoTitle": "Parcheggio Cinque Terre: l'auto accanto alla barca",
+  "metaDescription": "In auto alle Cinque Terre? Nei borghi non si entra. Parcheggiate gratis accanto alla nostra barca a Porto Mirabello, La Spezia, e vedete i borghi dal mare.",
+  "excerpt": "Centri chiusi al traffico, tornanti e pochissimi posti: perché chi arriva in auto fa meglio a lasciarla accanto alla nostra barca a La Spezia e a vedere la costa dal mare.",
+  "readMinutes": 6,
   "updated": "2026-12-10",
   "heroImage": "boat-2",
-  "heroAlt": "Sea Runner II ormeggiata a Porto Mirabello, a La Spezia, dove chi arriva in auto può parcheggiare accanto alla barca",
-  "quickAnswer": "In auto si arriva vicino alle Cinque Terre, ma non dentro i borghi: i centri sono chiusi ai non residenti e i pochi parcheggi d'estate si riempiono presto. Quasi tutti parcheggiano a La Spezia o a Levanto e proseguono in treno. Gli ospiti di Sea Runner hanno due posti auto gratuiti accanto alla barca a Porto Mirabello.",
+  "heroAlt": "Sea Runner II ormeggiata a Porto Mirabello, La Spezia, dove chi arriva in auto può parcheggiare accanto alla barca",
+  "quickAnswer": "Non cercate di entrare in auto nei borghi delle Cinque Terre: i centri sono chiusi ai non residenti e i pochi posti più in alto sono rari e lontani dal mare. La soluzione più semplice è parcheggiare gratis accanto alla nostra barca a Porto Mirabello, a La Spezia, e raggiungere tutti e cinque i borghi via mare.",
   "keyFacts": [
     {
       "label": "Centri dei borghi",
-      "value": "Chiusi alle auto dei non residenti"
-    },
-    {
-      "label": "Dove parcheggiare più facilmente",
-      "value": "La Spezia o Levanto, poi il treno"
-    },
-    {
-      "label": "Da La Spezia a Monterosso in treno",
-      "value": "Circa 20 minuti"
+      "value": "Chiusi alle auto dei visitatori"
     },
     {
       "label": "Ospiti Sea Runner",
-      "value": "2 posti auto gratuiti accanto alla barca"
+      "value": "2 posti gratuiti accanto alla barca"
+    },
+    {
+      "label": "Dove",
+      "value": "Porto Mirabello, La Spezia"
+    },
+    {
+      "label": "A bordo",
+      "value": "Solo il vostro gruppo, fino a 8"
     }
   ],
   "intro": [
-    "Andare in auto alle Cinque Terre sembra semplice finché non si arriva agli ultimi chilometri: tornanti, centri chiusi al traffico e parcheggi pieni a metà mattina d'estate. Le Cinque Terre sono nate per i muli, le barche e, più tardi, la ferrovia. L'auto è arrivata per ultima, e si vede.",
-    "Siamo il Capitano Marco e Paola, e organizziamo giri in barca privati da La Spezia. Questa guida è quello che diciamo agli amici che ci chiedono dove lasciare l'auto: quali soluzioni funzionano davvero, quali evitare e come proseguire in treno o via mare. Non indichiamo tariffe, perché cambiano ogni stagione; seguite i link per quelle aggiornate."
+    "Arrivare in auto alle Cinque Terre sembra semplice fino agli ultimi chilometri: tornanti, centri chiusi al traffico e una manciata di posti molto sopra i porticcioli. I borghi sono nati per i muli e le barche, molto prima delle automobili, e si vede.",
+    "Siamo il Capitano Marco e Paola e organizziamo tour privati in barca da La Spezia. Quando gli amici ci chiedono dove lasciare la macchina, la risposta è sempre la stessa: accanto alla nostra barca. Ecco perché, e com'è la vostra giornata una volta spento il motore."
   ],
   "sections": [
     {
@@ -40,216 +40,97 @@
       "blocks": [
         {
           "type": "p",
-          "text": "No, non nei centri. I non residenti non possono entrare in auto nelle zone centrali dei cinque borghi: cartelli e sbarre segnalano le zone a traffico limitato, e sono previste multe per chi vi entra o usa i posti dei residenti. I parcheggi che esistono si trovano nella parte alta di ogni borgo, a qualche minuto a piedi dal porticciolo."
+          "text": "No. I visitatori non possono entrare in auto nei centri dei cinque borghi: le zone a traffico limitato sono segnalate all'ingresso e sono previste multe. Le strade costiere che portano fin lì sono strette e tortuose, con curve che tornano su se stesse, e d'estate si procede lentamente."
         },
         {
           "type": "p",
-          "text": "Anche arrivarci è lento. Da La Spezia la strada costiera (SP370) è stretta e tortuosa, con alcuni tornanti di quasi 180 gradi. Servono circa **25 minuti per Riomaggiore** e circa **45 minuti per Monterosso** passando dall'interno, secondo [La Spezia Guide](https://laspeziaguide.com/it/insider-guide/tutto-cinque-terre/come-arrivare-e-muoversi-alle-cinque-terre/guida-e-parcheggio-alle-cinque-terre/)."
-        },
-        {
-          "type": "p",
-          "text": "Il colore delle strisce conta. **Le strisce blu sono a pagamento, quelle gialle riservate ai residenti.** Un'auto sulle strisce gialle è un errore che costa caro."
-        }
-      ]
-    },
-    {
-      "id": "village-car-parks",
-      "h2": "Dove parcheggiare in ciascun borgo delle Cinque Terre?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "In un piccolo parcheggio sopra il borgo, se arrivate presto e avete fortuna. I posti sono pochi rispetto al numero di visitatori, soprattutto dalla primavera all'autunno. Questo è il quadro secondo le fonti che abbiamo consultato a dicembre 2026."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Borgo",
-            "Parcheggio principale",
-            "Posti, all'incirca",
-            "Cosa aspettarsi"
-          ],
-          "rows": [
-            [
-              "**Monterosso**",
-              "Fegina (lungomare) e Loreto (sopra il centro storico)",
-              "Circa 300 e 100",
-              "La scelta più ampia, ma pieni nelle giornate estive"
-            ],
-            [
-              "**Vernazza**",
-              "Vernassoa, a circa 1 km",
-              "Circa 90",
-              "Custodito: il personale parcheggia l'auto e una navetta porta al borgo; meglio prenotare"
-            ],
-            [
-              "**Corniglia**",
-              "Sopra il borgo, a circa 500 m",
-              "Circa 60",
-              "In alta stagione praticamente impossibile"
-            ],
-            [
-              "**Manarola**",
-              "In cima al borgo",
-              "Circa 80",
-              "Si riempie presto; una camminata in discesa fino al porticciolo"
-            ],
-            [
-              "**Riomaggiore**",
-              "All'ingresso del borgo",
-              "Circa 170",
-              "Si riempie presto; discesa ripida a piedi"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Fonti: [lecinqueterre.org](https://www.lecinqueterre.org/faq/parcheggicinqueterre.php) e [La Spezia Guide](https://laspeziaguide.com/it/insider-guide/tutto-cinque-terre/come-arrivare-e-muoversi-alle-cinque-terre/guida-e-parcheggio-alle-cinque-terre/). Prima di partire, controllate su quelle pagine tariffe e regole aggiornate."
-        },
-        {
-          "type": "p",
-          "text": "Gli autobus del Parco tra i borghi passano di rado e possono essere pieni, quindi non organizzate la giornata contando su di loro."
-        }
-      ]
-    },
-    {
-      "id": "park-and-train",
-      "h2": "Meglio parcheggiare a La Spezia o a Levanto e prendere il treno?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sì, per la maggior parte dei visitatori. La ferrovia attraversa tutti e cinque i borghi tra Levanto e La Spezia, quindi potete lasciare l'auto a un'estremità e dimenticarvela. Da La Spezia Centrale servono circa **10 minuti per Riomaggiore** e circa **20 minuti per Monterosso**."
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Parcheggiate a La Spezia se** arrivate dalla Toscana o dall'autostrada, alloggiate in città o partecipate a un giro in barca. Ha più parcheggi e più treni.",
-            "**Parcheggiate a Levanto se** arrivate da Genova o da nord, o se volete iniziare da Monterosso e Vernazza. Levanto ha diversi parcheggi ed è la stazione successiva a Monterosso."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "La nostra guida al [modo migliore per vedere le Cinque Terre](/guides/cinque-terre-boat-or-train) mette a confronto nel dettaglio treno, traghetto, barca e sentieri."
-        }
-      ]
-    },
-    {
-      "id": "la-spezia",
-      "h2": "Dove parcheggiare a La Spezia?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Dipende da cosa fate dopo. Per il treno, parcheggiate sotto la stazione; per una giornata in barca, a Porto Mirabello; per risparmiare, in uno dei parcheggi di interscambio con navetta."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Parcheggio",
-            "Dove",
-            "Ideale per"
-          ],
-          "rows": [
-            [
-              "**Park Centro Stazione**",
-              "Due piani sotto la stazione di La Spezia Centrale, aperto 24 ore su 24",
-              "Prendere il treno per i borghi"
-            ],
-            [
-              "**Porto Mirabello**",
-              "Nel porto turistico, aperto 24 ore su 24",
-              "Giri in barca e traghetto da Passeggiata Morin"
-            ],
-            [
-              "**Europa Parking**",
-              "Piazza Europa, vicino al terminal crociere (circa 263 posti)",
-              "Lungomare e centro città"
-            ],
-            [
-              "**Palaspezia**",
-              "A est della città, vicino all'uscita dell'autostrada, con navetta per il centro",
-              "Risparmiare in una giornata lunga"
-            ],
-            [
-              "**Piazzale d'Armi**",
-              "A ovest della città, con navetta per Piazza Verdi",
-              "Risparmiare, se trovate posto (spesso pieno)"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "La Spezia ha una **ZTL** (zona a traffico limitato) in centro, quindi seguite i cartelli del parcheggio invece del percorso più breve del navigatore. Tariffe e regole sono sulla [pagina parcheggi di La Spezia di lecinqueterre.org](https://www.lecinqueterre.org/faq/parcheggilaspezia.php)."
+          "text": "I parcheggi dei borghi sono pochi, spesso pieni già di prima mattina e di solito lontani, con una lunga camminata in ripida discesa verso il mare. Anche quando trovate posto, avete raggiunto un solo borgo, a piedi, nelle ore più affollate. Tanta fatica per un solo panorama."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Impostate sul navigatore il parcheggio stesso, non la stazione o il porto. È negli ultimi cento metri che si finisce dentro la ZTL o si fa due volte lo stesso giro a senso unico."
+          "text": "Impostate il navigatore direttamente su Porto Mirabello, non sul centro città. Evitate le strade a traffico limitato di La Spezia, e cinque minuti dopo aver parcheggiato siete a bordo con un caffè in mano."
         }
       ]
     },
     {
       "id": "park-by-the-boat",
-      "h2": "Si può parcheggiare accanto alla barca per un giro in barca?",
+      "h2": "Dove parcheggiare per vedere le Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Con noi sì. Sea Runner organizza giri in barca privati da La Spezia, guidata dal Capitano Marco e da Paola, per un massimo di 8 ospiti, e la nostra partenza standard è **Porto Mirabello**, dove abbiamo **due posti auto gratuiti accanto alla barca**. Entrate, parcheggiate e salite a bordo."
+          "text": "A Porto Mirabello, a La Spezia, accanto alla nostra barca. Sea Runner organizza tour privati in barca con il Capitano Marco e Paola per un massimo di 8 ospiti, e il nostro punto di partenza standard ha **due posti auto gratuiti accanto alla barca**. Arrivate, parcheggiate e salite a bordo."
         },
         {
           "type": "p",
-          "text": "Da lì i borghi li raggiungiamo via mare, non in auto. Con il nostro [giro in barca privato alle Cinque Terre](/booking/cinque-terre) li vedete tutti e cinque dal mare in circa 7 ore, con soste per il bagno, pranzo a bordo e la possibilità di sbarcare a Vernazza e Monterosso. Gli orari sono indicativi e concordati con voi."
-        },
-        {
-          "type": "p",
-          "text": "Se due posti non bastano per il vostro gruppo, o alloggiate altrove, ditecelo quando chiedete il preventivo. Incontriamo gli ospiti anche vicino al terminal crociere (a 5 minuti a piedi), a Portovenere, a Lerici o in un altro punto su richiesta."
+          "text": "Da lì si apre tutta la costa, senza un altro chilometro al volante. Con il [tour privato in barca alle Cinque Terre](/booking/cinque-terre) vedete tutti e cinque i borghi dal mare in circa 7 ore, con soste per il bagno in calette che da terra non si raggiungono, pranzo a bordo e possibilità di scendere a terra a Vernazza e Monterosso. Gli orari sono indicativi e li concordiamo con voi."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Parcheggiate accanto alla barca, vedete tutti e cinque i borghi",
-          "text": "Due posti auto gratuiti accanto alla barca a Porto Mirabello, poi una giornata in mare senza nessun altro a bordo. Chiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
+          "text": "Due posti gratuiti accanto alla barca a Porto Mirabello, poi una giornata in mare senza nessun altro a bordo. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
         }
       ]
     },
     {
-      "id": "portovenere-lerici",
-      "h2": "E il parcheggio a Portovenere e a Lerici?",
+      "id": "why-the-sea",
+      "h2": "Perché il mare è un modo migliore della strada per vedere le Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "D'estate è difficile in entrambi. A Portovenere i posti lungo la strada sono a pagamento e il parcheggio principale fuori dal borgo è lontano a piedi o raggiungibile con una navetta, secondo [lecinqueterre.org](https://www.lecinqueterre.org/faq/parcheggiportovenere.php). Anche Lerici ha la sua [pagina sui parcheggi](https://www.lecinqueterre.org/faq/parcheggilerici.php), da leggere prima di partire."
-        },
-        {
-          "type": "p",
-          "text": "Se alloggiate in uno dei due borghi, di solito è più semplice lasciare l'auto dov'è e farvi imbarcare lì. Portovenere è anzi il nostro punto di partenza più richiesto. Leggete di più nella nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour)."
-        }
-      ]
-    },
-    {
-      "id": "rent-a-car",
-      "h2": "Conviene noleggiare un'auto per le Cinque Terre?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Solo se le Cinque Terre sono una tappa di un viaggio più lungo. L'auto è utile per raggiungere La Spezia dalla Toscana, dagli aeroporti o dai borghi dell'entroterra. Tra i cinque borghi è l'opzione più lenta e stressante che avete."
+          "text": "Perché i borghi guardano l'acqua. Le case colorate, i porticcioli e i vigneti a terrazze sono fatti per essere visti dal mare, e dalla barca li abbracciate tutti e cinque in un solo sguardo, da Riomaggiore a Monterosso."
         },
         {
           "type": "list",
           "items": [
-            "**L'auto ha senso** per un viaggio on the road tra Liguria e Toscana, per ville e agriturismi fuori dai paesi, o per famiglie con molti bagagli.",
-            "**Fate a meno dell'auto** se alloggiate a La Spezia, a Levanto o in uno dei borghi: il treno e il mare coprono tutto.",
-            "**Venite in giornata da Firenze, Pisa o Lucca?** Possiamo organizzare il vostro transfer con aziende locali di fiducia con cui lavoriamo regolarmente. Leggete la nostra guida alle [Cinque Terre dalla Toscana](/guides/cinque-terre-day-trip-from-tuscany)."
+            "**Niente folla a bordo.** A mezzogiorno i carruggi sono pieni; sulla nostra barca ci siete solo voi, il Capitano Marco e Paola.",
+            "**Bagni dove le strade non arrivano.** La prima sosta è di solito la costa selvaggia sotto Monesteroli e Campiglia, poi snorkeling in acque cristalline a Manarola.",
+            "**I vostri ritmi.** Restate di più dove state bene, saltate ciò che non vi interessa e scendete a terra solo se ne avete voglia.",
+            "**Tutto a bordo.** Carburante, bevande (acqua, bibite, birra, vini locali e Prosecco), attrezzatura da snorkeling e teli mare, con pranzo a bordo nelle giornate intere e aperitivo italiano nelle mezze giornate e al tramonto."
           ]
         },
         {
-          "type": "tip",
-          "title": "Il consiglio di Marco",
-          "text": "A luglio e agosto, se proprio dovete andare in auto in un borgo, arrivate prima delle 9. Se non potete, non provateci: parcheggiate a La Spezia o a Levanto e lasciate fare al treno o alla barca."
+          "type": "p",
+          "text": "Le altre soluzioni hanno tutte lo stesso limite: fate la coda con tutti gli altri e vedete la costa dall'interno. In stagione i treni sono spesso molto affollati e gran parte della linea corre in galleria, mentre i traghetti di linea fanno semplicemente tappa nei borghi con orari fissi. Su una barca privata, la costa è il cuore della giornata."
+        }
+      ]
+    },
+    {
+      "id": "other-meeting-points",
+      "h2": "E se non alloggiate a La Spezia?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Allora veniamo noi da voi, o quasi. Oltre a Porto Mirabello, incontriamo gli ospiti a 5 minuti a piedi dal terminal crociere di La Spezia, a Portovenere e a Lerici, e in altri punti su richiesta. Il punto esatto lo concordiamo con voi dopo la prenotazione."
+        },
+        {
+          "type": "p",
+          "text": "Se alloggiate a Portovenere o a Lerici, lasciate l'auto dov'è: d'estate lì parcheggiare è difficile, e possiamo venirvi a prendere dal mare. Portovenere è anzi il nostro punto di partenza più richiesto. Approfondite nella nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour)."
+        },
+        {
+          "type": "p",
+          "text": "Se due posti non bastano per il vostro gruppo, diteci quante auto portate quando richiedete il preventivo e vi suggeriremo la soluzione più comoda."
+        }
+      ]
+    },
+    {
+      "id": "from-tuscany",
+      "h2": "Serve davvero l'auto per una giornata alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Non necessariamente. L'auto è comoda per arrivare a La Spezia durante un viaggio più lungo tra Liguria e Toscana. Tra un borgo e l'altro, invece, è la soluzione più lenta e stressante, e la barca la rende inutile."
+        },
+        {
+          "type": "p",
+          "text": "Venite in giornata da Firenze, Pisa, Lucca o dalla Versilia? Possiamo organizzare il vostro trasferimento con società di transfer locali di fiducia con cui lavoriamo abitualmente. Basta dirci dove alloggiate quando richiedete il preventivo. Tutti i dettagli nella nostra guida alle [Cinque Terre dalla Toscana](/guides/cinque-terre-day-trip-from-tuscany)."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
-          "title": "Mezza giornata in mare, l'auto parcheggiata accanto alla barca",
-          "text": "Quattro ore lungo le Cinque Terre o il Golfo dei Poeti, la mattina, il pomeriggio o la sera, con aperitivo italiano a bordo."
+          "title": "Mezza giornata in mare, l'auto accanto alla barca",
+          "text": "Quattro ore lungo le Cinque Terre o nel Golfo dei Poeti, di mattina, di pomeriggio o di sera, con aperitivo italiano a bordo."
         }
       ]
     }
@@ -257,23 +138,23 @@
   "faq": [
     {
       "q": "È facile parcheggiare alle Cinque Terre?",
-      "a": "D'estate no. I centri dei borghi sono chiusi ai non residenti, e i parcheggi sopra i borghi sono piccoli, con circa 60 posti a Corniglia, e si riempiono presto. In primavera e in autunno è più facile, ma la maggior parte dei visitatori trova comunque più semplice parcheggiare a La Spezia o a Levanto e prendere il treno, che raggiunge tutti e cinque i borghi in pochi minuti."
+      "a": "Non proprio. I centri dei borghi sono chiusi alle auto dei visitatori, e i pochi posti più in alto sono rari, in stagione si riempiono presto e vi lasciano una lunga camminata fino al mare. Gli ospiti di Sea Runner evitano del tutto il problema parcheggiando gratis accanto alla barca a Porto Mirabello, a La Spezia."
     },
     {
-      "q": "Dove si parcheggia spendendo meno per le Cinque Terre?",
-      "a": "La Spezia ha due parcheggi di interscambio, Palaspezia e Piazzale d'Armi, entrambi con navetta per il centro, anche se Piazzale d'Armi è spesso pieno. Anche Levanto ha diversi parcheggi. Le tariffe cambiano ogni stagione, quindi controllate i prezzi aggiornati sulle pagine ufficiali o locali dei parcheggi prima di partire."
+      "q": "Qual è il posto migliore dove parcheggiare per una giornata alle Cinque Terre?",
+      "a": "Porto Mirabello, a La Spezia, se partite con Sea Runner. Due posti auto gratuiti sono accanto alla barca, e da lì raggiungiamo tutti e cinque i borghi via mare, con soste per il bagno e possibilità di scendere a terra. Niente più guida, niente caccia al parcheggio."
     },
     {
       "q": "Si può andare in auto da un borgo all'altro?",
-      "a": "Tecnicamente sì, su strade strette e tortuose, ma è lento e serve un parcheggio a ogni tappa. Il treno collega tutti e cinque i borghi in pochi minuti per tratta, e la barca li mostra dal mare. La maggior parte dei visitatori guida una volta sola, fino a La Spezia o Levanto, e poi lascia l'auto."
+      "a": "Solo su strade strette e tortuose, con la caccia al parcheggio a ogni tappa e i centri chiusi all'arrivo. È lento e faticoso. Da una barca privata vedete tutti e cinque i borghi in un giorno, dal mare, che è la vista per cui sono nati."
     },
     {
-      "q": "C'è un parcheggio vicino alla stazione di La Spezia?",
-      "a": "Sì. Il Park Centro Stazione ha due piani direttamente sotto La Spezia Centrale ed è aperto 24 ore su 24, quindi è la scelta più comoda per il treno verso le Cinque Terre. Lungo il tragitto evitate di entrare nella ZTL del centro: seguite i cartelli del parcheggio invece del percorso più breve."
+      "q": "Se arrivo in auto, meglio il treno o la barca?",
+      "a": "La barca. In stagione i treni sono spesso molto affollati e gran parte della linea corre in galleria, quindi della costa si vede poco. Con Sea Runner parcheggiate accanto alla barca, salite a bordo e passate la giornata tra bagni, snorkeling e i borghi visti dal mare."
     },
     {
-      "q": "Il parcheggio è incluso nei tour Sea Runner?",
-      "a": "Sì. Sea Runner ha due posti auto gratuiti accanto alla barca a Porto Mirabello, a La Spezia, il nostro punto di partenza standard. Diteci quante auto portate quando chiedete il preventivo. Se alloggiate a Portovenere o a Lerici, possiamo invece imbarcarvi lì."
+      "q": "Il parcheggio è compreso nel tour di Sea Runner?",
+      "a": "Sì. Sea Runner dispone di due posti auto gratuiti accanto alla barca a Porto Mirabello, a La Spezia, il nostro punto di partenza standard. Diteci quante auto portate quando richiedete il preventivo. Se alloggiate a Portovenere o a Lerici, possiamo venirvi a prendere lì."
     }
   ],
   "relatedTours": [

@@ -1,16 +1,16 @@
 {
   "slug": "quelle-excursion-bateau-cinque-terre",
   "translationOf": "which-boat-tour-cinque-terre",
-  "category": "Guide pratique",
+  "category": "Préparer son voyage",
   "title": "Quelle excursion en bateau choisir aux Cinque Terre ?",
   "seoTitle": "Quelle excursion en bateau choisir aux Cinque Terre ?",
-  "metaDescription": "Demi-journée, journée, Golfe des Poètes, Portofino, coucher du soleil ou sur mesure ? Bien choisir son bateau privé aux Cinque Terre selon temps et saison.",
-  "excerpt": "Six excursions en bateau privé au départ de La Spezia comparées : durées, horaires, itinéraires, et laquelle convient aux couples, familles, croisiéristes, amis et à chaque saison.",
+  "metaDescription": "Demi-journée, journée, Golfe des Poètes, Portofino, coucher de soleil ou sur mesure ? Choisir son excursion privée selon le temps, le groupe et la saison.",
+  "excerpt": "Six excursions en bateau privé au départ de La Spezia comparées : durées, horaires types, parcours, et laquelle convient aux couples, aux familles, aux croisiéristes, aux amis et à chaque saison.",
   "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "half-day-v2",
   "heroAlt": "Excursion en bateau privé le long de la côte des Cinque Terre, avec un village coloré vu depuis la mer",
-  "quickAnswer": "Tout dépend de votre temps. Avec 4 heures, la Demi-journée (Cinque Terre ou Golfe des Poètes) ; pour les cinq villages et le déjeuner à bord, la journée Cinque Terre de 7 heures ; pour les îles et Lerici, le Golfo dei Poeti ; sinon Portofino (10 heures). Couples : le Coucher du soleil. Le reste : le Sur-mesure.",
+  "quickAnswer": "Choisissez selon votre temps. Avec environ 4 heures, la demi-journée (Cinque Terre ou Golfo dei Poeti) ; pour les cinq villages et le déjeuner à bord, la journée Cinque Terre de 7 heures ; pour les îles et Lerici, le Golfo dei Poeti ; pour la plus longue journée, Portofino. Le coucher de soleil séduit les couples ; le sur-mesure couvre le reste.",
   "keyFacts": [
     {
       "label": "Excursions",
@@ -21,8 +21,8 @@
       "value": "De 3 h 30 à 10 heures"
     },
     {
-      "label": "Passagers",
-      "value": "Jusqu'à 8, votre groupe uniquement"
+      "label": "Invités",
+      "value": "Jusqu'à 8, votre groupe seul"
     },
     {
       "label": "Saison",
@@ -30,136 +30,140 @@
     }
   ],
   "intro": [
-    "La plupart des messages que nous recevons commencent de la même façon : « Quelle excursion nous conseillez-vous ? » Honnêtement, la réponse dépend de trois choses : le temps dont vous disposez, qui vous accompagne et ce que vous avez le plus envie de voir depuis la mer.",
-    "Nous sommes le capitaine Marco et Paola. Ce guide compare nos six excursions, avec leurs horaires et itinéraires habituels, et vous dit laquelle nous conseillerions aux couples, aux familles, aux croisiéristes et aux groupes d'amis, mois par mois."
+    "La plupart des messages que nous recevons commencent de la même façon : « Quelle excursion nous conseillez-vous ? » La réponse honnête dépend de trois choses : le temps dont vous disposez, qui vous accompagne, et ce que vous voulez surtout voir depuis l'eau.",
+    "Nous sommes le capitaine Marco et Paola. Ce guide compare nos six excursions, avec leurs horaires et parcours types, et vous dit laquelle nous suggérerions aux couples, aux familles, aux croisiéristes et aux groupes d'amis, mois par mois."
   ],
   "sections": [
     {
-      "id": "six-excursions-comparees",
-      "h2": "Quelles sont les six excursions en bateau Sea Runner, et comment se comparent-elles ?",
+      "id": "six-tours-compared",
+      "h2": "Quelles sont les six excursions en bateau de Sea Runner, et comment se comparent-elles ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Il y en a six : trois journées complètes, une demi-journée, une sortie au coucher du soleil et une excursion sur mesure. Sea Runner est une société d'excursions en bateau privé basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 passagers maximum : un seul groupe, jamais partagé."
+          "text": "Il y en a six : trois journées complètes, une demi-journée, une sortie au coucher du soleil et une excursion sur mesure. Sea Runner est une entreprise d'excursions en bateau privé basée à La Spezia, tenue par le capitaine Marco et Paola, pour 8 personnes au maximum : un seul groupe, jamais partagé."
+        },
+        {
+          "type": "p",
+          "text": "Quel que soit votre choix, la raison de préférer la mer est la même. Les trains sont souvent très bondés en saison et roulent en grande partie en tunnel, les ferries publics se contentent de s'arrêter dans les villages selon un horaire fixe, et les villages eux-mêmes sont pleins à midi. Depuis un bateau rien qu'à vous, vous voyez les Cinque Terre telles qu'elles ont été bâties pour être vues, depuis l'eau, et vous vous baignez dans des criques inaccessibles par la terre."
         },
         {
           "type": "table",
           "head": [
             "Excursion",
             "Durée",
-            "Horaires habituels",
+            "Horaires types",
             "Idéale pour"
           ],
           "rows": [
             [
               "[Demi-journée](/booking/half-day)",
               "4 heures",
-              "9 h 30–13 h 30, 14 h–18 h ou 17 h–21 h",
+              "9 h 30 – 13 h 30, 14 h – 18 h ou 17 h – 21 h",
               "Peu de temps, la plupart des escales de croisière, jeunes enfants"
             ],
             [
               "[Cinque Terre](/booking/cinque-terre)",
               "7 heures",
-              "10 h–17 h",
+              "10 h – 17 h",
               "Première visite, pour voir les cinq villages"
             ],
             [
               "[Golfo dei Poeti](/booking/golfo-dei-poeti)",
               "7 heures",
-              "10 h–17 h",
+              "10 h – 17 h",
               "Îles, baignade, Lerici et Tellaro"
             ],
             [
               "[Portofino](/booking/portofino)",
               "10 heures",
-              "9 h–19 h",
+              "9 h – 19 h",
               "La plus longue journée : Portofino, San Fruttuoso et les Cinque Terre"
             ],
             [
-              "[Coucher du soleil](/booking/sunset)",
+              "[Coucher de soleil](/booking/sunset)",
               "3 h 30",
-              "17 h 30–21 h",
-              "Couples, célébrations, une soirée après une journée à terre"
+              "17 h 30 – 21 h",
+              "Couples, fêtes, une soirée après une journée à terre"
             ],
             [
-              "[Sur-mesure](/booking/tailored)",
+              "[Sur mesure](/booking/tailored)",
               "Flexible",
-              "Fixés avec vous",
-              "Horaires inhabituels, occasions spéciales, habitués"
+              "Convenus avec vous",
+              "Horaires atypiques, occasions spéciales, habitués"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Tous les horaires sont indicatifs et fixés avec vous, et chaque itinéraire est un parcours type qui peut varier selon la météo et vos envies. Les journées complètes incluent le déjeuner à bord ; la Demi-journée et le Coucher du soleil incluent un apéritif à l'italienne. Boissons, matériel de snorkeling et serviettes sont fournis à chaque sortie."
+          "text": "Tous les horaires sont indicatifs et convenus avec vous, et chaque parcours est un itinéraire type qui peut varier selon la météo et vos envies. Les journées complètes comprennent le déjeuner à bord ; la demi-journée et le coucher de soleil, un apéritif à l'italienne. Boissons, équipement de snorkeling et serviettes sont prévus lors de chaque excursion."
         }
       ]
     },
     {
-      "id": "selon-le-temps",
+      "id": "by-time",
       "h2": "Quelle excursion choisir si vous n'avez que quelques heures ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Prenez la Demi-journée. En 4 heures, vous voyez vraiment une côte, avec une baignade, plutôt que deux au pas de course. Vous choisissez la côte et le créneau : matin, après-midi ou soir."
+          "text": "La demi-journée. En 4 heures, vous découvrez vraiment une portion de côte, avec une baignade, plutôt que deux à la hâte. Vous choisissez la côte et le créneau : le matin, l'après-midi ou en soirée."
         },
         {
           "type": "list",
           "items": [
-            "**Itinéraire Cinque Terre :** Portovenere, Riomaggiore, Manarola pour le snorkeling, puis Vernazza, avec la possibilité de débarquer. Il ne va pas jusqu'à Corniglia ni Monterosso.",
-            "**Itinéraire Golfe des Poètes :** Portovenere, Palmaria pour la baignade et le snorkeling, avec la Grotte Bleue, puis Lerici et Tellaro, le petit village au bord de l'eau."
+            "**Parcours Cinque Terre** : Portovenere, Riomaggiore, Manarola pour le snorkeling, puis Vernazza, avec possibilité de descendre à terre. Il ne va pas jusqu'à Corniglia ni Monterosso.",
+            "**Parcours Golfo dei Poeti** : Portovenere, Palmaria pour la baignade et le snorkeling, avec la Grotte Bleue, puis Lerici et Tellaro, le petit village au bord de l'eau."
           ]
         },
         {
           "type": "p",
-          "text": "Si votre soirée est libre, le Coucher du soleil de 3 h 30 est l'autre option courte, le long des Cinque Terre jusqu'à Manarola ou dans le golfe jusqu'à Lerici. On s'y baigne moins, on y vient pour la lumière ; notre [guide du coucher de soleil](/guides/sunset-boat-tour-la-spezia) explique comment nous le programmons."
+          "text": "Si votre soirée est libre, la sortie de 3 h 30 au coucher du soleil est l'autre option courte, le long des Cinque Terre jusqu'à Manarola ou dans le golfe jusqu'à Lerici. On y vient moins pour la baignade que pour la lumière ; notre [guide du coucher de soleil](/guides/sunset-boat-tour-la-spezia) explique comment nous choisissons l'horaire."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Quatre heures, la côte de votre choix",
-          "text": "Cinque Terre ou Golfe des Poètes, le matin, l'après-midi ou le soir, avec un apéritif à l'italienne à bord. Indiquez-nous votre date et nous vous suggérerons le meilleur créneau."
+          "text": "Cinque Terre ou Golfe des Poètes, le matin, l'après-midi ou en soirée, avec un apéritif à l'italienne à bord. Indiquez-nous votre date et nous vous suggérerons le meilleur créneau."
         }
       ]
     },
     {
-      "id": "selon-votre-groupe",
+      "id": "by-who-you-are",
       "h2": "Quelle excursion pour les couples, les familles, les croisiéristes et les amis ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Chaque type de groupe a tendance à choisir une excursion différente, même si rien de tout cela n'est une règle. Voici ce que nous suggérons généralement quand on nous dit qui sera à bord."
+          "text": "Chaque groupe tend vers une excursion différente, même si rien n'est figé. Voici ce que nous suggérons généralement quand on nous dit qui vient."
         },
         {
           "type": "table",
           "head": [
-            "Vous êtes",
+            "Qui vous êtes",
             "Notre suggestion habituelle",
             "Pourquoi"
           ],
           "rows": [
             [
-              "Un couple",
-              "Coucher du soleil ou Cinque Terre",
+              "Couples",
+              "Coucher de soleil ou Cinque Terre",
               "Un apéritif à deux à l'heure dorée, ou une longue journée avec les cinq villages"
             ],
             [
-              "Une famille avec de jeunes enfants",
+              "Familles avec jeunes enfants",
               "Demi-journée (matin)",
-              "Moins de temps à bord, baignade depuis la plateforme, ombre sous le bimini"
+              "Moins de temps à bord, une baignade depuis la plateforme, de l'ombre sous le bimini"
             ],
             [
-              "Une famille avec des enfants plus grands",
+              "Familles avec enfants plus grands",
               "Golfo dei Poeti",
-              "Plus d'arrêts baignade, des îles et un rythme plus tranquille"
+              "Plus de baignades, des îles et un rythme plus doux"
             ],
             [
-              "Des croisiéristes",
+              "Croisiéristes",
               "Demi-journée, ou Cinque Terre si le navire reste jusqu'au soir",
-              "Point de rendez-vous à 5 minutes à pied du terminal ; retour bien avant l'heure d'embarquement"
+              "Rendez-vous à 5 minutes à pied du terminal de croisière ; retour bien avant l'heure de retour à bord"
             ],
             [
-              "Un groupe d'amis",
+              "Groupes d'amis",
               "Cinque Terre ou Portofino",
               "Une journée entière à partager, avec déjeuner à bord et vins locaux"
             ]
@@ -167,7 +171,7 @@
         },
         {
           "type": "p",
-          "text": "Les croisiéristes doivent indiquer dans leur demande les heures d'arrivée du navire et de retour à bord, et nous suggérons l'excursion adaptée. Le Golfo dei Poeti convient bien aussi, car il reste proche du port ; pour une escale courte ou atypique, le Sur-mesure est la solution. Notre [guide du port de croisière](/guides/la-spezia-cruise-port-cinque-terre) donne tous les détails."
+          "text": "Les croisiéristes indiquent dans leur demande l'heure d'arrivée du navire et l'heure de retour à bord, et nous leur proposons l'excursion qui convient. Le Golfo dei Poeti fonctionne bien aussi, car il reste près du port ; pour une escale courte ou atypique, le sur-mesure est la solution. Notre [guide du port de croisière](/guides/la-spezia-cruise-port-cinque-terre) donne tous les détails."
         },
         {
           "type": "p",
@@ -176,37 +180,37 @@
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Avec de jeunes enfants, choisissez la Demi-journée du matin. La mer est souvent plus calme tôt, et vous êtes rentrés pour le déjeuner et la sieste avant la chaleur de l'après-midi."
+          "text": "Avec de jeunes enfants, choisissez la demi-journée du matin. La mer est souvent plus calme tôt, et vous êtes de retour pour le déjeuner et la sieste avant la chaleur de l'après-midi."
         }
       ]
     },
     {
-      "id": "cinque-terre-ou-golfe",
-      "h2": "Cinque Terre ou Golfe des Poètes : quelle côte choisir ?",
+      "id": "cinque-terre-or-gulf",
+      "h2": "Cinque Terre ou Golfo dei Poeti : quelle côte choisir ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Choisissez les Cinque Terre s'il s'agit de votre première visite ; choisissez le Golfe des Poètes (Golfo dei Poeti) si vous avez déjà vu les villages ou si la baignade compte avant tout. Les deux journées complètes durent environ 7 heures, avec déjeuner à bord."
+          "text": "Choisissez les Cinque Terre pour une première visite ; choisissez le Golfe des Poètes (Golfo dei Poeti) si vous avez déjà vu les villages ou si la baignade est votre priorité. Les deux journées complètes durent environ 7 heures, avec déjeuner à bord."
         },
         {
           "type": "p",
-          "text": "La journée **[Cinque Terre](/booking/cinque-terre)** part de Portovenere et longe la côte sauvage jusqu'à Monesteroli pour une première baignade, puis Riomaggiore, Manarola, Corniglia (le seul village perché au sommet de la falaise), Vernazza et Monterosso, avec la possibilité de débarquer dans ces deux derniers."
+          "text": "La journée **[Cinque Terre](/booking/cinque-terre)** part de Portovenere, longe la côte sauvage jusqu'à Monesteroli pour une première baignade, puis rejoint Riomaggiore, Manarola, Corniglia (le seul village perché au sommet de la falaise), Vernazza et Monterosso, avec possibilité de descendre à terre dans les deux derniers."
         },
         {
           "type": "p",
-          "text": "La journée **[Golfo dei Poeti](/booking/golfo-dei-poeti)** reste dans le golfe qui a envoûté Byron et Shelley : Portovenere, Palmaria, le Tino et le Tinetto, puis San Terenzo, Lerici et Tellaro. C'est l'option la plus douce, avec des distances plus courtes et plus de temps dans l'eau. Notre [guide de Portovenere](/guides/portovenere-boat-tour) décrit les îles une à une."
+          "text": "La journée **[Golfo dei Poeti](/booking/golfo-dei-poeti)** reste dans le golfe qui a enchanté Byron et Shelley : Portovenere, Palmaria, le Tino et le Tinetto, puis San Terenzo, Lerici et Tellaro. C'est le choix le plus doux, avec des distances plus courtes et plus de temps dans l'eau. Notre [guide de Portovenere](/guides/portovenere-boat-tour) décrit les îles une à une."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Les cinq villages depuis la mer",
-          "text": "Environ 7 heures le long des Cinque Terre, avec arrêts baignade, déjeuner à bord et la possibilité de débarquer à Vernazza et Monterosso."
+          "text": "Environ 7 heures le long des Cinque Terre, avec baignades, déjeuner à bord et possibilité de descendre à terre à Vernazza et Monterosso."
         }
       ]
     },
     {
       "id": "portofino",
-      "h2": "La journée à Portofino vaut-elle le coup ?",
+      "h2": "La journée Portofino vaut-elle la peine ?",
       "blocks": [
         {
           "type": "p",
@@ -214,16 +218,16 @@
         },
         {
           "type": "p",
-          "text": "L'itinéraire remonte la côte jusqu'à San Fruttuoso, l'abbaye nichée dans sa baie, pour une baignade et une visite, puis Portofino pour une escale et un tour du village, du snorkeling dans la réserve marine, et les Cinque Terre depuis la mer au retour. Elle convient aux groupes d'amis et aux couples, pour la journée exceptionnelle du voyage."
+          "text": "Le parcours remonte la côte jusqu'à San Fruttuoso, l'abbaye dans sa baie, pour une baignade et une visite, puis Portofino pour un arrêt et la découverte du village, du snorkeling dans la réserve marine, et les Cinque Terre depuis la mer au retour. Elle convient aux groupes d'amis et aux couples, pour une journée unique du voyage."
         },
         {
           "type": "p",
-          "text": "Nous ne la conseillons pas pour une escale de croisière, ni avec de très jeunes enfants. Notre guide [Portofino en bateau depuis La Spezia](/guides/portofino-by-boat-from-la-spezia) la présente en détail."
+          "text": "Nous ne la proposons pas pour une escale de croisière, ni avec de très jeunes enfants. Notre guide de [Portofino en bateau depuis La Spezia](/guides/portofino-by-boat-from-la-spezia) la présente en détail."
         }
       ]
     },
     {
-      "id": "selon-la-saison",
+      "id": "by-season",
       "h2": "Quelle excursion choisir selon la saison ?",
       "blocks": [
         {
@@ -235,62 +239,62 @@
           "head": [
             "Saison",
             "Mer (moyenne)",
-            "Ce que nous suggérons"
+            "Notre suggestion"
           ],
           "rows": [
             [
               "Mars–mai",
               "Environ 14–18 °C",
-              "Les journées complètes pour les paysages ; la baignade pour les courageux. Renseignez-vous sur l'heure du coucher du soleil."
+              "Journées complètes pour les paysages ; baignade pour les courageux. Renseignez-vous sur l'heure du coucher du soleil."
             ],
             [
               "Juin–août",
               "Environ 22–26 °C",
-              "Toutes les excursions ; la Demi-journée du matin pendant les semaines les plus chaudes ; le Coucher du soleil à son horaire habituel, 17 h 30–21 h (juin–juillet)"
+              "Toutes les excursions ; demi-journée du matin pendant les semaines les plus chaudes ; coucher de soleil à son horaire habituel de 17 h 30 – 21 h (juin–juillet)"
             ],
             [
               "Septembre–octobre",
               "Environ 21–24 °C",
-              "Mer chaude, moins de monde, couchers de soleil plus tôt : une belle période pour toutes les excursions"
+              "Mer chaude, moins de monde, couchers de soleil plus précoces : une belle période pour toutes les excursions"
             ],
             [
               "Novembre",
               "Environ 18 °C",
-              "Journées plus courtes et air plus frais ; horaires fixés avec vous"
+              "Journées plus courtes et air plus frais ; horaires convenus avec vous"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "En dehors de juin et juillet, nous fixons l'heure de départ du Coucher du soleil en fonction du coucher réel. Pour une vue mois par mois, lisez [la meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
+          "text": "En dehors de juin et juillet, nous fixons l'heure de départ du coucher de soleil selon l'heure réelle du coucher. Pour une vue mois par mois, lisez [la meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
         },
         {
           "type": "tip",
           "title": "Le conseil de Marco",
-          "text": "Réservez votre journée en bateau au début de votre séjour. Si la météo n'est pas bonne, c'est moi qui décide, et vous pouvez reporter à un autre jour plutôt que de la perdre. Sinon, nous vous remboursons intégralement."
+          "text": "Réservez votre journée en mer tôt dans votre séjour. Si les prévisions ne sont pas bonnes, c'est moi qui décide, et vous pouvez la décaler à un autre jour plutôt que de la perdre. Sinon, nous vous remboursons intégralement."
         }
       ]
     },
     {
-      "id": "sur-mesure",
+      "id": "tailored",
       "h2": "Quand choisir une excursion sur mesure ?",
       "blocks": [
         {
           "type": "p",
-          "text": "Choisissez le [Sur-mesure](/booking/tailored) quand aucune des excursions habituelles ne correspond à vos horaires ou à vos projets. Vous choisissez les destinations, la durée et les activités, et nous construisons la journée autour de vous."
+          "text": "Choisissez le [sur-mesure](/booking/tailored) quand aucune excursion type ne correspond à vos horaires ou à vos projets. Vous choisissez les destinations, la durée et les activités, et nous construisons la journée autour de vous."
         },
         {
           "type": "list",
           "items": [
             "Une escale de croisière courte ou à des horaires inhabituels.",
-            "Une occasion spéciale : une demande en mariage, un anniversaire de mariage, un anniversaire. Consultez notre guide de la [demande en mariage en bateau privé aux Cinque Terre](/guides/private-boat-proposal-cinque-terre).",
-            "Un mélange de côtes, ou une prise en charge à Portovenere ou Lerici à l'heure de votre choix.",
-            "Une deuxième journée avec nous, après avoir découvert l'itinéraire classique."
+            "Une occasion spéciale : une demande en mariage, un anniversaire de mariage, un anniversaire. Lisez notre guide de la [demande en mariage en bateau privé aux Cinque Terre](/guides/private-boat-proposal-cinque-terre).",
+            "Un mélange de littoraux, ou une prise en charge à Portovenere ou à Lerici à l'heure de votre choix.",
+            "Une deuxième journée avec nous, après avoir découvert le parcours classique."
           ]
         },
         {
           "type": "p",
-          "text": "Vous ne savez pas encore si un bateau privé est fait pour vous ? Notre comparatif [bateau privé ou excursion partagée](/guides/private-vs-shared-boat-tour-cinque-terre) et notre guide [bateau, train ou randonnée](/guides/cinque-terre-boat-or-train) peuvent vous aider."
+          "text": "Vous hésitez encore entre un bateau privé et les autres options ? Notre comparatif des [excursions en bateau privé et partagé](/guides/private-vs-shared-boat-tour-cinque-terre) et notre guide [pourquoi la mer vaut mieux que le train](/guides/cinque-terre-boat-or-train) expliquent pourquoi une journée rien qu'à vous sur l'eau est la meilleure façon de découvrir cette côte."
         }
       ]
     }
@@ -298,23 +302,23 @@
   "faq": [
     {
       "q": "Quelle est la meilleure excursion en bateau aux Cinque Terre pour une première visite ?",
-      "a": "Pour une première visite, la journée complète Cinque Terre est la plus complète : environ 7 heures, les cinq villages depuis la mer, des arrêts baignade, le déjeuner à bord et la possibilité de débarquer à Vernazza et Monterosso. Avec moins de temps, la Demi-journée de 4 heures de Sea Runner passe par Riomaggiore, Manarola et Vernazza."
+      "a": "Pour une première visite, la journée complète aux Cinque Terre est la plus complète : environ 7 heures, les cinq villages depuis la mer, des baignades, le déjeuner à bord et la possibilité de descendre à terre à Vernazza et Monterosso. Avec moins de temps, la demi-journée de 4 heures de Sea Runner couvre Riomaggiore, Manarola et Vernazza."
     },
     {
       "q": "Combien de temps dure une excursion en bateau privé aux Cinque Terre ?",
-      "a": "Les excursions de Sea Runner vont d'environ 3 h 30 (Coucher du soleil, 17 h 30–21 h en juin–juillet ; le reste de l'année, le départ est fixé selon le coucher du soleil) et 4 heures (Demi-journée) à 7 heures (Cinque Terre ou Golfo dei Poeti, 10 h–17 h) et 10 heures (Portofino, 9 h–19 h). Les horaires sont indicatifs et fixés avec chaque groupe, et le Sur-mesure a une durée flexible."
+      "a": "Les excursions de Sea Runner vont d'environ 3 h 30 (coucher de soleil, 17 h 30 – 21 h en juin–juillet ; le reste du temps, le départ est fixé selon le coucher du soleil) et 4 heures (demi-journée) à 7 heures (Cinque Terre ou Golfo dei Poeti, 10 h – 17 h) et 10 heures (Portofino, 9 h – 19 h). Les horaires sont indicatifs et convenus avec chaque groupe ; le sur-mesure a une durée flexible."
     },
     {
       "q": "Quelle excursion en bateau choisir pour les croisiéristes à La Spezia ?",
-      "a": "Pour la plupart des escales, la Demi-journée de 4 heures est le choix le plus simple. Si le navire reste jusqu'au soir, la journée complète Cinque Terre convient aussi. Sea Runner accueille les croisiéristes à 5 minutes à pied du terminal, s'organise en fonction de l'heure de retour à bord et les ramène bien avant."
+      "a": "Pour la plupart des escales, la demi-journée de 4 heures est le choix le plus simple. Si le navire reste jusqu'au soir, la journée complète aux Cinque Terre convient aussi. Sea Runner retrouve les croisiéristes à 5 minutes à pied du terminal de croisière, organise la journée selon l'heure de retour à bord et les ramène bien avant."
     },
     {
       "q": "Une demi-journée en bateau suffit-elle pour voir les Cinque Terre ?",
-      "a": "Elle suffit pour bien voir une partie de la côte. L'itinéraire Demi-journée Cinque Terre passe par Portovenere, Riomaggiore, Manarola et Vernazza en 4 heures environ, avec une baignade et un apéritif à bord. Pour voir aussi Corniglia et Monterosso, choisissez la journée complète Cinque Terre de 7 heures."
+      "a": "Elle suffit pour bien voir une partie de la côte. Le parcours demi-journée Cinque Terre passe par Portovenere, Riomaggiore, Manarola et Vernazza en environ 4 heures, avec une baignade et un apéritif à bord. Pour voir aussi Corniglia et Monterosso, choisissez la journée complète aux Cinque Terre de 7 heures."
     },
     {
       "q": "Quelle excursion Sea Runner choisir en couple ?",
-      "a": "Beaucoup de couples choisissent le Coucher du soleil : environ 3 h 30 avec un apéritif à l'italienne et des vins locaux à bord, pendant que la côte se teinte d'ambre et de rose. Pour une journée plus longue, l'excursion Cinque Terre inclut le déjeuner à bord. Toutes les excursions sont privées : vous êtes seuls à bord avec l'équipage."
+      "a": "Beaucoup de couples choisissent le coucher de soleil : environ 3 h 30 avec un apéritif à l'italienne et des vins locaux à bord, pendant que la côte se teinte d'ambre et de rose. Pour une journée plus longue, l'excursion aux Cinque Terre comprend le déjeuner à bord. Chaque excursion est privée : vous êtes seuls à bord avec l'équipage."
     }
   ],
   "relatedTours": [

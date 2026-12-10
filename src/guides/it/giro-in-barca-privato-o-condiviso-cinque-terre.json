@@ -3,89 +3,83 @@
   "translationOf": "private-vs-shared-boat-tour-cinque-terre",
   "category": "Guida pratica",
   "title": "Giro in barca privato o condiviso alle Cinque Terre? Come scegliere",
-  "seoTitle": "Giro in barca privato o condiviso alle Cinque Terre",
-  "metaDescription": "Condiviso, piccolo gruppo o privato? Cosa cambia davvero (soste, bagni, orari, pranzo, chi c'è a bordo) e le domande da fare all'operatore prima di prenotare.",
-  "excerpt": "Traghetto, tour condiviso o barca privata: cosa cambia davvero in mare, quando ciascuno è la scelta giusta e le domande da fare a qualsiasi operatore prima di prenotare.",
-  "readMinutes": 8,
+  "seoTitle": "Giro in barca privato o condiviso alle Cinque Terre?",
+  "metaDescription": "Giro in barca condiviso o privato alle Cinque Terre? Cosa cambia davvero (soste, bagni, ritmo, pranzo, chi c'è a bordo) e cosa chiedere prima di prenotare.",
+  "excerpt": "Giro in barca condiviso o privato alle Cinque Terre: cosa cambia davvero in mare, le domande da fare a qualsiasi operatore e perché per noi il privato vale la pena.",
+  "readMinutes": 7,
   "updated": "2026-12-10",
   "heroImage": "boat-3",
   "heroAlt": "Una barca privata all'ancora in acqua limpida sotto le scogliere delle Cinque Terre, con un solo gruppo a bordo",
-  "quickAnswer": "Un giro in barca condiviso va bene per chi viaggia da solo o in coppia con budget limitato e accetta percorso e orari fissi. Il privato è adatto a gruppi da tre a otto persone, famiglie, crocieristi e occasioni speciali: barca, itinerario e orari sono vostri. Verificate sempre autorizzazioni, numero di ospiti, servizi inclusi e regole per il maltempo.",
+  "quickAnswer": "Scegliete un giro in barca privato se volete le Cinque Terre alle vostre condizioni: solo il vostro gruppo, un percorso su misura, bagni in calette che da terra non si raggiungono e pranzo o aperitivo a bordo. Un tour condiviso vende un posto con orari fissi. Qualunque scegliate, verificate autorizzazioni, numero di ospiti, cosa è compreso e politica meteo.",
   "keyFacts": [
     {
-      "label": "Traghetto di linea",
-      "value": "Fino a circa 400 passeggeri, nessuna fermata a Corniglia"
-    },
-    {
       "label": "Tour condiviso",
-      "value": "Percorso e orari fissi, altri ospiti"
+      "value": "Un posto, percorso fisso, altri ospiti"
     },
     {
       "label": "Tour privato",
-      "value": "Solo il vostro gruppo, itinerario adattato a voi"
+      "value": "Tutta la barca, percorso su misura"
+    },
+    {
+      "label": "Sea Runner",
+      "value": "Fino a 8 ospiti, un solo gruppo"
     },
     {
       "label": "Domanda chiave",
-      "value": "Autorizzato nell'Area Marina Protetta?"
+      "value": "Autorizzati nell'Area Marina Protetta?"
     }
   ],
   "intro": [
-    "Una volta deciso di vedere le Cinque Terre dal mare, la domanda successiva è con chi condividere la barca. La scelta cambia più del prezzo: cambia dove vi fermate, quanto a lungo fate il bagno, quando mangiate e come vivete la giornata.",
-    "Siamo il Capitano Marco e Paola, e organizziamo tour privati, quindi siamo ovviamente di parte. Abbiamo cercato di scrivere una guida equilibrata: per alcuni viaggiatori un tour condiviso o il traghetto di linea sono semplicemente la scelta migliore, e lo diciamo. La lista di domande alla fine vale per qualsiasi operatore, noi compresi."
+    "Una volta capito che le Cinque Terre si vedono meglio dal mare, la domanda successiva è con chi condividere la barca. Questa scelta cambia più di quanto si pensi: dove vi fermate, quanto dura il bagno, quando mangiate e che sapore ha tutta la giornata.",
+    "Siamo il Capitano Marco e Paola, e organizziamo tour privati, quindi abbiamo un'opinione chiara. Abbiamo però mantenuto la lista di controllo qui sotto equa e utilizzabile con qualsiasi operatore, noi compresi. La nostra conclusione, comunque, è semplice: su questa costa, una barca tutta per voi fa la giornata."
   ],
   "sections": [
     {
       "id": "difference",
-      "h2": "Che differenza c'è tra giro in barca condiviso, in piccolo gruppo e privato?",
+      "h2": "Qual è la differenza tra un giro in barca condiviso e uno privato?",
       "blocks": [
         {
           "type": "p",
-          "text": "La differenza sta in chi altro c'è a bordo e in chi decide la giornata. Sul traghetto di linea e nei tour condivisi comprate un posto e seguite un percorso prestabilito; in un tour privato prenotate l'intera barca e l'itinerario si adatta al vostro gruppo."
+          "text": "La differenza è chi altro c'è a bordo e chi decide la giornata. In un tour condiviso acquistate un posto e seguite un percorso prestabilito con altri viaggiatori; in un tour privato prenotate tutta la barca e il percorso si costruisce intorno al vostro gruppo."
         },
         {
           "type": "table",
           "head": [
             "",
-            "Traghetto di linea",
-            "Tour condiviso o in piccolo gruppo",
+            "Tour condiviso o di piccolo gruppo",
             "Tour privato"
           ],
           "rows": [
             [
               "**Chi c'è a bordo**",
-              "Fino a circa 400 passeggeri",
-              "Altri viaggiatori; il numero varia secondo l'operatore",
+              "Altri viaggiatori; il numero varia",
               "Solo il vostro gruppo"
             ],
             [
               "**Percorso e orari**",
-              "Orario fisso; salta gli approdi con mare mosso",
-              "Percorso e programma fissi",
-              "Adattati a voi, al mare e al vento"
+              "Percorso e orari fissi",
+              "Su misura per voi, il mare e il vento"
             ],
             [
               "**Bagno**",
-              "No",
-              "A volte, in soste prestabilite",
-              "Quando e dove preferite, meteo permettendo"
+              "A volte, a soste prestabilite",
+              "Quando e dove vi va, meteo permettendo"
             ],
             [
-              "**Pranzo**",
-              "Per conto vostro a terra",
-              "Varia: spesso una sosta fissa a terra",
-              "Dipende dall'operatore; chiedete"
+              "**Scendere a terra**",
+              "Secondo il programma dell'operatore",
+              "Solo se e dove volete"
             ],
             [
-              "**Prezzo**",
-              "A biglietto",
-              "A persona",
-              "Per l'intera barca"
+              "**Prenotazione**",
+              "A posto",
+              "Tutta la barca"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Il traghetto di linea (Linea 02) va da La Spezia ai borghi passando per Portovenere e impiega più di due ore per arrivare a Monterosso. Non ferma a Corniglia, che non ha un approdo. È un modo bello e panoramico per spostarsi tra i borghi, più che un tour. La nostra guida al [modo migliore per vedere le Cinque Terre](/guides/cinque-terre-boat-or-train) lo confronta nel dettaglio con il treno."
+          "text": "I traghetti di linea non sono affatto tour: fanno semplicemente tappa nei borghi con orari fissi, in stagione sono spesso affollati e non si fermano mai per un bagno. Se volete vivere la costa invece di spostarvi lungo di essa, la vera scelta è tra un tour condiviso e una barca tutta vostra."
         }
       ]
     },
@@ -95,19 +89,20 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Vale la pena quando siete da tre a otto persone, o quando la giornata deve adattarsi a qualcosa di fisso, come l'orario di all-aboard di una nave, bambini piccoli o un'occasione speciale. Per uno o due viaggiatori con un budget ridotto, un tour condiviso o il traghetto sono spesso la scelta sensata."
+          "text": "Sì, per la maggior parte dei viaggiatori che possono permetterselo. È la scelta naturale per famiglie, gruppi di amici, crocieristi con un orario di rientro a bordo e chiunque abbia qualcosa da festeggiare. Per le coppie, una barca privata è uno dei modi più intimi di scoprire la costa: solo voi due, il mare e la Riviera ligure."
         },
         {
           "type": "list",
           "items": [
-            "**Scegliete il condiviso** se viaggiate da soli o in coppia con un budget limitato, vi piace conoscere altri viaggiatori e vi va bene un orario fisso.",
-            "**Scegliete il traghetto** se volete soprattutto spostarvi tra i borghi e vedere la costa dal mare, senza fare il bagno.",
-            "**Scegliete il privato** se siete una famiglia o un gruppo, arrivate in crociera, festeggiate qualcosa, viaggiate con qualcuno che ha bisogno di un ritmo più lento, o semplicemente volete la costa senza estranei."
+            "**I borghi senza folla.** A mezzogiorno i carruggi di Vernazza e Manarola sono pieni; dalla barca li vedete interi, senza nessuno davanti.",
+            "**La vista che conta.** La vista più bella delle Cinque Terre è dal mare, e una barca privata vi permette di restare dove i colori sono più belli.",
+            "**I vostri ritmi.** Una giornata più lenta per gli ospiti più anziani, una più vivace per i ragazzi, una tranquilla per una proposta.",
+            "**Tutta la barca, non un posto.** Il prezzo è per tutta la barca, non a persona, quindi la convenienza cresce con il vostro gruppo."
           ]
         },
         {
           "type": "p",
-          "text": "Poiché una barca privata ha un prezzo per l'intera barca e non a persona, la convenienza aumenta con le dimensioni del gruppo. Chiedete un preventivo per il vostro gruppo e le vostre date, invece di confrontare cifre indicative."
+          "text": "Chiedete un preventivo per il vostro gruppo e le vostre date invece di confrontare cifre di facciata: vedrete cosa comprende davvero la giornata."
         }
       ]
     },
@@ -117,26 +112,26 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Può cambiare programma. Su una barca privata lo skipper può fermarsi più a lungo dove state bene, saltare una sosta che non vi interessa e scegliere il lato riparato di un promontorio quando si alza il vento."
+          "text": "Può cambiare idea. Su una barca privata lo skipper può restare più a lungo dove state bene, saltare una tappa che non vi interessa e scegliere il lato riparato di un promontorio quando si alza il vento."
         },
         {
           "type": "list",
           "items": [
-            "**Soste su richiesta:** più bagni, più foto, o la possibilità di sbarcare in un borgo che volete visitare a piedi.",
-            "**Orari del bagno:** in acqua quando i bambini sono pronti, non quando lo dice l'orario.",
-            "**Un percorso che segue il mare:** nell'Area Marina Protetta le barche possono usare le boe di ormeggio solo con condizioni favorevoli, quindi i buoni skipper organizzano la giornata in base al vento.",
-            "**Il vostro ritmo:** una giornata più tranquilla per gli ospiti più anziani, più vivace per gli adolescenti, raccolta per una proposta di matrimonio."
+            "**Soste su richiesta:** più bagni, più foto, o la possibilità di scendere a terra in un borgo che volete girare a piedi.",
+            "**I tempi del bagno:** in acqua quando i bambini sono pronti, non quando lo dice il programma.",
+            "**Un percorso che segue il mare:** i buoni skipper organizzano la giornata in base al vento, così fate il bagno in acqua calma.",
+            "**Calette che da terra non si raggiungono:** la costa selvaggia di Tramonti sotto Monesteroli, lo snorkeling davanti agli scogli di Manarola."
           ]
         },
         {
           "type": "p",
-          "text": "Sea Runner organizza giri in barca privati a La Spezia, guidata dal Capitano Marco e da Paola, per un massimo di 8 ospiti, con una valutazione di 5.0 su Google da parte di oltre 100 ospiti. Se nessuno dei nostri itinerari standard fa per voi, costruiamo la giornata intorno a voi."
+          "text": "Sea Runner organizza tour privati in barca a La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti, con una valutazione di 5.0 su Google da oltre 100 ospiti. Se nessuno dei nostri percorsi standard fa per voi, costruiamo la giornata su di voi."
         },
         {
           "type": "tourCta",
           "tourId": "custom",
           "title": "La vostra giornata, a modo vostro",
-          "text": "Scegliete destinazioni, durata e ritmo, e il Capitano Marco e Paola costruiranno una giornata privata in mare intorno al vostro gruppo. Chiedete un preventivo gratuito: rispondiamo entro 24 ore."
+          "text": "Scegliete destinazioni, durata e ritmo, e il Capitano Marco e Paola costruiranno su misura una giornata privata in mare per il vostro gruppo. Richiedete un preventivo gratuito: rispondiamo entro 24 ore."
         }
       ]
     },
@@ -146,7 +141,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Cercate una barca comoda per un'intera giornata, non solo una corsa veloce. I dettagli contano soprattutto per le famiglie e gli ospiti più anziani, quindi chiedete prima di prenotare."
+          "text": "Una barca comoda per un'intera giornata, non solo per una corsa veloce. I dettagli contano soprattutto per famiglie e ospiti più anziani, quindi chiedeteli prima di prenotare."
         },
         {
           "type": "table",
@@ -157,15 +152,15 @@
           "rows": [
             [
               "**Ombra**",
-              "Un bimini o un tendalino rende sopportabili i pomeriggi d'estate"
+              "Un bimini o un tendalino rendono facili i pomeriggi d'estate"
             ],
             [
               "**Un bagno a bordo**",
-              "Indispensabile in una giornata intera, soprattutto con i bambini"
+              "Indispensabile in una giornata intera, soprattutto con bambini"
             ],
             [
-              "**Una plancia o una scaletta**",
-              "Per entrare e uscire dall'acqua facilmente"
+              "**Una piattaforma di poppa**",
+              "Per entrare e uscire dall'acqua con facilità"
             ],
             [
               "**Spazio per ospite**",
@@ -173,45 +168,41 @@
             ],
             [
               "**Dotazioni di sicurezza**",
-              "Giubbotti di salvataggio per tutti, anche in taglie per bambini"
+              "Giubbotti di salvataggio per tutti, anche per bambini"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "La nostra barca, Sea Runner II, è un Jeanneau Cap Camarat 9.0 WA con bimini estensibile su tutto il pozzetto di poppa, un bagno con doccia d'acqua dolce e un'ampia plancia da bagno. Potete vederla nella [pagina della barca](/boat)."
+          "text": "La nostra barca, Sea Runner II, è una Jeanneau Cap Camarat 9.0 WA con un bimini estensibile su tutto il ponte di poppa, un bagno con doccia di acqua dolce e un'ampia piattaforma di poppa. Potete vederla nella [pagina della barca](/boat)."
         }
       ]
     },
     {
       "id": "questions-to-ask",
-      "h2": "Quali domande fare prima di prenotare un giro in barca?",
+      "h2": "Quali domande fare prima di prenotare un qualsiasi giro in barca?",
       "blocks": [
         {
           "type": "p",
-          "text": "Fate queste otto domande, chiunque scegliate. Un buon operatore risponde in modo chiaro e per iscritto."
+          "text": "Fatele, con chiunque prenotiate. Un buon operatore risponde in modo chiaro e per iscritto."
         },
         {
           "type": "steps",
           "items": [
-            "**Siete autorizzati a navigare e ormeggiare nell'Area Marina Protetta delle Cinque Terre?** L'accesso e l'ormeggio nelle zone protette richiedono l'autorizzazione dell'ente gestore.",
+            "**Siete autorizzati a navigare e ancorare nell'Area Marina Protetta delle Cinque Terre?**",
             "**Il tour è completamente privato o condivideremo la barca?** \"Piccolo gruppo\" e \"privato\" non sono la stessa cosa.",
             "**Qual è il numero massimo di ospiti a bordo?**",
-            "**Cosa è incluso, esattamente?** Chiedete di pranzo, bevande, attrezzatura da snorkeling, teli e carburante, così non ci sono sorprese.",
-            "**Dov'è il punto d'incontro, e c'è parcheggio?** D'estate i parcheggi nei borghi scarseggiano.",
+            "**Cosa comprende esattamente la giornata?** Pranzo, bevande, attrezzatura da snorkeling, teli mare, carburante.",
+            "**Dov'è il punto d'incontro, e c'è parcheggio?**",
             "**C'è un bagno a bordo, e c'è ombra?**",
             "**Quali lingue parla l'equipaggio?**",
-            "**Cosa succede se il tempo è brutto?** Chiedete se la data viene spostata, se vi rimborsano per intero, o nessuna delle due."
+            "**Cosa succede se il tempo è brutto?** Nuova data, rimborso completo, o nessuno dei due?"
           ]
-        },
-        {
-          "type": "p",
-          "text": "Un altro campanello d'allarme: qualsiasi tour che promette un bagno alla spiaggia di **Guvano**. Lo sbarco lì è vietato, quindi si può solo ammirare dall'acqua."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Chiedete chi sarà davvero il vostro skipper e da quanto tempo naviga su questa costa. Qui l'itinerario migliore della giornata dipende dal saper leggere il mare e il vento quella mattina, e questo viene da anni in acqua, non da una brochure."
+          "text": "Chiedete chi sarà davvero il vostro skipper e da quanto tempo naviga su questa costa. Il percorso migliore della giornata dipende da come si leggono il mare e il vento quella mattina, e questo viene da anni in acqua, non da una brochure."
         }
       ]
     },
@@ -221,55 +212,45 @@
       "blocks": [
         {
           "type": "p",
-          "text": "In breve, così potete confrontare: abbiamo tutte le autorizzazioni ufficiali per navigare e ormeggiare nell'Area Marina Protetta delle Cinque Terre. La barca è privata al 100%, per un massimo di 8 ospiti, e il Capitano Marco e Paola parlano inglese, italiano e francese."
+          "text": "In breve: abbiamo tutte le autorizzazioni ufficiali per navigare e ancorare nell'Area Marina Protetta delle Cinque Terre. La barca è privata al 100%, per un massimo di 8 ospiti, e il Capitano Marco e Paola parlano inglese, italiano e francese."
         },
         {
           "type": "p",
-          "text": "Skipper, hostess, carburante, bevande (acqua, bibite, birra, vini locali e Prosecco), attrezzatura da snorkeling e teli sono sempre compresi, con pranzo a bordo nelle giornate intere e aperitivo italiano nelle mezze giornate e al tramonto. La nostra partenza standard è Porto Mirabello a La Spezia, con due posti auto gratuiti accanto alla barca; incontriamo gli ospiti anche vicino al terminal crociere, a Portovenere, a Lerici o altrove su richiesta."
+          "text": "Skipper, hostess, carburante, bevande (acqua, bibite, birra, vini locali e Prosecco), attrezzatura da snorkeling e teli mare fanno sempre parte della giornata, con pranzo a bordo nelle giornate intere e aperitivo italiano nelle mezze giornate e al tramonto. Vi incontriamo a Porto Mirabello a La Spezia, con due posti auto gratuiti accanto alla barca, a 5 minuti a piedi dal terminal crociere, a Portovenere, a Lerici o altrove su richiesta."
+        },
+        {
+          "type": "p",
+          "text": "Se il meteo non è adatto, il Capitano Marco prende la decisione e spostiamo l'uscita a un'altra data a vostra scelta oppure vi rimborsiamo per intero, senza penali. Le famiglie trovano di più nella nostra guida alle [Cinque Terre con i bambini](/guides/cinque-terre-with-kids)."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Tutti e cinque i borghi, senza nessun altro a bordo",
-          "text": "Circa 7 ore di bagni, snorkeling e pranzo a bordo, con la possibilità di sbarcare a Vernazza e Monterosso. Chiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
-        }
-      ]
-    },
-    {
-      "id": "weather",
-      "h2": "Cosa succede a un giro in barca se il tempo cambia?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Dipende dall'operatore, ed è per questo che conviene chiederlo prima di prenotare. Il traghetto di linea salta gli approdi o cancella le corse con mare mosso, e i tour condivisi hanno regole proprie."
-        },
-        {
-          "type": "p",
-          "text": "Con noi, il Capitano Marco segue con attenzione le previsioni e prende la decisione finale. Se le condizioni non sono quelle giuste, spostiamo il tour a un'altra data che vi va bene oppure vi rimborsiamo per intero, senza penali. Se venite con i bambini, la nostra guida alle [Cinque Terre con i bambini](/guides/cinque-terre-with-kids) vi dà altri consigli per organizzare una giornata in mare in famiglia."
+          "text": "Circa 7 ore tra bagni, snorkeling e pranzo a bordo, con possibilità di scendere a terra a Vernazza e Monterosso. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
         }
       ]
     }
   ],
   "faq": [
     {
+      "q": "Alle Cinque Terre è meglio un giro in barca privato o condiviso?",
+      "a": "Per la maggior parte dei viaggiatori, privato. La barca è vostra, quindi percorso, bagni e ritmo seguono il vostro gruppo invece di un programma fisso, e vedete i borghi dal mare senza folla. I tour privati di Sea Runner accolgono fino a 8 ospiti, con il Capitano Marco e Paola a bordo."
+    },
+    {
       "q": "Quante persone possono partecipare a un giro in barca privato?",
-      "a": "Dipende dalla barca, quindi chiedete sempre all'operatore il numero massimo di ospiti. Su Sea Runner il limite è di 8 ospiti più l'equipaggio, il Capitano Marco e Paola. Il tour è completamente privato che siate in due o in otto, e il prezzo è per l'intera barca, non a persona."
+      "a": "Dipende dalla barca, quindi chiedete sempre. Su Sea Runner il limite è di 8 ospiti più il Capitano Marco e Paola. Il tour è completamente privato che siate in due o in otto, e il prezzo è per tutta la barca, non a persona."
     },
     {
-      "q": "Il pranzo è incluso in un giro in barca privato alle Cinque Terre?",
-      "a": "Dipende dall'operatore, quindi chiedete esattamente cosa è incluso prima di prenotare. Nei tour di una giornata di Sea Runner il pranzo a bordo con specialità liguri è sempre compreso, insieme a bevande come vini locali e Prosecco. Le mezze giornate e i tour al tramonto includono invece un aperitivo italiano a bordo."
+      "q": "Il pranzo è compreso in un giro in barca privato alle Cinque Terre?",
+      "a": "Dipende dall'operatore, quindi chiedetelo prima di prenotare. Nei tour di giornata intera di Sea Runner il pranzo a bordo con specialità liguri fa sempre parte della giornata, con vini locali e Prosecco. Le mezze giornate e i tour al tramonto comprendono invece un aperitivo italiano a bordo."
     },
     {
-      "q": "Si può scegliere l'itinerario in un giro in barca privato?",
-      "a": "Di solito sì, nei limiti del mare e delle regole dell'Area Marina Protetta. In un tour privato lo skipper adatta soste, orari del bagno e la possibilità di sbarcare al vostro gruppo e al vento. Gli itinerari di Sea Runner sono percorsi standard che cambiano in base ai vostri desideri e al meteo."
-    },
-    {
-      "q": "I giri in barca privati sono adatti alle famiglie con bambini piccoli?",
-      "a": "Sì, spesso più dei tour condivisi, perché gli orari seguono i bambini. Verificate che ci siano ombra, un bagno a bordo e giubbotti di salvataggio per bambini. Sea Runner non ha un'età minima, ha giubbotti per bambini, un bimini estensibile sul pozzetto di poppa e un bagno con doccia d'acqua dolce; la mezza giornata è la più adatta ai bambini piccoli."
+      "q": "Alle Cinque Terre un giro in barca è meglio del traghetto?",
+      "a": "Sì, se volete vivere davvero la costa. I traghetti di linea fanno semplicemente tappa nei borghi con orari fissi, sono spesso affollati e non si fermano mai per un bagno. Una barca privata vi porta in calette che da terra non si raggiungono, e vi permette di fare snorkeling e scendere a terra quando volete."
     },
     {
       "q": "Cosa succede a un giro in barca se il mare è mosso?",
-      "a": "Ogni operatore ha le sue regole, quindi chiedete prima di prenotare. Il traghetto di linea salta gli approdi o cancella le corse con mare mosso. Con Sea Runner, il Capitano Marco prende la decisione finale sulla sicurezza, e se le condizioni non sono quelle giuste potete spostare il tour a un'altra data o ricevere un rimborso totale, senza penali."
+      "a": "Ogni operatore ha la sua politica, quindi chiedetela prima di prenotare. Con Sea Runner, il Capitano Marco controlla le previsioni e prende la decisione finale sulla sicurezza. Se le condizioni non sono adatte, potete spostare l'uscita a un'altra data o ricevere un rimborso completo, senza penali."
     }
   ],
   "relatedTours": [

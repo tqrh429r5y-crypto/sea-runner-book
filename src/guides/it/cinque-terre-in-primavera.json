@@ -3,14 +3,14 @@
   "translationOf": "cinque-terre-in-spring",
   "category": "Guida stagionale",
   "title": "Cinque Terre in primavera: marzo, aprile, maggio e Pasqua",
-  "seoTitle": "Cinque Terre ad aprile, maggio e a Pasqua",
-  "metaDescription": "Cinque Terre ad aprile, maggio o a Pasqua: meteo, temperatura del mare, ponti affollati, sentieri aperti, traghetti e giornate in barca, con cosa portare.",
-  "excerpt": "Marzo, aprile e maggio alle Cinque Terre: meteo, mare, Pasqua e ponti affollati, sentieri, traghetti e com'è davvero una giornata in barca privata in primavera.",
-  "readMinutes": 8,
+  "seoTitle": "Cinque Terre in primavera: aprile, maggio e Pasqua",
+  "metaDescription": "Cinque Terre ad aprile, a maggio o a Pasqua: meteo, temperatura del mare, ponti affollati e perché la barca privata è il modo più sereno di vivere la costa.",
+  "excerpt": "Marzo, aprile e maggio alle Cinque Terre: meteo, mare, Pasqua e ponti affollati, e com'è davvero una giornata di primavera su una barca privata.",
+  "readMinutes": 7,
   "updated": "2026-12-10",
   "heroImage": "cinque-terre",
-  "heroAlt": "Cinque Terre in primavera: un borgo colorato sopra un mare blu e calmo in una limpida giornata d'aprile, visto da una barca privata",
-  "quickAnswer": "La primavera è un bel periodo per le Cinque Terre: giornate miti di circa 15–22 °C, terrazze verdi e treni, traghetti e barche a pieno servizio da fine marzo. Il mare è fresco, circa 14–18 °C: fino a fine maggio il bagno è per i coraggiosi. Occhio a Pasqua (28 marzo 2027), 25 aprile e 1° maggio.",
+  "heroAlt": "Cinque Terre in primavera: un borgo colorato sopra un mare blu e calmo in una limpida giornata di aprile, visto da una barca privata",
+  "quickAnswer": "La primavera è un periodo splendido per le Cinque Terre: giornate miti di circa 15–22 °C, terrazze verdi e aria limpida. Nei ponti festivi c'è folla, quindi il modo più sereno di vedere la costa è una giornata in barca privata, possibile da marzo. Il mare è fresco, circa 14–18 °C: bagno solo per i coraggiosi.",
   "keyFacts": [
     {
       "label": "Pasqua 2027",
@@ -30,8 +30,8 @@
     }
   ],
   "intro": [
-    "In primavera le Cinque Terre si risvegliano. I treni si riempiono, i traghetti tornano all'orario completo, i ristoranti riaprono dopo l'inverno e le terrazze sopra i borghi diventano verdi.",
-    "Siamo il Capitano Marco e Paola, e la primavera è l'inizio della nostra stagione in barca. Questa guida approfondisce marzo, aprile e maggio: meteo e mare, i ponti di cui tenere conto, cosa è aperto e com'è davvero una giornata in mare in primavera. Per tutto l'anno a colpo d'occhio, leggete la nostra [guida mese per mese al periodo migliore per andarci](/guides/best-time-to-visit-cinque-terre)."
+    "La primavera è quando le Cinque Terre si risvegliano. I ristoranti riaprono dopo l'inverno, le terrazze sopra i borghi si fanno verdi e la luce sull'acqua è al massimo della limpidezza.",
+    "Siamo il Capitano Marco e Paola, e la primavera è l'inizio della nostra stagione in barca. Questa guida copre marzo, aprile e maggio: il meteo e il mare, i ponti da mettere in conto e com'è davvero una giornata di primavera in mare con noi. Per tutto l'anno a colpo d'occhio, leggete la nostra [guida mese per mese al periodo migliore](/guides/best-time-to-visit-cinque-terre)."
   ],
   "sections": [
     {
@@ -40,13 +40,13 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Mite e variabile, con temperature che salgono in fretta da marzo a maggio. In una giornata grigia marzo sembra ancora fine inverno, aprile porta il vero sole primaverile e a maggio si pranza in maglietta."
+          "text": "Mite e variabile, con un rapido aumento delle temperature da marzo a maggio. Nelle giornate grigie marzo sembra ancora fine inverno, aprile porta il vero sole di primavera e a maggio fa abbastanza caldo da pranzare sul ponte in maglietta."
         },
         {
           "type": "table",
           "head": [
             "Mese",
-            "Aria (minima–massima media)",
+            "Aria (min–max medie)",
             "Mare (media)",
             "Tramonto, fine mese"
           ],
@@ -73,11 +73,11 @@
         },
         {
           "type": "p",
-          "text": "Le temperature dell'aria sono medie di lungo periodo per La Spezia; quelle del mare sono medie NOAA 2011–2025. Le piogge sono moderate: circa 105 mm in 7 giorni di pioggia a marzo, 70 mm ad aprile e 85 mm a maggio."
+          "text": "Le temperature dell'aria sono medie di lungo periodo per La Spezia; quelle del mare sono medie NOAA 2011–2025. La pioggia è moderata: circa 105 mm in 7 giorni di pioggia a marzo, 70 mm ad aprile e 85 mm a maggio."
         },
         {
           "type": "p",
-          "text": "Una data conta per l'organizzazione. Nel 2027 si passa all'ora legale il **28 marzo**, lo stesso giorno della domenica di Pasqua, quindi le serate guadagnano all'improvviso un'ora di luce. Da quel momento c'è luce ben oltre le 19:30."
+          "text": "Nel 2027 l'ora legale scatta il **28 marzo**, lo stesso giorno di Pasqua, e le serate guadagnano all'improvviso un'ora di luce."
         }
       ]
     },
@@ -87,7 +87,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sì. Sono i giorni più affollati della primavera, quando gli italiani vanno al mare. Ad aprile 2025 la stampa locale ha parlato di un «muro di turisti» in attesa sui binari dei treni per i borghi."
+          "text": "Sì. Sono i giorni più affollati della primavera, quando gli italiani vanno al mare. I treni sono pieni, i carruggi si riempiono già a metà mattina e anche i sentieri tra i borghi si affollano."
         },
         {
           "type": "list",
@@ -95,138 +95,78 @@
             "**Domenica di Pasqua, 28 marzo 2027**, e **Pasquetta, 29 marzo**: il primo grande weekend dell'anno, e nel 2027 arriva presto.",
             "**25 aprile (Festa della Liberazione)**: nel 2027 cade di domenica.",
             "**1° maggio (Festa dei Lavoratori)**: nel 2027 cade di sabato.",
-            "**Metà maggio**: la Sagra del Limone di Monterosso, che si tiene dal 1967 (16–17 maggio nel 2026)."
+            "**Metà maggio**: la Sagra del Limone di Monterosso, che si tiene dal 1967."
           ]
         },
         {
           "type": "p",
-          "text": "Poiché nel 2027 il 25 aprile e il 1° maggio cadono nel fine settimana, non ci sono ponti lunghi. Aspettatevi due weekend molto affollati, invece di quattro giorni di folla."
+          "text": "Poiché nel 2027 il 25 aprile e il 1° maggio cadono nel weekend, non ci sono lunghi ponti: aspettatevi due weekend molto affollati invece di quattro giorni di folla. Il periodo più tranquillo della primavera è **la fine di aprile**, tra una festa e l'altra."
         },
         {
           "type": "p",
-          "text": "Nei giorni di punta primaverili il Parco Nazionale ha reso il sentiero Vernazza–Monterosso **a senso unico, Monterosso → Vernazza, dalle 09:00 alle 14:00**. La regola è stata applicata ogni anno dal 2023, quindi controllate gli avvisi del Parco prima di partire."
-        },
-        {
-          "type": "p",
-          "text": "Il periodo più tranquillo della primavera è **la seconda metà di aprile**, tra un ponte e l'altro. La nostra guida alle [Cinque Terre senza folla](/guides/cinque-terre-without-crowds) offre altri modi per evitare le ore di punta."
+          "text": "In quei giorni affollati il mare è il lato calmo delle Cinque Terre. Da una barca privata vedete tutti e cinque i borghi interi, senza code né folla, e scendete a terra solo se e dove volete. La nostra guida alle [Cinque Terre senza folla](/guides/cinque-terre-without-crowds) spiega perché."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Se le vostre date sono flessibili, un giorno feriale vicino al ponte è altrettanto bello e molto più tranquillo, nei borghi e in mare. Indicateci entrambe le opzioni quando chiedete il preventivo e vi diremo quale sembra migliore per il mare."
-        }
-      ]
-    },
-    {
-      "id": "whats-open",
-      "h2": "Cosa è aperto alle Cinque Terre a marzo, aprile e maggio?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Quasi tutto, entro fine marzo. I servizi ripartono nel corso del mese, e a Pasqua la maggior parte è attiva."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Servizio",
-            "Date primavera 2026 (verificate per il 2027)",
-            "Cosa significa per voi"
-          ],
-          "rows": [
-            [
-              "Traghetto di linea, Linea 02",
-              "Servizio ridotto dal 1° marzo; servizio completo dal 28 marzo",
-              "Battelli tra i borghi, tranne Corniglia, che non ha approdo"
-            ],
-            [
-              "Treni Cinque Terre Express",
-              "Dal 14 marzo",
-              "Treni aggiuntivi circa ogni 30 minuti, Levanto–La Spezia"
-            ],
-            [
-              "Via dell'Amore (Riomaggiore–Manarola)",
-              "Orario invernale 09:00–18:00 fino al 28 marzo 2027",
-              "Solo a senso unico, con fascia oraria prenotata"
-            ],
-            [
-              "Ristoranti e negozi",
-              "Molti riaprono a marzo",
-              "Più scelta da Pasqua in poi"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Quando abbiamo scritto questa guida gli orari 2027 non erano ancora pubblicati, quindi prima di partire controllate il [calendario di servizio della Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) e il [Parco Nazionale delle Cinque Terre](https://www.parconazionale5terre.it). Con mare mosso il traghetto salta gli approdi o cancella le corse, con aggiornamenti ogni giorno dalle 08:00."
-        }
-      ]
-    },
-    {
-      "id": "hiking-in-spring",
-      "h2": "La primavera è un buon periodo per il trekking alle Cinque Terre?",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Sì, è la stagione di chi cammina. Da metà aprile le giornate sono calde senza il caldo estivo, le viti sulle terrazze mettono le foglie e i sentieri sono verdi."
-        },
-        {
-          "type": "p",
-          "text": "Lo stato dei sentieri cambia, quindi controllate prima di partire. A fine 2026:"
-        },
-        {
-          "type": "list",
-          "items": [
-            "**Vernazza–Monterosso**: aperto, circa 2 ore (a senso unico nei giorni di punta, come sopra).",
-            "**Corniglia–Vernazza**: di nuovo aperto dopo una chiusura a settembre 2026, circa 1 ora e 30.",
-            "**Via dell'Amore**: aperta a senso unico, Riomaggiore → Manarola, con fascia oraria prenotata venduta con la Cinque Terre Card.",
-            "**Manarola–Corniglia**: chiuso per frane."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "In primavera il tempo può cambiare in fretta. Un'allerta meteo arancione o rossa chiude **tutti** i sentieri, e la Via dell'Amore chiude anche con allerta gialla. Dal 2019 sui sentieri sono vietate infradito e altre calzature aperte o con suola liscia, con multe per chi le indossa."
+          "text": "Se le vostre date sono flessibili, un giorno feriale accanto alla festa è altrettanto bello e molto più tranquillo. Indicateci entrambe le opzioni quando richiedete il preventivo e vi diremo quale si presenta meglio per il mare."
         }
       ]
     },
     {
       "id": "spring-boat-day",
-      "h2": "I giri in barca alle Cinque Terre si fanno anche in primavera?",
+      "h2": "In primavera si fanno giri in barca alle Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Sì. La nostra stagione va da **marzo a novembre**, quindi la primavera ne fa pienamente parte. Sea Runner organizza giri in barca privati da La Spezia, guidata dal Capitano Marco e da Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei."
+          "text": "Sì. La nostra stagione va da **marzo a novembre**, quindi la primavera ne fa pienamente parte. Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei."
         },
         {
           "type": "p",
-          "text": "Una giornata in barca in primavera è diversa da una d'estate. La costa è verde invece che bruciata dal sole, la luce è limpida e il mare è tranquillo: meno barche all'ancora, più spazio nelle calette. L'acqua però è fresca, quindi ad aprile la maggior parte degli ospiti si gode la costa dal ponte e rimanda il bagno a fine maggio."
+          "text": "Una giornata in barca in primavera ha un sapore diverso da una d'estate. La costa è verde invece che bruciata dal sole, l'aria è limpida e il mare tranquillo: meno barche all'ancora, più spazio nelle calette. L'acqua è fresca, quindi ad aprile la maggior parte degli ospiti si gode la costa dal ponte e rimanda il bagno a fine maggio."
         },
         {
           "type": "list",
           "items": [
-            "**Comfort**: il bimini estensibile fa ombra su tutto il pozzetto di poppa, e a bordo c'è un bagno con doccia d'acqua dolce per chi sfida il mare.",
-            "**Pranzo**: nella [giornata intera alle Cinque Terre](/booking/cinque-terre), un pranzo italiano a bordo con vini locali; la sosta pranzo è a Vernazza, con la possibilità di sbarcare.",
-            "**Meteo**: il Capitano Marco segue con molta attenzione le previsioni e prende la decisione finale. Se le condizioni non sono quelle giuste, spostiamo il tour a un'altra data o vi rimborsiamo per intero."
+            "**Comfort**: il bimini estensibile copre tutto il ponte di poppa, e a bordo c'è un bagno con doccia di acqua dolce per chi sfida il mare.",
+            "**Pranzo**: nella [giornata intera alle Cinque Terre](/booking/cinque-terre), pranzo italiano a bordo con vini locali; la sosta per il pranzo è a Vernazza, con possibilità di scendere a terra.",
+            "**Punti d'incontro**: Porto Mirabello a La Spezia, con due posti auto gratuiti accanto alla barca, a 5 minuti a piedi dal terminal crociere, Portovenere o Lerici.",
+            "**Meteo**: il Capitano Marco controlla le previsioni con grande attenzione e prende la decisione finale. Se le condizioni non sono giuste, spostiamo l'uscita a un'altra data o vi rimborsiamo per intero."
           ]
-        },
-        {
-          "type": "p",
-          "text": "Gli orari sono indicativi e concordati con voi. Abbiamo tutte le autorizzazioni ufficiali per navigare e ormeggiare nell'Area Marina Protetta delle Cinque Terre."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "Una giornata in mare in primavera",
-          "text": "Tutti e cinque i borghi dal mare in circa 7 ore, con pranzo a bordo e la possibilità di sbarcare. Diteci le vostre date di primavera: Marco e Paola rispondono entro 24 ore, e per chiedere non serve pagare nulla."
+          "title": "Una giornata di primavera in mare",
+          "text": "Tutti e cinque i borghi dal mare in circa 7 ore, con pranzo a bordo e possibilità di scendere a terra. Diteci le vostre date di primavera: Marco e Paola rispondono entro 24 ore, nessun pagamento per chiedere."
+        }
+      ]
+    },
+    {
+      "id": "why-the-sea-in-spring",
+      "h2": "Perché vedere le Cinque Terre dal mare in primavera?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Perché in primavera la vista dall'acqua dà il meglio di sé. Le terrazze sopra i borghi sono di un verde fresco, l'aria è limpida dopo l'inverno e le case colorate risaltano nette contro le colline."
+        },
+        {
+          "type": "p",
+          "text": "Da terra, molto di questo resta nascosto: i treni corrono in gran parte in galleria e nei weekend di primavera sono spesso molto affollati, e i traghetti di linea fanno semplicemente tappa nei borghi con orari fissi. Da una barca privata la costa si svela tutta insieme, dalle scogliere selvagge sotto Monesteroli fino a Monterosso, con i vostri ritmi."
+        },
+        {
+          "type": "p",
+          "text": "La primavera è anche il momento giusto per percorrere un breve tratto di sentiero un altro giorno, nell'aria fresca. Nella giornata in barca, terrazze e sentieri li vedete dal basso, come pochi escursionisti li hanno mai visti."
         }
       ]
     },
     {
       "id": "april-or-may",
-      "h2": "Meglio le Cinque Terre ad aprile o a maggio?",
+      "h2": "Meglio aprile o maggio per le Cinque Terre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Maggio, se volete fare il bagno e stare fuori la sera; aprile, se preferite borghi più tranquilli e camminate più fresche."
+          "text": "Maggio, se volete fare il bagno e stare fuori la sera; aprile, se preferite borghi più tranquilli e giornate più fresche."
         },
         {
           "type": "table",
@@ -238,13 +178,13 @@
           "rows": [
             [
               "Ideale per",
-              "Trekking, giorni feriali più tranquilli",
+              "Giorni feriali più tranquilli, aria limpida",
               "Serate lunghe, primi bagni"
             ],
             [
               "Mare",
-              "Circa 15 °C: freddo per quasi tutti",
-              "Circa 18 °C: i più appassionati entrano in acqua"
+              "Circa 15 °C: freddo per i più",
+              "Circa 18 °C: gli appassionati si tuffano"
             ],
             [
               "Folla",
@@ -260,18 +200,18 @@
         },
         {
           "type": "p",
-          "text": "Se avete solo parte della giornata, in primavera funziona bene un [tour di mezza giornata](/booking/half-day): ad aprile la fascia del pomeriggio prende le ore più calde, e a fine maggio quella serale finisce vicino al tramonto. La nostra guida ai [giri in barca al tramonto](/guides/sunset-boat-tour-la-spezia) spiega come cambiano gli orari nel corso della stagione."
+          "text": "Se avete solo parte della giornata, in primavera un [tour di mezza giornata](/booking/half-day) è perfetto: ad aprile la fascia pomeridiana prende le ore più calde, e a fine maggio la fascia serale termina vicino al tramonto. La nostra guida ai [giri in barca al tramonto](/guides/sunset-boat-tour-la-spezia) spiega come cambiano gli orari nel corso della stagione."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "Ad aprile, se potete, scegliete la fascia del pomeriggio: a quell'ora il sole ha scaldato l'aria. Da metà maggio, portate il costume. In una giornata ferma e assolata l'acqua invita, e dopo c'è la doccia d'acqua dolce a bordo."
+          "text": "Ad aprile, se potete, scegliete la fascia pomeridiana: a quell'ora il sole ha già scaldato l'aria. Da metà maggio mettete in borsa il costume. In una giornata ferma e soleggiata l'acqua è invitante, e dopo c'è la doccia di acqua dolce a bordo."
         },
         {
           "type": "tourCta",
           "tourId": "half-day-choice",
           "title": "Mezza giornata in primavera",
-          "text": "Quattro ore in mare, Cinque Terre o Golfo dei Poeti, con aperitivo italiano a bordo. Scegliete la fascia del mattino, del pomeriggio o della sera in base al meteo."
+          "text": "Quattro ore in mare, alle Cinque Terre o nel Golfo dei Poeti, con aperitivo italiano a bordo. Scegliete la fascia di mattina, di pomeriggio o di sera in base al meteo."
         }
       ]
     },
@@ -281,21 +221,21 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Vestiti a strati. Una giornata di primavera può iniziare a 12 °C e arrivare a 20 °C all'ora di pranzo, e in acqua, con la barca in movimento, sembra sempre più fresco."
+          "text": "Strati. Una giornata di primavera può iniziare a 12 °C e arrivare a 20 °C all'ora di pranzo, e in mare, con la barca in movimento, si sente sempre più fresco."
         },
         {
           "type": "list",
           "items": [
             "**Una giacca antivento** o un pile, per la barca e per la sera.",
-            "**Scarpe da trekking con una buona suola**: le infradito sono vietate sui sentieri.",
-            "**Un ombrello pieghevole o un guscio impermeabile**, soprattutto a marzo e aprile.",
-            "**Occhiali da sole e crema solare**: il sole primaverile sull'acqua è più forte di quanto sembri.",
-            "**Un costume**, da maggio, se siete tentati. Attrezzatura da snorkeling e teli sono a bordo."
+            "**Scarpe comode con una buona suola** per i carruggi.",
+            "**Un ombrello pieghevole o una giacca antipioggia**, soprattutto a marzo e aprile.",
+            "**Occhiali da sole e crema solare**: il sole di primavera sull'acqua è più forte di quanto sembri.",
+            "**Un costume**, da maggio, se vi viene voglia. Attrezzatura da snorkeling e teli mare sono a bordo."
           ]
         },
         {
           "type": "p",
-          "text": "Tornate più avanti nell'anno? La nostra guida alle [Cinque Terre a ottobre](/guides/cinque-terre-in-october) racconta la stagione della vendemmia, e [il modo migliore per vedere le Cinque Terre](/guides/cinque-terre-boat-or-train) mette a confronto treno, traghetto, sentieri e barca."
+          "text": "Tornate più avanti nell'anno? La nostra guida alle [Cinque Terre a ottobre](/guides/cinque-terre-in-october) racconta il periodo della vendemmia."
         }
       ]
     }
@@ -303,23 +243,23 @@
   "faq": [
     {
       "q": "Aprile è un buon periodo per visitare le Cinque Terre?",
-      "a": "Sì, soprattutto per camminare. Ad aprile le giornate sono miti, circa 11–19 °C, treni e traghetti sono a pieno servizio e le terrazze sono verdi. Il mare è ancora fresco, circa 15 °C. C'è folla intorno a Pasqua e al 25 aprile, ma la seconda metà del mese, tra un ponte e l'altro, è uno dei periodi più tranquilli della stagione."
+      "a": "Sì. Ad aprile le giornate sono miti, circa 11–19 °C, le terrazze sono verdi e l'aria è limpida. C'è folla intorno a Pasqua e al 25 aprile, ma la seconda metà del mese è uno dei periodi più tranquilli della stagione. Il mare è ancora fresco, circa 15 °C, quindi la giornata in barca è più per i panorami che per il bagno."
     },
     {
       "q": "Si può fare il bagno alle Cinque Terre a maggio?",
-      "a": "Chi è appassionato sì. A maggio il mare ha una media di circa 18 °C e si scalda verso fine mese, quindi un bagno veloce in una giornata di sole è realistico. La maggior parte dei visitatori lo trova piacevole solo da giugno, quando il mare arriva a circa 22,5 °C. A marzo e aprile è sui 14–15 °C."
+      "a": "I nuotatori appassionati sì. A maggio il mare è in media intorno ai 18 °C e si scalda verso fine mese, quindi un tuffo veloce in una giornata di sole è realistico. Da una barca privata è facile: vi tuffate dalla piattaforma e vi sciacquate sotto la doccia di acqua dolce a bordo."
     },
     {
       "q": "Come sono le Cinque Terre a Pasqua?",
-      "a": "Affollate. Pasqua e Pasquetta portano la prima grande folla dell'anno, con treni pieni e vicoli dei borghi gremiti. Nel 2027 Pasqua arriva presto, il 28 marzo, che è anche il giorno del passaggio all'ora legale. Partite presto, evitate i borghi a metà giornata e controllate se il Parco ha reso i sentieri a senso unico."
+      "a": "Affollate. Pasqua e Pasquetta portano la prima grande folla dell'anno, con treni e carruggi pieni. Nel 2027 Pasqua cade presto, il 28 marzo. Una barca privata è il modo sereno di vedere la costa quel weekend: tutti e cinque i borghi dal mare, con solo il vostro gruppo a bordo."
     },
     {
       "q": "Marzo è troppo presto per visitare le Cinque Terre?",
-      "a": "No, se cercate borghi tranquilli. Marzo ha una media di circa 8–15 °C e alcuni servizi ripartono nel corso del mese: nel 2026 il traghetto ridotto è partito il 1° marzo, il Cinque Terre Express il 14 marzo e il servizio completo dei traghetti il 28 marzo. I giri in barca privati con Sea Runner iniziano a marzo, meteo permettendo."
+      "a": "No, se cercate borghi tranquilli. A marzo le temperature medie sono di circa 8–15 °C, i ristoranti riaprono nel corso del mese e la costa è verde. I tour privati in barca di Sea Runner partono a marzo, meteo permettendo, e il Capitano Marco sposta l'uscita o vi rimborsa per intero se il mare non è adatto."
     },
     {
-      "q": "In primavera ci sono traghetti e giri in barca alle Cinque Terre?",
-      "a": "Sì. Nel 2026 il traghetto di linea ha fatto servizio ridotto dal 1° marzo e completo dal 28 marzo, senza fermare a Corniglia, che non ha approdo. I giri in barca privati di Sea Runner si fanno da marzo a novembre. Con mare mosso i traghetti saltano gli approdi, e il Capitano Marco sposta o rimborsa i tour privati."
+      "q": "In primavera è meglio la barca o il treno per le Cinque Terre?",
+      "a": "La barca. Nei weekend e nei ponti di primavera i treni sono spesso molto affollati e gran parte della linea corre in galleria. Da una barca privata vedete tutta la costa nei colori freschi della primavera, vi fermate dove volete e, se vi va, scendete a terra a Vernazza e Monterosso."
     }
   ],
   "relatedTours": [

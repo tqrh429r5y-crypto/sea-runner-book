@@ -4,25 +4,25 @@
   "category": "Guida stagionale",
   "title": "Cinque Terre a ottobre: vendemmia, mare caldo e borghi tranquilli",
   "seoTitle": "Cinque Terre a ottobre (e a novembre)",
-  "metaDescription": "Cinque Terre a ottobre e novembre: meteo, temperatura del mare, vendemmia e Sciacchetrà, orari del tramonto, traghetti a fine stagione e giornate in barca.",
-  "excerpt": "Ottobre e inizio novembre alle Cinque Terre: un mare ancora abbastanza caldo per il bagno, la vendemmia, borghi più tranquilli, tramonti anticipati e le ultime settimane della stagione in barca.",
+  "metaDescription": "Cinque Terre a ottobre e novembre: meteo, temperatura del mare, vendemmia e Sciacchetrà, tramonti anticipati e perché l'autunno è perfetto per la barca.",
+  "excerpt": "Ottobre e inizio novembre alle Cinque Terre: un mare ancora abbastanza caldo per il bagno, la vendemmia, borghi più tranquilli, tramonti anticipati e le ultime settimane della nostra stagione in barca.",
   "readMinutes": 8,
   "updated": "2026-12-10",
   "heroImage": "drone-poster",
-  "heroAlt": "Cinque Terre a ottobre: la costa e un mare calmo nella luce morbida d'autunno, visti dall'alto sull'acqua",
-  "quickAnswer": "Ottobre è uno dei mesi più belli per le Cinque Terre. Le giornate sono miti, circa 14–21 °C, il mare è ancora sui 21 °C per un bagno nei giorni calmi, la vendemmia è in corso e dopo metà mese i borghi si svuotano. Le piogge diventano più frequenti, e a fine ottobre il sole tramonta prima delle 18:30.",
+  "heroAlt": "Cinque Terre a ottobre: la costa e un mare calmo nella luce morbida dell'autunno, vista dall'alto sopra l'acqua",
+  "quickAnswer": "Ottobre è uno dei mesi più belli per le Cinque Terre. Le giornate sono miti, circa 14–21 °C, il mare è ancora sui 21 °C per un bagno nelle giornate calme e la vendemmia è in corso. Soprattutto, è perfetto per una giornata in barca privata: meno barche, luce dorata e tramonto prima di cena.",
   "keyFacts": [
     {
       "label": "Temperatura del mare",
       "value": "Circa 21 °C a ottobre"
     },
     {
-      "label": "Ritorno all'ora solare (2027)",
+      "label": "Torna l'ora solare (2027)",
       "value": "Domenica 31 ottobre"
     },
     {
-      "label": "Fine del servizio traghetti completo",
-      "value": "1° novembre (2026)"
+      "label": "Vendemmia",
+      "value": "Settembre e ottobre"
     },
     {
       "label": "Stagione Sea Runner",
@@ -30,8 +30,8 @@
     }
   ],
   "intro": [
-    "Ottobre ripaga chi arriva a fine stagione. La folla estiva è tornata a casa, il mare conserva il calore di agosto e sulle terrazze ripide è tempo di vendemmia. A fine mese la luce si fa dorata presto e la sera i borghi tornano tranquilli.",
-    "Siamo il Capitano Marco e Paola, e ottobre fa parte della nostra stagione in barca, che dura fino a novembre. Questa guida approfondisce ottobre e inizio novembre: meteo e mare, la vendemmia e lo Sciacchetrà, cosa è ancora attivo e come sfruttare al meglio le giornate più corte. Per tutto l'anno a colpo d'occhio, leggete la nostra [guida mese per mese al periodo migliore per andarci](/guides/best-time-to-visit-cinque-terre)."
+    "Ottobre premia chi arriva a fine stagione. La folla estiva è tornata a casa, il mare conserva ancora il calore di agosto e sulle terrazze ripide è tempo di vendemmia. Verso fine mese la luce si fa dorata presto e la sera i borghi tornano tranquilli.",
+    "Siamo il Capitano Marco e Paola, e ottobre fa parte della nostra stagione in barca, che dura fino a novembre. Questa guida approfondisce ottobre e l'inizio di novembre: meteo e mare, la vendemmia e lo Sciacchetrà, e come sfruttare al meglio in mare le giornate più corte. Per tutto l'anno a colpo d'occhio, leggete la nostra [guida mese per mese al periodo migliore](/guides/best-time-to-visit-cinque-terre)."
   ],
   "sections": [
     {
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Mite, spesso soleggiato, ma meno stabile che d'estate. Ottobre ha una media di 14–21 °C, e inizia la stagione più piovosa: cadono circa 125 mm di pioggia in una decina di giorni."
+          "text": "Mite, spesso soleggiato, ma meno stabile che d'estate. A ottobre le medie sono di 14–21 °C e inizia la stagione più piovosa: cadono circa 125 mm di pioggia in una decina di giorni."
         },
         {
           "type": "table",
@@ -51,7 +51,7 @@
           ],
           "rows": [
             [
-              "Aria (minima–massima media)",
+              "Aria (min–max medie)",
               "14–21 °C",
               "10–17 °C"
             ],
@@ -74,11 +74,11 @@
         },
         {
           "type": "p",
-          "text": "Le temperature dell'aria sono medie di lungo periodo per La Spezia; quelle del mare sono medie NOAA 2011–2025. Dieci giorni di pioggia lasciano comunque asciutta gran parte del mese, ma preparatevi a entrambi."
+          "text": "Le temperature dell'aria sono medie di lungo periodo per La Spezia; quelle del mare sono medie NOAA 2011–2025. Dieci giorni di pioggia lasciano comunque asciutta gran parte del mese, ma preparatevi a entrambe le cose."
         },
         {
           "type": "p",
-          "text": "Ora le allerte meteo contano di più. Un'allerta arancione o rossa chiude **tutti** i sentieri delle Cinque Terre, e la Via dell'Amore chiude anche con allerta gialla."
+          "text": "In questa stagione le allerte meteo contano di più: dopo piogge forti i sentieri tra i borghi vengono chiusi. In mare, il Capitano Marco controlla le previsioni ogni giorno e sceglie per voi le giornate calme."
         }
       ]
     },
@@ -88,20 +88,20 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sì, soprattutto a inizio ottobre. Il mare ha una media di circa 21 °C per tutto il mese, più caldo all'inizio dopo il caldo estivo. È più fresco dei 26 °C di agosto ma più caldo del mare di maggio."
+          "text": "Sì, soprattutto a inizio ottobre. Nel corso del mese il mare è in media intorno ai 21 °C, più caldo all'inizio dopo il calore dell'estate. È più fresco dei 26 °C di agosto ma più caldo del mare di maggio."
         },
         {
           "type": "p",
-          "text": "La differenza la fa l'aria. In una giornata calma e assolata il bagno è meraviglioso; in una ventilata vorrete un telo e una giacca a portata di mano. A novembre il mare è sui 18,5 °C, solo per i più coraggiosi."
+          "text": "La differenza la fa l'aria. In una giornata calma e soleggiata il bagno è meraviglioso; in una ventilata vorrete avere asciugamano e giacca a portata di mano. A novembre il mare è sui 18,5 °C: solo per i più coraggiosi."
         },
         {
           "type": "p",
-          "text": "Dalla barca è facile scegliere il momento del bagno: entrate in acqua quando il sole scalda di più, poi vi asciugate sul ponte. La nostra guida alle [spiagge e ai bagni più belli in barca](/guides/cinque-terre-beaches-by-boat) vi dice dove."
+          "text": "Dalla barca il bagno è facile da programmare: entrate in acqua quando il sole scalda di più, poi vi asciugate sul ponte. La nostra guida alle [spiagge e ai bagni più belli in barca](/guides/cinque-terre-beaches-by-boat) vi dice dove."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "A ottobre, programmate il bagno a metà giornata, quando il sole è alto e l'aria è più calda. A bordo ci sono teli e una doccia d'acqua dolce per togliersi il sale, quindi portate solo il costume e qualcosa di caldo per dopo."
+          "text": "A ottobre programmate il bagno a metà giornata, quando il sole è alto e l'aria più calda. A bordo ci sono teli mare e una doccia di acqua dolce per togliersi il sale: portate solo il costume e uno strato caldo per dopo."
         }
       ]
     },
@@ -111,19 +111,19 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A settembre e ottobre. La **vendemmia** per il bianco Cinque Terre DOC e per lo Sciacchetrà si fa su terrazze così ripide che quasi tutto il lavoro è fatto a mano."
+          "text": "A settembre e ottobre. La **vendemmia** per il bianco Cinque Terre DOC e per lo Sciacchetrà si svolge su terrazze così ripide che quasi tutto il lavoro si fa a mano."
         },
         {
           "type": "list",
           "items": [
-            "**Cinque Terre DOC**: un bianco secco, tutelato dal 1973, prodotto soprattutto con uve Bosco, con Albarola e Vermentino.",
-            "**Sciacchetrà**: il celebre vino passito. Le uve vengono fatte appassire al riparo dal sole per oltre 70 giorni e non possono essere vinificate prima del 1° ottobre.",
-            "**Quantità ridotte**: da 100 kg di uva si ricavano poco più di 25 litri di Sciacchetrà, ed è per questo che è raro. È un Presidio Slow Food."
+            "**Cinque Terre DOC**: un bianco secco, tutelato dal 1973, prodotto soprattutto da uve Bosco con Albarola e Vermentino.",
+            "**Sciacchetrà**: il celebre vino passito. Le uve vengono appassite al riparo dal sole per oltre 70 giorni e non possono essere vinificate prima del 1° ottobre.",
+            "**Piccole quantità**: da 100 kg di uva si ricavano poco più di 25 litri di Sciacchetrà, ed è per questo che è raro. È un Presidio Slow Food."
           ]
         },
         {
           "type": "p",
-          "text": "Lo Sciacchetrà esce non prima del 1° ottobre dell'anno successivo alla vendemmia, quindi è in autunno che compaiono le nuove bottiglie. Dal mare, alzate lo sguardo verso le terrazze sopra Monesteroli, Riomaggiore e Vernazza per capire quanto sia verticale questa agricoltura. La nostra [guida enogastronomica](/guides/food-cinque-terre-la-spezia) vi dice cosa assaggiare e dove."
+          "text": "Lo Sciacchetrà esce non prima del 1° ottobre dell'anno successivo alla vendemmia, quindi in autunno cominciano a comparire le nuove bottiglie. Dal mare, alzate lo sguardo verso le terrazze sopra Monesteroli, Riomaggiore e Vernazza per capire quanto sia verticale questa agricoltura. La nostra [guida enogastronomica](/guides/food-cinque-terre-la-spezia) vi dice cosa assaggiare e dove."
         }
       ]
     },
@@ -133,106 +133,76 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Inizio ottobre è ancora vivace; fine ottobre è uno dei periodi più tranquilli della stagione. Settembre è tra i mesi più affollati, e quell'energia si trascina nei primi weekend di ottobre prima che i numeri calino."
+          "text": "A inizio ottobre c'è ancora movimento; la fine di ottobre è uno dei periodi più tranquilli della stagione. Settembre è tra i mesi più affollati, e quell'energia si trascina nei primi weekend di ottobre prima che i numeri calino."
         },
         {
           "type": "list",
           "items": [
-            "**Prima metà di ottobre**: caldo, molto frequentato, con weekend ancora affollati nei borghi.",
-            "**Seconda metà di ottobre**: vicoli più tranquilli, treni più comodi, e borghi che si svuotano dopo il tramonto.",
-            "**30 ottobre – 1° novembre 2027**: Ognissanti (1° novembre) nel 2027 cade di lunedì, quindi aspettatevi un ponte lungo."
+            "**Prima metà di ottobre**: caldo, molto richiesto, con i weekend ancora affollati nei borghi.",
+            "**Seconda metà di ottobre**: carruggi più tranquilli, calette più calme e borghi vuoti dopo il tramonto.",
+            "**30 ottobre – 1° novembre 2027**: nel 2027 Ognissanti (1° novembre) cade di lunedì, quindi aspettatevi un lungo ponte."
           ]
         },
         {
           "type": "p",
-          "text": "Per altri modi di trovare spazio, leggete la nostra guida alle [Cinque Terre senza folla](/guides/cinque-terre-without-crowds)."
+          "text": "Anche a inizio ottobre il mare è il lato calmo delle Cinque Terre: da una barca privata vedete tutti e cinque i borghi senza folla. La nostra guida alle [Cinque Terre senza folla](/guides/cinque-terre-without-crowds) spiega perché."
         }
       ]
     },
     {
-      "id": "whats-running",
-      "h2": "A ottobre e novembre ci sono ancora traghetti e giri in barca?",
+      "id": "boat-tours-in-autumn",
+      "h2": "A ottobre e novembre si fanno ancora giri in barca?",
       "blocks": [
         {
           "type": "p",
-          "text": "A ottobre sì; a novembre meno. Nel 2026 il traghetto di linea (Linea 02) ha fatto servizio completo fino al **1° novembre**, poi un servizio ridotto, \"Cinque Terre Trip\", fino all'8 dicembre. Il calendario 2027 non era ancora pubblicato, quindi prima di partire controllate il [calendario di servizio della Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/)."
-        },
-        {
-          "type": "table",
-          "head": [
-            "Servizio",
-            "Date autunno 2026 (verificate per il 2027)",
-            "Cosa cambia"
-          ],
-          "rows": [
-            [
-              "Traghetto di linea, Linea 02",
-              "Servizio completo fino al 1° novembre; ridotto fino all'8 dicembre",
-              "Meno corse; approdi saltati con mare mosso"
-            ],
-            [
-              "Treni Cinque Terre Express",
-              "Fino al 1° novembre",
-              "Dopo, solo treni regionali ordinari, meno frequenti"
-            ],
-            [
-              "Via dell'Amore",
-              "Orario invernale 09:00–18:00 dal 26 ottobre",
-              "Apertura giornaliera più breve"
-            ],
-            [
-              "Giri in barca privati Sea Runner",
-              "Fino a novembre",
-              "Meteo permettendo; decide Marco"
-            ]
-          ]
+          "text": "Sì. Sea Runner organizza tour privati in barca da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei. La nostra stagione dura fino a novembre, meteo permettendo."
         },
         {
           "type": "p",
-          "text": "Sea Runner organizza giri in barca privati da La Spezia, guidata dal Capitano Marco e da Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei. Una giornata d'autunno con noi somiglia molto a una d'estate, con soste per il bagno, attrezzatura da snorkeling, teli e pranzo italiano a bordo nella [giornata intera alle Cinque Terre](/booking/cinque-terre), solo con meno barche intorno e una luce più morbida."
+          "text": "Una giornata d'autunno con noi è molto simile a una d'estate, con soste per il bagno, attrezzatura da snorkeling, teli mare e pranzo italiano a bordo nella [giornata intera alle Cinque Terre](/booking/cinque-terre), solo con meno barche intorno e colori più morbidi e dorati sulle scogliere. In questo periodo i mezzi pubblici si diradano e i traghetti di linea fanno semplicemente tappa nei borghi con orari fissi; una barca privata, invece, segue la vostra giornata."
         },
         {
           "type": "p",
-          "text": "La differenza è il meteo. Il Capitano Marco segue con molta attenzione le previsioni e prende la decisione finale. Se le condizioni non sono quelle giuste, spostiamo il tour a un'altra data a vostra scelta o vi rimborsiamo per intero."
+          "text": "La differenza è il meteo. Il Capitano Marco controlla le previsioni con grande attenzione e prende la decisione finale. Se le condizioni non sono adatte, spostiamo l'uscita a un'altra data a vostra scelta oppure vi rimborsiamo per intero."
         },
         {
           "type": "tourCta",
           "tourId": "cinque-terre",
-          "title": "La costa in tempo di vendemmia",
-          "text": "Tutti e cinque i borghi dal mare in circa 7 ore, con soste per il bagno, pranzo a bordo e la possibilità di sbarcare. Diteci le vostre date di ottobre: Marco e Paola rispondono entro 24 ore."
+          "title": "La costa al tempo della vendemmia",
+          "text": "Tutti e cinque i borghi dal mare in circa 7 ore, con soste per il bagno, pranzo a bordo e possibilità di scendere a terra. Diteci le vostre date di ottobre: Marco e Paola rispondono entro 24 ore."
         }
       ]
     },
     {
       "id": "shorter-days",
-      "h2": "Come cambiano una visita di ottobre le giornate più corte?",
+      "h2": "Come cambiano le giornate più corte una visita a ottobre?",
       "blocks": [
         {
           "type": "p",
-          "text": "Anticipano il tramonto, ed è una buona notizia se volete vederlo. Il sole tramonta verso le 19:00 il 1° ottobre e verso le 18:15 il 30 ottobre. **Domenica 31 ottobre 2027** si torna all'ora solare, e il tramonto passa a circa le 17:15."
+          "text": "Anticipano il tramonto, ed è una bella notizia se volete vederlo. Il sole tramonta verso le 19:00 il 1° ottobre e verso le 18:15 il 30 ottobre. **Domenica 31 ottobre 2027** torna l'ora solare e il tramonto si sposta verso le 17:15."
         },
         {
           "type": "list",
           "items": [
-            "**Partite prima**: avete meno ore di luce, quindi programmate passeggiate e visite ai borghi la mattina.",
-            "**Guardate il tramonto dal mare**: arriva prima di cena, non dopo, quindi rientra facilmente nella giornata.",
-            "**Controllate gli ultimi treni e battelli**: fuori stagione gli orari serali si diradano, soprattutto da novembre."
+            "**Partite prima**: le ore di luce sono meno, quindi programmate la giornata in barca o le visite ai borghi tra mattina e mezzogiorno.",
+            "**Guardate il tramonto dal mare**: arriva prima di cena, non dopo, e si inserisce facilmente nella giornata.",
+            "**Serate semplici**: a fine mese fa buio presto, quindi restate vicino alla vostra base e lasciate che vi riportiamo noi al punto d'incontro."
           ]
         },
         {
           "type": "p",
-          "text": "Gli orari dei tour sono indicativi e concordati con voi. Per il [tour al tramonto](/booking/sunset), diteci la data e concorderemo un orario di partenza adatto al tramonto. La nostra guida ai [giri in barca al tramonto](/guides/sunset-boat-tour-la-spezia) riporta gli orari mese per mese."
+          "text": "Gli orari dei tour sono indicativi e concordati con voi. Per il [tour al tramonto](/booking/sunset), diteci la vostra data e concorderemo un orario di partenza in linea con il tramonto. La nostra guida ai [giri in barca al tramonto](/guides/sunset-boat-tour-la-spezia) riporta gli orari mese per mese."
         },
         {
           "type": "tip",
           "title": "Il consiglio di Marco",
-          "text": "A fine ottobre il sole tramonta verso le 18:15, ben prima di cena. Se avete tempo per una sola cosa in mare, che sia la sera, e portate qualcosa di caldo: quando il sole cala l'aria si rinfresca in fretta."
+          "text": "A fine ottobre il sole tramonta verso le 18:15, ben prima di cena. Se avete tempo per una sola uscita in mare, sceglietela di sera, e portate uno strato caldo: quando il sole è calato l'aria si rinfresca in fretta."
         },
         {
           "type": "tourCta",
           "tourId": "sunset",
           "title": "Un tramonto d'autunno in mare",
-          "text": "Circa 3,5 ore con aperitivo italiano e vini locali a bordo, lungo le Cinque Terre o il Golfo dei Poeti. Diteci la data e concorderemo con voi l'orario di partenza."
+          "text": "Circa 3 ore e mezza con aperitivo italiano e vini locali a bordo, lungo le Cinque Terre o nel Golfo dei Poeti. Diteci la vostra data e concorderemo con voi l'orario di partenza."
         }
       ]
     },
@@ -242,21 +212,21 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Preparatevi all'estate e all'autunno insieme. Un pranzo assolato di ottobre può sembrare giugno, mentre una sera di pioggia a inizio novembre richiede una vera giacca."
+          "text": "Preparatevi per l'estate e per l'autunno insieme. Un pranzo di sole a ottobre può sembrare giugno, mentre una sera di pioggia a inizio novembre richiede una giacca vera."
         },
         {
           "type": "list",
           "items": [
-            "**Una giacca impermeabile** e qualcosa di caldo per la sera e per la barca.",
-            "**Scarpe da trekking con una buona suola**: infradito e scarpe con suola liscia sono vietate sui sentieri, e la pietra bagnata scivola.",
+            "**Una giacca impermeabile** e uno strato caldo per la sera e per la barca.",
+            "**Scarpe con una buona suola** per la pietra bagnata dei carruggi.",
             "**Un costume**, almeno a inizio ottobre.",
             "**Occhiali da sole e crema solare**: il sole basso d'autunno si riflette forte sull'acqua.",
-            "**Un ombrello pieghevole** per i vicoli dei borghi."
+            "**Un ombrello pieghevole** per i carruggi."
           ]
         },
         {
           "type": "p",
-          "text": "Pensate a un'altra stagione? Leggete [le Cinque Terre in primavera](/guides/cinque-terre-in-spring), o confrontate treno, traghetto e barca nel [modo migliore per vedere le Cinque Terre](/guides/cinque-terre-boat-or-train)."
+          "text": "Pensate a un'altra stagione? Leggete [le Cinque Terre in primavera](/guides/cinque-terre-in-spring), oppure scoprite perché il mare batte il treno nel [modo migliore per vedere le Cinque Terre](/guides/cinque-terre-boat-or-train)."
         }
       ]
     }
@@ -264,23 +234,23 @@
   "faq": [
     {
       "q": "Ottobre è un buon periodo per visitare le Cinque Terre?",
-      "a": "Sì. Ottobre ha giornate miti di circa 14–21 °C, un mare ancora intorno ai 21 °C, la vendemmia e molta meno gente di settembre, soprattutto nella seconda metà del mese. Il rovescio della medaglia sono più piogge, circa 125 mm in 10 giorni, e giornate più corte, con il tramonto prima delle 18:30 a fine ottobre."
+      "a": "Sì. Ottobre offre giornate miti di circa 14–21 °C, un mare ancora intorno ai 21 °C, la vendemmia e molta meno gente di settembre, soprattutto nella seconda metà del mese. Il rovescio della medaglia sono più pioggia, circa 125 mm in 10 giorni, e giornate più corte, con il tramonto prima delle 18:30 a fine mese."
     },
     {
       "q": "Si può fare il bagno alle Cinque Terre a ottobre?",
-      "a": "Sì, nelle giornate calme e assolate. A ottobre il mare ha una media di circa 21 °C, più caldo a inizio mese, quindi a inizio ottobre il bagno è piacevole per la maggior parte delle persone. L'aria è più fresca che d'estate, quindi tenete pronti un telo e qualcosa di caldo. A novembre il mare è sui 18,5 °C."
+      "a": "Sì, nelle giornate calme e soleggiate. A ottobre il mare è in media sui 21 °C, più caldo a inizio mese, quindi per la maggior parte delle persone il bagno è piacevole nella prima parte di ottobre. L'aria è più fresca che d'estate, quindi tenete pronti un telo e uno strato caldo. A novembre il mare è sui 18,5 °C."
     },
     {
       "q": "Vale la pena visitare le Cinque Terre a novembre?",
-      "a": "Sì, se cercate borghi tranquilli e la pioggia non vi spaventa. Novembre è uno dei mesi più piovosi, con circa 150 mm, e il sole tramonta prima delle 17:15. Nel 2026 il servizio completo dei traghetti è terminato il 1° novembre e il Cinque Terre Express si è fermato. I giri in barca privati di Sea Runner si fanno fino a novembre, meteo permettendo."
+      "a": "Sì, se cercate borghi tranquilli e la pioggia non vi spaventa. Novembre è uno dei mesi più piovosi, con circa 150 mm, e il tramonto arriva prima delle 17:15. I tour privati in barca di Sea Runner proseguono fino a novembre, meteo permettendo, e il Capitano Marco sceglie per voi le giornate calme."
     },
     {
       "q": "Quando si fa la vendemmia alle Cinque Terre?",
-      "a": "La vendemmia si fa a settembre e ottobre sulle terrazze ripide sopra i borghi, quasi interamente a mano. Dalle uve nascono il bianco Cinque Terre DOC e lo Sciacchetrà, un raro vino passito le cui uve appassiscono per oltre 70 giorni e non possono essere vinificate prima del 1° ottobre."
+      "a": "La vendemmia si svolge a settembre e ottobre sulle terrazze ripide sopra i borghi, quasi interamente a mano. Le uve danno il bianco Cinque Terre DOC e lo Sciacchetrà, un raro vino passito le cui uve vengono appassite per oltre 70 giorni e non possono essere vinificate prima del 1° ottobre."
     },
     {
-      "q": "A ottobre ci sono i traghetti alle Cinque Terre?",
-      "a": "Sì. Nel 2026 il traghetto di linea (Linea 02) ha fatto servizio completo fino al 1° novembre, poi servizio ridotto fino all'8 dicembre. Ferma in tutti i borghi tranne Corniglia, che non ha approdo. Con mare mosso il traghetto salta gli approdi o cancella le corse, quindi controllate ogni mattina. Quando abbiamo scritto questa guida le date 2027 non erano ancora pubblicate."
+      "q": "Vale la pena fare un giro in barca a ottobre?",
+      "a": "Sì. Ottobre è uno dei mesi più belli in mare: l'acqua è ancora sui 21 °C, le barche sono molte meno e le scogliere brillano nel sole d'autunno. I traghetti di linea fanno semplicemente tappa nei borghi con orari fissi; con Sea Runner la barca è vostra, con soste per il bagno, pranzo a bordo nelle giornate intere e possibilità di scendere a terra."
     }
   ],
   "relatedTours": [
