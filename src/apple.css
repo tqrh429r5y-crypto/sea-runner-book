@@ -1,0 +1,321 @@
+/* ==========================================================================
+   SEA RUNNER — STILE APPLE (dicembre 2026)
+   Solo aspetto e animazioni: nessun dato, calcolo o funzione cambia.
+   Fonti lette (solo lettura): dickwu/apple-design-skill (colori, tipografia,
+   componenti, Liquid Glass) e emilkowalski/skills (molle, transizioni, gesti).
+   Regole rispettate: contrasto testo >= 4,5:1, aree di tocco >= 44 px,
+   "Riduci movimento" e "Riduci trasparenza" del sistema.
+   Il tema resta quello del marchio (blu notte + ambra): niente tema chiaro.
+   ========================================================================== */
+
+:root {
+  /* caratteri di sistema Apple: SF Pro per il testo, New York per i titoli
+     (sugli altri sistemi: Segoe/Roboto e Georgia, come prima) */
+  --sr-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sr-serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+
+  /* curve: ease-out forte per entrate, curva "drawer" di iOS per pannelli */
+  --sr-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --sr-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --sr-ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  /* molle vere (modello SwiftUI) convertite in linear(): tools/spring.mjs
+     morbida: durata 0,35 s, senza rimbalzo · viva: durata 0,6 s, rimbalzo leggero */
+  --sr-spring: linear(0, 0.058, 0.181, 0.321, 0.456, 0.574, 0.672, 0.751, 0.813, 0.861, 0.897, 0.924, 0.945, 0.96, 0.971, 0.979, 0.985, 0.989, 0.992, 0.994, 0.996, 0.997, 0.998, 0.999, 1);
+  --sr-spring-bounce: linear(0, 0.018, 0.065, 0.132, 0.212, 0.298, 0.386, 0.473, 0.555, 0.631, 0.7, 0.762, 0.815, 0.862, 0.901, 0.933, 0.959, 0.98, 0.996, 1.008, 1.017, 1.023, 1.026, 1.028, 1.028, 1.028, 1.026, 1.024, 1.022, 1.019, 1.017, 1.014, 1.012, 1.01, 1.008, 1.006, 1.005, 1.004, 1.003, 1.002, 1);
+
+  /* raggi "continui" stile iOS */
+  --sr-radius-sm: 10px;
+  --sr-radius-md: 14px;
+  --sr-radius-lg: 22px;
+
+  /* Liquid Glass (approssimazione web) sul blu notte del marchio */
+  --sr-glass-bg: rgba(2, 6, 23, 0.62);
+  --sr-glass-border: rgba(255, 255, 255, 0.09);
+  --sr-glass-highlight: rgba(255, 255, 255, 0.10);
+
+  /* grigio secondario leggibile sul blu notte (>= 4,9:1 su slate-800/900/950) */
+  --sr-label-2: #8a97ab;
+  /* verde WhatsApp per pulsanti con scritta bianca (5,0:1) */
+  --sr-whatsapp-text-bg: #15803d;
+  --sr-whatsapp-text-bg-hover: #166534;
+
+  color-scheme: dark;
+}
+
+/* ---------- 1. Tipografia ---------- */
+html { -webkit-text-size-adjust: 100%; }
+body,
+[style*="Georgia"] {
+  font-family: var(--sr-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern";
+}
+/* titoli in New York (il serif di Apple): resta l'eleganza del sito di oggi */
+:is(h1, h2, h3):not([style*="cursive"]) {
+  font-family: var(--sr-serif) !important;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+  text-wrap: balance;
+}
+p { text-wrap: pretty; }
+
+/* spaziatura delle scritte maiuscole: Apple usa un'interlinea stretta, non 0,4 em */
+.tracking-widest, .tracking-\[0\.3em\], .tracking-\[0\.4em\], .sm\:tracking-\[0\.3em\], .sm\:tracking-\[0\.5em\] { letter-spacing: 0.14em !important; }
+.tracking-\[0\.2em\], .sm\:tracking-\[0\.2em\], .tracking-\[0\.15em\], .sm\:tracking-\[0\.15em\] { letter-spacing: 0.09em !important; }
+.tracking-wider { letter-spacing: 0.06em !important; }
+/* "occhielli" ambra sopra i titoli: SF semibold, come le etichette di Apple */
+p.text-amber-400[class*="tracking-"] { font-weight: 600; }
+
+/* dimensione minima del testo: 11 pt (Apple) */
+.text-\[8px\], .text-\[9px\], .text-\[10px\], .sm\:text-\[10px\] { font-size: 11px !important; line-height: 1.45; }
+
+/* ---------- 2. Contrasto (>= 4,5:1) ---------- */
+:is(.bg-slate-950, .bg-slate-900, .bg-slate-800) .text-slate-500,
+.sr-nav .text-slate-500 { color: var(--sr-label-2); }
+:is(.bg-slate-950, .bg-slate-900) .placeholder-slate-500::placeholder,
+:is(.bg-slate-950, .bg-slate-900) input::placeholder,
+:is(.bg-slate-950, .bg-slate-900) textarea::placeholder { color: var(--sr-label-2); opacity: 1; }
+/* pulsanti WhatsApp con scritta: verde più scuro perché il bianco si legga */
+a.bg-\[\#25D366\]:not(.sr-wa) { background-color: var(--sr-whatsapp-text-bg) !important; }
+a.bg-\[\#25D366\]:not(.sr-wa):hover { background-color: var(--sr-whatsapp-text-bg-hover) !important; }
+
+/* anello di messa a fuoco ben visibile (tastiera) */
+:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 3px;
+}
+
+/* ---------- 3. Forme: angoli arrotondati continui ---------- */
+/* pulsanti principali a pillola (ambra pieno e bordo ambra) */
+:is(a, button).bg-amber-400,
+:is(a, button).border-amber-400.border,
+div.border.border-amber-400.text-amber-400,
+a.bg-\[\#25D366\],
+a.inline-flex.bg-slate-800 {
+  border-radius: 999px;
+}
+:is(a, button).bg-amber-400 {
+  font-weight: 600;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset, 0 8px 24px -10px rgba(251, 191, 36, 0.55);
+}
+/* schede, riquadri, campi */
+.bg-slate-900.border,
+.bg-slate-900.border-slate-800,
+.aspect-\[4\/3\],
+.bg-slate-900\/50,
+.bg-slate-800\/50 {
+  border-radius: var(--sr-radius-lg);
+}
+.bg-slate-900.border.overflow-hidden,
+.aspect-\[4\/3\] { overflow: hidden; isolation: isolate; }
+button.border.text-left,
+button.bg-slate-800,
+label.bg-slate-800\/50,
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+  border-radius: var(--sr-radius-md);
+}
+button.aspect-square { border-radius: var(--sr-radius-sm); }
+button.w-12.h-12 { border-radius: 999px; }
+input[type="checkbox"] { border-radius: 6px; accent-color: #fbbf24; }
+
+/* ---------- 4. Liquid Glass: barra in alto, banner cookie, menu ---------- */
+.sr-nav {
+  background: var(--sr-glass-bg) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  border-bottom: 0.5px solid var(--sr-glass-border) !important;
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.03);
+}
+.sr-menu {
+  background: transparent !important;
+  border-top-color: var(--sr-glass-border) !important;
+}
+.sr-cookie {
+  left: 10px !important;
+  right: 10px !important;
+  bottom: calc(10px + env(safe-area-inset-bottom)) !important;
+  border: 0.5px solid var(--sr-glass-border) !important;
+  border-radius: var(--sr-radius-lg);
+  background: rgba(15, 23, 42, 0.72) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(28px) saturate(180%);
+  box-shadow: inset 0 1px 0 var(--sr-glass-highlight), 0 20px 50px -12px rgba(0, 0, 0, 0.6);
+  max-width: 1100px;
+  margin-inline: auto;
+}
+.sr-cookie button {
+  border-radius: 999px;
+  min-height: 44px;
+  border-color: rgba(255, 255, 255, 0.28) !important;
+}
+.sr-cookie button:last-child { background: #fbbf24; color: #020617; border-color: #fbbf24 !important; font-weight: 600; }
+.sr-cookie button:last-child:hover { background: #fcd34d; color: #020617; }
+.sr-wa {
+  box-shadow: 0 10px 30px -8px rgba(37, 211, 102, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
+}
+
+/* ---------- 5. Aree di tocco da 44 px ---------- */
+.sr-nav [role="group"] a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 32px; }
+.sr-nav > div > a:first-child { min-height: 44px; }
+@media (max-width: 767.98px) {
+  .sr-menu-btn { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; margin: 0 -8px 0 0 !important; padding: 0 !important; }
+  /* barra del telefono: marchio più compatto perché nome, lingue e menu stiano su una riga */
+  .sr-nav > div { padding-left: 12px; padding-right: 12px; gap: 6px; }
+  .sr-nav > div > a:first-child > div:first-child { width: 72px; overflow: hidden; display: flex; align-items: center; }
+  .sr-nav > div > a:first-child > div:first-child > * { width: 72px !important; height: auto !important; }
+  .sr-nav > div > a:first-child p:first-child { letter-spacing: 0.06em !important; font-size: 14px; font-weight: 500; }
+  .sr-nav > div > a:first-child p:last-child { letter-spacing: 0.02em !important; font-weight: 600; }
+  .sr-nav [role="group"] a { min-width: 28px; padding-left: 2px !important; padding-right: 2px !important; }
+}
+nav[aria-label="Footer"] a,
+.sr-footer-contacts a { display: inline-flex; align-items: center; min-height: 44px; }
+nav[aria-label="Footer"] { line-height: 1.2; }
+:is(a.inline-flex, a.inline-block, a.bg-amber-400, button[class*="py-"]):not(.sr-staff *) { min-height: 44px; }
+:is(a.inline-block, a.bg-amber-400):not(.sr-staff *) { display: inline-flex; align-items: center; justify-content: center; }
+a[class*="tracking-"]:not([class*="py-"]):not([class*="px-"]) { display: inline-flex; align-items: center; min-height: 44px; }
+button.w-7.h-7 { width: 44px; height: 44px; border-radius: 999px; }
+
+/* ---------- 6. Movimento ---------- */
+/* transizioni di Tailwind più "Apple": curva forte, 220 ms */
+.transition, .transition-all, .transition-colors, .transition-opacity {
+  transition-duration: 220ms;
+  transition-timing-function: var(--sr-ease-out);
+}
+/* pressione: il pulsante "si abbassa" e torna con una molla */
+:is(a, button):not(.sr-staff *) {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: 220ms, 220ms, 220ms, 220ms, 220ms, 520ms;
+  transition-timing-function: var(--sr-ease-out), var(--sr-ease-out), var(--sr-ease-out), var(--sr-ease-out), var(--sr-ease-out), var(--sr-spring-bounce);
+}
+:is(a.bg-amber-400, button.bg-amber-400, a.border-amber-400, button.border-amber-400, a.bg-slate-800, button.bg-slate-800, a.bg-\[\#25D366\], .sr-cookie button, button.w-12, button.aspect-square, button.border):active:not(:disabled) {
+  transform: scale(0.96);
+  transition-duration: 220ms, 220ms, 220ms, 220ms, 220ms, 90ms;
+}
+.sr-wa:active { transform: scale(0.92); }
+
+/* schede dei tour: si sollevano al passaggio del mouse (solo con mouse vero) */
+@media (hover: hover) and (pointer: fine) {
+  a.group.bg-slate-900,
+  a.group.block.bg-slate-900,
+  a.bg-slate-900.border {
+    transition-property: transform, box-shadow, border-color;
+    transition-duration: 600ms, 400ms, 220ms;
+    transition-timing-function: var(--sr-spring-bounce), var(--sr-ease-out), var(--sr-ease-out);
+  }
+  a.group.bg-slate-900:hover,
+  a.bg-slate-900.border:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.7), 0 0 0 0.5px rgba(251, 191, 36, 0.4);
+  }
+  a.group img { transition: transform 900ms var(--sr-ease-out); }
+  a.group:hover img { transform: scale(1.045); }
+  .sr-wa:hover { transform: scale(1.08); }
+}
+a.group:active.bg-slate-900 { transform: scale(0.985); transition-duration: 220ms, 220ms, 220ms, 220ms, 220ms, 120ms; }
+
+/* icone che rispondono: frecce che avanzano, stelle che brillano, chevron che ruotano a molla */
+.lucide { transition: transform 520ms var(--sr-spring-bounce), opacity 220ms var(--sr-ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  :is(a, button):hover > .lucide-arrow-right,
+  .group:hover .lucide-arrow-right,
+  .group:hover .lucide-chevron-right { transform: translateX(3px); }
+  :is(a, button):hover > .lucide-arrow-left,
+  .group:hover .lucide-chevron-left { transform: translateX(-3px); }
+  :is(a, button):hover > :is(.lucide-phone, .lucide-mail) { transform: rotate(-10deg) scale(1.1); }
+  .group:hover .lucide-star { transform: scale(1.12); }
+  .group:hover .lucide-star:nth-child(2) { transition-delay: 30ms; }
+  .group:hover .lucide-star:nth-child(3) { transition-delay: 60ms; }
+  .group:hover .lucide-star:nth-child(4) { transition-delay: 90ms; }
+  .group:hover .lucide-star:nth-child(5) { transition-delay: 120ms; }
+}
+.sr-menu-btn .lucide { animation: sr-icon-swap 420ms var(--sr-spring-bounce); }
+@keyframes sr-icon-swap { from { transform: rotate(-90deg) scale(0.6); opacity: 0; } }
+
+/* menu del telefono: scende come un pannello di iOS */
+.sr-menu { animation: sr-sheet-down 420ms var(--sr-ease-drawer); transform-origin: top center; }
+.sr-menu nav > * { animation: sr-fade-up 420ms var(--sr-ease-out) both; }
+.sr-menu nav > :nth-child(2) { animation-delay: 30ms; }
+.sr-menu nav > :nth-child(3) { animation-delay: 60ms; }
+.sr-menu nav > :nth-child(4) { animation-delay: 90ms; }
+.sr-menu nav > :nth-child(5) { animation-delay: 120ms; }
+@keyframes sr-sheet-down { from { opacity: 0; transform: translateY(-8px) scale(0.98); } }
+@keyframes sr-fade-up { from { opacity: 0; transform: translateY(8px); } }
+
+/* banner cookie: entra dal basso con la curva dei pannelli di iOS */
+.sr-cookie { animation: sr-sheet-up 560ms var(--sr-ease-drawer) 400ms both; }
+@keyframes sr-sheet-up { from { opacity: 0; transform: translateY(calc(100% + 20px)); } }
+
+/* apertura della home: titolo e pulsanti arrivano in sequenza, come su apple.com */
+.sr-hero-content > * { animation: sr-hero-in 900ms var(--sr-ease-out) both; }
+.sr-hero-content > :nth-child(1) { animation-delay: 60ms; }
+.sr-hero-content > :nth-child(2) { animation-delay: 140ms; }
+.sr-hero-content > :nth-child(3) { animation-delay: 260ms; animation-name: sr-line-in; }
+.sr-hero-content > :nth-child(4) { animation-delay: 320ms; }
+.sr-hero-content > :nth-child(5) { animation-delay: 400ms; }
+@keyframes sr-hero-in { from { opacity: 0; transform: translateY(14px); filter: blur(6px); } }
+@keyframes sr-line-in { from { opacity: 0; transform: scaleX(0.2); } }
+
+/* sezioni che compaiono mentre si scorre (solo browser che lo supportano: altrimenti tutto è già visibile) */
+@supports (animation-timeline: view()) {
+  section:not(.sr-hero) > :not(.absolute) {
+    animation: sr-reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+  @keyframes sr-reveal { from { opacity: 0.001; transform: translateY(28px) scale(0.985); } }
+}
+
+/* ---------- 7. Accessibilità: Riduci movimento ---------- */
+/* meno movimento, non zero: restano le dissolvenze che aiutano a capire */
+@media (prefers-reduced-motion: reduce) {
+  .sr-hero-content > *, .sr-menu, .sr-menu nav > *, .sr-cookie, .sr-menu-btn .lucide {
+    animation-name: sr-fade !important;
+    animation-duration: 200ms !important;
+    animation-delay: 0ms !important;
+  }
+  @keyframes sr-fade { from { opacity: 0; } }
+  section:not(.sr-hero) > :not(.absolute) { animation: none !important; }
+  .sr-scroll-hint { animation: none !important; }
+  *, *::before, *::after { scroll-behavior: auto !important; }
+  :is(a, button), .lucide, a.group img { transition-property: color, background-color, border-color, box-shadow, opacity !important; }
+  :is(a, button):active, a.group:hover, a.group:hover img, .lucide { transform: none !important; }
+}
+
+/* ---------- 8. Accessibilità: Riduci trasparenza / Aumenta contrasto ---------- */
+@media (prefers-reduced-transparency: reduce) {
+  .sr-nav, .sr-cookie, .backdrop-blur {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .sr-nav { background: #020617 !important; }
+  .sr-cookie { background: #0f172a !important; }
+}
+@media (prefers-contrast: more) {
+  .sr-nav, .sr-cookie { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: #020617 !important; border-color: #94a3b8 !important; }
+  .border-slate-800 { border-color: #475569 !important; }
+  :is(.bg-slate-950, .bg-slate-900, .bg-slate-800) .text-slate-500 { color: #cbd5e1; }
+}
+
+/* ---------- 9. Aree di tocco: rifiniture ---------- */
+:is(a, button):is(.bg-amber-400, .border-amber-400, .bg-slate-800, .bg-\[\#25D366\]):not(.sr-staff *):not(.aspect-square):not(.h-2) { min-height: 44px; }
+a.border-amber-400:not(.inline-flex):not(.block) { display: inline-flex; align-items: center; justify-content: center; }
+a[class*="tracking-"]:not(.block):not(.sr-staff *) { min-height: 44px; }
+a[class*="tracking-"]:not(.block):not(.flex):not(.inline-flex):not(.sr-staff *) { display: inline-flex; align-items: center; justify-content: center; }
+nav[aria-label="Footer"] a { padding-inline: 8px; margin-inline: -4px; }
+footer :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; }
+/* galleria della barca: frecce rotonde in vetro */
+.sr-glass-btn {
+  background: rgba(2, 6, 23, 0.45) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  backdrop-filter: blur(16px) saturate(180%);
+  box-shadow: inset 0 1px 0 var(--sr-glass-highlight), 0 0 0 0.5px var(--sr-glass-border);
+}
+.sr-glass-btn:hover { background: rgba(2, 6, 23, 0.7) !important; }
+.sr-glass-btn:active { transform: translateY(-50%) scale(0.9) !important; }
+@media (prefers-reduced-transparency: reduce) {
+  .sr-glass-btn { -webkit-backdrop-filter: none; backdrop-filter: none; background: #020617 !important; }
+}

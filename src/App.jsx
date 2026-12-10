@@ -245,7 +245,7 @@ function WhatsAppFloatingButton({ message }) {
   const { t } = useLang();
   return (
     <a href={whatsappLink(message || t('wa.default'))} target="_blank" rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-[60] bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-lg hover:shadow-xl transition-all p-4 flex items-center justify-center group"
+      className="sr-wa fixed bottom-6 right-6 z-[60] bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-lg hover:shadow-xl transition-all p-4 flex items-center justify-center group"
       style={{ boxShadow: '0 4px 20px rgba(37, 211, 102, 0.4)' }}
       title={t('wa.title')}
       aria-label={t('wa.aria')}>
@@ -1295,7 +1295,7 @@ ${customerData.notes || 'No special requests'}
   // ============ SKIPPER LOGIN ============
   if (showSkipperLogin) {
     return (
-      <div className="min-h-screen bg-slate-950 flex items-center justify-center p-4" style={{ fontFamily: 'Georgia, serif' }}>
+      <div className="sr-staff min-h-screen bg-slate-950 flex items-center justify-center p-4" style={{ fontFamily: 'Georgia, serif' }}>
         <div className="bg-slate-900 border border-amber-400/30 rounded-lg shadow-2xl p-8 max-w-md w-full">
           <div className="flex justify-between items-center mb-6">
             <div className="flex items-center gap-3">
@@ -1331,7 +1331,7 @@ ${customerData.notes || 'No special requests'}
   // ============ SKIPPER DASHBOARD ============
   if (mode === 'skipper' && skipperUser) {
     return (
-      <div className="min-h-screen bg-slate-100" style={{ fontFamily: 'Georgia, serif' }}>
+      <div className="sr-staff min-h-screen bg-slate-100" style={{ fontFamily: 'Georgia, serif' }}>
         <div className="bg-slate-950 text-white border-b-2 border-amber-400">
           <div className="max-w-7xl mx-auto px-4 py-5 flex items-center justify-between">
             <div className="flex items-center gap-3">
@@ -1994,7 +1994,7 @@ ${customerData.notes || 'No special requests'}
 
           {/* DATE + TIME + GUESTS */}
           <div className="grid md:grid-cols-2 gap-6 mb-6">
-            <div className="bg-slate-900 border border-slate-800 p-6">
+            <div className="bg-slate-900 border border-slate-800 p-4 sm:p-6">
               <div className="flex items-center justify-between mb-4">
                 <p className="text-amber-400 text-[10px] tracking-[0.3em] flex items-center gap-2"><Calendar className="w-3 h-3" /> {t('step2.selectDate')}</p>
                 <div className="flex items-center gap-1">
@@ -2013,12 +2013,12 @@ ${customerData.notes || 'No special requests'}
                   <p className="text-[11px] text-amber-400 leading-tight">{t('step2.checkingBanner')}</p>
                 </div>
               )}
-              <div className="grid grid-cols-7 gap-1 mb-1">
+              <div className="grid grid-cols-7 gap-0.5 sm:gap-1 mb-1">
                 {t('step2.weekdays').map((d, i) => (
                   <div key={i} className="text-center text-[9px] tracking-widest text-slate-500 py-1">{d}</div>
                 ))}
               </div>
-              <div className="grid grid-cols-7 gap-1">
+              <div className="grid grid-cols-7 gap-0.5 sm:gap-1">
                 {calendarDates.map((day, idx) => {
                   if (day.empty) return <div key={idx} className="aspect-square"></div>;
                   const isSelected = selectedDate?.toDateString() === day.date.toDateString();
@@ -2610,7 +2610,7 @@ function SharedNav() {
   };
 
   return (
-    <header className="border-b border-slate-800 bg-slate-950 sticky top-0 z-40" style={{ fontFamily: 'Georgia, serif' }}>
+    <header className="sr-nav border-b border-slate-800 bg-slate-950 sticky top-0 z-40" style={{ fontFamily: 'Georgia, serif' }}>
       <div className="max-w-7xl mx-auto px-3 sm:px-4 py-3 sm:py-4 flex items-center justify-between gap-2">
         <Link to={p('/')} className="flex items-center gap-2 sm:gap-3 min-w-0">
           <div className="flex-shrink-0"><SeaRunnerLogoCompact size="sm" /></div>
@@ -2638,7 +2638,7 @@ function SharedNav() {
 
         {/* menu hamburger mobile */}
         <button onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden text-slate-400 hover:text-amber-400 transition p-2.5 -m-2.5"
+          className="sr-menu-btn md:hidden text-slate-400 hover:text-amber-400 transition p-2.5 -m-2.5"
           aria-label={t('nav.toggle')}>
           {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
@@ -2647,7 +2647,7 @@ function SharedNav() {
 
       {/* dropdown mobile */}
       {menuOpen && (
-        <div className="md:hidden border-t border-slate-800 bg-slate-950">
+        <div className="sr-menu md:hidden border-t border-slate-800 bg-slate-950">
           <nav className="flex flex-col">
             {links.map(l => (
               <button key={l.to} onClick={() => go(l.to)}
@@ -2947,7 +2947,7 @@ function HomePage() {
       <SharedNav />
 
       {/* HERO — più bassa su mobile per lasciare intravedere la sezione sotto */}
-      <section className="relative overflow-hidden" style={{ minHeight: '65vh' }}>
+      <section className="sr-hero relative overflow-hidden" style={{ minHeight: '65vh' }}>
         {/* background: foto sfocata della barca + gradiente blu per leggibilità */}
         <div className="absolute inset-0"
           style={{
@@ -2962,7 +2962,7 @@ function HomePage() {
           background: 'linear-gradient(180deg, rgba(10,37,64,0.75) 0%, rgba(30,95,168,0.55) 50%, rgba(11,61,126,0.85) 100%)'
         }}></div>
 
-        <div className="relative max-w-5xl mx-auto px-4 py-20 sm:py-24 md:py-32 text-center">
+        <div className="sr-hero-content relative max-w-5xl mx-auto px-4 py-20 sm:py-24 md:py-32 text-center">
           <p className="text-amber-400 text-[10px] sm:text-xs tracking-[0.4em] sm:tracking-[0.5em] mb-4 sm:mb-6">{t('home.heroKicker')}</p>
           <h1 className="text-4xl sm:text-5xl md:text-7xl mb-5 sm:mb-6 leading-tight">
             {t('home.heroTitle')}{' '}<br/>
@@ -2983,7 +2983,7 @@ function HomePage() {
         </div>
 
         {/* indicatore scroll — una freccia discreta che "respira" per segnalare che c'è altro sotto */}
-        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-amber-400/70"
+        <div className="sr-scroll-hint absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-amber-400/70"
           style={{ animation: 'scrollBounce 2s ease-in-out infinite' }}>
           <span className="text-[9px] tracking-[0.3em]">{t('home.scroll')}</span>
           <ChevronDown className="w-4 h-4" />
@@ -3200,12 +3200,12 @@ function BoatPhotoGallery() {
         {total > 1 && (
           <>
             <button onClick={prev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-slate-950/60 hover:bg-slate-950/90 text-white flex items-center justify-center transition z-10"
+              className="sr-glass-btn absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-slate-950/60 hover:bg-slate-950/90 text-white flex items-center justify-center transition z-10"
               aria-label={t('boat.prevPhoto')}>
               <ChevronLeft className="w-5 h-5" />
             </button>
             <button onClick={next}
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-slate-950/60 hover:bg-slate-950/90 text-white flex items-center justify-center transition z-10"
+              className="sr-glass-btn absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-slate-950/60 hover:bg-slate-950/90 text-white flex items-center justify-center transition z-10"
               aria-label={t('boat.nextPhoto')}>
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -3430,7 +3430,7 @@ function FooterLinks() {
 
 function FooterContacts() {
   return (
-    <p className="text-slate-400 text-xs tracking-[0.3em]">
+    <p className="sr-footer-contacts text-slate-400 text-xs tracking-[0.3em]">
       <a href="tel:+393488289438" className="hover:text-amber-400 transition">+39 348 828 9438</a>
       {' • '}
       <a href="https://www.instagram.com/searunner_laspezia/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition">@SEARUNNER_LASPEZIA</a>
@@ -3777,7 +3777,7 @@ function CookieBanner() {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-50 bg-slate-950/95 border-t border-slate-800 backdrop-blur"
+    <div className="sr-cookie fixed bottom-0 left-0 right-0 z-50 bg-slate-950/95 border-t border-slate-800 backdrop-blur"
       style={{ fontFamily: 'Georgia, serif' }}>
       {/* su telefono: testo breve e spazio a destra (pr-24) per lasciare visibile il pulsante WhatsApp */}
       <div className="max-w-6xl mx-auto pl-4 pr-24 sm:px-4 py-3 sm:py-4 flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-6">
