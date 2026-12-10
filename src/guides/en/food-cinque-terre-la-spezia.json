@@ -6,7 +6,7 @@
   "metaDescription": "Pesto, Monterosso anchovies, Spezia mussels, mesciua, Sciacchetrà: the dishes to order, the restaurants we often recommend, and lunch on board.",
   "excerpt": "The dishes and wines worth crossing the coast for, the restaurants we recommend to our own guests village by village, and how to spot a tourist trap.",
   "readMinutes": 11,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "heroImage": "sunset-table",
   "heroAlt": "Ligurian food and Cinque Terre wine served on board a private boat in the Gulf of La Spezia",
   "quickAnswer": "What to eat in the Cinque Terre: trofie with pesto, salted or stuffed Monterosso anchovies, stuffed mussels (muscoli ripieni) from the Gulf of La Spezia, focaccia, farinata and a glass of Cinque Terre DOC white, finishing with Sciacchetrà, the local dessert wine. In La Spezia, add mesciua, the city's chickpea, bean and grain soup.",
@@ -206,11 +206,11 @@
         },
         {
           "type": "p",
-          "text": "**Ristorante Belforte, Vernazza.** Built into the old stone fortifications next to the Belforte tower, below Vernazza's Doria castle, with three sea-view terraces at different levels and a stone-walled dining room. It has more than half a century of history. The signature dish is **risotto with scampi and curry**; the menu also has tagliatelle with lobster, squid-ink tagliolini with shrimp, Monterosso anchovies and trofie al pesto. The terraces are a fine place for the sunset. It is a few minutes' walk from Vernazza's harbour; it is closed in winter, so check opening days before you go."
+          "text": "**Ristorante Belforte, Vernazza.** Built into the old stone fortifications beside the Belforte tower, below Vernazza's Doria castle, it has three sea-view terraces and more than half a century of history. The signature dish is **risotto with scampi and curry**; the menu also has tagliatelle with lobster, squid-ink tagliolini with shrimp, Monterosso anchovies and trofie al pesto. It is a few minutes' walk from the harbour and closed in winter, so check opening days before you go."
         },
         {
           "type": "p",
-          "text": "**L'Ancora della Tortuga, Monterosso al Mare.** At Salita Cappuccini 4, on the San Cristoforo hill, a short uphill walk from the centre and the pier. Opened in 2007 by Silvia and Giovanni Battista “Giamba” Viviani, it is built into the cliff above the sea, with a dining room shaped around the living rock and windows facing the water. Seafood, fresh pasta, gnocchi and market fish, on a menu that changes daily and is written on a blackboard. It is listed in the Michelin Guide; ask for the upper terrace when you book. It is open roughly from spring to autumn: check opening days."
+          "text": "**L'Ancora della Tortuga, Monterosso al Mare.** At Salita Cappuccini 4 on the San Cristoforo hill, a short uphill walk from the centre, it was opened in 2007 by Silvia and Giovanni Battista “Giamba” Viviani and is built into the cliff, with a dining room shaped around the living rock. Seafood, fresh pasta, gnocchi and market fish fill a menu that changes daily and is written on a blackboard. It is listed in the Michelin Guide and open roughly from spring to autumn: check opening days, and ask for the upper terrace when you book."
         },
         {
           "type": "p",
@@ -219,7 +219,7 @@
         {
           "type": "tip",
           "title": "Marco's tip",
-          "text": "In summer, book any table with a view a few days ahead, especially for the sunset hour. At Il Ciliegio, ask about the shuttle time when you book; at L'Ancora della Tortuga, ask for the upper terrace."
+          "text": "In summer, book any table with a view a few days ahead, especially for the sunset hour, and ask about the shuttle when you book at Il Ciliegio."
         }
       ]
     },
@@ -233,7 +233,7 @@
         },
         {
           "type": "p",
-          "text": "On our full-day tours, lunch is on board, offered by Marco and Paola: an Italian lunch with Ligurian specialties and local wines, served at anchor while the boat rocks gently in a cove. On the [Cinque Terre tour](/booking/cinque-terre) the lunch stop is off Vernazza, with the option to go ashore afterwards; on the Golfo dei Poeti tour it is off Lerici, with castle views."
+          "text": "On our full-day tours, lunch is on board, offered by Marco and Paola: an Italian lunch with Ligurian specialities and local wines, served at anchor in a cove. On the [Cinque Terre tour](/booking/cinque-terre) the lunch stop is off Vernazza, with the option to go ashore afterwards; on the Golfo dei Poeti tour it is off Lerici, with castle views."
         },
         {
           "type": "list",
@@ -352,11 +352,15 @@
     },
     {
       "id": "la-spezia-portovenere",
-      "h2": "Where to eat in La Spezia and Portovenere",
+      "h2": "Where should you eat in La Spezia and Portovenere?",
       "blocks": [
         {
           "type": "p",
-          "text": "**La Spezia** is where the gulf's everyday food lives. **La Pia**, founded in 1887 and now at Via Magenta 12, is the benchmark for farinata, with focaccia and castagnaccio too. Ask for **mesciua** in the trattorie: legend says port workers' wives made it from grains that spilled from sacks on the docks. Osteria della Corte is listed in the Michelin Guide, and the covered market in Piazza Cavour sells seafood, produce and cheese, in the mornings from Monday to Saturday. More ideas in our guide to [La Spezia by boat](/guides/la-spezia-boat-tour)."
+          "text": "**La Spezia** is where the gulf's everyday food lives. **La Pia**, founded in 1887 and now at Via Magenta 12, is the benchmark for farinata, with focaccia and castagnaccio too. Ask for **mesciua** in the trattorie: legend says port workers' wives made it from grains that spilled from sacks on the docks."
+        },
+        {
+          "type": "p",
+          "text": "Osteria della Corte is listed in the Michelin Guide, and the covered market in Piazza Cavour sells seafood, produce and cheese, in the mornings from Monday to Saturday. For the city's sights, see our guide to [things to do in La Spezia](/guides/la-spezia-boat-tour)."
         },
         {
           "type": "p",

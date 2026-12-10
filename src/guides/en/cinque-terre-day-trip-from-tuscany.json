@@ -3,18 +3,30 @@
   "category": "Day trip guide",
   "title": "Cinque Terre Day Trip from Florence & Tuscany, by Private Boat",
   "seoTitle": "Cinque Terre Day Trip from Florence or Pisa by Boat",
-  "metaDescription": "From Florence, Pisa, Lucca or Versilia to the Cinque Terre in a day: we organise your transfer and a private boat with a local skipper. No trains, no parking.",
+  "metaDescription": "Cinque Terre day trip from Florence, Pisa, Lucca or Versilia: real travel times, the options compared, and a transfer plus private boat with a local skipper.",
   "excerpt": "Staying in Florence, Pisa, Lucca or Versilia? Real travel times, the options compared and how a transfer plus private boat day to the Cinque Terre works.",
   "readMinutes": 8,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "heroImage": "cinque-terre",
   "heroAlt": "Cinque Terre day trip from Florence: Manarola seen from a private boat on the Ligurian coast",
-  "quickAnswer": "Yes, the Cinque Terre is a realistic day trip from Tuscany. La Spezia, the gateway by sea, is about 1 h 45 by road from Florence, about 1 hour from Pisa or Lucca and around 40 minutes from Forte dei Marmi or Viareggio. Sea Runner organises the transfer with trusted local transfer companies, then takes you to all five villages on a private boat with lunch on board.",
+  "quickAnswer": "Yes, the Cinque Terre is a realistic day trip from Tuscany. La Spezia, its gateway by sea, is about 1 h 45 by road from Florence, 1 hour from Pisa or Lucca and 40 minutes from Viareggio. Sea Runner organises the transfer with trusted local transfer companies, then shows you all five villages by private boat, with lunch on board.",
   "keyFacts": [
-    { "label": "Florence to La Spezia", "value": "About 1 h 45 by road" },
-    { "label": "Pisa or Lucca", "value": "About 1 hour" },
-    { "label": "Forte dei Marmi, Viareggio", "value": "About 40 minutes" },
-    { "label": "Transfer", "value": "Organised by Sea Runner" }
+    {
+      "label": "Florence to La Spezia",
+      "value": "About 1 h 45 by road"
+    },
+    {
+      "label": "Pisa or Lucca",
+      "value": "About 1 hour"
+    },
+    {
+      "label": "Forte dei Marmi, Viareggio",
+      "value": "About 40 minutes"
+    },
+    {
+      "label": "Transfer",
+      "value": "Organised by Sea Runner"
+    }
   ],
   "intro": [
     "If you are staying in a villa in the Tuscan hills, a flat in Florence or a beach hotel in Versilia, the Cinque Terre looks tantalisingly close on the map. It is. The hard part is not the distance but the logistics: trains with changes, crowded platforms, scarce parking near the villages, and a day that can easily become more travel than sightseeing.",
@@ -25,97 +37,243 @@
       "id": "is-cinque-terre-in-tuscany",
       "h2": "Is the Cinque Terre in Tuscany?",
       "blocks": [
-        { "type": "p", "text": "No. The Cinque Terre (the “Five Lands”) is in **Liguria**, in the province of La Spezia, just over the regional border from Tuscany. It is a common mix-up, and an understandable one: the two regions share a coastline, a border valley and a good deal of history." },
-        { "type": "p", "text": "The ties run deep. The Colli di Luni wine area straddles both regions, testaroli (an ancient pasta-like dish) comes from the Lunigiana on the border, and the poet Shelley, who lived on the Gulf of Poets (Golfo dei Poeti), drowned in 1822 sailing back from Tuscany. His body came ashore at Viareggio." }
+        {
+          "type": "p",
+          "text": "No. The Cinque Terre (the “Five Lands”) is in **Liguria**, in the province of La Spezia, just over the regional border from Tuscany. It is a common mix-up, and an understandable one: the two regions share a coastline, a border valley and a good deal of history."
+        },
+        {
+          "type": "p",
+          "text": "The ties run deep. The Colli di Luni wine area straddles both regions, testaroli (an ancient pasta-like dish) comes from the Lunigiana on the border, and the poet Shelley, who lived on the Gulf of Poets (Golfo dei Poeti), drowned in 1822 sailing back from Tuscany. His body came ashore at Viareggio."
+        }
       ]
     },
     {
       "id": "how-far",
       "h2": "How far is the Cinque Terre from Florence, Pisa, Lucca and Versilia?",
       "blocks": [
-        { "type": "p", "text": "By sea, the Cinque Terre starts at La Spezia, so that is the distance that matters. These are typical times to La Spezia, traffic permitting." },
-        { "type": "table", "head": ["From", "By car to La Spezia", "By train to La Spezia"], "rows": [
-          ["Florence", "About 1 h 40 to 1 h 45 (147 km / 91 miles, via the A11 and A12)", "About 2 h 10 with a change at Pisa"],
-          ["Pisa", "About 1 hour (84 km / 52 miles)", "40 minutes to 1 h 15, depending on the train"],
-          ["Lucca", "About 1 hour (73 km / 45 miles)", "About 1 h 40 via Viareggio"],
-          ["Forte dei Marmi", "About 35 to 40 minutes", "About 40 minutes"],
-          ["Viareggio", "About 40 to 45 minutes", "About 50 minutes"]
-        ] },
-        { "type": "p", "text": "From La Spezia Centrale, trains reach the villages in 10–20 minutes. On summer weekends, allow extra time on the A12 coastal motorway, which gets busy with beach traffic in both directions." }
+        {
+          "type": "p",
+          "text": "By sea, the Cinque Terre starts at La Spezia, so that is the distance that matters. These are typical times to La Spezia, traffic permitting."
+        },
+        {
+          "type": "table",
+          "head": [
+            "From",
+            "By car to La Spezia",
+            "By train to La Spezia"
+          ],
+          "rows": [
+            [
+              "Florence",
+              "About 1 h 40 to 1 h 45 (147 km / 91 miles, via the A11 and A12)",
+              "About 2 h 10 with a change at Pisa"
+            ],
+            [
+              "Pisa",
+              "About 1 hour (84 km / 52 miles)",
+              "40 minutes to 1 h 15, depending on the train"
+            ],
+            [
+              "Lucca",
+              "About 1 hour (73 km / 45 miles)",
+              "About 1 h 40 via Viareggio"
+            ],
+            [
+              "Forte dei Marmi",
+              "About 35 to 40 minutes",
+              "About 40 minutes"
+            ],
+            [
+              "Viareggio",
+              "About 40 to 45 minutes",
+              "About 50 minutes"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "From La Spezia Centrale, trains reach the villages in 10–20 minutes. On summer weekends, allow extra time on the A12 coastal motorway, which gets busy with beach traffic in both directions."
+        }
       ]
     },
     {
       "id": "options-compared",
       "h2": "Self-drive, train, coach tour or transfer plus boat: which works best?",
       "blocks": [
-        { "type": "p", "text": "There are four realistic ways to do the day from Florence. Here is how they compare, looking at what really decides whether the day feels good: time spent travelling, time spent in the Cinque Terre, and stress." },
-        { "type": "table", "head": ["Option", "Travel from Florence (round trip)", "Your time in the Cinque Terre", "The catch"], "rows": [
-          ["Drive yourself", "About 3.5 hours, plus parking", "Trains or ferries between villages", "Navigating, tolls and summer parking; the driver cannot enjoy the wine"],
-          ["Train", "About 4.5 hours, with changes", "Hopping between stations", "Crowded platforms in season; much of the coast is seen from tunnels"],
-          ["Coach group tour", "Similar road time, in a large group", "Trains or ferries with the group, on a fixed schedule", "Little freedom; you follow the group's pace"],
-          ["Transfer plus private boat", "About 3.5 hours, driven for you", "About 7 hours at sea, all five villages", "Needs booking ahead, especially in high season"]
-        ] },
-        { "type": "p", "text": "The difference is less about speed than about what you do once you arrive. Most organised tours from Florence still put you on trains or ferries in the Cinque Terre. With a private boat, the time between villages is the best part of the day: swimming, lunch, and the coast as it was meant to be seen. Our pillar guide on the [best way to see the Cinque Terre: boat vs train](/guides/cinque-terre-boat-or-train) covers this in more detail." }
+        {
+          "type": "p",
+          "text": "There are four realistic ways to do the day from Florence. Here is how they compare, looking at what really decides whether the day feels good: time spent travelling, time spent in the Cinque Terre, and stress."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Option",
+            "Travel from Florence (round trip)",
+            "Your time in the Cinque Terre",
+            "The catch"
+          ],
+          "rows": [
+            [
+              "Drive yourself",
+              "About 3.5 hours, plus parking",
+              "Trains or ferries between villages",
+              "Navigating, tolls and summer parking; the driver cannot enjoy the wine"
+            ],
+            [
+              "Train",
+              "About 4.5 hours, with changes",
+              "Hopping between stations",
+              "Crowded platforms in season; much of the coast is seen from tunnels"
+            ],
+            [
+              "Coach group tour",
+              "Similar road time, in a large group",
+              "Trains or ferries with the group, on a fixed schedule",
+              "Little freedom; you follow the group's pace"
+            ],
+            [
+              "Transfer plus private boat",
+              "About 3.5 hours, driven for you",
+              "About 7 hours at sea, all five villages",
+              "Needs booking ahead, especially in high season"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The difference is less about speed than about what you do once you arrive. Most organised tours from Florence still put you on trains or ferries in the Cinque Terre. With a private boat, the time between villages is the best part of the day: swimming, lunch, and the coast as it was meant to be seen. Our guide to the [best way to see the Cinque Terre: boat vs train](/guides/cinque-terre-boat-or-train) compares every option in detail."
+        }
       ]
     },
     {
       "id": "how-it-works",
       "h2": "How does a transfer and private boat day from Tuscany work?",
       "blocks": [
-        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared. For guests in Tuscany, we organise the transfer too, with trusted local transfer companies we work with regularly. You plan the whole day with us." },
-        { "type": "steps", "items": [
-          "**Tell us where you are staying.** Florence, Pisa, Lucca, the Chianti hills, Forte dei Marmi, Viareggio: put it in your [tailored tour request](/booking/tailored), with your date and the number in your group.",
-          "**We arrange the transfer.** We organise your ride to the boat with a local transfer company we know well, timed to the tour.",
-          "**Your day at sea.** You step aboard Sea Runner II, our premium private boat, and spend the day along the coast with Captain Marco and Paola.",
-          "**The ride back.** After the tour, your transfer takes you back to Tuscany in the evening."
-        ] },
-        { "type": "p", "text": "Everything on board is taken care of: skipper, hostess, fuel, drinks (water, soft drinks, beer, local wines and Prosecco), snorkeling gear, towels and an Italian lunch on board with Ligurian specialities." },
-        { "type": "tourCta", "tourId": "custom", "title": "Tell us where you are staying", "text": "Send us your town or villa, your date and your group size, and we will plan the transfer and the boat as one day. Marco and Paola reply within 24 hours, and no payment is needed to ask." }
+        {
+          "type": "p",
+          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared. For guests in Tuscany, we organise the transfer too, with trusted local transfer companies we work with regularly. You plan the whole day with us."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Tell us where you are staying.** Florence, Pisa, Lucca, the Chianti hills, Forte dei Marmi, Viareggio: put it in your [tailored tour request](/booking/tailored), with your date and the number in your group.",
+            "**We arrange the transfer.** We organise your ride to the boat with a local transfer company we know well, timed to the tour.",
+            "**Your day at sea.** You step aboard Sea Runner II, our premium private boat, and spend the day along the coast with Captain Marco and Paola.",
+            "**The ride back.** After the tour, your transfer takes you back to Tuscany in the evening."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Everything on board is taken care of: skipper, hostess, fuel, drinks (water, soft drinks, beer, local wines and Prosecco), snorkelling gear, towels and an Italian lunch on board with Ligurian specialities."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "Tell us where you are staying",
+          "text": "Send us your town or villa, your date and your group size, and we will plan the transfer and the boat as one day. Marco and Paola reply within 24 hours, and no payment is needed to ask."
+        }
       ]
     },
     {
       "id": "sample-day",
       "h2": "What does a Cinque Terre day trip from Florence look like?",
       "blocks": [
-        { "type": "p", "text": "Every day is agreed with you, and times depend on traffic and the sea. As a guide, a full day from Florence on our [Cinque Terre boat tour](/booking/cinque-terre) could look like this:" },
-        { "type": "steps", "items": [
-          "**Around 08:00** · Pick-up in Florence.",
-          "**Around 10:00** · On board in La Spezia. Scenic cruise past Portovenere (Porto Venere), then the wild coast to **Monesteroli** for a first swim.",
-          "**Late morning** · **Riomaggiore**, then **Manarola** for snorkeling in crystal waters.",
-          "**Midday** · **Corniglia**, the only village perched on top of the cliff, seen from the sea. Then **Vernazza**: lunch stop on board, with the option to go ashore.",
-          "**Afternoon** · **Monterosso**, with the option to go ashore, before heading back down the coast.",
-          "**Around 17:00** · Back in port and into your transfer. Florence around 19:00, traffic permitting."
-        ] },
-        { "type": "p", "text": "**From Versilia**, the drive is so short that the day feels almost local: leave Forte dei Marmi or Viareggio a little after 09:00 and you will be back before evening, with time for dinner by the sea. From Pisa or Lucca, allow about an hour each way." },
-        { "type": "tip", "title": "Marco's tip", "text": "Do not try to fit a hike into the same day as the boat. Coming from Florence, the boat is the main event: it shows you all five villages and the coast between them, which no trail can do in one go. Keep the walking for another trip, and wear something comfortable for climbing on and off the swim platform." }
+        {
+          "type": "p",
+          "text": "Every day is agreed with you, and times depend on traffic and the sea. As a guide, a full day from Florence on our [Cinque Terre boat tour](/booking/cinque-terre) could look like this:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Around 08:00** · Pick-up in Florence.",
+            "**Around 10:00** · On board in La Spezia. Scenic cruise past Portovenere (Porto Venere), then the wild coast to **Monesteroli** for a first swim.",
+            "**Late morning** · **Riomaggiore**, then **Manarola** for snorkelling in crystal waters.",
+            "**Midday** · **Corniglia**, the only village perched on top of the cliff, seen from the sea. Then **Vernazza**: lunch stop on board, with the option to go ashore.",
+            "**Afternoon** · **Monterosso**, with the option to go ashore, before heading back down the coast.",
+            "**Around 17:00** · Back in port and into your transfer. Florence around 19:00, traffic permitting."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**From Versilia**, the drive is so short that the day feels almost local: leave Forte dei Marmi or Viareggio a little after 09:00 and you will be back before evening, with time for dinner by the sea. From Pisa or Lucca, allow about an hour each way."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "Do not try to fit a hike into the same day as the boat. Coming from Florence, the boat is the main event: it shows you all five villages and the coast between them, which no trail can do in one go. Keep the walking for another trip, and wear something comfortable for climbing on and off the swim platform."
+        }
       ]
     },
     {
       "id": "which-villages",
       "h2": "Which villages can you see in a single day?",
       "blocks": [
-        { "type": "p", "text": "By sea, all five. Our standard full-day route runs Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso, with the option to go ashore at Vernazza and Monterosso. Corniglia has no harbour at all, so we show it to you from the water: on land it sits about 100 metres up, at the top of more than 300 steps from the station." },
-        { "type": "p", "text": "By train, three villages is a realistic target for a day visitor from Florence, once you have subtracted the travel time. The trails are another story: the Manarola to Corniglia section is closed after landslides, and others close in bad weather or run one-way on peak days. Always check the National Park's website before planning a walk." },
-        { "type": "p", "text": "If you are worried about crowds in July and August, read our guide to [the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds), and for choosing your month, [the best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre)." }
+        {
+          "type": "p",
+          "text": "By sea, all five. Our standard full-day route runs Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso, with the option to go ashore at Vernazza and Monterosso. Corniglia has no harbour at all, so we show it to you from the water: on land it sits about 100 metres up, 377 steps above the station (a small shuttle bus also runs up)."
+        },
+        {
+          "type": "p",
+          "text": "By train, three villages is a realistic target for a day visitor from Florence, once you have subtracted the travel time. The trails are another story: the Manarola to Corniglia section is closed after landslides, and others close in bad weather or run one-way on peak days. Always check the National Park's website before planning a walk."
+        },
+        {
+          "type": "p",
+          "text": "If you are worried about crowds in July and August, read our guide to [the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds), and for choosing your month, [the best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
+        }
       ]
     },
     {
       "id": "portofino-instead",
       "h2": "Should you choose Portofino instead?",
       "blocks": [
-        { "type": "p", "text": "For guests based in Versilia, Lucca or Pisa, Portofino is a strong alternative, or a second day. Our [Portofino tour](/booking/portofino) runs for about 10 hours (roughly 9:00 to 19:00): along the Riviera to the abbey of San Fruttuoso for a swim and a visit, a stop to tour Portofino, snorkeling in the marine reserve, and the Cinque Terre from the sea on the way back." },
-        { "type": "p", "text": "From Florence it makes for a very long day, so the Cinque Terre tour is usually the better fit. From the Tuscan coast it is well within reach. Our guide to [Portofino by boat from La Spezia](/guides/portofino-by-boat-from-la-spezia) explains the route." },
-        { "type": "tourCta", "tourId": "cinque-terre", "title": "All five villages in one day from Tuscany", "text": "The full-day Cinque Terre tour, with swims, snorkeling and lunch on board. Tell us where you are staying and we will organise your transfer from Tuscany." }
+        {
+          "type": "p",
+          "text": "For guests based in Versilia, Lucca or Pisa, Portofino is a strong alternative, or a second day. Our [Portofino tour](/booking/portofino) runs for about 10 hours (roughly 9:00 to 19:00): along the Riviera to the abbey of San Fruttuoso for a swim and a visit, a stop to tour Portofino, snorkelling in the marine reserve, and the Cinque Terre from the sea on the way back."
+        },
+        {
+          "type": "p",
+          "text": "From Florence it makes for a very long day, so the Cinque Terre tour is usually the better fit. From the Tuscan coast it is well within reach. Our guide to [Portofino by boat from La Spezia](/guides/portofino-by-boat-from-la-spezia) explains the route."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "All five villages in one day from Tuscany",
+          "text": "The full-day Cinque Terre tour, with swims, snorkelling and lunch on board. Tell us where you are staying and we will organise your transfer from Tuscany."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "Is a day trip to the Cinque Terre from Florence worth it?", "a": "Yes, if you plan it well. Florence is about 1 h 45 from La Spezia by road, so the travel is manageable. The day works best when someone else drives and you see the villages from the sea, rather than spending hours on trains and platforms. A transfer plus a private boat gives you about 7 hours on the coast." },
-    { "q": "How far is the Cinque Terre from Florence?", "a": "La Spezia, the gateway to the Cinque Terre, is about 147 km (91 miles) from Florence, roughly 1 h 40 to 1 h 45 by car on the A11 and A12. By train it takes about 2 h 10 with a change at Pisa, plus 10–20 minutes from La Spezia to the villages." },
-    { "q": "Can you drive to the Cinque Terre from Tuscany?", "a": "You can drive to La Spezia easily, but cars are of limited use in the Cinque Terre itself: the villages are linked mainly by train and by sea, and parking along the coast fills up in summer. Most visitors park in La Spezia. Sea Runner guests can use two free parking spaces next to the boat at Porto Mirabello." },
-    { "q": "Can you see the Cinque Terre by boat on a day trip from Florence?", "a": "Yes. Sea Runner organises the transfer from Florence with trusted local transfer companies, then takes your group on a private full-day boat tour of all five villages, with swims, snorkeling and lunch on board. Tours are private for up to 8 guests, and the day ends with your ride back to Tuscany." },
-    { "q": "Is the Cinque Terre in Tuscany?", "a": "No. The Cinque Terre is in Liguria, in the province of La Spezia, just across the border from northern Tuscany. That is why it is such a popular day trip from Florence, Pisa, Lucca and the Versilia coast: La Spezia is between about 40 minutes and 1 h 45 away by road." }
+    {
+      "q": "Is a day trip to the Cinque Terre from Florence worth it?",
+      "a": "Yes, if you plan it well. Florence is about 1 h 45 from La Spezia by road, so the travel is manageable. The day works best when someone else drives and you see the villages from the sea, rather than spending hours on trains and platforms. A transfer plus a private boat gives you about 7 hours on the coast."
+    },
+    {
+      "q": "How far is the Cinque Terre from Florence?",
+      "a": "La Spezia, the gateway to the Cinque Terre, is about 147 km (91 miles) from Florence, roughly 1 h 40 to 1 h 45 by car on the A11 and A12. By train it takes about 2 h 10 with a change at Pisa, plus 10–20 minutes from La Spezia to the villages."
+    },
+    {
+      "q": "Can you drive to the Cinque Terre from Tuscany?",
+      "a": "You can drive to La Spezia easily, but cars are of limited use in the Cinque Terre itself: the villages are linked mainly by train and by sea, and parking along the coast fills up in summer. Most visitors park in La Spezia. Sea Runner guests can use two free parking spaces next to the boat at Porto Mirabello."
+    },
+    {
+      "q": "Can you see the Cinque Terre by boat on a day trip from Florence?",
+      "a": "Yes. Sea Runner organises the transfer from Florence with trusted local transfer companies, then takes your group on a private full-day boat tour of all five villages, with swims, snorkelling and lunch on board. Tours are private for up to 8 guests, and the day ends with your ride back to Tuscany."
+    },
+    {
+      "q": "Is the Cinque Terre in Tuscany?",
+      "a": "No. The Cinque Terre is in Liguria, in the province of La Spezia, just across the border from northern Tuscany. That is why it is such a popular day trip from Florence, Pisa, Lucca and the Versilia coast: La Spezia is between about 40 minutes and 1 h 45 away by road."
+    }
   ],
-  "relatedTours": ["cinque-terre", "custom", "portofino"],
-  "relatedGuides": ["cinque-terre-boat-or-train", "cinque-terre-without-crowds", "portofino-by-boat-from-la-spezia", "best-time-to-visit-cinque-terre"]
+  "relatedTours": [
+    "cinque-terre",
+    "custom",
+    "portofino"
+  ],
+  "relatedGuides": [
+    "cinque-terre-boat-or-train",
+    "cinque-terre-without-crowds",
+    "portofino-by-boat-from-la-spezia",
+    "best-time-to-visit-cinque-terre"
+  ]
 }
