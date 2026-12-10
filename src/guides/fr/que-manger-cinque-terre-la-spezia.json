@@ -1,0 +1,463 @@
+{
+  "slug": "que-manger-cinque-terre-la-spezia",
+  "translationOf": "food-cinque-terre-la-spezia",
+  "category": "Gastronomie et vins",
+  "title": "Que manger aux Cinque Terre et à La Spezia (et où manger)",
+  "seoTitle": "Que manger aux Cinque Terre : plats et restaurants",
+  "metaDescription": "Pesto, anchois de Monterosso, moules de La Spezia, mesciua, Sciacchetrà : les plats à commander, les restaurants que nous recommandons et le déjeuner à bord.",
+  "excerpt": "Les plats et les vins qui valent le voyage, les restaurants que nous recommandons à nos hôtes village par village, et comment repérer un attrape-touristes.",
+  "readMinutes": 11,
+  "updated": "2026-12-10",
+  "heroImage": "sunset-table",
+  "heroAlt": "Cuisine ligure et vin des Cinque Terre servis à bord d'un bateau privé dans le golfe de La Spezia",
+  "quickAnswer": "Aux Cinque Terre, goûtez les trofie au pesto, les anchois de Monterosso au sel ou farcis, les moules farcies (muscoli ripieni) du golfe de La Spezia, la focaccia, la farinata et un verre de Cinque Terre DOC, puis le Sciacchetrà, le vin doux local. À La Spezia, ajoutez la mesciua, soupe de pois chiches, haricots et céréales.",
+  "keyFacts": [
+    {
+      "label": "Plat emblématique",
+      "value": "Trofie al pesto"
+    },
+    {
+      "label": "Poisson local",
+      "value": "Anchois de Monterosso (IGP)"
+    },
+    {
+      "label": "Moules du golfe élevées depuis",
+      "value": "1887"
+    },
+    {
+      "label": "Vin doux",
+      "value": "Sciacchetrà"
+    }
+  ],
+  "intro": [
+    "Sur cette côte, la cuisine vient de deux endroits : la mer sous les villages et les terrasses au-dessus. Basilic, huile d'olive, anchois, moules et vin blanc issu de vignes cultivées sur des murets de pierre sèche. Une cuisine simple qui, bien faite, compte parmi les meilleures d'Italie.",
+    "Nous sommes le capitaine Marco et Paola, et la table tient une grande place dans une journée en mer avec nous. Ce guide présente les plats à commander, les vins à goûter et les restaurants que nous recommandons quand nos hôtes nous demandent où manger. Nous travaillons souvent avec trois d'entre eux ; nous le précisons le cas échéant.",
+    "Un mot sur les noms : vous verrez aussi bien Cinque Terre que « Cinq Terres », Golfo dei Poeti que Golfe des Poètes, Portovenere que Porto Venere. Ce sont les mêmes lieux."
+  ],
+  "sections": [
+    {
+      "id": "que-manger",
+      "h2": "Quelles sont les spécialités culinaires des Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Si vous n'avez que quelques repas, faites en sorte que ces six-là en fassent partie :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Trofie al pesto** : des pâtes courtes torsadées avec la sauce au basilic de Ligurie.",
+            "**Acciughe di Monterosso** : les anchois, au sel, frits ou farcis.",
+            "**Muscoli ripieni** : les moules farcies du golfe de La Spezia.",
+            "**Focaccia** : huilée, alvéolée et meilleure tiède.",
+            "**Farinata** : une fine galette de farine de pois chiches cuite au feu de bois.",
+            "**Cinque Terre DOC et Sciacchetrà** : le blanc sec et le vin doux ambré des terrasses."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le tableau ci-dessous va un peu plus loin, en indiquant où chaque plat est à son meilleur."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Plat",
+            "De quoi s'agit-il",
+            "Où le goûter",
+            "Quand"
+          ],
+          "rows": [
+            [
+              "Trofie ou trenette al pesto",
+              "Pâtes courtes torsadées (trofie) ou rubans plats (trenette) au pesto",
+              "Partout ; un incontournable au Belforte et au Ciliegio",
+              "Toute l'année"
+            ],
+            [
+              "Acciughe (anchois)",
+              "Pêchés de nuit à la lampe (lampara) ; au sel, frits ou farcis (ripiene)",
+              "Monterosso avant tout",
+              "Frais dès juin ; au sel toute l'année"
+            ],
+            [
+              "Muscoli ripieni",
+              "Moules du golfe de La Spezia farcies et cuites en sauce",
+              "La Spezia, Portovenere, Lerici ; Il Ciliegio",
+              "Fête de la Mytiliade à Lerici, mi-septembre"
+            ],
+            [
+              "Focaccia",
+              "Galette huilée et alvéolée, nature ou aux oignons, pommes de terre ou olives",
+              "Les focaccerie de Monterosso",
+              "À toute heure"
+            ],
+            [
+              "Farinata (fainà)",
+              "Farine de pois chiches, eau et huile, cuite en fine couche",
+              "La Pia à La Spezia, depuis 1887",
+              "Toute l'année"
+            ],
+            [
+              "Mesciua",
+              "Soupe spezzina de pois chiches, haricots et blé ou épeautre, relevée d'huile d'olive",
+              "Les trattorie de La Spezia",
+              "Toute l'année"
+            ],
+            [
+              "Testaroli",
+              "Pâte cuite sur un « testo » brûlant, coupée en losanges, servie au pesto",
+              "La Spezia et les collines de la Lunigiana",
+              "Toute l'année"
+            ],
+            [
+              "Fritto misto",
+              "Friture de poissons et fruits de mer, souvent en cornet de papier",
+              "Kiosques du port et trattorie",
+              "Toute l'année"
+            ],
+            [
+              "Torta di riso",
+              "Tarte salée ligure au riz",
+              "Boulangeries et focaccerie",
+              "Toute l'année"
+            ],
+            [
+              "Glace au miel",
+              "Une spécialité de Corniglia",
+              "Corniglia",
+              "Du printemps à l'automne"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pesto",
+      "h2": "Le pesto vient-il des Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le pesto alla genovese vient de toute la Ligurie, et doit son nom à Gênes ; les Cinque Terre le préparent aussi bien que n'importe où ailleurs. La recette classique associe basilic génois (DOP), huile d'olive Riviera Ligure DOP, ail, pignons, gros sel, Parmigiano et Pecorino sardo, traditionnellement pilés dans un mortier en marbre."
+        },
+        {
+          "type": "p",
+          "text": "Commandez-le avec des **trofie** ou des **trenette**, les deux formes de pâtes locales. Autour de La Spezia, vous le trouverez aussi sur les **testaroli**, une préparation proche des pâtes venue des collines de la Lunigiana, à la frontière avec la Toscane, que Slow Food compte parmi ses spécialités et que certains considèrent comme l'ancêtre des pâtes."
+        },
+        {
+          "type": "p",
+          "text": "Cherchez aussi les **pansoti**, des pâtes farcies servies avec une sauce aux noix, autre classique ligure que certaines trattorie de Vernazza gardent à la carte."
+        }
+      ]
+    },
+    {
+      "id": "anchois-et-moules",
+      "h2": "Qu'ont de si particulier les anchois de Monterosso et les moules de La Spezia ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les **anchois de Monterosso** sont pêchés de nuit à la lampara, une lampe qui attire les bancs à la surface, et au filet tournant, à partir de juin. Pour la version au sel, ils sont disposés en couches avec le sel dans des barils ou des jarres en terre cuite pendant 40 à 60 jours environ. Le produit salé est protégé sous l'appellation « Acciughe sotto sale del Mar Ligure IGP »."
+        },
+        {
+          "type": "p",
+          "text": "Goûtez-les de trois façons : **frits**, **farcis** (acciughe ripiene) ou **au sel**, avec du pain et de l'huile. Monterosso les fête lors de la Sagra dell'Acciuga chaque mois de juin (le 20 juin en 2026)."
+        },
+        {
+          "type": "p",
+          "text": "Les **muscoli** sont les moules du golfe de La Spezia, élevées ici depuis 1887. Les parcs se trouvent dans le golfe, entre Lerici, Portovenere et la baie de Palmaria, où l'eau calme et les sources d'eau douce sous-marines leur conviennent. Vous apercevrez peut-être les rangées de flotteurs lors de nos itinéraires dans le Golfo dei Poeti."
+        },
+        {
+          "type": "p",
+          "text": "Le plat classique, ce sont les **muscoli ripieni**, des moules farcies cuites en sauce. Lerici leur consacre une fête de trois jours, la **Mytiliade**, à la mi-septembre (du 11 au 13 septembre en 2026)."
+        }
+      ]
+    },
+    {
+      "id": "vin",
+      "h2": "Quel vin produit-on aux Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Surtout du blanc. Le **Cinque Terre DOC**, reconnu en 1973, est élaboré avec au moins 40 % de Bosco, complété par de l'Albarola et du Vermentino. Il provient de vignes situées à Riomaggiore, Vernazza, Monterosso et dans le secteur de Tramonti à La Spezia, avec trois sous-zones nommées : Costa de Sera, Costa de Campu et Costa da Posa."
+        },
+        {
+          "type": "p",
+          "text": "Le **Sciacchetrà** est le vin dont on se souvient. C'est un passito, issu des mêmes raisins séchés à l'abri du soleil pendant plus de 70 jours. 100 kg de raisin ne donnent qu'un peu plus de 25 litres de vin, et il ne peut être commercialisé avant le 1er octobre de l'année suivant la vendange (la Riserva attend la troisième année)."
+        },
+        {
+          "type": "p",
+          "text": "Sur les terrasses, tout se fait à la main, ce qui multiplie les coûts par six environ par rapport aux vignobles de plaine ; Slow Food a fait du Sciacchetrà une Sentinelle. Dégustez-le avec un fromage affiné ou un dessert, et attendez-vous à un petit verre plutôt qu'à un grand."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Où déguster :** la coopérative Cantina Cinque Terre, fondée en 1982, se trouve entre Manarola et Volastra.",
+            "**Juste à l'intérieur des terres :** la DOC Colli di Luni, derrière La Spezia et Sarzana, produit du Vermentino (au moins 90 % du cépage) et des rouges à base de Sangiovese.",
+            "**Après le dîner :** Monterosso est un village du citron, et le limoncino est le digestif local."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nos-restaurants",
+      "h2": "Quels restaurants des Cinque Terre recommandons-nous ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Voici trois adresses que nous connaissons bien, avec lesquelles nous travaillons souvent et que nous recommandons à nos hôtes. Les jours d'ouverture varient selon la saison : vérifiez toujours avant d'y aller."
+        },
+        {
+          "type": "p",
+          "text": "**Ristorante Belforte, Vernazza.** Aménagé dans les anciennes fortifications de pierre, à côté de la tour Belforte, sous le château des Doria de Vernazza, il compte trois terrasses face à la mer et plus d'un demi-siècle d'histoire. Le plat signature est le **risotto aux langoustines et au curry** ; la carte propose aussi des tagliatelles au homard, des tagliolini à l'encre de seiche et aux crevettes, des anchois de Monterosso et des trofie al pesto. Il se trouve à quelques minutes à pied du port et ferme en hiver : vérifiez les jours d'ouverture avant d'y aller."
+        },
+        {
+          "type": "p",
+          "text": "**L'Ancora della Tortuga, Monterosso al Mare.** Salita Cappuccini 4, sur la colline de San Cristoforo, à une courte montée du centre, il a été ouvert en 2007 par Silvia et Giovanni Battista « Giamba » Viviani et s'adosse à la falaise, avec une salle façonnée autour de la roche. Fruits de mer, pâtes fraîches, gnocchi et poisson du marché composent une carte qui change chaque jour, écrite sur une ardoise. Il figure au Guide Michelin et ouvre environ du printemps à l'automne : vérifiez les jours d'ouverture, et demandez la terrasse supérieure en réservant."
+        },
+        {
+          "type": "p",
+          "text": "**Il Ciliegio, Beo (au-dessus de Monterosso).** Località Beo 2, sur les hauteurs de Monterosso, avec une terrasse au milieu du maquis méditerranéen et une vue sur le village et la côte. On s'y sent loin de la foule, et c'est le cas : renseignez-vous sur la navette du restaurant depuis Monterosso en réservant. La carte mêle mer et terre, des moules farcies et anchois farcis aux trofie ou tagliatelles au pesto, en passant par la friture de poisson et les poissons et viandes grillés au charbon de bois, dont la bistecca à la florentine."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "En été, réservez toute table avec vue quelques jours à l'avance, surtout pour l'heure du coucher du soleil, et renseignez-vous sur la navette en réservant au Ciliegio."
+        }
+      ]
+    },
+    {
+      "id": "dejeuner-a-bord",
+      "h2": "Comment se passe le déjeuner lors d'une excursion en bateau privé ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sea Runner est une société d'excursions privées en bateau basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 personnes maximum : un seul groupe à bord, jamais d'inconnus, et une note de 5,0 sur Google attribuée par plus de 100 clients."
+        },
+        {
+          "type": "p",
+          "text": "Lors de nos excursions à la journée, le déjeuner est servi à bord, offert par Marco et Paola : un déjeuner italien aux spécialités ligures, avec des vins locaux, servi au mouillage dans une crique. Lors de l'[excursion aux Cinque Terre](/booking/cinque-terre), la pause déjeuner a lieu au large de Vernazza, avec possibilité de descendre à terre ensuite ; lors de l'excursion Golfo dei Poeti, au large de Lerici, avec vue sur le château."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Boissons à bord :** eau, sodas, bière, vins locaux et Prosecco, gardés au frais toute la journée par des réfrigérateurs alimentés à l'énergie solaire.",
+            "**Demi-journée et coucher du soleil :** un apéritif italien à bord à la place du déjeuner.",
+            "**Allergies et régimes :** signalez-les dans votre demande de devis et nous adaptons le menu.",
+            "**Une occasion à fêter ?** Vous pouvez apporter votre propre bouteille de vin ou de champagne, ou un gâteau d'anniversaire. Prévenez-nous simplement à l'avance."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pas de file d'attente pour une table, pas d'addition à partager, et la vue, c'est la côte elle-même. L'un des plaisirs simples d'une journée en mer."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Déjeuner au mouillage aux Cinque Terre",
+          "text": "Une journée le long des cinq villages, avec baignades, vins locaux et déjeuner à bord. Demandez un devis gratuit : Marco et Paola répondent sous 24 heures."
+        }
+      ]
+    },
+    {
+      "id": "autres-adresses",
+      "h2": "Où manger ailleurs, village par village ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Au-delà de nos trois adresses habituelles, voici des établissements bien notés, recommandés par des guides comme le Gambero Rosso et le Guide Michelin. Nous nous sommes limités à des noms à la réputation solide."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Village",
+            "Restaurant",
+            "Pourquoi y aller"
+          ],
+          "rows": [
+            [
+              "Riomaggiore",
+              "Dau Cila",
+              "Sur le port : poulpe grillé, spaghetti aux anchois"
+            ],
+            [
+              "Riomaggiore",
+              "Rio Bistrot, Fuori Rotta",
+              "Tous deux au Guide Michelin"
+            ],
+            [
+              "Riomaggiore",
+              "A Piè de Mà",
+              "Café-bistrot au départ de la Via dell'Amore"
+            ],
+            [
+              "Manarola",
+              "Trattoria dal Billy",
+              "Haut du village, poisson pêché par la famille, terrasse face à la mer"
+            ],
+            [
+              "Manarola",
+              "Nessun Dorma",
+              "Bistrot à la vue célèbre, planches et cours de pesto"
+            ],
+            [
+              "Manarola",
+              "Cappun Magro",
+              "Pour le cappon magro, grand classique ligure de poisson et légumes ; à commander à l'avance"
+            ],
+            [
+              "Corniglia",
+              "A Cantina de Mananan",
+              "Dans une cave du XIVe siècle : anchois de mille façons, lapin, pâtes faites main"
+            ],
+            [
+              "Vernazza",
+              "Gianni Franzi",
+              "Sur la Piazza Marconi depuis les années 1960 : anchois farcis, tegame di Vernazza"
+            ],
+            [
+              "Vernazza",
+              "Luca",
+              "Sur le port, tenu par une famille historique de pêcheurs"
+            ],
+            [
+              "Vernazza",
+              "La Torre",
+              "Terrasse panoramique en haut d'un escalier raide"
+            ],
+            [
+              "Vernazza",
+              "Trattoria Da Sandro",
+              "Tegame di Vernazza, moules farcies, pansoti sauce aux noix"
+            ],
+            [
+              "Monterosso",
+              "Da Miky",
+              "Familial, sur le front de mer de Fegina, anchois, plus de 300 vins, au Guide Michelin"
+            ],
+            [
+              "Monterosso",
+              "Ciak",
+              "Salade de poulpe, risotto à l'encre de seiche"
+            ],
+            [
+              "Monterosso",
+              "Buranco",
+              "Agritourisme avec son propre vignoble"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pour un en-cas rapide à Monterosso, les focaccerie locales comptent Il Massimo della Focaccia, Bar Focacceria Antonio et Focacceria Il Frantoio."
+        }
+      ]
+    },
+    {
+      "id": "la-spezia-portovenere",
+      "h2": "Où manger à La Spezia et à Portovenere ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**La Spezia**, c'est là que vit la cuisine du quotidien du golfe. **La Pia**, fondée en 1887 et aujourd'hui Via Magenta 12, est la référence pour la farinata, avec aussi focaccia et castagnaccio. Demandez la **mesciua** dans les trattorie : selon la légende, les femmes des dockers la préparaient avec les grains tombés des sacs sur les quais."
+        },
+        {
+          "type": "p",
+          "text": "L'Osteria della Corte figure au Guide Michelin, et le marché couvert de la Piazza Cavour vend poissons, fruits et légumes et fromages, le matin du lundi au samedi. Pour les sites à voir en ville, consultez notre guide [que faire à La Spezia](/guides/la-spezia-boat-tour)."
+        },
+        {
+          "type": "p",
+          "text": "**Portovenere et Palmaria.** La Locanda Lorena, sur l'île de Palmaria, assure la traversée depuis Portovenere avec son propre bateau pour ses clients (vérifiez les horaires en réservant), et est réputée pour son poisson et ses tagliolini au homard. Pour découvrir le village et les îles depuis la mer, lisez notre guide [Portovenere en bateau](/guides/portovenere-boat-tour)."
+        },
+        {
+          "type": "p",
+          "text": "**Autour du golfe.** Il Fico trentacareghe à Lerici et Pescarino à Montemarcello figurent au Guide Michelin ; Il Cardinale à Sarzana a reçu un Bib Gourmand ; et la Locanda de Banchieri à Fosdinovo, dans les collines, a une étoile Michelin."
+        }
+      ]
+    },
+    {
+      "id": "attrape-touristes",
+      "h2": "Comment éviter les restaurants attrape-touristes aux Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les villages reçoivent des millions de visiteurs par an : toutes les cartes ne sont pas pensées pour les habitants. Quelques signes aident :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Des cartes en six langues, ou avec des photos de chaque plat.** Les cuisines qui travaillent la pêche du jour en ont rarement besoin.",
+            "**Du personnel qui racole à la porte.** En juillet, un bon restaurant est généralement plein sans cela.",
+            "**Une carte courte qui change est bon signe.** Une ardoise, comme à L'Ancora della Tortuga, indique que la cuisine achète chaque jour.",
+            "**Le « coperto » est normal.** C'est un couvert facturé par personne pour le pain et le service à table, indiqué sur la carte. Ce n'est pas une arnaque.",
+            "**Mangez après le départ des visiteurs à la journée.** Les villages sont les plus chargés de la fin de matinée à la fin d'après-midi et se vident après le coucher du soleil : le dîner est plus calme que le déjeuner."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pour mieux organiser votre journée, lisez notre guide [les Cinque Terre sans la foule](/guides/cinque-terre-without-crowds)."
+        }
+      ]
+    },
+    {
+      "id": "saisons-gourmandes",
+      "h2": "Quelle est la meilleure saison pour bien manger aux Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaque saison a son moment. Voici les dates qui valent la peine d'organiser un voyage (éditions 2026 ; vérifiez les nouvelles dates chaque printemps)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Mai :** la Fête du citron de Monterosso, organisée depuis 1967 (les 16 et 17 mai en 2026).",
+            "**Juin :** début de la saison des anchois, et Fête de l'anchois à Monterosso (le 20 juin en 2026).",
+            "**Septembre :** la Mytiliade, fête des moules de Lerici (du 11 au 13 septembre en 2026), et le début des vendanges.",
+            "**Octobre :** les vendanges se poursuivent sur les terrasses. Les raisins du Sciacchetrà ne peuvent être pressés avant le 1er octobre.",
+            "**Hiver :** de nombreux restaurants ferment, dont certains de nos favoris : vérifiez les mois d'ouverture avant de partir."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pour un dîner romantique, calez-le sur le coucher du soleil : notre guide [coucher de soleil aux Cinque Terre](/guides/sunset-boat-tour-la-spezia) donne les horaires mois par mois."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "Une journée en mer à votre goût",
+          "text": "Dites-nous ce que vous aimez manger et boire, et l'occasion s'il y en a une. Nous construirons la journée autour de vos envies et vous indiquerons la bonne table pour la soirée."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelles sont les spécialités culinaires des Cinque Terre ?",
+      "a": "Les Cinque Terre sont réputées pour le pesto (généralement avec des trofie ou des trenette), les anchois de Monterosso, les moules farcies du golfe de La Spezia, la focaccia et la farinata. Côté vins : le Cinque Terre DOC, un blanc sec à base de Bosco, et le Sciacchetrà, un passito doux issu de raisins séchés pendant plus de 70 jours."
+    },
+    {
+      "q": "Qu'est-ce que le Sciacchetrà ?",
+      "a": "Le Sciacchetrà est le vin doux des Cinque Terre, un passito élaboré à partir de raisins Bosco, Albarola et Vermentino séchés à l'abri du soleil pendant plus de 70 jours. 100 kg de raisin ne donnent qu'environ 25 litres, et il ne peut être vendu avant le 1er octobre de l'année suivant la vendange. C'est une Sentinelle Slow Food, qui s'accorde avec les fromages affinés et les desserts."
+    },
+    {
+      "q": "Faut-il réserver au restaurant aux Cinque Terre ?",
+      "a": "En été, oui, surtout pour le dîner et pour les tables avec vue sur la mer au coucher du soleil. Les adresses prisées comme le Belforte à Vernazza ou L'Ancora della Tortuga à Monterosso affichent complet, et certaines ferment un jour par semaine. Beaucoup de restaurants ferment en hiver : vérifiez les mois d'ouverture avant de partir."
+    },
+    {
+      "q": "Qu'est-ce que la mesciua ?",
+      "a": "La mesciua (« mélange » en dialecte local) est la soupe traditionnelle de La Spezia, à base de pois chiches, de haricots et de blé ou d'épeautre, relevée d'huile d'olive. Selon la légende, les femmes des dockers la préparaient avec les grains tombés des sacs sur les quais. On la trouve dans les trattorie de La Spezia."
+    },
+    {
+      "q": "Le pesto vient-il des Cinque Terre ?",
+      "a": "Le pesto alla genovese vient de Ligurie, la région des Cinque Terre, et doit son nom à Gênes. Il se prépare avec du basilic génois DOP, de l'huile d'olive ligure, de l'ail, des pignons, du sel, du Parmigiano et du Pecorino, traditionnellement pilés dans un mortier en marbre. Aux Cinque Terre, on le sert avec des trofie, des trenette ou, autour de La Spezia, des testaroli."
+    }
+  ],
+  "relatedTours": [
+    "cinque-terre",
+    "golfo-poeti",
+    "custom"
+  ],
+  "relatedGuides": [
+    "la-spezia-boat-tour",
+    "portovenere-boat-tour",
+    "sunset-boat-tour-la-spezia"
+  ]
+}

@@ -5,4 +5,14 @@
 // Per pubblicarla: aggiungere qui UNA riga con lo slug francese, poi npm run guides:sync.
 // Finché l'elenco è vuoto non esiste nessuna pagina /fr/guides (e nessun link GUIDES nel piè di pagina francese).
 export default [
+  'port-croisiere-la-spezia-cinque-terre',
+  'excursion-bateau-portovenere',
+  'que-faire-la-spezia-excursion-bateau',
+  'excursion-cinque-terre-depuis-florence-toscane',
+  'cinque-terre-sans-la-foule',
+  'cinque-terre-bateau-ou-train',
+  'que-manger-cinque-terre-la-spezia',
+  'coucher-de-soleil-cinque-terre-bateau',
+  'portofino-en-bateau-depuis-la-spezia',
+  'meilleure-periode-visiter-cinque-terre',
 ];

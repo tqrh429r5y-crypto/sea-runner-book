@@ -1,0 +1,282 @@
+{
+  "slug": "giro-in-barca-portovenere",
+  "translationOf": "portovenere-boat-tour",
+  "category": "Guida alla destinazione",
+  "title": "Giro in barca a Portovenere: Palmaria, Tino, Tinetto e oltre",
+  "seoTitle": "Giro in barca a Portovenere: isole, grotte e calette",
+  "metaDescription": "Portovenere in barca raccontata da uno skipper: Palmaria, Tino e Tinetto, il Golfo dei Poeti e le Cinque Terre, con partenza direttamente dal porto del borgo.",
+  "excerpt": "Palmaria, Tino e Tinetto spiegate da uno skipper del posto: cosa si vede, dove fare il bagno, quali itinerari partono da Portovenere e quando andare.",
+  "readMinutes": 8,
+  "updated": "2026-12-10",
+  "heroImage": "golfo-poeti",
+  "heroAlt": "Giro in barca a Portovenere: la chiesa di San Pietro e l'isola Palmaria viste da una barca privata nel Golfo dei Poeti",
+  "quickAnswer": "Un giro in barca da Portovenere di solito passa intorno a Palmaria, Tino e Tinetto, poi entra nel Golfo dei Poeti (Lerici, Tellaro) o va verso le Cinque Terre. Calcolate circa 3,5–4 ore per le isole e parte del golfo, o circa 7 ore per una giornata intera con pranzo a bordo. Sea Runner vi accoglie direttamente a Portovenere.",
+  "keyFacts": [
+    {
+      "label": "Isole",
+      "value": "Palmaria, Tino, Tinetto"
+    },
+    {
+      "label": "Patrimonio UNESCO dal",
+      "value": "1997"
+    },
+    {
+      "label": "Durata del tour",
+      "value": "Da 3,5 a 7 ore"
+    },
+    {
+      "label": "Imbarco",
+      "value": "A Portovenere"
+    }
+  ],
+  "intro": [
+    "Portovenere è il punto in cui il golfo della Spezia incontra il mare aperto, ed è il posto migliore da cui partire per una giornata in barca. Pochi minuti dopo aver lasciato il porto siete già tra tre isole, un faro, un eremo paleocristiano e alcune delle acque più limpide di questa costa.",
+    "È anche il nostro punto di partenza più richiesto. In questa guida al giro in barca a Portovenere vi raccontiamo cosa si vede, su quali isole si può davvero sbarcare, come si confrontano le diverse barche e come scegliere il momento giusto."
+  ],
+  "sections": [
+    {
+      "id": "what-you-can-see",
+      "h2": "Cosa si vede con un giro in barca da Portovenere?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dipende da quanto tempo avete. Le tre isole sono proprio davanti al borgo, quindi anche un'uscita breve è piena di cose da vedere. Con una giornata intera si possono aggiungere il Golfo dei Poeti o le Cinque Terre."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tempo a bordo",
+            "Tour",
+            "Cosa vedete"
+          ],
+          "rows": [
+            [
+              "Circa 3,5 ore",
+              "[Tour al tramonto](/booking/sunset)",
+              "Portovenere all'imbrunire, la Palmaria mentre il sole cala, aperitivo con vista sul castello di Lerici"
+            ],
+            [
+              "Circa 4 ore",
+              "[Mezza giornata](/booking/half-day)",
+              "Portovenere, un bagno alla Palmaria, Lerici e Tellaro; oppure Riomaggiore, Manarola e Vernazza"
+            ],
+            [
+              "Circa 7 ore",
+              "[Golfo dei Poeti](/booking/golfo-dei-poeti) o [Cinque Terre](/booking/cinque-terre)",
+              "Tutte e tre le isole più San Terenzo, Lerici e Tellaro; oppure tutti e cinque i borghi delle Cinque Terre, con pranzo a bordo"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Gli orari sono indicativi e concordati con voi. Ogni percorso è un itinerario standard che adattiamo al mare e a quello che vi piacerebbe fare."
+        }
+      ]
+    },
+    {
+      "id": "the-three-islands",
+      "h2": "Palmaria, Tino e Tinetto: quali isole si possono visitare?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le tre isole formano una breve catena che da Portovenere si allunga verso il mare aperto. Fanno parte dello stesso sito Patrimonio dell'Umanità UNESCO del borgo e delle Cinque Terre, iscritto nel 1997, ma ognuna ha regole molto diverse."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Isola",
+            "Cos'è",
+            "Si può sbarcare?",
+            "Si può fare il bagno vicino?"
+          ],
+          "rows": [
+            [
+              "Palmaria",
+              "La più grande delle tre e l'unica abitata, con falesie alte fino a 188 m",
+              "Sì: i traghetti di linea attraccano al Terrizzo",
+              "Sì: bagno e snorkeling, con la Grotta Azzurra"
+            ],
+            [
+              "Tino",
+              "L'isola del faro e dell'antico monastero, a circa 500 m dalla Palmaria",
+              "Solo il 13 settembre (San Venerio) e la domenica successiva",
+              "Le barche restano a distanza di sicurezza: è zona militare"
+            ],
+            [
+              "Tinetto",
+              "La più piccola: poco più di mezzo ettaro e 17 m di altezza, con resti eremitici del VI secolo",
+              "No",
+              "Ci giriamo intorno in barca"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La **Palmaria** è quella dove passerete più tempo. Le falesie del versante ovest, le antiche cave di marmo portoro al Pozzale e la Fortezza Umberto I le danno un'aria più selvaggia di quanto la vicinanza a Portovenere farebbe pensare. La Grotta dei Colombi, nota per i suoi reperti preistorici, si raggiunge da terra."
+        },
+        {
+          "type": "p",
+          "text": "Il **Tino** è zona militare gestita dalla Marina. Dal mare si vedono il faro di San Venerio e i ruderi del monastero dell'XI secolo, e l'isola apre al pubblico solo per la festa di San Venerio, a metà settembre."
+        },
+        {
+          "type": "p",
+          "text": "Il **Tinetto** è poco più di uno scoglio con una storia: i resti di uno dei primi insediamenti eremitici della zona. È uno di quei posti che hanno davvero senso solo visti dalla barca."
+        }
+      ]
+    },
+    {
+      "id": "ferry-or-private-boat",
+      "h2": "Meglio il traghetto, una barca di gruppo o una barca privata da Portovenere?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In stagione la compagnia dei traghetti di linea propone ogni giorno il “Giro 3 Isole”, e la linea 01 collega Portovenere a La Spezia in circa 45 minuti. È un modo semplice e piacevole per vedere le isole dal ponte. Però si segue un orario fisso e non ci si ferma a fare il bagno."
+        },
+        {
+          "type": "p",
+          "text": "Le barche condivise di gruppo aggiungono una sosta per il bagno, ma barca, musica e tempi si dividono con degli sconosciuti. La barca privata è l'unica opzione in cui percorso, ritmo e soste li decidete voi."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso. Portovenere è il nostro punto di partenza più richiesto, quindi accogliamo gli ospiti direttamente nel borgo e concordiamo con voi il punto esatto dopo la prenotazione."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Se dormite a Portovenere, partite da lì invece di andare in auto a La Spezia. D'estate i parcheggi a Portovenere sono pochi e si riempiono presto: farvi venire a prendere in paese vi risparmia l'ora più stressante della giornata."
+        }
+      ]
+    },
+    {
+      "id": "routes-from-portovenere",
+      "h2": "Quali itinerari in barca partono da Portovenere?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portovenere sta tra due coste, ed è proprio per questo che è un punto di partenza così buono. Tre itinerari coprono quasi tutto ciò che questa costa ha da offrire."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Le isole.** Palmaria, Tino e Tinetto, con un bagno alla Palmaria. Il giro completo fa parte della giornata nel Golfo dei Poeti; la Palmaria è anche negli itinerari di mezza giornata e al tramonto nel golfo.",
+            "**Il Golfo dei Poeti.** Dalle isole si attraversa il golfo fino a San Terenzo, il borgo di pescatori con il suo castello, poi Lerici e Tellaro, il piccolo borgo sul mare. È il golfo dove Shelley visse nel 1822 e che conobbero anche Byron, D.H. Lawrence e Virginia Woolf.",
+            "**Verso nord-ovest, alle Cinque Terre.** Fuori dal golfo e lungo la costa selvaggia di Tramonti fino a Monesteroli per il primo bagno, poi Riomaggiore, Manarola, Corniglia, Vernazza e Monterosso."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La giornata intera nel Golfo dei Poeti dura circa 7 ore, con pranzo a bordo, open bar, attrezzatura per lo snorkeling e teli. È una scelta ideale per chi ha già visto le Cinque Terre."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "golfo-poeti",
+          "title": "Iniziate la giornata a Portovenere",
+          "text": "Il nostro tour del Golfo dei Poeti tocca le tre isole, Lerici e Tellaro, con pranzo a bordo. Diteci dove alloggiate e vi veniamo incontro a Portovenere."
+        }
+      ]
+    },
+    {
+      "id": "best-time",
+      "h2": "Qual è l'ora e la stagione migliore per il giro delle isole?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La **mattina** il mare è spesso più calmo, ideale per fare il bagno intorno alla Palmaria, e in molte giornate estive nel pomeriggio si alza la brezza. Cambia di giorno in giorno, e il Capitano Marco controlla le previsioni prima di ogni uscita."
+        },
+        {
+          "type": "p",
+          "text": "La **sera** è il momento del versante ovest. Le falesie della Palmaria, la chiesa di San Pietro e il faro del Tino guardano il mare aperto verso ponente, quindi prendono l'ultima luce del sole. A fine giugno il sole tramonta verso le 21:00; a fine settembre è più vicino alle 19:15. La nostra guida al [tramonto in barca tra Cinque Terre e Golfo dei Poeti](/guides/sunset-boat-tour-la-spezia) spiega come scegliamo l'orario."
+        },
+        {
+          "type": "p",
+          "text": "Quanto alla **stagione**, il mare è più caldo ad agosto, intorno ai 26 °C, e a settembre è ancora sui 24 °C. Due date da segnare: il 17 agosto, quando Portovenere celebra la processione con le fiaccole per la Madonna Bianca, e metà settembre, quando il Tino apre per la festa di San Venerio. Per una panoramica mese per mese, leggete [il periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Per le isole, valutate una partenza la mattina se la vostra priorità è il bagno, e una la sera se sono le foto. Le falesie occidentali della Palmaria nell'ultima ora di sole sono, per noi, la vista più bella di tutto il golfo."
+        }
+      ]
+    },
+    {
+      "id": "portovenere-on-land",
+      "h2": "Cosa vedere a Portovenere a piedi?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portovenere (o Porto Venere) merita un'ora o due a piedi, prima o dopo l'uscita in mare. I luoghi più belli sono raccolti e vicini tra loro:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**San Pietro**, la chiesa a strisce bianche e nere sulla punta del promontorio, consacrata nel 1198 sul sito di una chiesa del V secolo.",
+            "**La Grotta di Byron (Grotta dell'Arpaia)**, l'insenatura rocciosa sotto San Pietro. La leggenda vuole che Byron sia partito a nuoto da qui per attraversare il golfo e raggiungere Shelley nel 1822.",
+            "**Il castello Doria**, la fortezza genovese che domina il borgo.",
+            "**San Lorenzo**, una chiesa del 1098."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Arrivare da La Spezia è facile: gli autobus ATC 11 e P partono dal centro (il biglietto va comprato prima di salire), in auto lungo la SP530 servono meno di 25 minuti e i traghetti viaggiano da fine marzo a inizio novembre. Se alloggiate in città, la nostra guida su [cosa fare a La Spezia](/guides/la-spezia-boat-tour) vi racconta il resto."
+        }
+      ]
+    },
+    {
+      "id": "where-to-eat",
+      "h2": "Dove mangiare a Portovenere prima o dopo il giro in barca?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La specialità del posto è la cozza. In dialetto spezzino si chiamano **muscoli**, e nel golfo si allevano dal 1887, tra Lerici, Portovenere e la baia della Palmaria, dove l'acqua calma e le sorgenti di acqua dolce sul fondale sono l'ideale. Ordinate i **muscoli ripieni** almeno una volta."
+        },
+        {
+          "type": "p",
+          "text": "Per una cena da ricordare, la **Locanda Lorena** sulla Palmaria è un apprezzato ristorante di pesce con una propria barca che fa la spola da Portovenere. Controllate gli orari aggiornati quando prenotate."
+        },
+        {
+          "type": "p",
+          "text": "Più su lungo la costa, i ristoranti che conosciamo meglio e che consigliamo spesso ai nostri ospiti sono il **Ristorante Belforte** a Vernazza, **L'Ancora della Tortuga** a Monterosso e **Il Ciliegio** sulle colline sopra Monterosso. La nostra guida su [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia) li racconta nel dettaglio. Nei tour di una giornata intera, il pranzo è servito a bordo, con vini locali."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Avete solo qualche ora?",
+          "text": "Una mezza giornata di 4 ore da Portovenere tocca la Palmaria per un bagno, poi Lerici e Tellaro, con aperitivo italiano a bordo. Mattina, pomeriggio o sera: scegliete voi."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto dura un giro in barca alle isole di Portovenere?",
+      "a": "Le tre isole sono proprio davanti al borgo, quindi la maggior parte dei visitatori le abbina a un tratto più lungo di costa. Un tour al tramonto di circa 3,5 ore tocca Portovenere e la Palmaria mentre il sole cala, una mezza giornata privata di circa 4 ore aggiunge Lerici e Tellaro, mentre una giornata intera di circa 7 ore copre tutto il Golfo dei Poeti o le Cinque Terre, con pranzo a bordo."
+    },
+    {
+      "q": "Si può visitare l'isola del Tino?",
+      "a": "Solo due giorni l'anno. Il Tino è zona militare gestita dalla Marina Militare, e il pubblico può sbarcare solo il 13 settembre, festa di San Venerio, e la domenica successiva. Nel resto dell'anno il faro di San Venerio e i ruderi del monastero dell'XI secolo si ammirano dalla barca, a distanza di sicurezza."
+    },
+    {
+      "q": "Si può fare il bagno alla Palmaria?",
+      "a": "Sì. La Palmaria è la più grande delle tre isole ed è quella dove le barche di solito si fermano per il bagno. L'acqua è limpida e la costa rocciosa è perfetta per lo snorkeling. Negli itinerari Golfo dei Poeti e mezza giornata di Sea Runner, la Palmaria è la tappa per bagno e snorkeling, con la Grotta Azzurra."
+    },
+    {
+      "q": "Si può andare da Portovenere alle Cinque Terre in barca?",
+      "a": "Sì. Da fine marzo a inizio novembre il traghetto di linea ferma a Portovenere diretto a Riomaggiore, Manarola, Vernazza e Monterosso. Una barca privata da Portovenere segue la stessa costa con i vostri tempi, con soste per il bagno lungo la costa di Tramonti e la possibilità di scendere a terra a Vernazza o Monterosso."
+    },
+    {
+      "q": "Da dove partono i giri in barca privati da Portovenere?",
+      "a": "Sea Runner accoglie gli ospiti direttamente a Portovenere, il suo punto di partenza più richiesto, e concorda il punto esatto dopo la prenotazione. Le escursioni possono partire anche da Porto Mirabello a La Spezia, vicino al terminal crociere o da Lerici. Ogni tour è privato, per un massimo di 8 ospiti."
+    }
+  ],
+  "relatedTours": [
+    "golfo-poeti",
+    "half-day-choice",
+    "sunset"
+  ],
+  "relatedGuides": [
+    "sunset-boat-tour-la-spezia",
+    "la-spezia-boat-tour",
+    "food-cinque-terre-la-spezia",
+    "best-time-to-visit-cinque-terre"
+  ]
+}

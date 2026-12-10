@@ -1,0 +1,463 @@
+{
+  "slug": "cosa-mangiare-cinque-terre-la-spezia",
+  "translationOf": "food-cinque-terre-la-spezia",
+  "category": "Guida enogastronomica",
+  "title": "Cosa mangiare alle Cinque Terre e a La Spezia (e dove mangiare)",
+  "seoTitle": "Cosa mangiare alle Cinque Terre: piatti e ristoranti",
+  "metaDescription": "Pesto, acciughe di Monterosso, muscoli ripieni, mesciua, Sciacchetrà: i piatti da ordinare, i ristoranti che consigliamo spesso e com'è il pranzo a bordo.",
+  "excerpt": "I piatti e i vini per cui vale il viaggio, i ristoranti che consigliamo ai nostri ospiti borgo per borgo e come riconoscere una trappola per turisti.",
+  "readMinutes": 11,
+  "updated": "2026-12-10",
+  "heroImage": "sunset-table",
+  "heroAlt": "Cucina ligure e vino delle Cinque Terre serviti a bordo di una barca privata nel golfo della Spezia",
+  "quickAnswer": "Cosa mangiare alle Cinque Terre: trofie al pesto, acciughe di Monterosso salate o ripiene, muscoli ripieni del golfo della Spezia, focaccia, farinata e un bicchiere di bianco Cinque Terre DOC, per finire con lo Sciacchetrà, il vino dolce del posto. A La Spezia aggiungete la mesciua, la zuppa cittadina di ceci, fagioli e cereali.",
+  "keyFacts": [
+    {
+      "label": "Piatto simbolo",
+      "value": "Trofie al pesto"
+    },
+    {
+      "label": "Pesce locale",
+      "value": "Acciughe di Monterosso (IGP)"
+    },
+    {
+      "label": "Muscoli del golfo allevati dal",
+      "value": "1887"
+    },
+    {
+      "label": "Vino da dessert",
+      "value": "Sciacchetrà"
+    }
+  ],
+  "intro": [
+    "La cucina di questa costa viene da due posti: il mare sotto i borghi e i terrazzamenti sopra. Basilico, olio d'oliva, acciughe, muscoli e vino bianco da vigne coltivate sui muretti a secco. È una cucina semplice, e quando è fatta bene è tra le migliori d'Italia.",
+    "Siamo il Capitano Marco e Paola, e il cibo è una parte importante di una giornata in mare con noi. In questa guida trovate i piatti da ordinare, i vini da provare e i ristoranti che consigliamo quando gli ospiti ci chiedono dove mangiare. Con tre di questi lavoriamo spesso; lo diciamo dove serve.",
+    "Una nota sui nomi: Portovenere si scrive anche Porto Venere, e il golfo della Spezia è il Golfo dei Poeti. Sono gli stessi luoghi."
+  ],
+  "sections": [
+    {
+      "id": "what-to-eat",
+      "h2": "Quali sono i piatti tipici delle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Se avete pochi pasti a disposizione, fate in modo che questi sei ci siano:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Trofie al pesto**: pasta corta attorcigliata con la salsa ligure al basilico.",
+            "**Acciughe di Monterosso**: salate, fritte o ripiene.",
+            "**Muscoli ripieni**: le cozze ripiene del golfo della Spezia.",
+            "**Focaccia**: unta, con i suoi “buchi”, da mangiare ancora calda.",
+            "**Farinata**: sottile torta di farina di ceci cotta nel forno a legna.",
+            "**Cinque Terre DOC e Sciacchetrà**: il bianco secco e il vino dolce ambrato dei terrazzamenti."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La tabella qui sotto va un po' più a fondo, con i posti dove ogni piatto dà il meglio."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Piatto",
+            "Cos'è",
+            "Dove provarlo",
+            "Quando"
+          ],
+          "rows": [
+            [
+              "Trofie o trenette al pesto",
+              "Pasta corta attorcigliata (trofie) o nastri piatti (trenette) con il pesto",
+              "Ovunque; un classico al Belforte e al Ciliegio",
+              "Tutto l'anno"
+            ],
+            [
+              "Acciughe",
+              "Pescate di notte con la lampara; salate, fritte o ripiene",
+              "Monterosso prima di tutto",
+              "Fresche da giugno; salate tutto l'anno"
+            ],
+            [
+              "Muscoli ripieni",
+              "Cozze del golfo della Spezia ripiene e cotte nel sugo",
+              "La Spezia, Portovenere, Lerici; Il Ciliegio",
+              "Mytiliade a Lerici, metà settembre"
+            ],
+            [
+              "Focaccia",
+              "Schiacciata unta con i buchi, semplice o con cipolle, patate o olive",
+              "Le focaccerie di Monterosso",
+              "A qualsiasi ora"
+            ],
+            [
+              "Farinata (fainà)",
+              "Farina di ceci, acqua e olio, cotta sottile",
+              "La Pia a La Spezia, dal 1887",
+              "Tutto l'anno"
+            ],
+            [
+              "Mesciua",
+              "Zuppa spezzina di ceci, fagioli e grano o farro, completata con olio d'oliva",
+              "Le trattorie della Spezia",
+              "Tutto l'anno"
+            ],
+            [
+              "Testaroli",
+              "Pastella cotta nel “testo” rovente, tagliata a losanghe e condita con il pesto",
+              "La Spezia e le colline della Lunigiana",
+              "Tutto l'anno"
+            ],
+            [
+              "Fritto misto",
+              "Frittura mista di pesce e frutti di mare, spesso nel cartoccio",
+              "Chioschi sul porto e trattorie",
+              "Tutto l'anno"
+            ],
+            [
+              "Torta di riso",
+              "Torta salata ligure di riso",
+              "Panifici e focaccerie",
+              "Tutto l'anno"
+            ],
+            [
+              "Gelato al miele",
+              "Una specialità di Corniglia",
+              "Corniglia",
+              "Dalla primavera all'autunno"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pesto",
+      "h2": "Il pesto è delle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Il pesto genovese è di tutta la Liguria e prende il nome da Genova, ma alle Cinque Terre lo fanno bene come ovunque. La ricetta classica prevede basilico genovese DOP, olio extravergine Riviera Ligure DOP, aglio, pinoli, sale grosso, Parmigiano e pecorino sardo, tradizionalmente pestati nel mortaio di marmo."
+        },
+        {
+          "type": "p",
+          "text": "Ordinatelo con le **trofie** o le **trenette**, i due formati di pasta del posto. Intorno alla Spezia lo trovate anche sui **testaroli**, un piatto simile alla pasta che viene dalle colline della Lunigiana, al confine con la Toscana, che Slow Food conta tra le sue specialità e che qualcuno considera un antenato della pasta."
+        },
+        {
+          "type": "p",
+          "text": "Cercate anche i **pansoti**, pasta ripiena con salsa di noci, un altro classico ligure che alcune trattorie di Vernazza tengono in menù."
+        }
+      ]
+    },
+    {
+      "id": "anchovies-and-mussels",
+      "h2": "Cosa rende speciali le acciughe di Monterosso e i muscoli della Spezia?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le **acciughe di Monterosso** si pescano di notte, da giugno in poi, con la lampara, una lampada che attira i banchi in superficie, e una rete a circuizione. Per la versione sotto sale vengono disposte a strati con il sale in barili o in vasi di terracotta per circa 40–60 giorni. Il prodotto salato è tutelato come “Acciughe sotto sale del Mar Ligure IGP”."
+        },
+        {
+          "type": "p",
+          "text": "Mangiatele in tre modi: **fritte**, **ripiene** o **sotto sale**, con pane e olio. Monterosso le celebra ogni giugno con la Sagra dell'Acciuga (il 20 giugno nel 2026)."
+        },
+        {
+          "type": "p",
+          "text": "I **muscoli** sono le cozze del golfo della Spezia, allevate qui dal 1887. Gli impianti si trovano nel golfo tra Lerici, Portovenere e la baia della Palmaria, dove l'acqua calma e le sorgenti di acqua dolce sul fondale sono l'ideale. Lungo i nostri itinerari nel Golfo dei Poeti potreste vedere le file di galleggianti."
+        },
+        {
+          "type": "p",
+          "text": "Il piatto classico sono i **muscoli ripieni**, cozze ripiene e cotte nel sugo. Lerici dedica loro tre giorni di festa, la **Mytiliade**, a metà settembre (dall'11 al 13 settembre nel 2026)."
+        }
+      ]
+    },
+    {
+      "id": "wine",
+      "h2": "Che vino si produce alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Soprattutto bianco. Il **Cinque Terre DOC**, riconosciuto nel 1973, è fatto con almeno il 40% di uve Bosco, insieme ad Albarola e Vermentino. Nasce dalle vigne di Riomaggiore, Vernazza, Monterosso e della zona di Tramonti della Spezia, con tre sottozone: Costa de Sera, Costa de Campu e Costa da Posa."
+        },
+        {
+          "type": "p",
+          "text": "Lo **Sciacchetrà** è il vino che resta nella memoria. È un passito, ottenuto dalle stesse uve fatte appassire al riparo dal sole per oltre 70 giorni. Da 100 kg di uva si ottengono poco più di 25 litri di vino, e non può essere messo in commercio prima del 1 ottobre dell'anno successivo alla vendemmia (la Riserva aspetta il terzo anno)."
+        },
+        {
+          "type": "p",
+          "text": "Sui terrazzamenti tutto si fa a mano, e questo moltiplica i costi di circa sei volte rispetto ai vigneti in piano; Slow Food ha inserito lo Sciacchetrà tra i suoi Presìdi. Bevetelo con formaggi stagionati o con il dessert, e aspettatevi un bicchierino più che un calice pieno."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Dove assaggiarlo:** la Cantina Cinque Terre, cooperativa fondata nel 1982, si trova tra Manarola e Volastra.",
+            "**Appena nell'entroterra:** i Colli di Luni DOC, alle spalle della Spezia e di Sarzana, producono Vermentino (almeno il 90% di quest'uva) e rossi a base di Sangiovese.",
+            "**Dopo cena:** Monterosso è il paese dei limoni, e il limoncino è il digestivo locale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restaurants-we-recommend",
+      "h2": "Quali ristoranti delle Cinque Terre consigliamo?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sono tre posti che conosciamo bene, con cui lavoriamo spesso e che consigliamo ai nostri ospiti. I giorni di apertura sono stagionali, quindi verificate sempre prima di andare."
+        },
+        {
+          "type": "p",
+          "text": "**Ristorante Belforte, Vernazza.** Ricavato nelle antiche fortificazioni in pietra accanto alla torre del Belforte, sotto il castello Doria di Vernazza, ha tre terrazze vista mare e oltre mezzo secolo di storia. Il piatto simbolo è il **risotto con scampi e curry**; in menù ci sono anche tagliatelle all'astice, tagliolini al nero di seppia con gamberi, acciughe di Monterosso e trofie al pesto. È a pochi minuti a piedi dal porticciolo e chiude d'inverno, quindi controllate i giorni di apertura prima di andare."
+        },
+        {
+          "type": "p",
+          "text": "**L'Ancora della Tortuga, Monterosso al Mare.** In Salita Cappuccini 4, sulla collina di San Cristoforo, a una breve salita dal centro, è stato aperto nel 2007 da Silvia e Giovanni Battista “Giamba” Viviani ed è ricavato nella scogliera, con una sala modellata intorno alla roccia viva. Pesce, pasta fresca, gnocchi e il pescato del giorno riempiono un menù che cambia ogni giorno ed è scritto su una lavagna. È segnalato dalla Guida Michelin e aperto più o meno dalla primavera all'autunno: verificate i giorni di apertura e chiedete la terrazza superiore quando prenotate."
+        },
+        {
+          "type": "p",
+          "text": "**Il Ciliegio, Beo (sopra Monterosso).** In Località Beo 2, sulle colline sopra Monterosso, con una terrazza tra la macchia mediterranea e vista sul borgo e sulla costa. Sembra lontano dalla folla, e lo è: chiedete della navetta del ristorante da Monterosso quando prenotate. Il menù spazia tra mare e terra, dai muscoli ripieni alle acciughe ripiene, dalle trofie o tagliatelle al pesto al fritto di pesce, fino a pesce e carni alla brace, compresa la fiorentina."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "D'estate prenotate qualche giorno prima qualsiasi tavolo con vista, soprattutto per l'ora del tramonto, e al Ciliegio chiedete della navetta al momento della prenotazione."
+        }
+      ]
+    },
+    {
+      "id": "lunch-on-board",
+      "h2": "Com'è il pranzo in un giro in barca privato?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei, con una valutazione di 5,0 su Google da oltre 100 ospiti."
+        },
+        {
+          "type": "p",
+          "text": "Nei nostri tour di una giornata intera il pranzo è a bordo, offerto da Marco e Paola: un pranzo italiano con specialità liguri e vini locali, servito alla fonda in una caletta. Nel [tour delle Cinque Terre](/booking/cinque-terre) la sosta pranzo è davanti a Vernazza, con la possibilità di scendere a terra dopo; nel tour del Golfo dei Poeti è davanti a Lerici, con vista sul castello."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Bevande a bordo:** acqua, bibite, birra, vini locali e Prosecco, tenuti al fresco tutto il giorno da frigoriferi alimentati a energia solare.",
+            "**Tour di mezza giornata e al tramonto:** al posto del pranzo, un aperitivo italiano a bordo.",
+            "**Allergie e diete:** diteci tutto quando chiedete il preventivo e adattiamo il menù.",
+            "**Avete qualcosa da festeggiare?** Potete portare la vostra bottiglia di vino o di champagne, o una torta di compleanno. Basta avvisarci prima."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Nessuna attesa per il tavolo, nessun conto da dividere, e il panorama è la costa stessa. È uno dei piaceri semplici di una giornata in mare."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Pranzo alla fonda alle Cinque Terre",
+          "text": "Una giornata intera lungo tutti e cinque i borghi con soste per il bagno, vini locali e pranzo a bordo. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
+        }
+      ]
+    },
+    {
+      "id": "where-else-to-eat",
+      "h2": "Dove mangiare alle Cinque Terre, borgo per borgo?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oltre ai nostri tre indirizzi di fiducia, questi sono locali con buone recensioni, segnalati da guide come il Gambero Rosso e la Guida Michelin. Abbiamo scelto solo nomi con una solida reputazione."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Borgo",
+            "Ristorante",
+            "Perché andarci"
+          ],
+          "rows": [
+            [
+              "Riomaggiore",
+              "Dau Cila",
+              "Sul porticciolo: polpo alla griglia, spaghetti alle acciughe"
+            ],
+            [
+              "Riomaggiore",
+              "Rio Bistrot, Fuori Rotta",
+              "Entrambi segnalati dalla Guida Michelin"
+            ],
+            [
+              "Riomaggiore",
+              "A Piè de Mà",
+              "Caffè-bistrot all'inizio della Via dell'Amore"
+            ],
+            [
+              "Manarola",
+              "Trattoria dal Billy",
+              "Nella parte alta del borgo, pesce pescato dalla famiglia, terrazza vista mare"
+            ],
+            [
+              "Manarola",
+              "Nessun Dorma",
+              "Bistrot con una vista famosa, taglieri e corsi di pesto"
+            ],
+            [
+              "Manarola",
+              "Cappun Magro",
+              "Per il cappon magro, il trionfo ligure di pesce e verdure; da ordinare in anticipo"
+            ],
+            [
+              "Corniglia",
+              "A Cantina de Mananan",
+              "In una cantina del Trecento: acciughe in tanti modi, coniglio, pasta fatta a mano"
+            ],
+            [
+              "Vernazza",
+              "Gianni Franzi",
+              "In piazza Marconi dagli anni Sessanta: acciughe ripiene, tegame di Vernazza"
+            ],
+            [
+              "Vernazza",
+              "Luca",
+              "Sul porticciolo, gestito da una storica famiglia di pescatori"
+            ],
+            [
+              "Vernazza",
+              "La Torre",
+              "Terrazza panoramica in cima a una ripida scalinata"
+            ],
+            [
+              "Vernazza",
+              "Trattoria Da Sandro",
+              "Tegame di Vernazza, muscoli ripieni, pansoti con salsa di noci"
+            ],
+            [
+              "Monterosso",
+              "Da Miky",
+              "Gestione familiare sul lungomare di Fegina, acciughe, oltre 300 vini, segnalato dalla Michelin"
+            ],
+            [
+              "Monterosso",
+              "Ciak",
+              "Insalata di polpo, risotto al nero di seppia"
+            ],
+            [
+              "Monterosso",
+              "Buranco",
+              "Agriturismo con vigna propria"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Per uno spuntino veloce a Monterosso, tra le focaccerie del posto ci sono Il Massimo della Focaccia, Bar Focacceria Antonio e Focacceria Il Frantoio."
+        }
+      ]
+    },
+    {
+      "id": "la-spezia-portovenere",
+      "h2": "Dove mangiare a La Spezia e a Portovenere?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**La Spezia** è dove vive la cucina di tutti i giorni del golfo. **La Pia**, fondata nel 1887 e oggi in via Magenta 12, è il punto di riferimento per la farinata, con anche focaccia e castagnaccio. Nelle trattorie chiedete la **mesciua**: la leggenda vuole che la preparassero le mogli dei lavoratori del porto con i chicchi caduti dai sacchi sulle banchine."
+        },
+        {
+          "type": "p",
+          "text": "L'Osteria della Corte è segnalata dalla Guida Michelin, e il mercato coperto di piazza Cavour vende pesce, frutta, verdura e formaggi la mattina, dal lunedì al sabato. Per i luoghi da visitare in città, leggete la nostra guida su [cosa fare a La Spezia](/guides/la-spezia-boat-tour)."
+        },
+        {
+          "type": "p",
+          "text": "**Portovenere e la Palmaria.** La Locanda Lorena, sull'isola Palmaria, ha una propria barca che porta i clienti da Portovenere (verificate gli orari quando prenotate), ed è nota per il pesce e i tagliolini all'astice. Per il borgo e le isole viste dal mare, leggete la nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour)."
+        },
+        {
+          "type": "p",
+          "text": "**Intorno al golfo.** Il Fico trentacareghe a Lerici e Pescarino a Montemarcello sono segnalati dalla Michelin; Il Cardinale a Sarzana ha un Bib Gourmand; e la Locanda de Banchieri a Fosdinovo, sulle colline, ha una stella Michelin."
+        }
+      ]
+    },
+    {
+      "id": "tourist-traps",
+      "h2": "Come evitare i ristoranti acchiappaturisti alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "I borghi ricevono milioni di visitatori l'anno, quindi non tutti i menù sono pensati per la gente del posto. Qualche segnale aiuta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Menù in sei lingue, o con la foto di ogni piatto.** Le cucine che lavorano con il pescato del giorno raramente ne hanno bisogno.",
+            "**Personale che vi chiama dalla porta.** A luglio un buon ristorante di solito è pieno senza bisogno di farlo.",
+            "**Un menù corto che cambia è un buon segno.** Una lavagna, come quella dell'Ancora della Tortuga, vi dice che la cucina fa la spesa ogni giorno.",
+            "**Il coperto è normale.** È una voce a persona per pane e servizio al tavolo, indicata nel menù. Non è una fregatura, come a volte pensano i turisti stranieri.",
+            "**Mangiate dopo che i visitatori di giornata sono ripartiti.** I borghi sono più affollati da tarda mattinata al tardo pomeriggio e si svuotano dopo il tramonto, quindi la cena è più tranquilla del pranzo."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Per organizzare al meglio la giornata, leggete la nostra guida alle [Cinque Terre senza folla](/guides/cinque-terre-without-crowds)."
+        }
+      ]
+    },
+    {
+      "id": "food-seasons",
+      "h2": "Qual è la stagione migliore per mangiare alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ogni stagione ha il suo momento. Queste sono le date per cui vale la pena organizzarsi (indicate le edizioni 2026; verificate le nuove date ogni primavera)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Maggio:** la Sagra del Limone di Monterosso, che si tiene dal 1967 (16–17 maggio nel 2026).",
+            "**Giugno:** inizia la stagione delle acciughe, e Monterosso celebra la Sagra dell'Acciuga (20 giugno nel 2026).",
+            "**Settembre:** la Mytiliade, festa dei muscoli a Lerici (11–13 settembre nel 2026), e l'inizio della vendemmia.",
+            "**Ottobre:** la vendemmia continua sui terrazzamenti. Le uve dello Sciacchetrà non possono essere pigiate prima del 1 ottobre.",
+            "**Inverno:** molti ristoranti chiudono, compresi alcuni dei nostri preferiti, quindi verificate i mesi di apertura prima di partire."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Per una cena romantica, fatela coincidere con il tramonto: la nostra guida al [tramonto alle Cinque Terre](/guides/sunset-boat-tour-la-spezia) ha gli orari di ogni mese."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "Una giornata in mare costruita su ciò che amate",
+          "text": "Diteci cosa vi piace mangiare e bere, e l'occasione se ce n'è una. Costruiremo la giornata intorno a voi e vi indicheremo il tavolo giusto per la sera."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quali sono i piatti tipici delle Cinque Terre?",
+      "a": "Le Cinque Terre sono famose per il pesto (di solito con trofie o trenette), le acciughe di Monterosso, i muscoli ripieni del golfo della Spezia, la focaccia e la farinata. I loro vini sono il Cinque Terre DOC, un bianco secco a base di uva Bosco, e lo Sciacchetrà, un passito dolce ottenuto da uve appassite per oltre 70 giorni."
+    },
+    {
+      "q": "Che cos'è lo Sciacchetrà?",
+      "a": "Lo Sciacchetrà è il vino da dessert delle Cinque Terre, un passito ottenuto da uve Bosco, Albarola e Vermentino fatte appassire al riparo dal sole per oltre 70 giorni. Da 100 kg di uva si ricavano solo circa 25 litri, e non può essere venduto prima del 1 ottobre dell'anno successivo alla vendemmia. È un Presidio Slow Food e si abbina a formaggi stagionati e dolci."
+    },
+    {
+      "q": "Bisogna prenotare i ristoranti alle Cinque Terre?",
+      "a": "D'estate sì, soprattutto per la cena e per i tavoli vista mare al tramonto. I locali più richiesti, come il Belforte a Vernazza o L'Ancora della Tortuga a Monterosso, si riempiono, e alcuni chiudono un giorno alla settimana. Molti ristoranti chiudono d'inverno, quindi verificate i mesi di apertura prima di partire."
+    },
+    {
+      "q": "Che cos'è la mesciua?",
+      "a": "La mesciua (“mescolanza” in dialetto) è la zuppa tradizionale della Spezia, con ceci, fagioli e grano o farro, completata con olio d'oliva. La leggenda vuole che la preparassero le mogli dei lavoratori del porto con i chicchi caduti dai sacchi sulle banchine. La trovate nelle trattorie della Spezia."
+    },
+    {
+      "q": "Il pesto è delle Cinque Terre?",
+      "a": "Il pesto genovese viene dalla Liguria, la regione delle Cinque Terre, e prende il nome da Genova. Si prepara con basilico genovese DOP, olio d'oliva ligure, aglio, pinoli, sale, Parmigiano e pecorino, tradizionalmente pestati nel mortaio di marmo. Alle Cinque Terre si serve con trofie, trenette o, intorno alla Spezia, testaroli."
+    }
+  ],
+  "relatedTours": [
+    "cinque-terre",
+    "golfo-poeti",
+    "custom"
+  ],
+  "relatedGuides": [
+    "la-spezia-boat-tour",
+    "portovenere-boat-tour",
+    "sunset-boat-tour-la-spezia"
+  ]
+}
