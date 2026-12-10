@@ -1,0 +1,136 @@
+{
+  "slug": "private-vs-shared-boat-tour-cinque-terre",
+  "category": "Planning guide",
+  "title": "Private or Shared Boat Tour in the Cinque Terre? How to Choose",
+  "seoTitle": "Private vs Shared Boat Tour, Cinque Terre: Which?",
+  "metaDescription": "Shared, small group or fully private? What really changes (stops, swims, timing, lunch, who's on board) and the questions to ask any operator before booking.",
+  "excerpt": "Ferry, shared tour or private boat: what really changes on the water, when each one is the right choice, and the questions to ask any operator before you book.",
+  "readMinutes": 8,
+  "updated": "2026-12-10",
+  "heroImage": "boat-3",
+  "heroAlt": "A private boat at anchor in clear water below the Cinque Terre cliffs, with only one group on board",
+  "quickAnswer": "A shared boat tour suits solo travellers and couples on a budget who are happy with a fixed route and timetable. A private tour suits groups of three to eight, families, cruise passengers and special occasions, because the boat, route and timing are yours. Whichever you choose, check authorisation, group size, inclusions and the weather policy.",
+  "keyFacts": [
+    { "label": "Public ferry", "value": "Up to about 400 passengers, no Corniglia stop" },
+    { "label": "Shared tour", "value": "Fixed route and timetable, other guests" },
+    { "label": "Private tour", "value": "Your group only, route adapted to you" },
+    { "label": "Key question", "value": "Authorised in the Marine Protected Area?" }
+  ],
+  "intro": [
+    "Once you have decided to see the Cinque Terre from the sea, the next question is who you share the boat with. The choice changes more than the price: it changes where you stop, how long you swim, when you eat and how the day feels.",
+    "We are Captain Marco and Paola, and we run private tours, so we have an obvious bias. We have tried to keep this guide fair: there are travellers for whom a shared tour or the public ferry is simply the better choice, and we say so. The checklist at the end works for any operator, including us."
+  ],
+  "sections": [
+    {
+      "id": "difference",
+      "h2": "What is the difference between a shared, small-group and private boat tour?",
+      "blocks": [
+        { "type": "p", "text": "The difference is who else is on board and who decides the day. On the public ferry and on shared tours you buy a seat and follow a set route; on a private tour you book the whole boat and the route adapts to your group." },
+        {
+          "type": "table",
+          "head": ["", "Public ferry", "Shared or small-group tour", "Private tour"],
+          "rows": [
+            ["**Who is on board**", "Up to about 400 passengers", "Other travellers; group size varies by operator", "Only your group"],
+            ["**Route and timing**", "Fixed timetable; skips piers in rough sea", "Fixed route and schedule", "Adapted to you, the sea and the wind"],
+            ["**Swimming**", "No", "Sometimes, at set stops", "When and where it suits you, weather permitting"],
+            ["**Lunch**", "On your own ashore", "Varies: often a set stop ashore", "Depends on the operator; ask"],
+            ["**Pricing**", "Per ticket", "Per person", "For the whole boat"]
+          ]
+        },
+        { "type": "p", "text": "The public ferry (Line 02) goes from La Spezia via Portovenere to the villages and takes more than two hours to Monterosso. It does not stop at Corniglia, which has no pier. It is a good, scenic way to travel between villages, rather than a tour. Our guide to the [best way to see the Cinque Terre](/guides/cinque-terre-boat-or-train) compares it with the train in detail." }
+      ]
+    },
+    {
+      "id": "worth-it",
+      "h2": "Is a private boat tour of the Cinque Terre worth it?",
+      "blocks": [
+        { "type": "p", "text": "It is worth it when you are three to eight people, or when the day has to fit something fixed, such as a ship's all-aboard time, small children or a special occasion. For one or two travellers on a tight budget, a shared tour or the ferry is often the sensible choice." },
+        { "type": "list", "items": [
+          "**Choose shared** if you are travelling alone or as a couple on a budget, enjoy meeting other travellers and are happy with a set timetable.",
+          "**Choose the ferry** if you mainly want to hop between villages and see the coast from the water, without swimming.",
+          "**Choose private** if you are a family or group, arriving by cruise ship, celebrating something, travelling with someone who needs a slower pace, or you simply want the coast without strangers."
+        ] },
+        { "type": "p", "text": "Because a private boat is priced for the whole boat rather than per person, the value improves as your group grows. Ask for a quote for your exact group and dates rather than comparing headline figures." }
+      ]
+    },
+    {
+      "id": "what-private-adds",
+      "h2": "What can a private boat do that a shared one can't?",
+      "blocks": [
+        { "type": "p", "text": "It can change its mind. On a private boat the skipper can stay longer where you are happy, skip a stop that does not interest you, and choose the sheltered side of a headland when the wind picks up." },
+        { "type": "list", "items": [
+          "**Stops on request:** more swimming, more photos, or the option to go ashore in a village you want to walk around.",
+          "**Swim timing:** in the water when the children are ready, not when the timetable says.",
+          "**A route that follows the sea:** in the Marine Protected Area, boats may use the mooring buoys only in favourable conditions, so good skippers move the day around the wind.",
+          "**Your own pace:** a slower day for older guests, a lively one for teenagers, a quiet one for a proposal."
+        ] },
+        { "type": "p", "text": "Sea Runner is a private boat tour company in La Spezia, run by Captain Marco and Paola for up to 8 guests, rated 5.0 on Google by more than 100 guests. If none of our standard routes fits, we build the day around you." },
+        { "type": "tourCta", "tourId": "custom", "title": "Your day, your way", "text": "Choose destinations, duration and pace, and Captain Marco and Paola will shape a private day at sea around your group. Request a free quote: we reply within 24 hours." }
+      ]
+    },
+    {
+      "id": "what-boat",
+      "h2": "What kind of boat should you look for?",
+      "blocks": [
+        { "type": "p", "text": "Look for a boat that is comfortable for a whole day, not just a fast ride. The details matter most to families and older guests, so ask about them before you book." },
+        {
+          "type": "table",
+          "head": ["Feature", "Why it matters"],
+          "rows": [
+            ["**Shade**", "A bimini or canopy makes summer afternoons bearable"],
+            ["**A bathroom on board**", "Essential on a full day, especially with children"],
+            ["**A swim platform or ladder**", "Getting in and out of the water easily"],
+            ["**Space per guest**", "Check how many guests the boat really carries"],
+            ["**Safety equipment**", "Life jackets for everyone, including children's sizes"]
+          ]
+        },
+        { "type": "p", "text": "Our own boat, Sea Runner II, is a Jeanneau Cap Camarat 9.0 WA with an extendable bimini over the whole rear deck, a bathroom with a fresh-water shower and a generous swim platform. You can see it on [our boat page](/boat)." }
+      ]
+    },
+    {
+      "id": "questions-to-ask",
+      "h2": "What questions should you ask before booking any boat tour?",
+      "blocks": [
+        { "type": "p", "text": "Ask these eight, whoever you book with. A good operator answers them clearly and in writing." },
+        { "type": "steps", "items": [
+          "**Are you authorised to navigate and anchor in the Cinque Terre Marine Protected Area?** Access and mooring in its protected zones require authorisation from the managing body.",
+          "**Is the tour fully private, or will we share the boat?** \"Small group\" and \"private\" are not the same thing.",
+          "**What is the maximum number of guests on board?**",
+          "**What exactly is included?** Ask about lunch, drinks, snorkelling gear, towels and fuel, so there are no surprises.",
+          "**Where is the meeting point, and is there parking?** Village car parks are scarce in summer.",
+          "**Is there a toilet on board, and shade?**",
+          "**Which languages does the crew speak?**",
+          "**What happens if the weather is bad?** Find out whether you are rescheduled, refunded in full, or neither."
+        ] },
+        { "type": "p", "text": "One more red flag: any tour promising a swim at **Guvano** beach. Landing there is prohibited, so it can only be seen from the water." },
+        { "type": "tip", "title": "Marco's tip", "text": "Ask who will actually be your skipper and how long they have worked this coast. On this coast the best route of the day depends on reading the sea and the wind that morning, and that comes from years on the water, not from a brochure." }
+      ]
+    },
+    {
+      "id": "our-answers",
+      "h2": "How does Sea Runner answer those questions?",
+      "blocks": [
+        { "type": "p", "text": "Briefly, and so you can compare: we hold all the official authorisations required to navigate and anchor within the Cinque Terre Marine Protected Area. The boat is 100% private, for up to 8 guests, and Captain Marco and Paola speak English, Italian and French." },
+        { "type": "p", "text": "Skipper, hostess, fuel, drinks (water, soft drinks, beer, local wines and Prosecco), snorkelling gear and towels are always part of the day, with lunch on board on full days and an Italian aperitivo on half days and at sunset. Our standard departure is Porto Mirabello in La Spezia, with two free parking spaces next to the boat; we also meet guests near the cruise terminal, in Portovenere, in Lerici or elsewhere on request." },
+        { "type": "tourCta", "tourId": "cinque-terre", "title": "All five villages, with nobody else on board", "text": "About 7 hours of swims, snorkelling and lunch on board, with the option to go ashore in Vernazza and Monterosso. Request a free quote: Marco and Paola reply within 24 hours." }
+      ]
+    },
+    {
+      "id": "weather",
+      "h2": "What happens to a boat tour if the weather turns?",
+      "blocks": [
+        { "type": "p", "text": "It depends on the operator, which is why you should ask before booking. The public ferry skips piers or cancels trips in rough sea, and shared tours have their own rules." },
+        { "type": "p", "text": "With us, Captain Marco monitors the forecast carefully and makes the final call. If conditions are not right, we either reschedule to another date that suits you or refund you in full, with no penalty. If you are visiting with children, our guide to the [Cinque Terre with kids](/guides/cinque-terre-with-kids) has more on planning a family day at sea." }
+      ]
+    }
+  ],
+  "faq": [
+    { "q": "How many people fit on a private boat tour?", "a": "It depends on the boat, so always ask the operator for the maximum number of guests. On Sea Runner the limit is 8 guests plus the crew, Captain Marco and Paola. The tour is fully private whether you are two or eight, and the price is for the whole boat, not per person." },
+    { "q": "Is lunch included on a private Cinque Terre boat tour?", "a": "It varies by operator, so ask exactly what is included before you book. On Sea Runner's full-day tours, lunch on board with Ligurian specialities is always part of the day, together with drinks such as local wines and Prosecco. Half-day and sunset tours include an Italian aperitivo on board instead." },
+    { "q": "Can we choose the route on a private boat tour?", "a": "Usually yes, within the limits of the sea and the Marine Protected Area rules. On a private tour the skipper adapts stops, swim times and the option to go ashore to your group and to the wind. Sea Runner's routes are standard itineraries that change with your wishes and the weather." },
+    { "q": "Are private boat tours suitable for families with small children?", "a": "Yes, often more than shared tours, because the timing follows the children. Check for shade, a toilet on board and children's life jackets. Sea Runner has no minimum age, children's life jackets, an extendable bimini over the rear deck and a bathroom with a fresh-water shower; the half day suits small children best." },
+    { "q": "What happens to a boat tour if the sea is rough?", "a": "Each operator has its own policy, so ask before booking. The public ferry skips piers or cancels trips in rough sea. With Sea Runner, Captain Marco makes the final call on safety, and if conditions are not right you can reschedule to another date or receive a full refund, with no penalty." }
+  ],
+  "relatedTours": ["cinque-terre", "half-day-choice", "custom"],
+  "relatedGuides": ["cinque-terre-boat-or-train", "cinque-terre-without-crowds", "which-boat-tour-cinque-terre"]
+}

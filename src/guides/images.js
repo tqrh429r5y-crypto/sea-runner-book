@@ -149,6 +149,17 @@ export const HERO_BY_SLUG = {
   'sunset-boat-tour-la-spezia': 'portovenere-sunset',
   'portofino-by-boat-from-la-spezia': 'san-fruttuoso',
   'best-time-to-visit-cinque-terre': 'manarola',
+  // guide aggiunte il 10/12
+  'lerici-boat-tour': 'tellaro',
+  'palmaria-island-guide': 'tino-lighthouse',
+  'cinque-terre-beaches-by-boat': 'seaside-beach',
+  'cinque-terre-parking': 'cinque-terre-harbour',
+  'cinque-terre-with-kids': 'village-cove',
+  'private-vs-shared-boat-tour-cinque-terre': 'boat-2',
+  'which-boat-tour-cinque-terre': 'boat-1',
+  'private-boat-proposal-cinque-terre': 'sunset-aperitif',
+  'cinque-terre-in-spring': 'cinque-terre-aerial',
+  'cinque-terre-in-october': 'gulf-cliffs',
 };
 
 export function guideImage(k) {

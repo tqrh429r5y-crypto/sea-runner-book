@@ -1,0 +1,131 @@
+{
+  "slug": "cinque-terre-in-october",
+  "category": "Seasonal guide",
+  "title": "Cinque Terre in October: Harvest, Warm Sea and Quiet Villages",
+  "seoTitle": "Cinque Terre in October (and November)",
+  "metaDescription": "Cinque Terre in October and November: weather, sea temperature, grape harvest and Sciacchetrà, sunset times, ferries winding down and autumn boat days.",
+  "excerpt": "October and early November on the Cinque Terre: a sea still warm enough to swim, the grape harvest, quieter villages, early sunsets and the last weeks of the boat season.",
+  "readMinutes": 8,
+  "updated": "2026-12-10",
+  "heroImage": "drone-poster",
+  "heroAlt": "Cinque Terre in October: the coastline and a calm sea in soft autumn light, seen from above the water",
+  "quickAnswer": "October is one of the most rewarding months for the Cinque Terre. Days are mild at about 14–21 °C (57–70 °F), the sea is still about 21 °C (70 °F) for a swim on calm days, the grape harvest is under way and the villages quieten after mid-month. Rain becomes more frequent, and sunset comes before 18:30 by late October.",
+  "keyFacts": [
+    { "label": "Sea temperature", "value": "About 21 °C (70 °F) in October" },
+    { "label": "Clocks go back (2027)", "value": "Sunday 31 October" },
+    { "label": "Full ferry service ended", "value": "1 November (2026)" },
+    { "label": "Sea Runner season", "value": "Until November" }
+  ],
+  "intro": [
+    "October rewards anyone who comes late in the season. The summer crowds have gone home, the sea still holds the warmth of August, and the steep terraces are busy with the grape harvest. By the end of the month the light turns golden early and the villages are quiet again in the evening.",
+    "We are Captain Marco and Paola, and October is part of our boat season, which runs until November. This guide goes deep on October and early November: weather and sea, the harvest and Sciacchetrà, what is still running, and how to make the most of shorter days. For the whole year at a glance, see our [month-by-month guide to the best time to visit](/guides/best-time-to-visit-cinque-terre)."
+  ],
+  "sections": [
+    {
+      "id": "october-weather",
+      "h2": "What is the weather like in the Cinque Terre in October?",
+      "blocks": [
+        { "type": "p", "text": "Mild, often sunny, but less settled than in summer. October averages 14–21 °C (57–70 °F), and the wetter season begins: about 125 mm of rain falls over around 10 rainy days." },
+        { "type": "table", "head": ["", "October", "November"], "rows": [
+          ["Air (average low–high)", "14–21 °C (57–70 °F)", "10–17 °C (50–62 °F)"],
+          ["Sea (average)", "About 21 °C (70 °F)", "About 18.5 °C (65 °F)"],
+          ["Rain", "About 125 mm, 10 rainy days", "About 150 mm, 11 rainy days"],
+          ["Sunset", "About 19:00 on 1 October, 18:15 on 30 October", "Around 17:10 early in the month, 16:45 at the end"]
+        ] },
+        { "type": "p", "text": "Air temperatures are long-term averages for La Spezia; sea temperatures are NOAA averages for 2011–2025. Ten rainy days still leaves most of the month dry, but pack for both." },
+        { "type": "p", "text": "Weather alerts matter more now. An orange or red alert closes **all** the Cinque Terre trails, and the Via dell'Amore also closes during yellow alerts." }
+      ]
+    },
+    {
+      "id": "swimming-in-october",
+      "h2": "Can you still swim in the Cinque Terre in October?",
+      "blocks": [
+        { "type": "p", "text": "Yes, especially in early October. The sea averages about 21 °C (70 °F) through the month, warmer at the start after the summer heat. That is cooler than August's 26 °C but warmer than the sea in May." },
+        { "type": "p", "text": "The air is the difference. On a calm, sunny day a swim feels wonderful; on a breezy one you will want a towel and a jacket close by. By November the sea is about 18.5 °C (65 °F), which is for the brave only." },
+        { "type": "p", "text": "From a boat, the swim is easy to time: you go in when the sun is at its warmest, then dry off on deck. Our guide to [the best beaches and swims by boat](/guides/cinque-terre-beaches-by-boat) covers where." },
+        { "type": "tip", "title": "Marco's tip", "text": "In October, plan the swim for the middle of the day, when the sun is high and the air is warmest. There are towels on board and a fresh-water shower to rinse off the salt, so bring only a swimsuit and a warm layer for afterwards." }
+      ]
+    },
+    {
+      "id": "harvest",
+      "h2": "When is the grape harvest in the Cinque Terre?",
+      "blocks": [
+        { "type": "p", "text": "In September and October. The **vendemmia** (grape harvest) for the Cinque Terre DOC white wine and for Sciacchetrà happens on terraces so steep that almost all the work is done by hand." },
+        { "type": "list", "items": [
+          "**Cinque Terre DOC**: a dry white, protected since 1973, made mainly from Bosco grapes with Albarola and Vermentino.",
+          "**Sciacchetrà**: the famous dessert wine. The grapes are dried out of the sun for more than 70 days and may not be made into wine before 1 October.",
+          "**Small quantities**: a little over 25 litres of Sciacchetrà comes from 100 kg of grapes, which is why it is rare. It is a Slow Food Presidium."
+        ] },
+        { "type": "p", "text": "Sciacchetrà is released no earlier than 1 October of the year after the harvest, so autumn is when the new bottles start to appear. From the sea, look up at the terraces above Monesteroli, Riomaggiore and Vernazza to see how vertical this kind of farming is. Our [food and wine guide](/guides/food-cinque-terre-la-spezia) tells you what to taste and where." }
+      ]
+    },
+    {
+      "id": "crowds",
+      "h2": "Is the Cinque Terre crowded in October?",
+      "blocks": [
+        { "type": "p", "text": "Early October still feels busy; late October is one of the quietest times of the season. September is among the busiest months, and that energy carries into the first weekends of October before the numbers drop." },
+        { "type": "list", "items": [
+          "**First half of October**: warm, popular, with weekends still busy in the villages.",
+          "**Second half of October**: quieter lanes, easier trains, and the villages empty after sunset.",
+          "**30 October – 1 November 2027**: All Saints' Day (1 November) is a Monday in 2027, so expect a long Italian weekend."
+        ] },
+        { "type": "p", "text": "For more ways to find space, read our guide to [the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds)." }
+      ]
+    },
+    {
+      "id": "whats-running",
+      "h2": "Do ferries and boat tours still run in October and November?",
+      "blocks": [
+        { "type": "p", "text": "In October, yes; in November, less. In 2026 the public ferry (Line 02) ran its full service until **1 November**, then a reduced “Cinque Terre Trip” until 8 December. The 2027 calendar was not yet published, so check the [Navigazione Golfo dei Poeti service calendar](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) before you travel." },
+        { "type": "table", "head": ["Service", "Autumn 2026 dates (check 2027)", "What changes"], "rows": [
+          ["Public ferry, Line 02", "Full service to 1 November; reduced to 8 December", "Fewer boats; piers skipped in rough sea"],
+          ["Cinque Terre Express trains", "Until 1 November", "After that, regular regional trains only, less often"],
+          ["Via dell'Amore", "Winter hours 09:00–18:00 from 26 October", "Shorter opening day"],
+          ["Sea Runner private boat tours", "Until November", "Weather permitting; Marco makes the call"]
+        ] },
+        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers. An autumn day with us looks much like a summer one, with swim stops, snorkelling gear, towels and an Italian lunch on board on the [Cinque Terre full day](/booking/cinque-terre), only with fewer boats around and softer light." },
+        { "type": "p", "text": "The difference is the weather. Captain Marco monitors the forecast very carefully and makes the final call. If conditions are not right, we reschedule to another date at your convenience or refund you in full." },
+        { "type": "tourCta", "tourId": "cinque-terre", "title": "The coast at harvest time", "text": "All five villages from the sea in about 7 hours, with swim stops, lunch on board and the option to go ashore. Tell us your October dates: Marco and Paola reply within 24 hours." }
+      ]
+    },
+    {
+      "id": "shorter-days",
+      "h2": "How do shorter days change an October visit?",
+      "blocks": [
+        { "type": "p", "text": "They bring the sunset forward, which is good news if you want to see it. The sun sets at about 19:00 on 1 October and about 18:15 by 30 October. On **Sunday 31 October 2027** the clocks go back an hour, and sunset jumps to about 17:15." },
+        { "type": "list", "items": [
+          "**Start earlier**: you have fewer hours of daylight, so plan walks and village visits for the morning.",
+          "**Watch the sunset from the water**: it comes before dinner, not after, so it fits easily into the day.",
+          "**Check last trains and boats**: off-season timetables thin out in the evening, especially from November."
+        ] },
+        { "type": "p", "text": "Tour times are indicative and agreed with you. For the [sunset tour](/booking/sunset), tell us your date and we will agree a start time that fits the sunset. Our guide to [sunset boat tours](/guides/sunset-boat-tour-la-spezia) has the times month by month." },
+        { "type": "tip", "title": "Marco's tip", "text": "In late October the sun sets around 18:15, well before dinner. If you only have time for one thing on the water, make it the evening, and bring a warm layer: the air cools quickly once the sun has gone." },
+        { "type": "tourCta", "tourId": "sunset", "title": "An autumn sunset at sea", "text": "About 3.5 hours with an Italian aperitivo and local wines on board, along the Cinque Terre or the Gulf of Poets. Tell us your date and we agree the start time with you." }
+      ]
+    },
+    {
+      "id": "what-to-pack",
+      "h2": "What should you pack for the Cinque Terre in October?",
+      "blocks": [
+        { "type": "p", "text": "Pack for summer and for autumn at the same time. A sunny October lunchtime can feel like June, while a rainy evening in early November needs a proper jacket." },
+        { "type": "list", "items": [
+          "**A waterproof jacket** and a warm layer for evenings and the boat.",
+          "**Walking shoes with a good grip**: flip-flops and smooth-soled shoes are banned on the trails, and wet stone is slippery.",
+          "**A swimsuit**, in early October at least.",
+          "**Sunglasses and sun cream**: the low autumn sun reflects strongly off the water.",
+          "**A compact umbrella** for the village lanes."
+        ] },
+        { "type": "p", "text": "Thinking about another season? Read [the Cinque Terre in spring](/guides/cinque-terre-in-spring), or compare the train, ferry and boat in [the best way to see the Cinque Terre](/guides/cinque-terre-boat-or-train)." }
+      ]
+    }
+  ],
+  "faq": [
+    { "q": "Is October a good time to visit the Cinque Terre?", "a": "Yes. October has mild days of about 14–21 °C (57–70 °F), a sea still around 21 °C (70 °F), the grape harvest and far fewer people than September, especially in the second half of the month. The trade-off is more rain, about 125 mm over 10 days, and shorter days, with sunset before 18:30 by late October." },
+    { "q": "Can you swim in the Cinque Terre in October?", "a": "Yes, on calm, sunny days. The sea averages about 21 °C (70 °F) in October, warmer at the start of the month, so swimming is comfortable for most people in early October. The air is cooler than in summer, so have a towel and a warm layer ready. By November the sea is about 18.5 °C (65 °F)." },
+    { "q": "Is the Cinque Terre worth visiting in November?", "a": "Yes, if you want quiet villages and do not mind rain. November is one of the wettest months, with about 150 mm, and sunset comes before 17:15. In 2026 the full ferry service ended on 1 November and the Cinque Terre Express stopped. Sea Runner's private boat tours run until November, weather permitting." },
+    { "q": "When is the grape harvest in the Cinque Terre?", "a": "The grape harvest, or vendemmia, takes place in September and October on the steep terraces above the villages, almost entirely by hand. The grapes make the Cinque Terre DOC white wine and Sciacchetrà, a rare dessert wine whose grapes are dried for more than 70 days and may not be made into wine before 1 October." },
+    { "q": "Do the Cinque Terre ferries run in October?", "a": "Yes. In 2026 the public ferry (Line 02) ran a full service until 1 November, then a reduced service until 8 December. It stops at every village except Corniglia, which has no pier. In rough sea the ferry skips piers or cancels trips, so check each morning. The 2027 dates were not published when we wrote this." }
+  ],
+  "relatedTours": ["cinque-terre", "sunset", "half-day-choice"],
+  "relatedGuides": ["best-time-to-visit-cinque-terre", "food-cinque-terre-la-spezia", "sunset-boat-tour-la-spezia"]
+}

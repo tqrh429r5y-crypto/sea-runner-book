@@ -773,6 +773,136 @@
   </url>
 
   <url>
+    <loc>https://searunner.it/guides/which-boat-tour-cinque-terre</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/which-boat-tour-cinque-terre"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/which-boat-tour-cinque-terre"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/boat-1.webp</image:loc>
+      <image:title>Sea Runner, a private Cap Camarat 9.0 WA boat, below the cliffs and lighthouse of the Gulf of Poets</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/lerici-boat-tour</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/lerici-boat-tour"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/lerici-boat-tour"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/tellaro.webp</image:loc>
+      <image:title>The pink bell tower of the church of San Giorgio in Tellaro above the sea at dusk</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/palmaria-island-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/palmaria-island-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/palmaria-island-guide"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/tino-lighthouse.webp</image:loc>
+      <image:title>The lighthouse of Tino island at dusk, seen from the sea in the Gulf of Poets</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-beaches-by-boat</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-beaches-by-boat"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-beaches-by-boat"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/seaside-beach.webp</image:loc>
+      <image:title>A busy village beach with colourful umbrellas and clear shallow water on the Ligurian coast</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/private-boat-proposal-cinque-terre</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/private-boat-proposal-cinque-terre"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/private-boat-proposal-cinque-terre"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/sunset-aperitif.webp</image:loc>
+      <image:title>Aperitif on board at sunset, with two glasses and the coast on the horizon</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-with-kids</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-with-kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-with-kids"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/village-cove.webp</image:loc>
+      <image:title>A colourful Ligurian village above a small beach and turquoise bay</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-parking</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-parking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-parking"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/cinque-terre-harbour.webp</image:loc>
+      <image:title>A Cinque Terre village seen from the water, with tower houses above a rocky inlet</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/private-vs-shared-boat-tour-cinque-terre</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/private-vs-shared-boat-tour-cinque-terre"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/private-vs-shared-boat-tour-cinque-terre"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/boat-2.webp</image:loc>
+      <image:title>Sea Runner private boat cruising at speed on the deep blue sea</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-in-spring</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-in-spring"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-in-spring"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/cinque-terre-aerial.webp</image:loc>
+      <image:title>Aerial view of a Cinque Terre village on terraced hills above the sea at sunset</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://searunner.it/guides/cinque-terre-in-october</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides/cinque-terre-in-october"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://searunner.it/guides/cinque-terre-in-october"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://searunner.it/img/guides/gulf-cliffs.webp</image:loc>
+      <image:title>Sheer limestone cliffs dropping into deep blue water in the Gulf of Poets, seen from a boat</image:title>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://searunner.it/it/guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://searunner.it/guides"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://searunner.it/it/guide"/>

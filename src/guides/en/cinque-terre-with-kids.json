@@ -1,0 +1,148 @@
+{
+  "slug": "cinque-terre-with-kids",
+  "category": "Family guide",
+  "title": "Cinque Terre with Kids: An Easy Family Day, by Land and Sea",
+  "seoTitle": "Cinque Terre with Kids: A Local Family Guide",
+  "metaDescription": "Stairs, strollers, crowded trains and hot trails: how to enjoy the Cinque Terre with children, which village suits families, and why a day on the boat works.",
+  "excerpt": "Steps, heat, busy trains and pebbly beaches: an honest family guide to the Cinque Terre, with the villages, walks and boat days that work best for children.",
+  "readMinutes": 8,
+  "updated": "2026-12-10",
+  "heroImage": "half-day-v2",
+  "heroAlt": "A family swimming from a private boat anchored in a quiet cove along the Cinque Terre coast",
+  "quickAnswer": "Yes, the Cinque Terre work with kids if you plan around stairs and heat. Leave the stroller behind and bring a carrier, choose Monterosso for its sandy beach, and keep walks short. A half-day private boat trip is often the easiest family outing: shade, swim stops, a bathroom on board and no minimum age.",
+  "keyFacts": [
+    { "label": "Best village for families", "value": "Monterosso (sandy beach)" },
+    { "label": "Corniglia from the station", "value": "377 steps, or the shuttle bus" },
+    { "label": "Sea in July and August", "value": "About 25–26 °C" },
+    { "label": "Minimum age on our boat", "value": "None" }
+  ],
+  "intro": [
+    "The Cinque Terre look like a postcard and climb like a staircase. Families who enjoy them most are the ones who plan for that: fewer villages, shorter walks, more time in the water.",
+    "We are Captain Marco and Paola, and we take families out on our boat from La Spezia from March to November. Here is what we tell parents who ask how to see the coast with children, from toddlers in a carrier to teenagers who want to jump off the swim platform."
+  ],
+  "sections": [
+    {
+      "id": "good-with-kids",
+      "h2": "Is the Cinque Terre a good place to visit with kids?",
+      "blocks": [
+        { "type": "p", "text": "Yes, as long as you treat it as a seaside holiday rather than a sightseeing marathon. Children love the colours, the trains popping out of tunnels, the harbours full of boats and, above all, the sea." },
+        { "type": "p", "text": "The hard parts are physical. The villages are built on steep lanes and steps, the trains and platforms are packed from late morning in season, and in July and August the afternoon heat is tiring for small children. Peaks of 32–33 °C are normal in July." },
+        { "type": "list", "items": [
+          "**Do** pick one or two villages a day, start early and plan a swim for the hottest hours.",
+          "**Don't** try to see all five villages on foot and by train in one day with under-fives."
+        ] }
+      ]
+    },
+    {
+      "id": "stroller",
+      "h2": "Can you bring a stroller to the Cinque Terre?",
+      "blocks": [
+        { "type": "p", "text": "You can, but you will carry it more than you push it. The main streets down to the harbours are manageable, but almost everything else is steps, and the village lanes are narrow and crowded in summer. A baby carrier or a back carrier is far more practical." },
+        { "type": "p", "text": "**Corniglia** is the hardest. It sits on a cliff with no harbour, and the Lardarina stairway from the station has 377 steps. With small children, take the small shuttle bus that runs up from the station instead; the Park's Cinque Terre Card covers the village buses." },
+        { "type": "p", "text": "Many rooms in the villages are in old houses with no lift. If you are travelling with a stroller and luggage, La Spezia or Levanto are easier bases, and our guide to [Cinque Terre parking](/guides/cinque-terre-parking) explains where to leave the car." }
+      ]
+    },
+    {
+      "id": "best-village",
+      "h2": "Which Cinque Terre village is best for families?",
+      "blocks": [
+        { "type": "p", "text": "Monterosso, for most families. It is the only village with a long sandy beach, Fegina, and its seafront is flatter and roomier than the other villages. Note that the water deepens quickly, so keep little ones close." },
+        {
+          "type": "table",
+          "head": ["Village", "For families", "Watch out for"],
+          "rows": [
+            ["**Monterosso**", "Long sandy beach, flatter seafront, plenty of space", "Busy beach in August; water deepens quickly"],
+            ["**Vernazza**", "Small harbour beach, a lovely square to sit in", "Very crowded in the middle of the day"],
+            ["**Corniglia**", "Quiet lanes and views from the top", "377 steps from the station; no beach for small children"],
+            ["**Manarola**", "The classic view; good for a short visit", "Steep, with rocks rather than a beach"],
+            ["**Riomaggiore**", "Colourful harbour, close to La Spezia", "Large-stone beach with no lifeguard, unsafe in rough sea"]
+          ]
+        },
+        { "type": "p", "text": "Just outside the Park, **Levanto** has a wide sandy beach and is one train stop from Monterosso. Beach details come from [lecinqueterre.org](https://www.lecinqueterre.org/eng/beaches.php); for the coves you can only reach from the water, see our guide to [Cinque Terre beaches by boat](/guides/cinque-terre-beaches-by-boat)." }
+      ]
+    },
+    {
+      "id": "hiking-with-kids",
+      "h2": "Which Cinque Terre trails can children hike?",
+      "blocks": [
+        { "type": "p", "text": "The short ones. The **Via dell'Amore** from Riomaggiore to Manarola is about 1 km and 25 minutes, one way only, with a booked time slot sold together with a Cinque Terre Card. It is the best first walk for young children." },
+        { "type": "p", "text": "Older children who walk well can try **Corniglia to Vernazza** (4.1 km, about 1 h 30), which is open. The Manarola–Corniglia stretch is closed after landslides. The paid trails need a Cinque Terre Card, which has a family version for two adults and two children: check the [official card site](https://card.parconazionale5terre.it/en)." },
+        { "type": "p", "text": "Proper footwear is compulsory on the Park's trails, children included, so leave the flip-flops for the beach. Avoid midday in summer, carry plenty of water and check the [National Park website](https://www.parconazionale5terre.it) for closures: an orange or red weather alert closes all trails." }
+      ]
+    },
+    {
+      "id": "boat-with-kids",
+      "h2": "Is a boat day a good idea with small children?",
+      "blocks": [
+        { "type": "p", "text": "Yes, and for many families it is the easiest day of the trip. There are no stairs, no platforms and no strangers: the boat is yours, you swim when the children want to, and you go back when they have had enough." },
+        { "type": "p", "text": "Sea Runner is a family-run private boat tour company in La Spezia: Captain Marco and Paola, up to 8 guests, one group on board. On Sea Runner II, this is what matters for parents:" },
+        { "type": "list", "items": [
+          "**No minimum age.** Babies and toddlers are welcome.",
+          "**Children's life jackets on board**, along with life jackets for every guest.",
+          "**Shade:** an extendable bimini covers the whole rear deck. Sun or shade, you decide.",
+          "**A bathroom on board** with a fresh-water shower to rinse off the salt.",
+          "**Swim stops** from a generous swim platform, with snorkelling gear and towels always provided.",
+          "**Lunch on board** on full days and an Italian aperitivo on half days. Tell us about allergies and diets when you request a quote."
+        ] },
+        { "type": "tip", "title": "Marco's tip", "text": "Tell us the children's ages when you request a quote. That way the right life jackets are ready before you arrive, and we can shape the day around them: when to swim, when to rest in the shade, when to head back." },
+        { "type": "tourCta", "tourId": "half-day-choice", "title": "Four hours at sea, the right length for little ones", "text": "Cinque Terre or Golfo dei Poeti, morning, afternoon or evening, with swim stops and an Italian aperitivo on board. Request a free quote: Marco and Paola reply within 24 hours." }
+      ]
+    },
+    {
+      "id": "which-tour",
+      "h2": "Which boat tour length suits young children?",
+      "blocks": [
+        { "type": "p", "text": "With under-fives, half a day is usually right; with school-age children who love the water, a full day works well. The [half day](/booking/half-day) lasts about 4 hours, in three slots: morning 9:30–13:30, afternoon 14:00–18:00 or evening 17:00–21:00." },
+        {
+          "type": "table",
+          "head": ["Tour", "Length", "Best for"],
+          "rows": [
+            ["**Half day**", "About 4 hours", "Toddlers and young children; families combining sea and land"],
+            ["**Golfo dei Poeti**", "About 7 hours", "Swim-loving families: Palmaria, Lerici and Tellaro, a calmer stretch of coast"],
+            ["**Cinque Terre**", "About 7 hours", "Older children who want all five villages and several swims"],
+            ["**Sunset Tour**", "About 3.5 hours", "Families with teenagers, or a special evening"]
+          ]
+        },
+        { "type": "p", "text": "The full-day [Golfo dei Poeti tour](/booking/golfo-dei-poeti) suits families who mostly want to swim, with a stop at Palmaria for swimming and snorkelling. The [Cinque Terre tour](/booking/cinque-terre) shows all five villages, with the option to go ashore in Vernazza and Monterosso. Times are indicative and the itinerary adapts to the weather and to you." },
+        { "type": "tourCta", "tourId": "golfo-poeti", "title": "A swimming day in the Gulf of Poets", "text": "Portovenere, Palmaria, Lerici and Tellaro, with lunch on board and swim stops on a calmer stretch of coast, just your family on board." }
+      ]
+    },
+    {
+      "id": "plan-the-day",
+      "h2": "How do you plan a family day around naps, heat and the sea?",
+      "blocks": [
+        { "type": "p", "text": "Do the active part early and the water in the middle of the day. A pattern that works for many families:" },
+        { "type": "steps", "items": [
+          "**Morning:** the boat or a short walk while it is cool, before the villages fill up.",
+          "**Midday:** a swim and lunch in the shade, then a nap back at your room.",
+          "**Late afternoon:** a train hop to Monterosso or Vernazza for a gelato and the beach as the day-trippers leave."
+        ] },
+        { "type": "p", "text": "The sea is warmest from July to September, at around 25–26 °C in July and August, and about 22–23 °C in June. Our guide to the [best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre) has the month-by-month picture, and [how to avoid the crowds](/guides/cinque-terre-without-crowds) helps with the timing." },
+        { "type": "tip", "title": "Marco's tip", "text": "With small children, choose the morning half day (9:30–13:30). The heat has not built up yet, the children are fresh, and you are back on land in time for lunch and a nap." }
+      ]
+    },
+    {
+      "id": "what-to-pack",
+      "h2": "What should you pack for kids on a boat?",
+      "blocks": [
+        { "type": "p", "text": "Less than you think, because towels, snorkelling gear and life jackets are on board. Bring:" },
+        { "type": "list", "items": [
+          "Sun hats, sunglasses and high-factor sun cream.",
+          "Swimwear on, plus a dry change of clothes and a sweatshirt for the ride back.",
+          "Water shoes for pebbly beaches and rocks.",
+          "Nappies and swim nappies for babies.",
+          "A favourite toy or book for the quiet moments at anchor."
+        ] }
+      ]
+    }
+  ],
+  "faq": [
+    { "q": "Is there a minimum age for a private boat tour?", "a": "There is no minimum age on Sea Runner: babies, toddlers and older children are all welcome. The boat is private, so the day follows your family's rhythm. Tell us the children's ages when you request a quote, so we can have the right life jackets ready and plan suitable swim stops." },
+    { "q": "Are there life jackets for children on board?", "a": "Yes. Sea Runner II carries children's life jackets as well as life jackets for every guest, a first aid kit and safety equipment. The boat also has an extendable bimini that shades the whole rear deck, a swim platform and a bathroom with a fresh-water shower, which makes a day at sea much easier with small children." },
+    { "q": "Is the Cinque Terre stroller-friendly?", "a": "Not really. The villages are built on steep lanes and steps, the lanes are crowded in summer, and Corniglia is 377 steps above its station, although a shuttle bus runs up. A baby carrier is far more practical. If you bring a stroller, use it in La Spezia, Levanto or on Monterosso's seafront." },
+    { "q": "Which Cinque Terre beach is best for kids?", "a": "Monterosso's Fegina beach is the best choice: long, sandy and close to the station, although the water deepens quickly. Vernazza has a small harbour beach, and Levanto, just outside the Park, has a wide sandy beach. Riomaggiore's beach is large stones with no lifeguard and is unsafe in rough sea." },
+    { "q": "Is half a day or a full day better with young children?", "a": "With toddlers and under-fives, half a day is usually better: about 4 hours, with swim stops and an aperitivo on board, and back before nap time. School-age children who love swimming often enjoy a full day, with lunch on board and several swims. Both are private, so you can head back early if needed." }
+  ],
+  "relatedTours": ["half-day-choice", "golfo-poeti", "cinque-terre"],
+  "relatedGuides": ["cinque-terre-beaches-by-boat", "best-time-to-visit-cinque-terre", "cinque-terre-parking"]
+}
