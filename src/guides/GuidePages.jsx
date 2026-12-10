@@ -705,13 +705,11 @@ export function GuidePage() {
         <div className="max-w-[46rem] mx-auto px-4 mt-10 sm:mt-14 lg:mt-16">
           {!full && <div className="min-h-screen" aria-busy="true"></div>}
           {full && <>
-          {/* IN BREVE: la risposta diretta (Google / ricerche AI) + subito i pulsanti per prenotare */}
-          <section id="in-short-box" aria-labelledby="in-short" className="sr-g-glass rounded-[22px] p-5 sm:p-8 mb-6">
-            <h2 id="in-short" className="sr-g-label text-amber-400 text-[12px] tracking-[0.2em] uppercase mb-3">{t('guides.inShort')}</h2>
-            <p className="text-white text-[17px] sm:text-[19px] leading-[1.65] mb-6"><Rich text={full.quickAnswer} /></p>
+          {/* PULSANTI PER PRENOTARE in cima (Luca 10/12: niente riquadro "In breve") */}
+          <div id="top-book" className="mb-8">
             <BookButtons to={bookTo} waMessage={waMessage} />
             <p className="mt-3 text-slate-400 text-[13px]">{t('guides.checkDatesNote')}</p>
-          </section>
+          </div>
 
           {/* DATI CHIAVE */}
           {full.keyFacts?.length > 0 && (
@@ -813,7 +811,7 @@ export function GuidePage() {
       <SharedFooter />
       {/* WhatsApp: da computer il pulsante flottante; su telefono e tablet è dentro la barra di prenotazione */}
       <div className="hidden lg:block"><WhatsAppFloatingButton message={waMessage} compact /></div>
-      {full && <BookBar to={bookTo} tourName={bookTourName} waMessage={waMessage} startId="in-short-box" endId="guide-book" />}
+      {full && <BookBar to={bookTo} tourName={bookTourName} waMessage={waMessage} startId="top-book" endId="guide-book" />}
     </div>
   );
 }

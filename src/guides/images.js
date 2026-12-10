@@ -128,7 +128,9 @@ const BASE_IMAGES = {
 
 // Foto vere di Luca (src/guides/foto-luca.js, generato da scripts/import-foto.mjs) PRIMA di tutte le altre:
 // quando una foto va scelta "da tutte" (planGuidePhotos) si pesca prima tra queste; i ritagli dei collage restano solo di riserva.
-export const GUIDE_IMAGES = { ...LUCA_IMAGES, ...BASE_IMAGES };
+// Prudenza (10/12): le foto con volti di ospiti riconoscibili (faces: "yes") non si usano nelle guide finché Luca non dà l'ok.
+const LUCA_SAFE = Object.fromEntries(Object.entries(LUCA_IMAGES).filter(([, v]) => v.faces !== 'yes'));
+export const GUIDE_IMAGES = { ...LUCA_SAFE, ...BASE_IMAGES };
 
 // FOTO DI OGNI GUIDA (per slug inglese: vale anche per le traduzioni, tramite "translationOf").
 // Sostituisce il campo "heroImage" del JSON (che puntava ai collage dei tour).
@@ -207,7 +209,7 @@ export const TOUR_PHOTOS = {
   'custom': ['waterfall-turquoise-cove', 'palmaria-swim-stop', 'aperitivo-fruit-stern', 'fiascherino-rock-stack', 'hidden-cove', 'village-cove', 'seaside-beach', 'boat-3'],
 };
 export function tourPhotoKey(tourId, avoid) {
-  const list = TOUR_PHOTOS[tourId] || ['boat-2'];
+  const list = (TOUR_PHOTOS[tourId] || []).filter(c => GUIDE_IMAGES[c]).concat('boat-2');
   return list.find(k => k !== avoid) || list[0];
 }
 
@@ -277,7 +279,7 @@ export function planGuidePhotos({ enSlug, heroKey, sectionCount = 0, tourCtaIds 
   }
   // card dei tour collegati: solo foto adatte al tour, poi foto della barca (se sono già tutte usate, la prima)
   const relatedTours = Object.fromEntries(relatedTourIds.map(id => {
-    const list = [...(TOUR_PHOTOS[id] || []), 'boat-1', 'boat-3', 'sunset-table', 'boat-2'];
+    const list = [...(TOUR_PHOTOS[id] || []).filter(c => GUIDE_IMAGES[c]), 'boat-1', 'boat-3', 'sunset-table', 'boat-2'];
     const k = list.find(c => !used.has(c) && !soft.has(c)) || list.find(c => !used.has(c)) || list[0];
     used.add(k);
     return [id, k];
