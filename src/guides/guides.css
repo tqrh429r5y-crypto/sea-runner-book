@@ -27,7 +27,7 @@ h2.sr-g-label.sr-g-label { letter-spacing: 0.14em; }
   border: 0.5px solid rgba(255, 255, 255, 0.12);
   color: #e2e8f0; font-size: 14px; line-height: 1.2; white-space: nowrap;
 }
-.sr-g-chip:hover { background: rgba(51, 65, 85, 0.85); color: #fff; }
+@media (hover: hover) and (pointer: fine) { .sr-g-chip:hover { background: rgba(51, 65, 85, 0.85); color: #fff; } }
 .sr-g-chip:active { transform: scale(0.96); }
 .sr-g-chip[aria-pressed="true"] { background: #fbbf24; color: #020617; border-color: #fbbf24; font-weight: 600; }
 
@@ -56,7 +56,7 @@ h2.sr-g-label.sr-g-label { letter-spacing: 0.14em; }
   display: inline-flex; align-items: center; justify-content: center;
   background: var(--sr-whatsapp-text-bg); color: #fff;
 }
-.sr-g-bar .sr-g-wa:hover { background: var(--sr-whatsapp-text-bg-hover); }
+@media (hover: hover) and (pointer: fine) { .sr-g-bar .sr-g-wa:hover { background: var(--sr-whatsapp-text-bg-hover); } }
 .sr-g-bar .sr-g-wa:active { transform: scale(0.92); }
 @media (min-width: 1024px) { .sr-g-bar { display: none; } }
 

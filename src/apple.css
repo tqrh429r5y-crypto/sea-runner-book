@@ -79,7 +79,7 @@ p.text-amber-400[class*="tracking-"] { font-weight: 600; }
 :is(.bg-slate-950, .bg-slate-900) textarea::placeholder { color: var(--sr-label-2); opacity: 1; }
 /* pulsanti WhatsApp con scritta: verde più scuro perché il bianco si legga */
 a.bg-\[\#25D366\]:not(.sr-wa) { background-color: var(--sr-whatsapp-text-bg) !important; }
-a.bg-\[\#25D366\]:not(.sr-wa):hover { background-color: var(--sr-whatsapp-text-bg-hover) !important; }
+@media (hover: hover) and (pointer: fine) { a.bg-\[\#25D366\]:not(.sr-wa):hover { background-color: var(--sr-whatsapp-text-bg-hover) !important; } }
 
 /* anello di messa a fuoco ben visibile (tastiera) */
 :focus-visible {
@@ -153,7 +153,7 @@ input[type="checkbox"] { border-radius: 6px; accent-color: #fbbf24; }
   border-color: rgba(255, 255, 255, 0.28) !important;
 }
 .sr-cookie button:last-child { background: #fbbf24; color: #020617; border-color: #fbbf24 !important; font-weight: 600; }
-.sr-cookie button:last-child:hover { background: #fcd34d; color: #020617; }
+@media (hover: hover) and (pointer: fine) { .sr-cookie button:last-child:hover { background: #fcd34d; color: #020617; } }
 .sr-wa {
   box-shadow: 0 10px 30px -8px rgba(37, 211, 102, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
 }
@@ -304,7 +304,7 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
   backdrop-filter: blur(16px) saturate(180%);
   box-shadow: inset 0 1px 0 var(--sr-glass-highlight), 0 0 0 0.5px var(--sr-glass-border);
 }
-.sr-glass-btn:hover { background: rgba(2, 6, 23, 0.7) !important; }
+@media (hover: hover) and (pointer: fine) { .sr-glass-btn:hover { background: rgba(2, 6, 23, 0.7) !important; } }
 .sr-glass-btn:active { transform: translateY(-50%) scale(0.9) !important; }
 @media (prefers-reduced-transparency: reduce) {
   .sr-glass-btn { -webkit-backdrop-filter: none; backdrop-filter: none; background: #020617 !important; }
@@ -360,7 +360,8 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
   font-family: var(--sr-sans); font-size: 15px; letter-spacing: 0;
   color: #e2e8f0;
 }
-.sr-lang-item:hover, .sr-lang-item:focus-visible { background: rgba(255, 255, 255, 0.08); }
+.sr-lang-item:focus-visible { background: rgba(255, 255, 255, 0.08); }
+@media (hover: hover) and (pointer: fine) { .sr-lang-item:hover { background: rgba(255, 255, 255, 0.08); } }
 .sr-lang-item.is-current { color: #fbbf24; }
 .sr-lang-code {
   width: 26px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
