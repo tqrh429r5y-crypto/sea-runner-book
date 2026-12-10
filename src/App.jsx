@@ -2578,10 +2578,13 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
 // ============ NAVBAR CONDIVISA ============
 // mostrata in tutte le pagine tranne booking step 2/3 e dashboard skipper
 // (il booking ha già il suo header con gli step 1/2/3)
-// selettore lingua EN | IT: porta alla STESSA pagina nell'altra lingua
-function LanguageSwitcher({ className = '', large = false }) {
-  const { lang, t, p } = useLang();
+// selettore lingua: porta alla STESSA pagina nell'altra lingua.
+// Nella barra: pillola con globo + codice (🌐 EN ⌄) che apre un piccolo menu in vetro
+// con i nomi interi delle lingue. I link restano sempre nella pagina (anche a menu chiuso)
+// così Google continua a vedere le versioni nelle altre lingue.
+function useLangTargets() {
   const { pathname, search, hash } = useLocation();
+  const { p } = useLang();
   // dalla pagina di conferma si torna alla scelta tour (la conferma non ha senso ricaricata)
   const base = stripLang(pathname) === '/booking/thank-you' ? p('/booking') : pathname;
   // guide (indirizzi diversi per lingua): la stessa guida nell'altra lingua se tradotta,
@@ -2592,19 +2595,71 @@ function LanguageSwitcher({ className = '', large = false }) {
     if (same) return guidePath(code, same.slug);
     return hasGuides(code) ? guidePath(code) : localizePath('/', code);
   };
-  const target = (code) => (gp ? guideTarget(code) : switchLangPath(base, search, hash, code));
+  return (code) => (gp ? guideTarget(code) : switchLangPath(base, search, hash, code));
+}
+
+function LanguagePicker({ className = '' }) {
+  const { lang, t } = useLang();
+  const target = useLangTargets();
+  const { pathname } = useLocation();
+  const [open, setOpen] = useState(false);
+  const wrapRef = useRef(null);
+  const btnRef = useRef(null);
+
+  // si chiude: tocco fuori, tasto Esc, cambio pagina
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e) => { if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false); };
+    const onKey = (e) => { if (e.key === 'Escape') { setOpen(false); btnRef.current && btnRef.current.focus(); } };
+    document.addEventListener('pointerdown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => { document.removeEventListener('pointerdown', onDown); document.removeEventListener('keydown', onKey); };
+  }, [open]);
+  useEffect(() => { setOpen(false); }, [pathname]);
+
   return (
-    <div className={`items-center ${large ? 'text-sm tracking-[0.2em]' : 'text-[10px] sm:text-[11px] tracking-[0.1em] sm:tracking-[0.2em]'} ${className}`} role="group" aria-label={t('nav.language')}>
-      {LANG_CODES.map((code, i) => (
-        <React.Fragment key={code}>
-          {i > 0 && <span className="text-slate-700" aria-hidden="true">|</span>}
-          <Link to={target(code)} hrefLang={LANGS[code].htmlLang} lang={LANGS[code].htmlLang}
-            title={LANGS[code].name} aria-current={code === lang ? 'true' : undefined}
-            className={`${large ? 'px-3 py-2' : 'px-[3px] sm:px-1.5 py-2'} transition ${code === lang ? 'text-amber-400' : 'text-slate-500 hover:text-amber-400'}`}>
-            {LANGS[code].label}
+    <div ref={wrapRef} className={`sr-lang relative ${className}`}>
+      <button ref={btnRef} type="button" onClick={() => setOpen(o => !o)}
+        className="sr-lang-btn" aria-haspopup="true" aria-expanded={open} aria-controls="sr-lang-pop"
+        aria-label={`${t('nav.language')}: ${LANGS[lang].name}`}>
+        <Globe className="w-[15px] h-[15px]" aria-hidden="true" />
+        <span>{LANGS[lang].label}</span>
+        <ChevronDown className="sr-lang-chev w-3 h-3" aria-hidden="true" />
+      </button>
+      <div id="sr-lang-pop" className="sr-lang-pop" data-open={open ? 'true' : 'false'}
+        role="group" aria-label={t('nav.language')} inert={open ? undefined : ''}>
+        {LANG_CODES.map(code => (
+          <Link key={code} to={target(code)} hrefLang={LANGS[code].htmlLang} lang={LANGS[code].htmlLang}
+            aria-current={code === lang ? 'true' : undefined} onClick={() => setOpen(false)}
+            className={`sr-lang-item ${code === lang ? 'is-current' : ''}`}>
+            <span className="sr-lang-code" aria-hidden="true">{LANGS[code].label}</span>
+            <span className="flex-1">{LANGS[code].name}</span>
+            {code === lang && <Check className="w-4 h-4" aria-hidden="true" />}
           </Link>
-        </React.Fragment>
-      ))}
+        ))}
+      </div>
+    </div>
+  );
+}
+
+// nel menu del telefono: titolo "Lingua" con globo e tre pulsanti affiancati (stile iOS)
+function LanguageSegmented() {
+  const { lang, t } = useLang();
+  const target = useLangTargets();
+  return (
+    <div className="sr-lang-menu px-6 pt-4 pb-5 border-t border-slate-800">
+      <p className="flex items-center gap-2 text-[11px] tracking-[0.2em] uppercase text-slate-400 mb-3">
+        <Globe className="w-3.5 h-3.5 text-amber-400" aria-hidden="true" /> {t('nav.language')}
+      </p>
+      <div className="sr-lang-seg" role="group" aria-label={t('nav.language')}>
+        {LANG_CODES.map(code => (
+          <Link key={code} to={target(code)} hrefLang={LANGS[code].htmlLang} lang={LANGS[code].htmlLang}
+            aria-current={code === lang ? 'true' : undefined}
+            className={code === lang ? 'is-current' : ''}>
+            {LANGS[code].name}
+          </Link>
+        ))}
+      </div>
     </div>
   );
 }
@@ -2651,8 +2706,8 @@ function SharedNav() {
           ))}
         </nav>
 
-        {/* lingua: in alto da 385 px in su; sui telefoni più stretti è dentro il menu ☰ (così il nome non viene tagliato) */}
-        <LanguageSwitcher className="hidden min-[385px]:flex" />
+        {/* lingua: pillola 🌐 EN in alto (computer e telefono); nel menu ☰ anche i nomi interi */}
+        <LanguagePicker />
 
         {/* menu hamburger mobile */}
         <button onClick={() => setMenuOpen(!menuOpen)}
@@ -2676,9 +2731,7 @@ function SharedNav() {
               </button>
             ))}
             {/* lingua anche nel menu del telefono */}
-            <div className="px-5 py-2 border-t border-slate-800">
-              <LanguageSwitcher className="flex" large />
-            </div>
+            <LanguageSegmented />
           </nav>
         </div>
       )}
