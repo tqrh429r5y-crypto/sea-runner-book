@@ -262,6 +262,46 @@
       "destination": "/it/guide/periodo-migliore-cinque-terre/index.html"
     },
     {
+      "source": "/it/guide/quale-giro-in-barca-cinque-terre-scegliere",
+      "destination": "/it/guide/quale-giro-in-barca-cinque-terre-scegliere/index.html"
+    },
+    {
+      "source": "/it/guide/giro-in-barca-lerici",
+      "destination": "/it/guide/giro-in-barca-lerici/index.html"
+    },
+    {
+      "source": "/it/guide/isola-palmaria",
+      "destination": "/it/guide/isola-palmaria/index.html"
+    },
+    {
+      "source": "/it/guide/spiagge-cinque-terre-in-barca",
+      "destination": "/it/guide/spiagge-cinque-terre-in-barca/index.html"
+    },
+    {
+      "source": "/it/guide/proposta-di-matrimonio-in-barca-cinque-terre",
+      "destination": "/it/guide/proposta-di-matrimonio-in-barca-cinque-terre/index.html"
+    },
+    {
+      "source": "/it/guide/cinque-terre-con-bambini",
+      "destination": "/it/guide/cinque-terre-con-bambini/index.html"
+    },
+    {
+      "source": "/it/guide/parcheggio-cinque-terre",
+      "destination": "/it/guide/parcheggio-cinque-terre/index.html"
+    },
+    {
+      "source": "/it/guide/giro-in-barca-privato-o-condiviso-cinque-terre",
+      "destination": "/it/guide/giro-in-barca-privato-o-condiviso-cinque-terre/index.html"
+    },
+    {
+      "source": "/it/guide/cinque-terre-in-primavera",
+      "destination": "/it/guide/cinque-terre-in-primavera/index.html"
+    },
+    {
+      "source": "/it/guide/cinque-terre-a-ottobre",
+      "destination": "/it/guide/cinque-terre-a-ottobre/index.html"
+    },
+    {
       "source": "/fr/guides",
       "destination": "/fr/guides/index.html"
     },
@@ -304,6 +344,46 @@
     {
       "source": "/fr/guides/meilleure-periode-visiter-cinque-terre",
       "destination": "/fr/guides/meilleure-periode-visiter-cinque-terre/index.html"
+    },
+    {
+      "source": "/fr/guides/quelle-excursion-bateau-cinque-terre",
+      "destination": "/fr/guides/quelle-excursion-bateau-cinque-terre/index.html"
+    },
+    {
+      "source": "/fr/guides/excursion-bateau-lerici",
+      "destination": "/fr/guides/excursion-bateau-lerici/index.html"
+    },
+    {
+      "source": "/fr/guides/ile-palmaria-guide",
+      "destination": "/fr/guides/ile-palmaria-guide/index.html"
+    },
+    {
+      "source": "/fr/guides/plages-cinque-terre-bateau",
+      "destination": "/fr/guides/plages-cinque-terre-bateau/index.html"
+    },
+    {
+      "source": "/fr/guides/demande-en-mariage-bateau-cinque-terre",
+      "destination": "/fr/guides/demande-en-mariage-bateau-cinque-terre/index.html"
+    },
+    {
+      "source": "/fr/guides/cinque-terre-avec-enfants",
+      "destination": "/fr/guides/cinque-terre-avec-enfants/index.html"
+    },
+    {
+      "source": "/fr/guides/parking-cinque-terre",
+      "destination": "/fr/guides/parking-cinque-terre/index.html"
+    },
+    {
+      "source": "/fr/guides/bateau-prive-ou-partage-cinque-terre",
+      "destination": "/fr/guides/bateau-prive-ou-partage-cinque-terre/index.html"
+    },
+    {
+      "source": "/fr/guides/cinque-terre-printemps-avril-mai",
+      "destination": "/fr/guides/cinque-terre-printemps-avril-mai/index.html"
+    },
+    {
+      "source": "/fr/guides/cinque-terre-en-octobre",
+      "destination": "/fr/guides/cinque-terre-en-octobre/index.html"
     },
     {
       "source": "/booking/:path*",

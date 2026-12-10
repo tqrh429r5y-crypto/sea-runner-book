@@ -1,0 +1,335 @@
+{
+  "slug": "cinque-terre-printemps-avril-mai",
+  "translationOf": "cinque-terre-in-spring",
+  "category": "Guide saisonnier",
+  "title": "Les Cinque Terre au printemps : mars, avril, mai et Pâques",
+  "seoTitle": "Cinque Terre au printemps : avril, mai et Pâques",
+  "metaDescription": "Les Cinque Terre en avril, en mai ou à Pâques : météo, température de la mer, affluence, sentiers ouverts, ferries et sorties en bateau au printemps.",
+  "excerpt": "Mars, avril et mai aux Cinque Terre : météo, mer, Pâques et affluence des jours fériés, sentiers, ferries et ce qu'est vraiment une journée de printemps en bateau privé.",
+  "readMinutes": 8,
+  "updated": "2026-12-10",
+  "heroImage": "cinque-terre",
+  "heroAlt": "Les Cinque Terre au printemps : un village coloré au-dessus d'une mer bleue et calme par une claire journée d'avril, vu depuis un bateau privé",
+  "quickAnswer": "Le printemps est une belle saison pour les Cinque Terre : des journées douces d'environ 15–22 °C, des terrasses verdoyantes et trains, ferries et bateaux en service dès fin mars. La mer est fraîche, environ 14–18 °C : la baignade est réservée aux courageux jusqu'à fin mai. Anticipez Pâques (28 mars 2027), le 25 avril et le 1er mai.",
+  "keyFacts": [
+    {
+      "label": "Pâques 2027",
+      "value": "Dimanche 28 mars"
+    },
+    {
+      "label": "Température de la mer",
+      "value": "Environ 14 °C en mars, 18 °C en mai"
+    },
+    {
+      "label": "Jours les plus chargés",
+      "value": "Pâques, 25 avril, 1er mai"
+    },
+    {
+      "label": "Saison Sea Runner",
+      "value": "De mars à novembre"
+    }
+  ],
+  "intro": [
+    "Le printemps, c'est le réveil des Cinque Terre. Les trains se remplissent, les ferries retrouvent leurs horaires complets, les restaurants rouvrent après l'hiver et les terrasses au-dessus des villages reverdissent.",
+    "Nous sommes le capitaine Marco et Paola, et le printemps marque le début de notre saison en mer. Ce guide détaille mars, avril et mai : la météo et la mer, les week-ends fériés à anticiper, ce qui est ouvert et ce qu'est vraiment une journée de printemps sur l'eau. Pour toute l'année en un coup d'œil, consultez notre [guide mois par mois de la meilleure période pour venir](/guides/best-time-to-visit-cinque-terre)."
+  ],
+  "sections": [
+    {
+      "id": "meteo-au-printemps",
+      "h2": "Quel temps fait-il aux Cinque Terre au printemps ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Doux et changeant, avec un réchauffement rapide de mars à mai. Par temps gris, mars ressemble encore à la fin de l'hiver, avril apporte un vrai soleil printanier, et en mai il fait assez chaud pour déjeuner en t-shirt."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Mois",
+            "Air (moyenne min–max)",
+            "Mer (moyenne)",
+            "Coucher du soleil, fin du mois"
+          ],
+          "rows": [
+            [
+              "Mars",
+              "8–15 °C",
+              "Environ 14 °C",
+              "Vers 19 h 50 (après le changement d'heure)"
+            ],
+            [
+              "Avril",
+              "11–19 °C",
+              "Environ 15 °C",
+              "Vers 20 h 20"
+            ],
+            [
+              "Mai",
+              "14,5–22 °C",
+              "Environ 18 °C",
+              "Vers 20 h 55"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les températures de l'air sont des moyennes à long terme pour La Spezia ; celles de la mer sont des moyennes NOAA pour 2011–2025. Les pluies sont modérées : environ 105 mm sur 7 jours de pluie en mars, 70 mm en avril et 85 mm en mai."
+        },
+        {
+          "type": "p",
+          "text": "Une date compte pour s'organiser. En 2027, on passe à l'heure d'été le **28 mars**, le même jour que le dimanche de Pâques : les soirées gagnent soudain une heure de lumière. Dès lors, il fait jour bien après 19 h 30."
+        }
+      ]
+    },
+    {
+      "id": "paques-et-jours-feries",
+      "h2": "Y a-t-il foule aux Cinque Terre à Pâques, le 25 avril et le 1er mai ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oui. Ce sont les jours les plus chargés du printemps, quand les Italiens filent vers la côte. En avril 2025, la presse locale parlait d'un « mur de touristes » attendant sur les quais les trains vers les villages."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Dimanche de Pâques, 28 mars 2027**, et **lundi de Pâques (Pasquetta), 29 mars** : le premier grand week-end de l'année, et un week-end précoce en 2027.",
+            "**25 avril (fête de la Libération)** : un dimanche en 2027.",
+            "**1er mai (fête du Travail)** : un samedi en 2027.",
+            "**Mi-mai** : la fête du Citron de Monterosso, organisée depuis 1967 (les 16 et 17 mai en 2026)."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Comme le 25 avril et le 1er mai tombent un week-end en 2027, il n'y aura pas de « ponts » autour de ces dates. Attendez-vous à deux week-ends très chargés plutôt qu'à quatre jours de foule."
+        },
+        {
+          "type": "p",
+          "text": "Les jours de forte affluence au printemps, le Parc national a mis le sentier Vernazza–Monterosso **en sens unique, Monterosso → Vernazza, de 9 h à 14 h**. Il applique cette règle chaque année depuis 2023 : consultez les avis du Parc avant de partir."
+        },
+        {
+          "type": "p",
+          "text": "La période la plus calme du printemps est **la fin avril**, entre les jours fériés. Notre guide des [Cinque Terre sans la foule](/guides/cinque-terre-without-crowds) donne d'autres astuces pour éviter les heures de pointe."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Si vos dates sont flexibles, un jour de semaine juste à côté d'un férié est tout aussi beau et bien plus calme, dans les villages comme sur l'eau. Indiquez-nous les deux options dans votre demande de devis et nous vous dirons laquelle s'annonce la meilleure côté mer."
+        }
+      ]
+    },
+    {
+      "id": "ce-qui-est-ouvert",
+      "h2": "Qu'est-ce qui est ouvert aux Cinque Terre en mars, avril et mai ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Presque tout dès la fin mars. Les services reprennent au cours du mois, et à Pâques la plupart fonctionnent."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Service",
+            "Dates printemps 2026 (à vérifier pour 2027)",
+            "Ce que cela signifie pour vous"
+          ],
+          "rows": [
+            [
+              "Ferry public, ligne 02",
+              "Service réduit dès le 1er mars ; service complet dès le 28 mars",
+              "Bateaux entre les villages, sauf Corniglia, qui n'a pas de ponton"
+            ],
+            [
+              "Trains Cinque Terre Express",
+              "Dès le 14 mars",
+              "Trains supplémentaires toutes les 30 minutes environ, Levanto–La Spezia"
+            ],
+            [
+              "Via dell'Amore (Riomaggiore–Manarola)",
+              "Horaires d'hiver 9 h–18 h jusqu'au 28 mars 2027",
+              "Sens unique, avec créneau horaire réservé"
+            ],
+            [
+              "Restaurants et boutiques",
+              "Beaucoup rouvrent en mars",
+              "Plus de choix à partir de Pâques"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les horaires 2027 n'étaient pas encore publiés au moment de la rédaction : consultez le [calendrier de service de Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) et le [Parc national des Cinque Terre](https://www.parconazionale5terre.it) avant de partir. Par mer agitée, le ferry saute des pontons ou annule des traversées, avec des mises à jour chaque jour dès 8 h."
+        }
+      ]
+    },
+    {
+      "id": "randonnee-au-printemps",
+      "h2": "Le printemps est-il une bonne saison pour randonner aux Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oui, c'est la saison des marcheurs. Dès la mi-avril, les journées sont chaudes sans la chaleur de l'été, les vignes des terrasses se couvrent de feuilles et les sentiers sont verdoyants."
+        },
+        {
+          "type": "p",
+          "text": "L'état des sentiers change : vérifiez avant de partir. Fin 2026 :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Vernazza–Monterosso** : ouvert, environ 2 heures (en sens unique les jours d'affluence, voir ci-dessus).",
+            "**Corniglia–Vernazza** : rouvert après une fermeture en septembre 2026, environ 1 h 30.",
+            "**Via dell'Amore** : ouverte en sens unique, Riomaggiore → Manarola, avec un créneau réservé vendu avec une Cinque Terre Card.",
+            "**Manarola–Corniglia** : fermé à la suite de glissements de terrain."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La météo printanière peut tourner vite. Une alerte météo orange ou rouge ferme **tous** les sentiers, et la Via dell'Amore ferme aussi en cas d'alerte jaune. Les tongs et autres chaussures ouvertes ou à semelle lisse sont interdites sur les sentiers depuis 2019, avec des amendes pour les randonneurs qui en portent."
+        }
+      ]
+    },
+    {
+      "id": "journee-en-bateau-au-printemps",
+      "h2": "Les excursions en bateau ont-elles lieu au printemps aux Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oui. Notre saison va de **mars à novembre** : le printemps en fait pleinement partie. Sea Runner est une société d'excursions en bateau privé basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 passagers maximum : un seul groupe à bord, jamais d'inconnus."
+        },
+        {
+          "type": "p",
+          "text": "Une journée en bateau au printemps n'a rien à voir avec une journée d'été. La côte est verte plutôt que brûlée par le soleil, la lumière est claire et la mer tranquille : moins de bateaux au mouillage, plus de place dans les criques. L'eau est fraîche, en revanche : en avril, la plupart des passagers profitent de la côte depuis le pont et gardent la baignade pour fin mai."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Confort** : le bimini extensible couvre tout le pont arrière, et il y a des toilettes à bord avec une douche d'eau douce pour ceux qui osent la baignade.",
+            "**Déjeuner** : lors de la [journée Cinque Terre](/booking/cinque-terre), un déjeuner italien à bord avec des vins locaux ; l'étape du déjeuner est à Vernazza, avec la possibilité de débarquer.",
+            "**Météo** : le capitaine Marco suit les prévisions de très près et prend la décision finale. Si elles ne sont pas bonnes, nous reportons à une autre date ou vous remboursons intégralement."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les horaires sont indicatifs et fixés avec vous. Nous disposons de toutes les autorisations officielles pour naviguer et mouiller dans l'Aire marine protégée des Cinque Terre."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Une journée de printemps sur l'eau",
+          "text": "Les cinq villages depuis la mer en 7 heures environ, avec déjeuner à bord et possibilité de débarquer. Indiquez-nous vos dates de printemps : Marco et Paola répondent sous 24 heures, sans paiement pour demander."
+        }
+      ]
+    },
+    {
+      "id": "avril-ou-mai",
+      "h2": "Vaut-il mieux venir aux Cinque Terre en avril ou en mai ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mai, si vous voulez vous baigner et profiter des soirées dehors ; avril, si vous préférez des villages plus calmes et des randonnées plus fraîches."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Avril",
+            "Mai"
+          ],
+          "rows": [
+            [
+              "Idéal pour",
+              "La randonnée, des jours de semaine plus calmes",
+              "Les longues soirées, les premières baignades"
+            ],
+            [
+              "Mer",
+              "Environ 15 °C : froide pour la plupart",
+              "Environ 18 °C : les plus motivés se baignent"
+            ],
+            [
+              "Affluence",
+              "Chargé le 25 avril ; calme en fin de mois",
+              "Chargé, surtout le 1er mai et les week-ends de fête"
+            ],
+            [
+              "Coucher du soleil",
+              "D'environ 19 h 45 à 20 h 20",
+              "D'environ 20 h 20 à 20 h 55"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Si vous n'avez qu'une partie de la journée, une [Demi-journée](/booking/half-day) convient bien au printemps : en avril, le créneau de l'après-midi profite des heures les plus chaudes, et fin mai le créneau du soir se termine près du coucher du soleil. Notre guide des [excursions au coucher du soleil](/guides/sunset-boat-tour-la-spezia) explique comment l'horaire évolue au fil de la saison."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "En avril, choisissez si possible le créneau de l'après-midi : le soleil a alors réchauffé l'air. Dès la mi-mai, prenez un maillot de bain. Par une journée calme et ensoleillée, l'eau est tentante, et il y a une douche d'eau douce à bord après."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Une demi-journée au printemps",
+          "text": "Quatre heures sur l'eau, Cinque Terre ou Golfe des Poètes, avec un apéritif à l'italienne à bord. Choisissez le créneau du matin, de l'après-midi ou du soir selon la météo."
+        }
+      ]
+    },
+    {
+      "id": "que-mettre-dans-sa-valise",
+      "h2": "Que mettre dans sa valise pour les Cinque Terre au printemps ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Des couches. Une journée de printemps peut commencer à 12 °C et atteindre 20 °C à l'heure du déjeuner, et il fait toujours plus frais sur l'eau dès que le bateau avance."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Une veste coupe-vent** ou une polaire, pour le bateau et pour les soirées.",
+            "**Des chaussures de marche avec une bonne adhérence** : les tongs sont interdites sur les sentiers.",
+            "**Un parapluie compact ou un imperméable**, surtout en mars et en avril.",
+            "**Lunettes de soleil et crème solaire** : le soleil de printemps sur l'eau est plus fort qu'il n'y paraît.",
+            "**Un maillot de bain**, à partir de mai, si vous êtes tenté. Matériel de snorkeling et serviettes sont à bord."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Vous revenez plus tard dans l'année ? Notre guide des [Cinque Terre en octobre](/guides/cinque-terre-in-october) couvre la saison des vendanges, et [la meilleure façon de découvrir les Cinque Terre](/guides/cinque-terre-boat-or-train) compare le train, le ferry, les sentiers et le bateau."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Avril est-il une bonne période pour visiter les Cinque Terre ?",
+      "a": "Oui, surtout pour la randonnée. Avril offre des journées douces d'environ 11–19 °C, des trains et ferries en service complet et des terrasses verdoyantes. La mer est encore fraîche, environ 15 °C. C'est chargé autour de Pâques et du 25 avril, mais la seconde moitié du mois, entre les jours fériés, est l'une des périodes les plus calmes de la saison."
+    },
+    {
+      "q": "Peut-on se baigner aux Cinque Terre en mai ?",
+      "a": "Les plus motivés, oui. La mer est en moyenne à 18 °C environ en mai et se réchauffe vers la fin du mois : une petite baignade par une journée ensoleillée est réaliste. La plupart des visiteurs ne la trouvent agréable qu'à partir de juin, quand la mer atteint environ 22,5 °C. En mars et en avril, elle est autour de 14–15 °C."
+    },
+    {
+      "q": "Comment sont les Cinque Terre à Pâques ?",
+      "a": "Très fréquentées. Pâques et le lundi de Pâques amènent les premières grandes foules de l'année, avec des trains pleins et des ruelles bondées. En 2027, Pâques tombe tôt, le 28 mars, qui est aussi le jour du passage à l'heure d'été. Partez tôt, évitez les villages en milieu de journée et vérifiez si le Parc a mis des sentiers en sens unique."
+    },
+    {
+      "q": "Mars, est-ce trop tôt pour visiter les Cinque Terre ?",
+      "a": "Pas si vous voulez des villages tranquilles. Mars affiche en moyenne 8–15 °C environ et certains services reprennent au cours du mois : en 2026, le ferry en service réduit a repris le 1er mars, le Cinque Terre Express le 14 mars et le ferry en service complet le 28 mars. Les excursions en bateau privé avec Sea Runner commencent en mars, si la météo le permet."
+    },
+    {
+      "q": "Les ferries et les excursions en bateau fonctionnent-ils aux Cinque Terre au printemps ?",
+      "a": "Oui. En 2026, le ferry public a fonctionné en service réduit dès le 1er mars et en service complet dès le 28 mars, sans desservir Corniglia, qui n'a pas de ponton. Les excursions en bateau privé de Sea Runner ont lieu de mars à novembre. Par mer agitée, les ferries sautent des pontons, et le capitaine Marco reporte ou rembourse les excursions privées."
+    }
+  ],
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "golfo-poeti"
+  ],
+  "relatedGuides": [
+    "best-time-to-visit-cinque-terre",
+    "cinque-terre-without-crowds",
+    "cinque-terre-in-october"
+  ]
+}
