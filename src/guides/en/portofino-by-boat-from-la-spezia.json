@@ -6,15 +6,27 @@
   "metaDescription": "How to get from La Spezia to Portofino: train, ferry or private boat compared, plus how to add San Fruttuoso and the Cinque Terre coast in one day.",
   "excerpt": "Distance, travel times and the honest options for getting from La Spezia to Portofino, plus how to fit San Fruttuoso and the Cinque Terre into the same day.",
   "readMinutes": 8,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "heroImage": "portofino-v2",
   "heroAlt": "La Spezia to Portofino by boat: Portofino harbour seen from the sea on a private boat day trip",
   "quickAnswer": "Portofino is about 35 nautical miles (65 km) from La Spezia: roughly 1 hour 10 to 1 hour 45 by boat, depending on speed. The Cinque Terre ferry from La Spezia does not go there, so by land it means a train plus a local connection. A private boat day can combine San Fruttuoso, Portofino and the Cinque Terre.",
   "keyFacts": [
-    { "label": "Distance by sea", "value": "About 35 nm (65 km)" },
-    { "label": "Time by boat", "value": "About 1 h 10 – 1 h 45" },
-    { "label": "Our Portofino day", "value": "About 10 hours" },
-    { "label": "San Fruttuoso", "value": "Reached only on foot or by sea" }
+    {
+      "label": "Distance by sea",
+      "value": "About 35 nm (65 km)"
+    },
+    {
+      "label": "Time by boat",
+      "value": "About 1 h 10 – 1 h 45"
+    },
+    {
+      "label": "Our Portofino day",
+      "value": "About 10 hours"
+    },
+    {
+      "label": "San Fruttuoso",
+      "value": "Reached only on foot or by sea"
+    }
   ],
   "intro": [
     "On the map, Portofino looks close to La Spezia. In practice it sits at the far end of its own promontory, on the other side of the Cinque Terre (the “Five Lands”), and getting there without a boat takes some planning.",
@@ -25,95 +37,243 @@
       "id": "how-far",
       "h2": "How far is Portofino from La Spezia?",
       "blocks": [
-        { "type": "p", "text": "By sea, Portofino is **35.4 nautical miles** (about 65 km or 41 miles) from La Spezia and **33.7 nautical miles** from Portovenere (Porto Venere). A boat cruising at 20 knots covers it in about 1 hour 45 minutes; at 30 knots, in about 1 hour 10." },
-        { "type": "p", "text": "The route runs north-west along the whole Cinque Terre coast, past Punta Mesco and Levanto, then along the Riviera to the Portofino promontory. That is the real attraction of going by sea: the journey is half the sightseeing." }
+        {
+          "type": "p",
+          "text": "By sea, Portofino is **35.4 nautical miles** (about 65 km or 41 miles) from La Spezia and **33.7 nautical miles** from Portovenere (Porto Venere). A boat cruising at 20 knots covers it in about 1 hour 45 minutes; at 30 knots, in about 1 hour 10."
+        },
+        {
+          "type": "p",
+          "text": "The route runs north-west along the whole Cinque Terre coast, past Punta Mesco and Levanto, then along the Riviera to the Portofino promontory. That is the real attraction of going by sea: the journey is half the sightseeing."
+        }
       ]
     },
     {
       "id": "options-compared",
       "h2": "How do you get from La Spezia to Portofino: train, ferry or boat?",
       "blocks": [
-        { "type": "p", "text": "There are three realistic ways. They differ less in distance than in how many changes you make and what you see on the way." },
-        { "type": "table", "head": ["", "Train + local connection", "Public ferry", "Private boat"], "rows": [
-          ["**How it works**", "Train along the coast to Santa Margherita Ligure, then bus 82 or a Tigullio ferry for the last stretch", "The Cinque Terre line from La Spezia serves Portovenere, the villages, Lerici and Levanto, not Portofino", "One leg by sea from the meeting point of your choice"],
-          ["**Changes**", "At least one", "Not a direct option", "None"],
-          ["**What you see**", "Little of the coast from the train", "The Cinque Terre from the sea, on a shared boat", "The Cinque Terre coast and the Portofino promontory"],
-          ["**San Fruttuoso**", "A separate trip on foot or by boat", "Not on the route", "Same day, by sea"],
-          ["**Best for**", "Independent travellers with time to spare", "Portovenere and the Cinque Terre villages", "Portofino, San Fruttuoso and the Cinque Terre in one day"]
-        ] },
-        { "type": "p", "text": "Train and local timetables change with the season, so check them before you go, especially outside summer. The public ferry season and stops are published each year by [Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/)." },
-        { "type": "p", "text": "If you are still deciding how to see the Cinque Terre themselves, our guide to the [best way to see the Cinque Terre: boat vs train](/guides/cinque-terre-boat-or-train) compares every option in detail." }
+        {
+          "type": "p",
+          "text": "There are three realistic ways. They differ less in distance than in how many changes you make and what you see on the way."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Train + local connection",
+            "Public ferry",
+            "Private boat"
+          ],
+          "rows": [
+            [
+              "**How it works**",
+              "Train along the coast to Santa Margherita Ligure, then bus 82 or a Tigullio ferry for the last stretch",
+              "The Cinque Terre line from La Spezia serves Portovenere, the villages, Lerici and Levanto, not Portofino",
+              "One leg by sea from the meeting point of your choice"
+            ],
+            [
+              "**Changes**",
+              "At least one",
+              "Not a direct option",
+              "None"
+            ],
+            [
+              "**What you see**",
+              "Little of the coast from the train",
+              "The Cinque Terre from the sea, on a shared boat",
+              "The Cinque Terre coast and the Portofino promontory"
+            ],
+            [
+              "**San Fruttuoso**",
+              "A separate trip on foot or by boat",
+              "Not on the route",
+              "Same day, by sea"
+            ],
+            [
+              "**Best for**",
+              "Independent travellers with time to spare",
+              "Portovenere and the Cinque Terre villages",
+              "Portofino, San Fruttuoso and the Cinque Terre in one day"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Train and local timetables change with the season, so check them before you go, especially outside summer. The public ferry season and stops are published each year by [Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/)."
+        },
+        {
+          "type": "p",
+          "text": "If you are still deciding how to see the Cinque Terre themselves, our guide to the [best way to see the Cinque Terre: boat vs train](/guides/cinque-terre-boat-or-train) compares every option in detail."
+        }
       ]
     },
     {
       "id": "private-boat-day",
       "h2": "What is a private boat day to Portofino like?",
       "blocks": [
-        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers, rated 5.0 on Google by more than 100 guests." },
-        { "type": "p", "text": "Our [Portofino private boat tour from La Spezia](/booking/portofino) lasts about 10 hours, indicatively 9:00 to 19:00, and follows this standard route:" },
-        { "type": "steps", "items": [
-          "**Pick-up** from the meeting point of your choice: Porto Mirabello in La Spezia (2 free parking spaces next to the boat), Portovenere, Lerici or another point on request.",
-          "**The Ligurian coast**: we cruise along the Riviera towards Portofino.",
-          "**San Fruttuoso**: the abbey in the bay, for a swim and a visit.",
-          "**Portofino**: a stop to visit the village.",
-          "**The marine reserve**: snorkeling in crystal waters.",
-          "**The Cinque Terre**: the five villages from the sea, on the way back.",
-          "**Drop-off** back where we started."
-        ] },
-        { "type": "p", "text": "Lunch on board with Ligurian specialties, an open bar (water, soft drinks, beer, local wines and Prosecco), snorkeling gear and towels are all part of the day. This is the standard itinerary; it may vary with the weather and your preferences." },
-        { "type": "tourCta", "tourId": "portofino", "title": "Portofino, San Fruttuoso and the Cinque Terre in one day", "text": "One boat, your group only, about 10 hours with lunch on board. Tell us your date and where you are staying: Marco and Paola reply within 24 hours." },
-        { "type": "p", "text": "Staying in Florence, Pisa or Lucca? The Portofino day works from there too if you set off early: see our guide to the [Cinque Terre from Tuscany](/guides/cinque-terre-day-trip-from-tuscany). We can organise your transfer with trusted local transfer companies we work with regularly." }
+        {
+          "type": "p",
+          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers, rated 5.0 on Google by more than 100 guests."
+        },
+        {
+          "type": "p",
+          "text": "Our [Portofino private boat tour from La Spezia](/booking/portofino) lasts about 10 hours, indicatively 9:00 to 19:00, and follows this standard route:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Pick-up** from the meeting point of your choice: Porto Mirabello in La Spezia (2 free parking spaces next to the boat), Portovenere, Lerici or another point on request.",
+            "**The Ligurian coast**: we cruise along the Riviera towards Portofino.",
+            "**San Fruttuoso**: the abbey in the bay, for a swim and a visit.",
+            "**Portofino**: a stop to visit the village.",
+            "**The marine reserve**: snorkelling in crystal waters.",
+            "**The Cinque Terre**: the five villages from the sea, on the way back.",
+            "**Drop-off** back where we started."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Lunch on board with Ligurian specialities, an open bar (water, soft drinks, beer, local wines and Prosecco), snorkelling gear and towels are all part of the day. This is the standard itinerary; it may vary with the weather and your preferences."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "portofino",
+          "title": "Portofino, San Fruttuoso and the Cinque Terre in one day",
+          "text": "One boat, your group only, about 10 hours with lunch on board. Tell us your date and where you are staying: Marco and Paola reply within 24 hours."
+        },
+        {
+          "type": "p",
+          "text": "Staying in Florence, Pisa or Lucca? The Portofino day works from there too if you set off early: see our guide to the [Cinque Terre from Tuscany](/guides/cinque-terre-day-trip-from-tuscany). We can organise your transfer with trusted local transfer companies we work with regularly."
+        }
       ]
     },
     {
       "id": "san-fruttuoso",
       "h2": "How do you get to San Fruttuoso?",
       "blocks": [
-        { "type": "p", "text": "Only on foot or by sea: there is no road. The abbey sits at the back of a small bay between Portofino and Camogli, and arriving by boat you see the whole bay open up ahead of you." },
-        { "type": "p", "text": "The church dates from the 8th century and was rebuilt as a Benedictine monastery in the 10th. Inside are the **tombs of the Doria family** from the 13th and 14th centuries. Since 1983 the abbey has belonged to the FAI, the Italian National Trust: check opening times and tickets on the [FAI website](https://fondoambiente.it/luoghi/abbazia-di-san-fruttuoso?lang=en) before you go." },
-        { "type": "p", "text": "Under the water of the bay, at a depth of about 15–17 m (49–56 ft), stands the **Christ of the Abyss** (Cristo degli Abissi), placed in 1954 in memory of those lost at sea. Divers also visit the wreck of the Mohawk Deer, a freighter that sank off San Fruttuoso in 1967 and now lies at 20–50 m." },
-        { "type": "p", "text": "San Fruttuoso is inside the **Portofino Marine Protected Area**, created in 1999. Speed limits and anchoring rules apply in much of the reserve, so the approach is slow, and that is part of the pleasure." }
+        {
+          "type": "p",
+          "text": "Only on foot or by sea: there is no road. The abbey sits at the back of a small bay between Portofino and Camogli, and arriving by boat you see the whole bay open up ahead of you."
+        },
+        {
+          "type": "p",
+          "text": "The church dates from the 8th century and was rebuilt as a Benedictine monastery in the 10th. Inside are the **tombs of the Doria family** from the 13th and 14th centuries. Since 1983 the abbey has belonged to the FAI, the Italian National Trust: check opening times and tickets on the [FAI website](https://fondoambiente.it/luoghi/abbazia-di-san-fruttuoso?lang=en) before you go."
+        },
+        {
+          "type": "p",
+          "text": "Under the water of the bay, at a depth of about 15–17 m (49–56 ft), stands the **Christ of the Abyss** (Cristo degli Abissi), placed in 1954 in memory of those lost at sea. Divers also visit the wreck of the Mohawk Deer, a freighter that sank off San Fruttuoso in 1967 and now lies at 20–50 m."
+        },
+        {
+          "type": "p",
+          "text": "San Fruttuoso is inside the **Portofino Marine Protected Area**, created in 1999. Speed limits and anchoring rules apply in much of the reserve, so the approach is slow, and that is part of the pleasure."
+        }
       ]
     },
     {
       "id": "portofino-ashore",
       "h2": "What is Portofino like when you arrive by sea?",
       "blocks": [
-        { "type": "p", "text": "Portofino is small: a sheltered harbour with the Piazzetta on its waterfront and the village wrapped around it. Seen from the deck as you come in, it is the postcard everyone knows." },
-        { "type": "p", "text": "It is also busy. About 6,000–7,000 visitors came over Easter 2023, and it now uses “red zones” to keep people moving. In 2026, from 20 April to 15 October, groups could not stop on the Piazzetta and the Molo Umberto I waterfront between roughly 10:30 and 18:00. Expect similar rules in future seasons and check the latest before you go." },
-        { "type": "p", "text": "Arriving by private boat means no coach park and no group to follow. We stop so you can visit the village at your own pace, and because lunch is served on board, your time in Portofino is free for walking." },
-        { "type": "tip", "title": "Marco's tip", "text": "If you are staying in Portovenere, start from there. It is 33.7 nautical miles to Portofino, a little closer than La Spezia, and you skip the drive into town at the start of a long day." }
+        {
+          "type": "p",
+          "text": "Portofino is small: a sheltered harbour with the Piazzetta on its waterfront and the village wrapped around it. Seen from the deck as you come in, it is the postcard everyone knows."
+        },
+        {
+          "type": "p",
+          "text": "It is also busy. About 6,000–7,000 visitors came over Easter 2023, and it now uses “red zones” to keep people moving. In 2026, from 20 April to 15 October, groups could not stop on the Piazzetta and the Molo Umberto I waterfront between roughly 10:30 and 18:00. Expect similar rules in future seasons and check the latest before you go."
+        },
+        {
+          "type": "p",
+          "text": "Arriving by private boat means no coach park and no group to follow. We stop so you can visit the village at your own pace, and because lunch is served on board, your time in Portofino is free for walking."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "If you are staying in Portovenere, start from there. It is 33.7 nautical miles to Portofino, a little closer than La Spezia, and you skip the drive into town at the start of a long day."
+        }
       ]
     },
     {
       "id": "cinque-terre-and-portofino",
       "h2": "Can you see the Cinque Terre and Portofino in one day?",
       "blocks": [
-        { "type": "p", "text": "By boat, yes. The Cinque Terre lie directly on the route between La Spezia and Portofino, so our Portofino day brings you back past Monterosso, Vernazza, Corniglia, Manarola and Riomaggiore, seen from the sea." },
-        { "type": "p", "text": "By train and local connections it is a very long day with several changes, and you would end up choosing between walking the villages and seeing Portofino. If you also want to walk the village lanes, split it: one day at sea for Portofino and San Fruttuoso, another on the train and trails." },
-        { "type": "p", "text": "Based in La Spezia for a few days? Our guide to [things to do in La Spezia](/guides/la-spezia-boat-tour) has ideas for the days either side." }
+        {
+          "type": "p",
+          "text": "By boat, yes. The Cinque Terre lie directly on the route between La Spezia and Portofino, so our Portofino day brings you back past Monterosso, Vernazza, Corniglia, Manarola and Riomaggiore, seen from the sea."
+        },
+        {
+          "type": "p",
+          "text": "By train and local connections it is a very long day with several changes, and you would end up choosing between walking the villages and seeing Portofino. If you also want to walk the village lanes, split it: one day at sea for Portofino and San Fruttuoso, another on the train and trails."
+        },
+        {
+          "type": "p",
+          "text": "Based in La Spezia for a few days? Our guide to [things to do in La Spezia](/guides/la-spezia-boat-tour) has ideas for the days either side."
+        }
       ]
     },
     {
       "id": "sea-conditions",
       "h2": "Is Portofino too much for one day by boat?",
       "blocks": [
-        { "type": "p", "text": "It is a long day, about 10 hours, but most of it is spent at sea rather than in transit: two legs of roughly 35 nautical miles each, broken up by swims, two stops and lunch on board." },
-        { "type": "p", "text": "Our boat, Sea Runner II, is a Jeanneau Cap Camarat 9.0 WA, about 9 metres long, with an intelligent trim system for smooth cruising, a bimini that covers the whole rear deck and a bathroom with a fresh-water shower. It is built for a full day on the water." },
-        { "type": "p", "text": "The one real condition is the sea. Unlike a day inside the Gulf of Poets (Golfo dei Poeti), the run to Portofino is on the open sea. Captain Marco monitors the forecast very carefully and makes the final call: if conditions are not right, we reschedule to another date at your convenience or refund you in full. If you prefer, we can suggest a shorter route for the same day instead, or plan a [tailored tour](/booking/tailored) another time." },
-        { "type": "p", "text": "For warm swims at San Fruttuoso and in the reserve, June to September is ideal, with the sea on this coast averaging about 22–26 °C (72–79 °F). Our guide to the [best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre) has the month-by-month picture." },
-        { "type": "tip", "title": "Marco's tip", "text": "Do not leave Portofino for your last day. Book it early in your stay and keep a second date free, so that if the forecast is poor for the open-sea leg we can move it rather than cut it short." },
-        { "type": "tourCta", "tourId": "custom", "title": "Want a different version of the day?", "text": "Portofino only, a different start time or another meeting point: our tailored tour is built around you. Request a free quote, no payment needed." }
+        {
+          "type": "p",
+          "text": "It is a long day, about 10 hours, but most of it is spent at sea rather than in transit: two legs of roughly 35 nautical miles each, broken up by swims, two stops and lunch on board."
+        },
+        {
+          "type": "p",
+          "text": "Our boat, Sea Runner II, is a Jeanneau Cap Camarat 9.0 WA, about 9 metres long, with an intelligent trim system for smooth cruising, a bimini that covers the whole rear deck and a bathroom with a fresh-water shower. It is built for a full day on the water."
+        },
+        {
+          "type": "p",
+          "text": "The one real condition is the sea. Unlike a day inside the Gulf of Poets (Golfo dei Poeti), the run to Portofino is on the open sea. Captain Marco monitors the forecast very carefully and makes the final call: if conditions are not right, we reschedule to another date at your convenience or refund you in full. If you prefer, we can suggest a shorter route for the same day instead, or plan a [tailored tour](/booking/tailored) another time."
+        },
+        {
+          "type": "p",
+          "text": "For warm swims at San Fruttuoso and in the reserve, June to September is ideal, with the sea on this coast averaging about 22–26 °C (72–79 °F). Our guide to the [best time to visit the Cinque Terre](/guides/best-time-to-visit-cinque-terre) has the month-by-month picture."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "Do not leave Portofino for your last day. Book it early in your stay and keep a second date free, so that if the forecast is poor for the open-sea leg we can move it rather than cut it short."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "Want a different version of the day?",
+          "text": "Portofino only, a different start time or another meeting point: our tailored tour is built around you. Request a free quote, no payment needed."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "How far is Portofino from La Spezia?", "a": "By sea, Portofino is 35.4 nautical miles (about 65 km or 41 miles) from La Spezia and 33.7 nautical miles from Portovenere. A boat cruising at 20 knots takes about 1 hour 45 minutes, and at 30 knots about 1 hour 10. The sea route follows the whole Cinque Terre coast before reaching the Portofino promontory." },
-    { "q": "Is there a ferry from La Spezia to Portofino?", "a": "The main public ferry from La Spezia, the Cinque Terre line run by Navigazione Golfo dei Poeti, serves Portovenere, the Cinque Terre villages, Lerici and Levanto, but not Portofino. Check the operator's seasonal calendar before planning around a boat connection. Otherwise, take the train to Santa Margherita Ligure and continue on the local bus (line 82) or on the Servizio Marittimo del Tigullio boats, which also serve San Fruttuoso, or go directly by private boat." },
-    { "q": "Can you do the Cinque Terre and Portofino in one day?", "a": "Yes, by boat. The Cinque Terre lie on the sea route between La Spezia and Portofino. Sea Runner's private Portofino tour lasts about 10 hours, indicatively 9:00 to 19:00, with San Fruttuoso, a stop in Portofino, snorkeling in the marine reserve, lunch on board and the five villages seen from the sea on the way back." },
-    { "q": "How do you get to San Fruttuoso?", "a": "San Fruttuoso can be reached only on foot or by sea, as there is no road. The abbey sits in a small bay between Portofino and Camogli, inside the Portofino Marine Protected Area. The Christ of the Abyss statue, placed in 1954, stands about 15–17 m underwater in the bay." },
-    { "q": "Is Portofino worth visiting?", "a": "Yes, especially if you arrive by sea and combine it with San Fruttuoso. The village is small and busy in high season: in 2026 it used “red zones” that stopped groups lingering on the Piazzetta from 20 April to 15 October. A private boat lets you avoid the coach and group crowds and visit the village at your own pace." }
+    {
+      "q": "How far is Portofino from La Spezia?",
+      "a": "By sea, Portofino is 35.4 nautical miles (about 65 km or 41 miles) from La Spezia and 33.7 nautical miles from Portovenere. A boat cruising at 20 knots takes about 1 hour 45 minutes, and at 30 knots about 1 hour 10. The sea route follows the whole Cinque Terre coast before reaching the Portofino promontory."
+    },
+    {
+      "q": "Is there a ferry from La Spezia to Portofino?",
+      "a": "Not on the main line. The Cinque Terre ferry from La Spezia, run by Navigazione Golfo dei Poeti, serves Portovenere, the villages, Lerici and Levanto, but not Portofino. Instead, take the train to Santa Margherita Ligure and continue on the local bus (line 82) or a Servizio Marittimo del Tigullio boat, which also serves San Fruttuoso, or go directly by private boat."
+    },
+    {
+      "q": "Can you do the Cinque Terre and Portofino in one day?",
+      "a": "Yes, by boat. The Cinque Terre lie on the sea route between La Spezia and Portofino. Sea Runner's private Portofino tour lasts about 10 hours, indicatively 9:00 to 19:00, with San Fruttuoso, a stop in Portofino, snorkelling in the marine reserve, lunch on board and the five villages seen from the sea on the way back."
+    },
+    {
+      "q": "How do you get to San Fruttuoso?",
+      "a": "San Fruttuoso can be reached only on foot or by sea, as there is no road. The abbey sits in a small bay between Portofino and Camogli, inside the Portofino Marine Protected Area. The Christ of the Abyss statue, placed in 1954, stands about 15–17 m underwater in the bay."
+    },
+    {
+      "q": "Is Portofino worth visiting?",
+      "a": "Yes, especially if you arrive by sea and combine it with San Fruttuoso. The village is small and busy in high season: in 2026 it used “red zones” that stopped groups lingering on the Piazzetta from 20 April to 15 October. A private boat lets you avoid the coach and group crowds and visit the village at your own pace."
+    }
   ],
-  "relatedTours": ["portofino", "custom", "cinque-terre"],
-  "relatedGuides": ["cinque-terre-boat-or-train", "cinque-terre-day-trip-from-tuscany", "la-spezia-boat-tour", "best-time-to-visit-cinque-terre"]
+  "relatedTours": [
+    "portofino",
+    "custom",
+    "cinque-terre"
+  ],
+  "relatedGuides": [
+    "cinque-terre-boat-or-train",
+    "cinque-terre-day-trip-from-tuscany",
+    "la-spezia-boat-tour",
+    "best-time-to-visit-cinque-terre"
+  ]
 }

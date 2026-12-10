@@ -6,15 +6,27 @@
   "metaDescription": "Staying in La Spezia? The city's best sights, then a day at sea: Portovenere, the islands and the Cinque Terre from Porto Mirabello, with parking by the boat.",
   "excerpt": "More than a train change: La Spezia's best sights in half a day, the top day trips compared, and a day at sea from the city centre.",
   "readMinutes": 8,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "heroImage": "boat-1",
   "heroAlt": "Private boat at Porto Mirabello marina in La Spezia, ready for a day at sea to Portovenere and the Cinque Terre",
-  "quickAnswer": "The best things to do in La Spezia are walking Via del Prione and the old town, the Amedeo Lia museum, Castello San Giorgio, the Naval Museum and the seafront Passeggiata Morin, then using the city as a base for the sea. From Porto Mirabello, a short walk from the centre, a private boat reaches Portovenere, the islands and all five Cinque Terre villages in a day.",
+  "quickAnswer": "The best things to do in La Spezia are the old town along Via del Prione, the Amedeo Lia museum, Castello San Giorgio, the Naval Museum and the Passeggiata Morin seafront. Then use the city as a base for the sea: from Porto Mirabello, a private boat reaches Portovenere, the islands and all five Cinque Terre villages in a day.",
   "keyFacts": [
-    { "label": "Train to the Cinque Terre", "value": "10–20 minutes" },
-    { "label": "Boats leave from", "value": "Porto Mirabello" },
-    { "label": "Parking", "value": "2 free spaces next to the boat" },
-    { "label": "Sea to Portofino", "value": "35.4 nautical miles" }
+    {
+      "label": "Train to the Cinque Terre",
+      "value": "10–20 minutes"
+    },
+    {
+      "label": "Boats leave from",
+      "value": "Porto Mirabello"
+    },
+    {
+      "label": "Parking",
+      "value": "2 free spaces next to the boat"
+    },
+    {
+      "label": "Sea to Portofino",
+      "value": "35.4 nautical miles"
+    }
   ],
   "intro": [
     "Most people meet La Spezia through a train window: a quick change at Centrale on the way to the Cinque Terre. That is a pity, because the city is the most practical base on this coast and has more to offer than its reputation as a naval port suggests.",
@@ -25,97 +37,242 @@
       "id": "is-la-spezia-worth-visiting",
       "h2": "Is La Spezia worth visiting?",
       "blocks": [
-        { "type": "p", "text": "Yes, as long as you see it for what it is: a lively, working Italian city at the head of one of the most beautiful gulfs in the Mediterranean. It is not a postcard village. It is the place where the trains to the Cinque Terre start, where the ferries leave for Portovenere (also spelt Porto Venere), and where locals actually shop, eat and stroll in the evening." },
-        { "type": "p", "text": "The city has also been gaining recognition. In October 2025, La Spezia was named a **UNESCO Creative City for Design**. And its position is hard to beat: Riomaggiore, the first village of the Cinque Terre (the “Five Lands”), is about 10 minutes away by train, Monterosso about 20." }
+        {
+          "type": "p",
+          "text": "Yes, as long as you see it for what it is: a lively, working Italian city at the head of one of the most beautiful gulfs in the Mediterranean. It is not a postcard village. It is the place where the trains to the Cinque Terre start, where the ferries leave for Portovenere (also spelt Porto Venere), and where locals actually shop, eat and stroll in the evening."
+        },
+        {
+          "type": "p",
+          "text": "The city has also been gaining recognition. In October 2025, La Spezia was named a **UNESCO Creative City for Design**. And its position is hard to beat: Riomaggiore, the first village of the Cinque Terre (the “Five Lands”), is about 10 minutes away by train, Monterosso about 20."
+        }
       ]
     },
     {
       "id": "things-to-do-in-town",
       "h2": "What are the best things to do in La Spezia in half a day?",
       "blocks": [
-        { "type": "p", "text": "The historic centre is compact and flat, so half a day is enough for the highlights. This loop works well on foot:" },
-        { "type": "steps", "items": [
-          "**Via del Prione.** The pedestrian main street and the oldest axis of the city, nicknamed “Carugio Drito” (the straight lane). Start here for cafés and shops.",
-          "**Museo Amedeo Lia.** On Via del Prione, with more than 1,000 works of art from antiquity to the 18th century. An unexpectedly rich collection for a city of this size.",
-          "**Castello San Giorgio.** A castle built in 1252 that now houses the archaeological museum. Two free public lifts take you up: the first starts in Via Indipendenza, just off Via del Prione, the second climbs from Via XX Settembre to the castle gate. The view over the gulf is worth the trip alone.",
-          "**The covered market.** In Piazza Cavour, for seafood, produce and cheese. It is open in the mornings, Monday to Saturday.",
-          "**The Naval Museum (Museo Tecnico Navale).** Next to the main gate of the Navy Arsenal, with more than 150 ship models and a collection of wooden figureheads. Check opening hours on the museum's own page.",
-          "**Passeggiata Morin.** End on the palm-lined seafront promenade beside the public gardens, with views across the gulf to the Apuan Alps."
-        ] },
-        { "type": "p", "text": "From the promenade, the Thaon di Revel footbridge crosses to **Porto Mirabello**, the marina where our boat is moored. It is a pleasant place for an evening walk even if you are not going out to sea." }
+        {
+          "type": "p",
+          "text": "The historic centre is compact and flat, so half a day is enough for the highlights. This loop works well on foot:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Via del Prione.** The pedestrian main street and the oldest axis of the city, nicknamed “Carugio Drito” (the straight lane). Start here for cafés and shops.",
+            "**Museo Amedeo Lia.** On Via del Prione, with more than 1,000 works of art from antiquity to the 18th century. An unexpectedly rich collection for a city of this size.",
+            "**Castello San Giorgio.** A castle built in 1252 that now houses the archaeological museum. Two free public lifts take you up: the first starts in Via Indipendenza, just off Via del Prione, the second climbs from Via XX Settembre to the castle gate. The view over the gulf is worth the trip alone.",
+            "**The covered market.** In Piazza Cavour, for seafood, produce and cheese. It is open in the mornings, Monday to Saturday.",
+            "**The Naval Museum (Museo Tecnico Navale).** Next to the main gate of the Navy Arsenal, with more than 150 ship models and a collection of wooden figureheads. Check opening hours on the museum's own page.",
+            "**Passeggiata Morin.** End on the palm-lined seafront promenade beside the public gardens, with views across the gulf to the Apuan Alps."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "From the promenade, the Thaon di Revel footbridge crosses to **Porto Mirabello**, the marina where our boat is moored. It is a pleasant place for an evening walk even if you are not going out to sea."
+        }
       ]
     },
     {
       "id": "day-trips",
       "h2": "What are the best day trips from La Spezia?",
       "blocks": [
-        { "type": "p", "text": "La Spezia sits at the centre of everything worth seeing on this stretch of the Italian Riviera. These are four classic day trips, and how each one works." },
-        { "type": "table", "head": ["Day trip", "By train or bus", "By public ferry", "By private boat"], "rows": [
-          ["Cinque Terre", "Train from Centrale: about 10 min to Riomaggiore, 20 to Monterosso", "Line 02 from Passeggiata Morin; more than 2 hours to Monterosso; no stop at Corniglia", "Full day of about 7 hours, all five villages, swims and lunch on board"],
-          ["Portovenere and the islands", "ATC bus 11 or P; under 25 min by car", "Line 01, about 45 min", "First stop on almost every route; islands and a swim at Palmaria"],
-          ["Lerici and Tellaro", "By road along the gulf's eastern shore", "The ferry calls at Lerici in season", "Part of the Golfo dei Poeti day, with San Terenzo and Tellaro"],
-          ["Portofino", "A long day by land", "Not on the Cinque Terre line", "35.4 nautical miles (about 65 km / 41 miles) by sea; about 10 hours with San Fruttuoso"]
-        ] },
-        { "type": "p", "text": "Public ferries run roughly from late March to early November, so check the current timetable before you plan around them. For an honest comparison of each option, read our guide to the [best way to see the Cinque Terre: boat vs train](/guides/cinque-terre-boat-or-train). For the long day west, see [Portofino by boat from La Spezia](/guides/portofino-by-boat-from-la-spezia)." }
+        {
+          "type": "p",
+          "text": "La Spezia sits at the centre of everything worth seeing on this stretch of the Italian Riviera. These are four classic day trips, and how each one works."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Day trip",
+            "By train or bus",
+            "By public ferry",
+            "By private boat"
+          ],
+          "rows": [
+            [
+              "Cinque Terre",
+              "Train from Centrale: about 10 min to Riomaggiore, 20 to Monterosso",
+              "Line 02 from Passeggiata Morin; more than 2 hours to Monterosso; no stop at Corniglia",
+              "Full day of about 7 hours, all five villages, swims and lunch on board"
+            ],
+            [
+              "Portovenere and the islands",
+              "ATC bus 11 or P; under 25 min by car",
+              "Line 01, about 45 min",
+              "First stop on almost every route; islands and a swim at Palmaria"
+            ],
+            [
+              "Lerici and Tellaro",
+              "By road along the gulf's eastern shore",
+              "The ferry calls at Lerici in season",
+              "Part of the Golfo dei Poeti day, with San Terenzo and Tellaro"
+            ],
+            [
+              "Portofino",
+              "A long day by land",
+              "Not on the Cinque Terre line",
+              "35.4 nautical miles (about 65 km / 41 miles) by sea; about 10 hours with San Fruttuoso"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Public ferries run roughly from late March to early November, so check the current timetable before you plan around them. For an honest comparison of each option, read our guide to the [best way to see the Cinque Terre: boat vs train](/guides/cinque-terre-boat-or-train). For the long day west, see [Portofino by boat from La Spezia](/guides/portofino-by-boat-from-la-spezia)."
+        }
       ]
     },
     {
       "id": "a-day-at-sea",
       "h2": "How does a day at sea from La Spezia city centre work?",
       "blocks": [
-        { "type": "p", "text": "This is where staying in La Spezia really pays off. There is no train to catch and no transfer to arrange: you walk or drive to Porto Mirabello, and the boat is waiting at the pontoon." },
-        { "type": "p", "text": "Porto Mirabello opened in 2010 on an artificial peninsula and is linked to the historic centre by the Thaon di Revel footbridge, opened in 2014. If you come by car, we have **two free parking spaces right next to the boat**, which removes one of the biggest headaches of a day on this coast." },
-        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared with strangers. Our boat, **Sea Runner II**, is a Jeanneau Cap Camarat 9.0 WA of about 9 metres, with a bimini that shades the whole rear deck, a bathroom with a fresh-water shower and solar panels that keep the fridges running silently at anchor. You can see it in detail on [the boat page](/boat)." },
-        { "type": "p", "text": "From Mirabello, the two classic full days go in opposite directions. The [Cinque Terre boat tour](/booking/cinque-terre) heads out past Portovenere to Monesteroli for a first swim, then on to all five villages. The [Golfo dei Poeti tour](/booking/golfo-dei-poeti) stays in the gulf: Portovenere, Palmaria, Tino, Tinetto, San Terenzo, Lerici and Tellaro." },
-        { "type": "tourCta", "tourId": "cinque-terre", "title": "Staying in La Spezia? Start from the marina", "text": "Walk to Porto Mirabello, park next to the boat and spend the day on all five Cinque Terre villages, with swims and lunch on board. Marco and Paola reply to every quote request within 24 hours." }
+        {
+          "type": "p",
+          "text": "This is where staying in La Spezia really pays off. There is no train to catch and no transfer to arrange: you walk or drive to Porto Mirabello, and the boat is waiting at the pontoon."
+        },
+        {
+          "type": "p",
+          "text": "Porto Mirabello opened in 2010 on an artificial peninsula and is linked to the historic centre by the Thaon di Revel footbridge, opened in 2014. If you come by car, we have **two free parking spaces right next to the boat**, which removes one of the biggest headaches of a day on this coast."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group only, never shared with strangers. Our boat, **Sea Runner II**, is a Jeanneau Cap Camarat 9.0 WA of about 9 metres, with a bimini that shades the whole rear deck, a bathroom with a fresh-water shower and solar panels that keep the fridges running silently at anchor. You can see [Sea Runner II in detail](/boat) on our boat page."
+        },
+        {
+          "type": "p",
+          "text": "From Mirabello, the two classic full days go in opposite directions. The [Cinque Terre boat tour](/booking/cinque-terre) heads out past Portovenere to Monesteroli for a first swim, then on to all five villages. The [Golfo dei Poeti tour](/booking/golfo-dei-poeti) stays in the gulf: Portovenere, Palmaria, Tino, Tinetto, San Terenzo, Lerici and Tellaro."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Staying in La Spezia? Start from the marina",
+          "text": "Walk to Porto Mirabello, park next to the boat and spend the day along all five Cinque Terre villages, with swims and lunch on board. Marco and Paola reply to every quote request within 24 hours."
+        }
       ]
     },
     {
       "id": "la-spezia-as-a-base",
       "h2": "Is La Spezia a good base for the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "For most travellers, yes. Sleeping in one of the five villages is romantic, and the evenings there are quiet once the day visitors leave. But the villages are small, steep and hard to reach with luggage, while La Spezia gives you choice and connections." },
-        { "type": "table", "head": ["", "Base in La Spezia", "Base in a Cinque Terre village"], "rows": [
-          ["Getting around", "Trains, ferries and buses all start here", "Train or ferry for every trip out"],
-          ["Arriving by car", "Parking available; free parking next to our boat at Mirabello", "Trains and ferries do most of the work"],
-          ["Evenings", "A real city: restaurants, promenade, local life", "Quiet and atmospheric once the day visitors leave"],
-          ["Day trips", "Easy to reach Portovenere, Lerici and Portofino too", "Best for the five villages and the trails"]
-        ] },
-        { "type": "p", "text": "If your main worry is crowds, our guide to [the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds) explains when the villages are busiest. And if you are arriving by ship rather than staying, start with our [La Spezia cruise port guide](/guides/la-spezia-cruise-port-cinque-terre)." },
-        { "type": "tip", "title": "Marco's tip", "text": "Check the cruise calendar before you choose your Cinque Terre day. When two or three ships are in port, the trains from Centrale fill up early. That is a good day to explore La Spezia or Portovenere, and to keep the villages for the next morning." }
+        {
+          "type": "p",
+          "text": "For most travellers, yes. Sleeping in one of the five villages is romantic, and the evenings there are quiet once the day visitors leave. But the villages are small, steep and hard to reach with luggage, while La Spezia gives you choice and connections."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Base in La Spezia",
+            "Base in a Cinque Terre village"
+          ],
+          "rows": [
+            [
+              "Getting around",
+              "Trains, ferries and buses all start here",
+              "Train or ferry for every trip out"
+            ],
+            [
+              "Arriving by car",
+              "Parking available; free parking next to our boat at Mirabello",
+              "Trains and ferries do most of the work"
+            ],
+            [
+              "Evenings",
+              "A real city: restaurants, promenade, local life",
+              "Quiet and atmospheric once the day visitors leave"
+            ],
+            [
+              "Day trips",
+              "Easy to reach Portovenere, Lerici and Portofino too",
+              "Best for the five villages and the trails"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Arriving by ship rather than staying? Start with our [La Spezia cruise port guide](/guides/la-spezia-cruise-port-cinque-terre), which plans the day around your all-aboard time."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "Check the cruise calendar before you choose your Cinque Terre day. When two or three ships are in port, the trains from Centrale fill up early. That is a good day to explore La Spezia or Portovenere, and to keep the villages for the next morning."
+        }
       ]
     },
     {
       "id": "eat-like-a-spezzino",
       "h2": "What should you eat in La Spezia?",
       "blocks": [
-        { "type": "p", "text": "La Spezia has a kitchen of its own, distinct from the rest of Liguria. Three things to try before you leave:" },
-        { "type": "list", "items": [
-          "**Mesciua.** The city's signature soup of chickpeas, beans and wheat or spelt, finished with olive oil. Its name means “mixture”, and legend has it that it was born from the grains that spilled from sacks on the docks.",
-          "**Muscoli ripieni.** Stuffed mussels. In the local dialect mussels are muscoli, and they have been farmed in the gulf since 1887.",
-          "**Farinata.** A thin chickpea-flour flatbread baked in a wood oven. The city's benchmark is La Pia, in business since 1887 and now on Via Magenta."
-        ] },
-        { "type": "p", "text": "For a sit-down dinner, Osteria della Corte is listed in the Michelin Guide. For a full rundown of dishes, wines and the restaurants we often recommend along the coast, see our guide to [food in the Cinque Terre and La Spezia](/guides/food-cinque-terre-la-spezia)." }
+        {
+          "type": "p",
+          "text": "La Spezia has a kitchen of its own, distinct from the rest of Liguria. Three things to try before you leave:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Mesciua.** The city's signature soup of chickpeas, beans and wheat or spelt, finished with olive oil. Its name means “mixture”, and legend has it that it was born from the grains that spilled from sacks on the docks.",
+            "**Muscoli ripieni.** Stuffed mussels. In the local dialect mussels are muscoli, and they have been farmed in the gulf since 1887.",
+            "**Farinata.** A thin chickpea-flour flatbread baked in a wood oven. The city's benchmark is La Pia, in business since 1887 and now on Via Magenta."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For a sit-down dinner, Osteria della Corte is listed in the Michelin Guide. For a full rundown of dishes, wines and the restaurants we often recommend along the coast, see our guide to [food in the Cinque Terre and La Spezia](/guides/food-cinque-terre-la-spezia)."
+        }
       ]
     },
     {
       "id": "when-to-come",
       "h2": "When is La Spezia at its liveliest?",
       "blocks": [
-        { "type": "p", "text": "The city's big day is the **Palio del Golfo**, held on the first Sunday of August: a rowing race between 13 villages of the gulf, off Passeggiata Morin, preceded by a week of festivities. It grew out of the Festa del Mare, documented since 1923, and the 2026 race was the 101st edition." },
-        { "type": "p", "text": "Earlier in the year, 19 March brings the Fiera di San Giuseppe, a city fair with hundreds of stalls filling the centre. For the sea, the warmest months are July and August, with the water still around 24 °C (75 °F) in September." },
-        { "type": "p", "text": "Want to see the gulf from the islands rather than the city? Our [Portovenere boat tour guide](/guides/portovenere-boat-tour) covers Palmaria, Tino and Tinetto." },
-        { "type": "tourCta", "tourId": "golfo-poeti", "title": "The gulf from the water", "text": "Portovenere, Palmaria and the islands, then Lerici and Tellaro: the Golfo dei Poeti tour leaves from Porto Mirabello, with lunch on board and plenty of time to swim." }
+        {
+          "type": "p",
+          "text": "The city's big day is the **Palio del Golfo**, held on the first Sunday of August: a rowing race between 13 villages of the gulf, off Passeggiata Morin, preceded by a week of festivities. It grew out of the Festa del Mare, documented since 1923, and the 2026 race was the 101st edition."
+        },
+        {
+          "type": "p",
+          "text": "Earlier in the year, 19 March brings the Fiera di San Giuseppe, a city fair with hundreds of stalls filling the centre. For the sea, the warmest months are July and August, with the water still around 24 °C (75 °F) in September."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "golfo-poeti",
+          "title": "The gulf from the water",
+          "text": "Portovenere, Palmaria and the islands, then Lerici and Tellaro: the Golfo dei Poeti tour leaves from Porto Mirabello, with swim stops and lunch on board."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "Is La Spezia worth visiting?", "a": "Yes. La Spezia has a walkable old town around Via del Prione, the Amedeo Lia museum, Castello San Giorgio, the Naval Museum and a palm-lined seafront. It was named a UNESCO Creative City for Design in 2025. Above all, it is the most practical base for the Cinque Terre, Portovenere and the Gulf of Poets." },
-    { "q": "Is La Spezia a good base for the Cinque Terre?", "a": "For most travellers it is the best base. Trains reach Riomaggiore in about 10 minutes and Monterosso in about 20, ferries leave from Passeggiata Morin, and private boat tours start from Porto Mirabello. You also get a real city in the evening, with more choice of places to eat and stay than in the villages." },
-    { "q": "How do you get from La Spezia to Portovenere?", "a": "Take ATC bus 11 or P from the city centre (buy the ticket before boarding), drive along the SP530 in under 25 minutes, or take the public ferry, which takes about 45 minutes and runs from late March to early November. A private boat from Porto Mirabello reaches Portovenere quickly and continues to the islands." },
-    { "q": "How many days do you need in La Spezia?", "a": "Three days is a comfortable minimum: one for the city and Portovenere, one at sea along the Cinque Terre, and one for a trail or a second boat day in the Gulf of Poets. With two days, combine the old town with a half-day boat tour and spend the second day on the Cinque Terre." },
-    { "q": "Where can you park in La Spezia for a boat trip?", "a": "Sea Runner's tours leave from Porto Mirabello marina, where guests have two free parking spaces next to the boat. The marina is linked to the city centre by the Thaon di Revel footbridge, so you can also walk from the old town or Passeggiata Morin." }
+    {
+      "q": "Is La Spezia worth visiting?",
+      "a": "Yes. La Spezia has a walkable old town around Via del Prione, the Amedeo Lia museum, Castello San Giorgio, the Naval Museum and a palm-lined seafront. It was named a UNESCO Creative City for Design in 2025. Above all, it is the most practical base for the Cinque Terre, Portovenere and the Gulf of Poets."
+    },
+    {
+      "q": "Is La Spezia a good base for the Cinque Terre?",
+      "a": "For most travellers it is the best base. Trains reach Riomaggiore in about 10 minutes and Monterosso in about 20, ferries leave from Passeggiata Morin, and private boat tours start from Porto Mirabello. You also get a real city in the evening, with more choice of places to eat and stay than in the villages."
+    },
+    {
+      "q": "How do you get from La Spezia to Portovenere?",
+      "a": "Take ATC bus 11 or P from the city centre (buy the ticket before boarding), drive along the SP530 in under 25 minutes, or take the public ferry, which takes about 45 minutes and runs from late March to early November. A private boat from Porto Mirabello reaches Portovenere quickly and continues to the islands."
+    },
+    {
+      "q": "How many days do you need in La Spezia?",
+      "a": "Three days is a comfortable minimum: one for the city and Portovenere, one at sea along the Cinque Terre, and one for a trail or a second boat day in the Gulf of Poets. With two days, combine the old town with a half-day boat tour and spend the second day on the Cinque Terre."
+    },
+    {
+      "q": "Where can you park in La Spezia for a boat trip?",
+      "a": "Sea Runner's tours leave from Porto Mirabello marina, where guests have two free parking spaces next to the boat. The marina is linked to the city centre by the Thaon di Revel footbridge, so you can also walk from the old town or Passeggiata Morin."
+    }
   ],
-  "relatedTours": ["cinque-terre", "golfo-poeti", "half-day-choice"],
-  "relatedGuides": ["portovenere-boat-tour", "cinque-terre-boat-or-train", "food-cinque-terre-la-spezia", "portofino-by-boat-from-la-spezia", "la-spezia-cruise-port-cinque-terre"]
+  "relatedTours": [
+    "cinque-terre",
+    "golfo-poeti",
+    "half-day-choice"
+  ],
+  "relatedGuides": [
+    "portovenere-boat-tour",
+    "cinque-terre-boat-or-train",
+    "food-cinque-terre-la-spezia",
+    "portofino-by-boat-from-la-spezia",
+    "la-spezia-cruise-port-cinque-terre"
+  ]
 }

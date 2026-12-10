@@ -3,18 +3,30 @@
   "category": "Planning guide",
   "title": "Best Time to Visit the Cinque Terre: A Month-by-Month Guide",
   "seoTitle": "Best Time to Visit Cinque Terre (Month by Month)",
-  "metaDescription": "Month by month: air and sea temperatures, crowds, ferry and boat season, and our honest pick (late May–June, September) from people who sail this coast.",
+  "metaDescription": "Best time to visit the Cinque Terre, month by month: air and sea temperatures, crowds, ferry and boat seasons, and our pick: late May–June and September.",
   "excerpt": "Weather, sea temperature, crowds, sunset times and ferry and boat seasons for every month, with an honest pick from the skipper's side of the coast.",
   "readMinutes": 11,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "heroImage": "cinque-terre",
   "heroAlt": "Best time to visit the Cinque Terre: a Cinque Terre village and calm sea on a clear early-summer day, seen from a boat",
   "quickAnswer": "The best time to visit the Cinque Terre is late May to June, or September to early October: warm days, a sea of about 18–24 °C (64–75 °F), and full train, ferry and boat services. These months are busy too, so start early. For the fewest people choose late April or late October; for the warmest sea, August.",
   "keyFacts": [
-    { "label": "Best window", "value": "Late May–June, September" },
-    { "label": "Warmest sea", "value": "About 26 °C (79 °F), August" },
-    { "label": "Quietest", "value": "Late April, late October" },
-    { "label": "Full ferry service (2026)", "value": "28 March – 1 November" }
+    {
+      "label": "Best window",
+      "value": "Late May–June, September"
+    },
+    {
+      "label": "Warmest sea",
+      "value": "About 26 °C (79 °F), August"
+    },
+    {
+      "label": "Quietest",
+      "value": "Late April, late October"
+    },
+    {
+      "label": "Full ferry service (2026)",
+      "value": "28 March – 1 November"
+    }
   ],
   "intro": [
     "There is no bad month to see the Cinque Terre (the “Five Lands”), but there are very different ones. In August the sea is at its warmest and the trains are full. In November the villages are quiet, the wet season is in full swing and many restaurants close. In late May the swimming season is just beginning.",
@@ -25,142 +37,416 @@
       "id": "short-answer",
       "h2": "When is the best time to visit the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "Our pick is **late May to June** and **September to early October**. Here is why:" },
-        { "type": "list", "items": [
-          "**Weather**: warm, without the peak heat of July and August, when highs can reach 32–33 °C (90–91 °F).",
-          "**Sea**: about 22.5 °C (72 °F) in June and 24 °C (75 °F) in September, warm enough for long swims.",
-          "**Services**: trains (including the extra Cinque Terre Express), the public ferry and boat tours all run at full service.",
-          "**Light**: long evenings, with the sun setting after 20:45 from late May to July."
-        ] },
-        { "type": "p", "text": "The catch is that May, June and September are also among the busiest months, with July and August close behind. If crowds worry you more than the weather, **late April and late October** are the quietest times while trains and ferries still run their full season." }
+        {
+          "type": "p",
+          "text": "Our pick is **late May to June** and **September to early October**. Here is why:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Weather**: warm, without the peak heat of July and August, when highs can reach 32–33 °C (90–91 °F).",
+            "**Sea**: about 22.5 °C (72 °F) in June and 24 °C (75 °F) in September, warm enough for long swims.",
+            "**Services**: trains (including the extra Cinque Terre Express), the public ferry and boat tours all run at full service.",
+            "**Evenings**: long, with the sun setting after 20:45 from late May to July."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The catch is that May, June and September are also among the busiest months, with July and August close behind. If crowds worry you more than the weather, **late April and late October** are the quietest times while trains and ferries still run their full season."
+        }
       ]
     },
     {
       "id": "month-by-month",
       "h2": "What is the Cinque Terre weather like month by month?",
       "blocks": [
-        { "type": "p", "text": "The first table covers the weather and the sea. Sea temperatures are long-term averages for La Spezia (2011–2025); sunset times are for the 21st of each month, in local time." },
-        { "type": "table", "head": ["Month", "Weather", "Sea temperature", "Sunset (21st)"], "rows": [
-          ["January", "Coldest month, average about 9 °C (48 °F)", "14 °C (58 °F)", "17:16"],
-          ["February", "Cool, short days", "13 °C (56 °F)", "17:58"],
-          ["March", "Cool to mild; services restart", "14 °C (57 °F)", "18:33"],
-          ["April", "Mild spring days", "15 °C (60 °F)", "20:12"],
-          ["May", "Warm days, fresh evenings", "18 °C (65 °F)", "20:47"],
-          ["June", "Warm, the longest days", "22.5 °C (72 °F)", "21:08"],
-          ["July", "Hottest and driest: average about 25 °C (77 °F), peaks of 32–33 °C", "25.5 °C (78 °F)", "20:57"],
-          ["August", "Hot", "**26 °C (79 °F)**, the warmest", "20:16"],
-          ["September", "Warm; the first half is especially pleasant", "24 °C (75 °F)", "19:17"],
-          ["October", "Mild; the wet season begins", "21 °C (70 °F)", "18:27"],
-          ["November", "Among the wettest: about 150 mm of rain", "18.5 °C (65 °F)", "16:49"],
-          ["December", "Cool and wet; quiet villages", "16 °C (61 °F)", "16:45"]
-        ] },
-        { "type": "p", "text": "The second table covers crowds and transport. Service dates are from the 2026 calendars." },
-        { "type": "table", "head": ["Month", "Crowds", "Ferries and boat tours", "Our verdict"], "rows": [
-          ["January", "Quiet", "No regular ferry; no boat tours", "Quiet village walks"],
-          ["February", "Quiet", "No regular ferry; no boat tours", "Off season"],
-          ["March", "Quiet, busier if Easter falls early", "Reduced ferry from 1 March, full service from 28 March; our boat season begins", "Early spring"],
-          ["April", "Busy around Easter and 25 April; quiet late in the month", "Full ferry service; boat tours", "Good for walking"],
-          ["May", "Busy, especially 1 May and festival weekends", "Full service", "Very good"],
-          ["June", "Busy; 2 June is a holiday", "Full service", "Excellent"],
-          ["July", "Busy", "Full service", "Best for the sea, if you can take the heat"],
-          ["August", "Busy, peaking around 15 August", "Full service", "Warmest sea, hottest days"],
-          ["September", "Busy", "Full service", "Excellent"],
-          ["October", "Busy early on, quiet late in the month", "Full ferry service to 1 November", "Very good"],
-          ["November", "Quiet", "Reduced ferry to 8 December; our boat season ends", "Quiet, often wet"],
-          ["December", "Quiet; the Manarola Nativity is lit", "Reduced ferry to 8 December", "Quiet villages"]
-        ] },
-        { "type": "p", "text": "Dates move slightly every year, so check the [Navigazione Golfo dei Poeti service calendar](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) and the [Cinque Terre National Park](https://www.parconazionale5terre.it) before you travel." }
+        {
+          "type": "p",
+          "text": "The first table covers the weather and the sea. Sea temperatures are long-term averages for La Spezia (2011–2025); sunset times are for the 21st of each month, in local time."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Month",
+            "Weather",
+            "Sea temperature",
+            "Sunset (21st)"
+          ],
+          "rows": [
+            [
+              "January",
+              "Coldest month, average about 9 °C (48 °F)",
+              "14 °C (58 °F)",
+              "17:16"
+            ],
+            [
+              "February",
+              "Cool, short days",
+              "13 °C (56 °F)",
+              "17:58"
+            ],
+            [
+              "March",
+              "Cool to mild; services restart",
+              "14 °C (57 °F)",
+              "18:33"
+            ],
+            [
+              "April",
+              "Mild spring days",
+              "15 °C (60 °F)",
+              "20:12"
+            ],
+            [
+              "May",
+              "Warm days, fresh evenings",
+              "18 °C (65 °F)",
+              "20:47"
+            ],
+            [
+              "June",
+              "Warm, the longest days",
+              "22.5 °C (72 °F)",
+              "21:08"
+            ],
+            [
+              "July",
+              "Hottest and driest: average about 25 °C (77 °F), peaks of 32–33 °C",
+              "25.5 °C (78 °F)",
+              "20:57"
+            ],
+            [
+              "August",
+              "Hot",
+              "**26 °C (79 °F)**, the warmest",
+              "20:16"
+            ],
+            [
+              "September",
+              "Warm; the first half is especially pleasant",
+              "24 °C (75 °F)",
+              "19:17"
+            ],
+            [
+              "October",
+              "Mild; the wet season begins",
+              "21 °C (70 °F)",
+              "18:27"
+            ],
+            [
+              "November",
+              "Among the wettest: about 150 mm of rain",
+              "18.5 °C (65 °F)",
+              "16:49"
+            ],
+            [
+              "December",
+              "Cool and wet; quiet villages",
+              "16 °C (61 °F)",
+              "16:45"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The second table covers crowds and transport. Service dates are from the 2026 calendars."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Month",
+            "Crowds",
+            "Ferries and boat tours",
+            "Our verdict"
+          ],
+          "rows": [
+            [
+              "January",
+              "Quiet",
+              "No regular ferry; no boat tours",
+              "Quiet village walks"
+            ],
+            [
+              "February",
+              "Quiet",
+              "No regular ferry; no boat tours",
+              "Off season"
+            ],
+            [
+              "March",
+              "Quiet, busier if Easter falls early",
+              "Reduced ferry from 1 March, full service from 28 March; our boat season begins",
+              "Early spring"
+            ],
+            [
+              "April",
+              "Busy around Easter and 25 April; quiet late in the month",
+              "Full ferry service; boat tours",
+              "Good for walking"
+            ],
+            [
+              "May",
+              "Busy, especially 1 May and festival weekends",
+              "Full service",
+              "Very good"
+            ],
+            [
+              "June",
+              "Busy; 2 June is a holiday",
+              "Full service",
+              "Excellent"
+            ],
+            [
+              "July",
+              "Busy",
+              "Full service",
+              "Best for the sea, if you can take the heat"
+            ],
+            [
+              "August",
+              "Busy, peaking around 15 August",
+              "Full service",
+              "Warmest sea, hottest days"
+            ],
+            [
+              "September",
+              "Busy",
+              "Full service",
+              "Excellent"
+            ],
+            [
+              "October",
+              "Busy early on, quiet late in the month",
+              "Full ferry service to 1 November",
+              "Very good"
+            ],
+            [
+              "November",
+              "Quiet",
+              "Reduced ferry to 8 December; our boat season ends",
+              "Quiet, often wet"
+            ],
+            [
+              "December",
+              "Quiet; the Manarola Nativity is lit",
+              "Reduced ferry to 8 December",
+              "Quiet villages"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Dates move slightly every year, so check the [Navigazione Golfo dei Poeti service calendar](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) and the [Cinque Terre National Park](https://www.parconazionale5terre.it) before you travel."
+        }
       ]
     },
     {
       "id": "spring",
       "h2": "Is spring a good time to visit the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "Yes, especially for walking. **April** brings mild days and a sea of about 15 °C (60 °F), still too cool for most swimmers but fine for a boat day with a jacket on board." },
-        { "type": "p", "text": "Watch the holiday weekends. Easter, 25 April and 1 May bring Italian visitors in large numbers (in 2027 Easter falls early, on 28 March), and in April 2025 the local press described a “wall of tourists” waiting for trains to the villages. On peak spring days the Park has made the Vernazza–Monterosso trail one-way (Monterosso → Vernazza) from 09:00 to 14:00, a rule it has used every year since 2023." },
-        { "type": "p", "text": "Trail status changes through the year. At the end of 2026 the Via dell'Amore (Riomaggiore → Manarola) was open one way only, with a booked time slot sold together with a Cinque Terre Card; Corniglia–Vernazza and Vernazza–Monterosso were open; and Manarola–Corniglia was closed by landslides." },
-        { "type": "p", "text": "**May** is when the coast comes alive. The sea reaches about 18 °C (65 °F), the evenings stretch past 20:45, and Monterosso holds its Lemon Festival, which has run since 1967 (16–17 May in 2026)." },
-        { "type": "p", "text": "**June** is, for us, the start of the best stretch: a sea of about 22.5 °C (72 °F), the longest days of the year and sunset after 21:00. Monterosso's Anchovy Festival fell on 20 June in 2026. The one date to plan around is 2 June, Italy's Republic Day holiday." }
+        {
+          "type": "p",
+          "text": "Yes, especially for walking. **April** brings mild days and a sea of about 15 °C (60 °F), still too cool for most swimmers but fine for a boat day with a jacket on board."
+        },
+        {
+          "type": "p",
+          "text": "Watch the holiday weekends. Easter, 25 April and 1 May bring Italian visitors in large numbers (in 2027 Easter falls early, on 28 March), and in April 2025 the local press described a “wall of tourists” waiting for trains to the villages. On peak spring days the Park has made the Vernazza–Monterosso trail one-way (Monterosso → Vernazza) from 09:00 to 14:00, a rule it has used every year since 2023."
+        },
+        {
+          "type": "p",
+          "text": "Trail status changes through the year. At the end of 2026 the Via dell'Amore (Riomaggiore → Manarola) was open one way only, with a booked time slot sold together with a Cinque Terre Card; Corniglia–Vernazza and Vernazza–Monterosso were open; and Manarola–Corniglia was closed by landslides."
+        },
+        {
+          "type": "p",
+          "text": "**May** is when the coast comes alive. The sea reaches about 18 °C (65 °F), the evenings stretch past 20:45, and Monterosso holds its Lemon Festival, which has run since 1967 (16–17 May in 2026)."
+        },
+        {
+          "type": "p",
+          "text": "**June** is, for us, the start of the best stretch: a sea of about 22.5 °C (72 °F), the longest days of the year and sunset after 21:00. Monterosso's Anchovy Festival fell on 20 June in 2026. The one date to plan around is 2 June, Italy's Republic Day holiday."
+        }
       ]
     },
     {
       "id": "summer",
       "h2": "Is July or August too hot and crowded for the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "It is hot, and it is busy, but it is also the best time of year to be in the water. **July** averages about 25 °C (77 °F), with peaks of 32–33 °C (90–91 °F), and it is the driest month, with around 35 mm of rain. **August** has the warmest sea of the year, about 26 °C (79 °F)." },
-        { "type": "p", "text": "The crowds follow a daily rhythm. The villages and trails are busiest from late morning to late afternoon, when day visitors and cruise groups arrive. On 30 June 2025, three cruise ships brought more than 12,000 passengers to La Spezia in a single day." },
-        { "type": "p", "text": "Summer is easier if you work with the clock:" },
-        { "type": "list", "items": [
-          "**Start early.** The first hours of the day are the quietest in the villages and on the trails.",
-          "**Stay late.** The villages empty after sunset, and the evenings are long: the sun sets around 20:57 in late July.",
-          "**See the coast from the sea.** A [private Cinque Terre boat tour](/booking/cinque-terre) skips the platforms and the narrow lanes, and adds swim stops in water at 25–26 °C (77–79 °F)."
-        ] },
-        { "type": "p", "text": "Our guide to [visiting the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds) goes into this in detail, and [the Cinque Terre at sunset](/guides/sunset-boat-tour-la-spezia) explains how to make the most of those summer evenings." },
-        { "type": "tip", "title": "Marco's tip", "text": "In July and August, if you have half a day for the sea, choose the morning slot (9:30–13:30) or the evening one (17:00–21:00). You avoid the hottest hours, and the evening slot ends with the sunset on the water." }
+        {
+          "type": "p",
+          "text": "It is hot, and it is busy, but it is also the best time of year to be in the water. **July** averages about 25 °C (77 °F), with peaks of 32–33 °C (90–91 °F), and it is the driest month, with around 35 mm of rain. **August** has the warmest sea of the year, about 26 °C (79 °F)."
+        },
+        {
+          "type": "p",
+          "text": "The crowds follow a daily rhythm. The villages and trails are busiest from late morning to late afternoon, when day visitors and cruise groups arrive. On 30 June 2025, three cruise ships brought more than 12,000 passengers to La Spezia in a single day."
+        },
+        {
+          "type": "p",
+          "text": "Summer is easier if you work with the clock:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Start early.** The first hours of the day are the quietest in the villages and on the trails.",
+            "**Stay late.** The villages empty after sunset, and the evenings are long: the sun sets around 20:57 in late July.",
+            "**See the coast from the sea.** A [private Cinque Terre boat tour](/booking/cinque-terre) skips the platforms and the narrow lanes, and adds swim stops in water at 25–26 °C (77–79 °F)."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Our guide to [visiting the Cinque Terre without the crowds](/guides/cinque-terre-without-crowds) goes into this in detail, and [the Cinque Terre at sunset](/guides/sunset-boat-tour-la-spezia) explains how to make the most of those summer evenings."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "In July and August, if you have half a day for the sea, choose the morning slot (9:30–13:30) or the evening one (17:00–21:00). You avoid the hottest hours, and the evening slot ends with the sunset on the water."
+        }
       ]
     },
     {
       "id": "autumn",
       "h2": "Is September or October a good time to visit the Cinque Terre?",
       "blocks": [
-        { "type": "p", "text": "Yes. **September** is one of the best months of the year: the sea is still about 24 °C (75 °F), the first half of the month is especially pleasant, and the sun sets around 19:15." },
-        { "type": "p", "text": "It is also harvest time. Grapes for the Cinque Terre DOC white wine and for **Sciacchetrà**, the local dessert wine, are picked in September and October on steep terraces, all by hand. Sciacchetrà grapes are then dried for more than 70 days before they become wine." },
-        { "type": "p", "text": "Two September dates are worth knowing. Lerici holds the **Mytiliade**, a festival of the gulf's mussels (11–13 September in 2026). On **13 September**, the feast of San Venerio, and the following Sunday, Tino island opens to the public: the only days of the year you can land there." },
-        { "type": "p", "text": "**October** is quieter, especially in the second half. The sea is still about 21 °C (70 °F), so a swim is possible on a calm day, but the wetter season begins and the days shorten quickly. The clocks go back at the end of the month (25 October in 2026), and the full public ferry service ends on 1 November." },
-        { "type": "p", "text": "Touring Florence or Pisa in autumn? The coast is an easy day trip: see our guide to the [Cinque Terre from Tuscany](/guides/cinque-terre-day-trip-from-tuscany)." }
+        {
+          "type": "p",
+          "text": "Yes. **September** is one of the best months of the year: the sea is still about 24 °C (75 °F), the first half of the month is especially pleasant, and the sun sets around 19:15."
+        },
+        {
+          "type": "p",
+          "text": "It is also harvest time. Grapes for the Cinque Terre DOC white wine and for **Sciacchetrà**, the local dessert wine, are picked in September and October on steep terraces, all by hand. Sciacchetrà grapes are then dried for more than 70 days before they become wine."
+        },
+        {
+          "type": "p",
+          "text": "Two September dates are worth knowing. Lerici holds the **Mytiliade**, a festival of the gulf's mussels (11–13 September in 2026). On **13 September**, the feast of San Venerio, and the following Sunday, Tino island opens to the public: the only days of the year you can land there."
+        },
+        {
+          "type": "p",
+          "text": "**October** is quieter, especially in the second half. The sea is still about 21 °C (70 °F), so a swim is possible on a calm day, but the wetter season begins and the days shorten quickly. The clocks go back at the end of the month (25 October in 2026), and the full public ferry service ends on 1 November."
+        }
       ]
     },
     {
       "id": "winter",
       "h2": "What is the Cinque Terre like in winter?",
       "blocks": [
-        { "type": "p", "text": "Quiet, often wet, and very different. November is among the wettest months, with about 150 mm of rain, and January averages about 9 °C (48 °F)." },
-        { "type": "p", "text": "Services shrink. In 2026 the full ferry service ended on 1 November, with a reduced service to 8 December; the Cinque Terre Express stops and regional trains run less often. Some winter dates also have planned train suspensions between Corniglia and La Spezia (19–20 December 2026, for example). Many restaurants and businesses close for the season." },
-        { "type": "p", "text": "Winter storms, the **mareggiate**, bring more trail closures. An orange or red weather alert closes **all** the trails, and the Via dell'Amore also closes during yellow alerts. Its winter hours were 09:00–18:00 from late October 2026 to late March 2027." },
-        { "type": "p", "text": "The reward is the villages almost to yourself. From about 8 December to 6 January, Manarola lights up a huge Nativity scene on the hillside above the village, and on 19 March La Spezia holds the **Fiera di San Giuseppe**, a city fair with more than 600 stalls." },
-        { "type": "p", "text": "Our boat season runs from March to November, so in winter the train and your own feet are the way to get around." }
+        {
+          "type": "p",
+          "text": "Quiet, often wet, and very different. November is among the wettest months, with about 150 mm of rain, and January averages about 9 °C (48 °F)."
+        },
+        {
+          "type": "p",
+          "text": "Services shrink. In 2026 the full ferry service ended on 1 November, with a reduced service to 8 December; the Cinque Terre Express stops and regional trains run less often. Some winter dates also have planned train suspensions between Corniglia and La Spezia (19–20 December 2026, for example). Many restaurants and businesses close for the season."
+        },
+        {
+          "type": "p",
+          "text": "Winter storms, the **mareggiate**, bring more trail closures. An orange or red weather alert closes **all** the trails, and the Via dell'Amore also closes during yellow alerts. Its winter hours were 09:00–18:00 from late October 2026 to late March 2027."
+        },
+        {
+          "type": "p",
+          "text": "The reward is the villages almost to yourself. From about 8 December to 6 January, Manarola lights up a huge Nativity scene on the hillside above the village, and on 19 March La Spezia holds the **Fiera di San Giuseppe**, a city fair with more than 600 stalls."
+        },
+        {
+          "type": "p",
+          "text": "Our boat season runs from March to November, so in winter the train and your own feet are the way to get around."
+        }
       ]
     },
     {
       "id": "sea-and-boat-days",
       "h2": "When is the sea best for boat tours and swimming?",
       "blocks": [
-        { "type": "p", "text": "For swimming, **June to September** is the reliable window, with average sea temperatures of 22.5–26 °C (72–79 °F). Late May (about 18 °C, 65 °F) and October (about 21 °C, 70 °F) are for keen swimmers. From November to April the sea stays between 13 and 18.5 °C (56–65 °F)." },
-        { "type": "p", "text": "For boat days, the whole season from March to November works, with or without a swim. The Cinque Terre Marine Protected Area, created in 1997, covers this coast, and we hold all the official authorizations required to navigate and anchor within it." },
-        { "type": "p", "text": "The sea decides the rest. In rough conditions the public ferry skips piers or cancels trips, with updates posted from 08:00 each day. On our boat, Captain Marco monitors the forecast very carefully and makes the final call. If it is not safe or pleasant, we reschedule to another date at your convenience or refund you in full." },
-        { "type": "p", "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers. If you already have dates in mind, you can [check availability for your dates](/booking) with a free quote request." },
-        { "type": "tip", "title": "Marco's tip", "text": "If your dates are flexible, say so when you request a quote. It gives us more room to plan around the forecast." },
-        { "type": "tourCta", "tourId": "cinque-terre", "title": "Check your dates with us", "text": "All five villages from the sea in about 7 hours, with swim stops and lunch on board. Tell us your dates: Marco and Paola reply within 24 hours, no payment needed to ask." }
+        {
+          "type": "p",
+          "text": "For swimming, **June to September** is the reliable window, with average sea temperatures of 22.5–26 °C (72–79 °F). Late May (about 18 °C, 65 °F) and October (about 21 °C, 70 °F) are for keen swimmers. From November to April the sea stays between 13 and 18.5 °C (56–65 °F)."
+        },
+        {
+          "type": "p",
+          "text": "For boat days, the whole season from March to November works, with or without a swim. The Cinque Terre Marine Protected Area, created in 1997, covers this coast, and we hold all the official authorisations required to navigate and anchor within it."
+        },
+        {
+          "type": "p",
+          "text": "The sea decides the rest. In rough conditions the public ferry skips piers or cancels trips, with updates posted from 08:00 each day. On our boat, Captain Marco monitors the forecast very carefully and makes the final call. If it is not safe or pleasant, we reschedule to another date at your convenience or refund you in full."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner is a private boat tour company based in La Spezia, run by Captain Marco and Paola, for up to 8 guests: one group on board, never strangers."
+        },
+        {
+          "type": "tip",
+          "title": "Marco's tip",
+          "text": "If your dates are flexible, say so when you request a quote. It gives us more room to plan around the forecast."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Check your dates with us",
+          "text": "All five villages from the sea in about 7 hours, with swim stops and lunch on board. Tell us your dates: Marco and Paola reply within 24 hours, no payment needed to ask."
+        }
       ]
     },
     {
       "id": "dates-to-plan-around",
       "h2": "Which dates should you avoid or plan around?",
       "blocks": [
-        { "type": "p", "text": "Some dates are busy because of holidays, others are worth planning a trip around. These are the ones we keep an eye on:" },
-        { "type": "list", "items": [
-          "**Italian holiday weekends**: Easter, 25 April, 1 May, 2 June and 15 August (Ferragosto) bring the heaviest domestic crowds.",
-          "**Big cruise days**: La Spezia had a record 195 cruise calls and more than 736,000 passengers in 2025, most of them day visitors. Check the port calendar if you can choose between days.",
-          "**19 March**: Fiera di San Giuseppe, La Spezia's city fair.",
-          "**Mid-May**: Lemon Festival, Monterosso.",
-          "**June**: Anchovy Festival, Monterosso.",
-          "**First Sunday of August**: Palio del Golfo, a rowing race between 13 villages of the gulf off La Spezia's seafront. The 2026 edition was the 101st.",
-          "**17 August**: Festa della Madonna Bianca in Portovenere (Porto Venere), an evening procession lit by thousands of torches.",
-          "**Mid-September**: Mytiliade in Lerici, and San Venerio (13 September), when Tino opens to visitors.",
-          "**About 8 December to 6 January**: the illuminated Nativity scene in Manarola."
-        ] },
-        { "type": "p", "text": "Arriving by cruise ship? Our guide to [the Cinque Terre from La Spezia cruise port](/guides/la-spezia-cruise-port-cinque-terre) explains how to plan a day around your ship's times. And if you are still choosing between train, ferry and boat, read [the best way to see the Cinque Terre](/guides/cinque-terre-boat-or-train)." },
-        { "type": "tourCta", "tourId": "half-day-choice", "title": "Visiting on a busy date?", "text": "Four hours on the water in the morning, afternoon or evening, Cinque Terre or Golfo dei Poeti, with an Italian aperitivo on board. Leave the busiest hours to the trains." }
+        {
+          "type": "p",
+          "text": "Some dates are busy because of holidays, others are worth planning a trip around. These are the ones we keep an eye on:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Italian holiday weekends**: Easter, 25 April, 1 May, 2 June and 15 August (Ferragosto) bring the heaviest domestic crowds.",
+            "**Big cruise days**: La Spezia had a record 195 cruise calls and more than 736,000 passengers in 2025, most of them day visitors. Check the port calendar if you can choose between days.",
+            "**19 March**: Fiera di San Giuseppe, La Spezia's city fair.",
+            "**Mid-May**: Lemon Festival, Monterosso.",
+            "**June**: Anchovy Festival, Monterosso.",
+            "**First Sunday of August**: Palio del Golfo, a rowing race between 13 villages of the gulf off La Spezia's seafront. The 2026 edition was the 101st.",
+            "**17 August**: Festa della Madonna Bianca in Portovenere (Porto Venere), an evening procession lit by thousands of torches.",
+            "**Mid-September**: Mytiliade in Lerici, and San Venerio (13 September), when Tino opens to visitors.",
+            "**About 8 December to 6 January**: the illuminated Nativity scene in Manarola."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Arriving by cruise ship? Our guide to [the Cinque Terre from La Spezia cruise port](/guides/la-spezia-cruise-port-cinque-terre) explains how to plan a day around your ship's times. And if you are still choosing between train, ferry and boat, read [the best way to see the Cinque Terre](/guides/cinque-terre-boat-or-train)."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Visiting on a busy date?",
+          "text": "Four hours on the water in the morning, afternoon or evening, Cinque Terre or Golfo dei Poeti, with an Italian aperitivo on board. Leave the busiest hours to the trains."
+        }
       ]
     }
   ],
   "faq": [
-    { "q": "What is the best month to visit the Cinque Terre?", "a": "June and September are the best all-round months for the Cinque Terre. Both have warm weather without the peak heat of July and August, a sea of about 22.5–24 °C (72–75 °F), long evenings and full train, ferry and boat services. They are also busy, so start your day early or see the coast from the sea." },
-    { "q": "Is the Cinque Terre worth visiting in October or November?", "a": "October is well worth it: the sea is still about 21 °C (70 °F), the second half of the month is quiet, and the full ferry service runs until 1 November (2026 dates). November is quieter still but among the wettest months, with about 150 mm of rain, reduced ferries and trains, and many restaurants closed." },
-    { "q": "When can you swim in the Cinque Terre?", "a": "The sea is warm enough for most swimmers from June to September, when it averages 22.5–26 °C (72–79 °F) at La Spezia. August is the warmest month at about 26 °C (79 °F). In late May (about 18 °C) and October (about 21 °C) only keen swimmers go in; from November to April the sea is 13–18.5 °C." },
-    { "q": "When does ferry and boat season start and end in the Cinque Terre?", "a": "In 2026 the public ferry ran a full service from 28 March to 1 November, with a reduced service in March and until 8 December. The Cinque Terre Express trains ran from 14 March to 1 November. Sea Runner's private boat tours run from March to November, weather permitting. Dates change slightly every year." },
-    { "q": "What is the least crowded time to visit the Cinque Terre?", "a": "Late April and late October are the quietest times while trains and ferries still run their full season. Winter is quieter still, but services are reduced and many businesses close. On any day, the villages are calmest early in the morning and after sunset, and busiest from late morning to late afternoon." }
+    {
+      "q": "What is the best month to visit the Cinque Terre?",
+      "a": "June and September are the best all-round months for the Cinque Terre. Both have warm weather without the peak heat of July and August, a sea of about 22.5–24 °C (72–75 °F), long evenings and full train, ferry and boat services. They are also busy, so start your day early or see the coast from the sea."
+    },
+    {
+      "q": "Is the Cinque Terre worth visiting in October or November?",
+      "a": "October is well worth it: the sea is still about 21 °C (70 °F), the second half of the month is quiet, and the full ferry service runs until 1 November (2026 dates). November is quieter still but among the wettest months, with about 150 mm of rain, reduced ferries and trains, and many restaurants closed."
+    },
+    {
+      "q": "When can you swim in the Cinque Terre?",
+      "a": "The sea is warm enough for most swimmers from June to September, when it averages 22.5–26 °C (72–79 °F) at La Spezia. August is the warmest month at about 26 °C (79 °F). In late May (about 18 °C) and October (about 21 °C) only keen swimmers go in; from November to April the sea is 13–18.5 °C."
+    },
+    {
+      "q": "When does ferry and boat season start and end in the Cinque Terre?",
+      "a": "In 2026 the public ferry ran a full service from 28 March to 1 November, with a reduced service in March and until 8 December. The Cinque Terre Express trains ran from 14 March to 1 November. Sea Runner's private boat tours run from March to November, weather permitting. Dates change slightly every year."
+    },
+    {
+      "q": "Is it worth visiting the Cinque Terre in winter?",
+      "a": "Yes, if you want quiet villages and do not mind rain. Winter is cool and often wet: the Cinque Terre Express and the full ferry service stop, regional trains run less often and many restaurants close. Storms can close trails at short notice. From about 8 December to 6 January, Manarola lights up its huge Nativity scene on the hillside."
+    }
   ],
-  "relatedTours": ["cinque-terre", "half-day-choice", "sunset"],
-  "relatedGuides": ["cinque-terre-without-crowds", "cinque-terre-boat-or-train", "sunset-boat-tour-la-spezia"]
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "sunset"
+  ],
+  "relatedGuides": [
+    "cinque-terre-without-crowds",
+    "cinque-terre-boat-or-train",
+    "sunset-boat-tour-la-spezia"
+  ]
 }
