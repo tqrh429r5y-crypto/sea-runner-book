@@ -1,0 +1,289 @@
+{
+  "slug": "parking-cinque-terre",
+  "translationOf": "cinque-terre-parking",
+  "category": "Guide pratique",
+  "title": "Aller aux Cinque Terre en voiture : où se garer (et où éviter)",
+  "seoTitle": "Parking Cinque Terre : où laisser sa voiture",
+  "metaDescription": "Peut-on entrer en voiture dans les villages des Cinque Terre ? Où se garer à La Spezia, Levanto ou dans les villages, puis continuer en train ou en bateau.",
+  "excerpt": "Routes étroites, centres fermés à la circulation et parkings pleins dès le milieu de matinée : où laisser vraiment sa voiture, et comment continuer en train ou par la mer.",
+  "readMinutes": 7,
+  "updated": "2026-12-10",
+  "heroImage": "boat-2",
+  "heroAlt": "Le Sea Runner II amarré à Porto Mirabello, à La Spezia, où les passagers venus en voiture peuvent se garer à côté du bateau",
+  "quickAnswer": "On peut s'approcher des Cinque Terre en voiture, mais pas entrer dans les villages : leurs centres sont fermés aux non-résidents et les rares parkings se remplissent tôt en été. La plupart des automobilistes se garent à La Spezia ou à Levanto, puis prennent le train. Sea Runner offre deux places gratuites près du bateau, à Porto Mirabello.",
+  "keyFacts": [
+    {
+      "label": "Centres des villages",
+      "value": "Fermés aux voitures des non-résidents"
+    },
+    {
+      "label": "Où se garer le plus facilement",
+      "value": "La Spezia ou Levanto, puis le train"
+    },
+    {
+      "label": "La Spezia–Monterosso en train",
+      "value": "Environ 20 minutes"
+    },
+    {
+      "label": "Passagers Sea Runner",
+      "value": "2 places gratuites près du bateau"
+    }
+  ],
+  "intro": [
+    "Aller aux Cinque Terre en voiture semble simple jusqu'aux derniers kilomètres : virages en épingle, centres fermés à la circulation et parkings pleins dès le milieu de matinée en été. Les Cinque Terre ont été bâties pour les mules, les bateaux et, plus tard, le train. La voiture est arrivée en dernier, et cela se voit.",
+    "Nous sommes le capitaine Marco et Paola, et nous proposons des excursions en bateau privé au départ de La Spezia. Ce guide, c'est ce que nous disons aux amis qui nous demandent où laisser la voiture : les options qui marchent vraiment, celles à éviter, et comment continuer en train ou par la mer. Nous n'indiquons pas les tarifs de stationnement, qui changent à chaque saison ; suivez les liens pour les tarifs en vigueur."
+  ],
+  "sections": [
+    {
+      "id": "peut-on-y-aller-en-voiture",
+      "h2": "Peut-on entrer en voiture dans les villages des Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Non, pas dans les centres. Les non-résidents ne peuvent pas circuler dans le cœur des cinq villages : panneaux et barrières signalent les zones réservées, et des amendes sont prévues pour qui y entre ou utilise les places des résidents. Les parkings existants se trouvent en haut de chaque village, à une marche au-dessus du port."
+        },
+        {
+          "type": "p",
+          "text": "Le trajet est lent, lui aussi. Depuis La Spezia, la route côtière (SP370) est étroite et sinueuse, avec des virages de presque 180 degrés. Comptez environ **25 minutes jusqu'à Riomaggiore**, et environ **45 minutes jusqu'à Monterosso** par l'intérieur, selon [La Spezia Guide](https://laspeziaguide.com/it/insider-guide/tutto-cinque-terre/come-arrivare-e-muoversi-alle-cinque-terre/guida-e-parcheggio-alle-cinque-terre/)."
+        },
+        {
+          "type": "p",
+          "text": "La couleur des lignes compte. **Les lignes bleues sont payantes, les lignes jaunes réservées aux résidents.** Une voiture garée sur une ligne jaune est une erreur qui coûte cher."
+        }
+      ]
+    },
+    {
+      "id": "parkings-des-villages",
+      "h2": "Où se garer dans chaque village des Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans un petit parking au-dessus du village, si vous arrivez tôt et avez de la chance. Les places sont rares par rapport au nombre de visiteurs, surtout du printemps à l'automne. Voici la situation d'après les sources que nous avons consultées en décembre 2026."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Village",
+            "Parking principal",
+            "Nombre de places (environ)",
+            "À quoi s'attendre"
+          ],
+          "rows": [
+            [
+              "**Monterosso**",
+              "Fegina (front de mer) et Loreto (au-dessus du vieux bourg)",
+              "Environ 300 et 100",
+              "Le plus grand choix, mais complet les jours d'été"
+            ],
+            [
+              "**Vernazza**",
+              "Vernassoa, à environ 1 km",
+              "Environ 90",
+              "Avec voiturier : le personnel gare la voiture et une navette dessert le village ; réservation conseillée"
+            ],
+            [
+              "**Corniglia**",
+              "Au-dessus du village, à environ 500 m",
+              "Environ 60",
+              "Pratiquement impossible en haute saison"
+            ],
+            [
+              "**Manarola**",
+              "En haut du village",
+              "Environ 80",
+              "Complet tôt ; une descente à pied jusqu'au port"
+            ],
+            [
+              "**Riomaggiore**",
+              "À l'entrée du village",
+              "Environ 170",
+              "Complet tôt ; descente raide à pied"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sources : [lecinqueterre.org](https://www.lecinqueterre.org/faq/parcheggicinqueterre.php) et [La Spezia Guide](https://laspeziaguide.com/it/insider-guide/tutto-cinque-terre/come-arrivare-e-muoversi-alle-cinque-terre/guida-e-parcheggio-alle-cinque-terre/). Vérifiez les tarifs et les règles d'ouverture en vigueur sur ces pages avant de partir."
+        },
+        {
+          "type": "p",
+          "text": "Les bus de village du Parc sont peu fréquents et peuvent être pleins : n'organisez pas votre journée autour d'eux."
+        }
+      ]
+    },
+    {
+      "id": "parking-et-train",
+      "h2": "Vaut-il mieux se garer à La Spezia ou à Levanto et prendre le train ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oui, pour la plupart des visiteurs. Le train dessert les cinq villages entre Levanto et La Spezia : vous pouvez laisser la voiture à l'un ou l'autre bout et l'oublier. Depuis La Spezia Centrale, comptez environ **10 minutes jusqu'à Riomaggiore** et environ **20 minutes jusqu'à Monterosso**."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Garez-vous à La Spezia si** vous arrivez de Toscane ou par l'autoroute, si vous logez en ville ou si vous partez en excursion en bateau. C'est là qu'il y a le plus de parkings et le plus de trains.",
+            "**Garez-vous à Levanto si** vous arrivez de Gênes ou du nord, ou si vous comptez commencer par Monterosso et Vernazza. Levanto compte plusieurs parkings et c'est la gare suivant Monterosso."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Notre guide de [la meilleure façon de découvrir les Cinque Terre](/guides/cinque-terre-boat-or-train) compare en détail le train, le ferry, le bateau et les sentiers."
+        }
+      ]
+    },
+    {
+      "id": "la-spezia",
+      "h2": "Où se garer à La Spezia ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tout dépend de la suite de votre programme. Pour le train, garez-vous sous la gare ; pour une journée en bateau, à Porto Mirabello ; pour un petit budget, dans l'un des parkings relais avec navette."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Parking",
+            "Où",
+            "Idéal pour"
+          ],
+          "rows": [
+            [
+              "**Park Centro Stazione**",
+              "Deux niveaux sous la gare de La Spezia Centrale, ouvert 24 h/24",
+              "Prendre le train vers les villages"
+            ],
+            [
+              "**Porto Mirabello**",
+              "Dans la marina, ouvert 24 h/24",
+              "Les excursions en bateau et le ferry depuis la Passeggiata Morin"
+            ],
+            [
+              "**Europa Parking**",
+              "Piazza Europa, près du terminal de croisière (environ 263 places)",
+              "Le front de mer et le centre-ville"
+            ],
+            [
+              "**Palaspezia**",
+              "À l'est de la ville, près de la sortie d'autoroute, avec navette vers le centre",
+              "Faire des économies sur une longue journée"
+            ],
+            [
+              "**Piazzale d'Armi**",
+              "À l'ouest de la ville, avec navette vers la Piazza Verdi",
+              "Faire des économies, si vous trouvez une place (souvent complet)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La Spezia a une **ZTL** (zone à trafic limité) dans le centre : suivez les panneaux du parking plutôt que l'itinéraire le plus court de votre GPS. Tarifs et règles sont sur la [page parking La Spezia de lecinqueterre.org](https://www.lecinqueterre.org/faq/parcheggilaspezia.php)."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Programmez votre GPS sur le parking lui-même, pas sur la gare ou la marina. C'est dans les dernières centaines de mètres que les automobilistes se retrouvent dans la ZTL ou font deux fois le tour d'une boucle à sens unique."
+        }
+      ]
+    },
+    {
+      "id": "se-garer-pres-du-bateau",
+      "h2": "Peut-on se garer à côté du bateau pour une excursion ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avec nous, oui. Sea Runner est une société d'excursions en bateau privé basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 passagers maximum, et notre départ habituel est **Porto Mirabello**, où nous disposons de **deux places de parking gratuites à côté du bateau**. Vous arrivez, vous vous garez et vous montez à bord."
+        },
+        {
+          "type": "p",
+          "text": "De là, on rejoint les villages par la mer plutôt que par la route. Lors de notre [excursion en bateau privé aux Cinque Terre](/booking/cinque-terre), vous voyez les cinq villages depuis la mer en 7 heures environ, avec arrêts baignade, déjeuner à bord et la possibilité de débarquer à Vernazza et Monterosso. Les horaires sont indicatifs et fixés avec vous."
+        },
+        {
+          "type": "p",
+          "text": "Si deux places ne suffisent pas pour votre groupe, ou si vous logez ailleurs, précisez-le dans votre demande de devis. Nous accueillons aussi nos passagers près du terminal de croisière (5 minutes à pied), à Portovenere, à Lerici ou à un autre point sur demande."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Garez-vous près du bateau, voyez les cinq villages",
+          "text": "Deux places gratuites à côté du bateau à Porto Mirabello, puis une journée en mer sans personne d'autre à bord. Demandez un devis gratuit : Marco et Paola répondent sous 24 heures."
+        }
+      ]
+    },
+    {
+      "id": "portovenere-lerici",
+      "h2": "Et pour se garer à Portovenere et à Lerici ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "C'est difficile dans les deux cas en été. À Portovenere, les places en bord de route sont payantes et le parking principal hors du village est loin à pied ou accessible en navette, selon [lecinqueterre.org](https://www.lecinqueterre.org/faq/parcheggiportovenere.php). Lerici a sa propre [page parking](https://www.lecinqueterre.org/faq/parcheggilerici.php), à lire avant de partir."
+        },
+        {
+          "type": "p",
+          "text": "Si vous logez dans l'un de ces villages, le plus simple est généralement de laisser la voiture sur place et de vous faire prendre là. Portovenere est d'ailleurs notre point de départ le plus demandé. Pour en savoir plus, lisez notre [guide de l'excursion en bateau à Portovenere](/guides/portovenere-boat-tour)."
+        }
+      ]
+    },
+    {
+      "id": "louer-une-voiture",
+      "h2": "Faut-il vraiment louer une voiture pour les Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Seulement si les Cinque Terre sont une étape d'un plus long voyage. Une voiture est utile pour rejoindre La Spezia depuis la Toscane, les aéroports ou les villages perchés de l'arrière-pays. Entre les cinq villages, c'est l'option la plus lente et la plus stressante."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**La voiture a du sens** pour un road trip en Ligurie et en Toscane, pour des villas et agritourismes hors des villes, ou pour des familles chargées de bagages.",
+            "**Passez-vous de voiture** si vous logez à La Spezia, à Levanto ou dans l'un des villages : le train et la mer suffisent.",
+            "**Vous venez pour une journée depuis Florence, Pise ou Lucques ?** Nous pouvons organiser votre transfert avec des sociétés locales de confiance avec lesquelles nous travaillons régulièrement. Consultez notre guide des [Cinque Terre depuis la Toscane](/guides/cinque-terre-day-trip-from-tuscany)."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "En juillet et août, si vous devez vraiment aller en voiture jusqu'à un village, arrivez avant 9 h. Sinon, n'essayez pas : garez-vous à La Spezia ou à Levanto et laissez le train ou le bateau faire le travail."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Une demi-journée en mer, la voiture garée près du bateau",
+          "text": "Quatre heures le long des Cinque Terre ou dans le Golfe des Poètes, le matin, l'après-midi ou le soir, avec un apéritif à l'italienne à bord."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Est-il facile de se garer aux Cinque Terre ?",
+      "a": "Pas en été. Les centres des villages sont fermés aux non-résidents, et les parkings au-dessus des villages sont petits, avec environ 60 places seulement à Corniglia, et se remplissent tôt. Au printemps et en automne c'est plus facile, mais la plupart des visiteurs trouvent plus simple de se garer à La Spezia ou à Levanto et de prendre le train, qui rejoint les cinq villages en quelques minutes."
+    },
+    {
+      "q": "Où se garer le moins cher pour visiter les Cinque Terre ?",
+      "a": "La Spezia compte deux parkings relais, Palaspezia et Piazzale d'Armi, chacun avec une navette vers le centre, même si Piazzale d'Armi est souvent complet. Levanto a aussi plusieurs parkings. Les tarifs changent chaque saison : vérifiez les prix en vigueur sur les pages officielles ou locales avant de partir."
+    },
+    {
+      "q": "Peut-on circuler en voiture entre les cinq villages ?",
+      "a": "Techniquement oui, par des routes étroites et sinueuses, mais c'est lent et il vous faudra un parking à chaque étape. Le train relie les cinq villages en quelques minutes par trajet, et le bateau les montre depuis la mer. La plupart des visiteurs roulent une seule fois, jusqu'à La Spezia ou Levanto, puis laissent la voiture."
+    },
+    {
+      "q": "Y a-t-il un parking près de la gare de La Spezia ?",
+      "a": "Oui. Le Park Centro Stazione compte deux niveaux juste sous La Spezia Centrale et il est ouvert 24 h/24 : c'est le choix le plus simple pour prendre le train vers les Cinque Terre. Évitez d'entrer dans la ZTL du centre-ville en chemin : suivez les panneaux du parking plutôt que l'itinéraire le plus court."
+    },
+    {
+      "q": "Le parking est-il inclus avec une excursion Sea Runner ?",
+      "a": "Oui. Sea Runner dispose de deux places de parking gratuites à côté du bateau à Porto Mirabello, à La Spezia, notre point de départ habituel. Indiquez-nous le nombre de voitures dans votre demande de devis. Si vous logez à Portovenere ou à Lerici, nous pouvons aussi venir vous chercher là-bas."
+    }
+  ],
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "golfo-poeti"
+  ],
+  "relatedGuides": [
+    "cinque-terre-boat-or-train",
+    "la-spezia-boat-tour",
+    "cinque-terre-day-trip-from-tuscany"
+  ]
+}

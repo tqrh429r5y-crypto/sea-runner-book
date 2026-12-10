@@ -1,0 +1,302 @@
+{
+  "slug": "isola-palmaria",
+  "translationOf": "palmaria-island-guide",
+  "category": "Guida alla destinazione",
+  "title": "Isola Palmaria: spiagge, sentieri e come arrivare",
+  "seoTitle": "Isola Palmaria: spiagge, sentiero e come arrivare",
+  "metaDescription": "Palmaria, a pochi minuti da Portovenere: come arrivare in traghetto, taxi boat o barca privata, dove fare il bagno, il sentiero ad anello, Tino e Tinetto.",
+  "excerpt": "Tutto sull'isola Palmaria: traghetti e taxi boat da Portovenere, le spiagge e le calette migliori, il sentiero ad anello, la Grotta Azzurra, il Tino e il Tinetto.",
+  "readMinutes": 7,
+  "updated": "2026-12-10",
+  "heroImage": "golfo-poeti",
+  "heroAlt": "L'isola Palmaria e Portovenere viste da una barca privata nel Golfo dei Poeti",
+  "quickAnswer": "La Palmaria è la più grande delle tre isole davanti a Portovenere e l'unica abitata, senza auto né ponti. Si raggiunge in taxi boat da Portovenere, con i traghetti stagionali da La Spezia o Lerici, oppure in barca privata. Si va per le spiagge di ciottoli, le calette raggiungibili solo dal mare e un sentiero ad anello di 6 km.",
+  "keyFacts": [
+    {
+      "label": "Come arrivare",
+      "value": "Taxi boat, traghetto o barca"
+    },
+    {
+      "label": "Punto più alto",
+      "value": "Circa 188 m"
+    },
+    {
+      "label": "Sentiero ad anello",
+      "value": "6 km, circa 2 ore"
+    },
+    {
+      "label": "Patrimonio UNESCO dal",
+      "value": "1997"
+    }
+  ],
+  "intro": [
+    "La Palmaria si trova appena oltre uno stretto canale di fronte a Portovenere, così vicina che dal porto si vedono le case dell'isola. Eppure, una volta arrivati, sembra un altro mondo: niente auto, vecchie cave di marmo, forti nei boschi e acqua limpida tutt'intorno.",
+    "Questa guida parla dell'isola in sé: come arrivare, dove fare il bagno, quali sentieri percorrere e cosa vedere. Se cercate un giro in barca intorno a Palmaria, Tino e Tinetto, la nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour) descrive gli itinerari nel dettaglio."
+  ],
+  "sections": [
+    {
+      "id": "why-visit-palmaria",
+      "h2": "Dov'è la Palmaria e perché visitarla?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La Palmaria è l'isola di fronte a Portovenere, all'estremità occidentale del golfo della Spezia, e merita una visita per le spiagge, le passeggiate e la vista sul borgo. È la più grande di una breve catena di tre isole, seguita dal Tino e dal minuscolo Tinetto, e l'unica abitata."
+        },
+        {
+          "type": "p",
+          "text": "L'isola fa parte del sito Patrimonio dell'Umanità UNESCO \"Portovenere, Cinque Terre e le isole (Palmaria, Tino e Tinetto)\", iscritto nel 1997. Le scogliere occidentali salgono fino a circa 188 m, mentre il lato verso Portovenere è dolce, verde e punteggiato di case."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Le cave di marmo portoro** al Pozzale, dove un tempo si tagliava la pietra nera e oro.",
+            "**La Fortezza Umberto I** e il **Forte Cavour**, due dei forti costruiti per difendere il golfo.",
+            "**La Grotta dei Colombi**, una grotta nota per i ritrovamenti preistorici, raggiungibile a piedi.",
+            "**La Grotta Azzurra**, raggiungibile dal mare."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-to-get-to-palmaria",
+      "h2": "Come arrivare alla Palmaria da Portovenere o La Spezia?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Da Portovenere, il modo più semplice è il taxi boat dei barcaioli dal Molo Doria, attivo tutto l'anno. Da La Spezia e Lerici, i traghetti stagionali arrivano direttamente sull'isola. Non ci sono ponti né traghetti per le auto."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Opzione",
+            "Da",
+            "Quando (2026)",
+            "Approdo"
+          ],
+          "rows": [
+            [
+              "Taxi boat",
+              "Portovenere, Molo Doria",
+              "Tutto l'anno, circa ogni 30 minuti, più o meno 09:00–18:45; rientri serali fino alle 00:10 circa a luglio e agosto; meno corse d'inverno",
+              "Punta Secco, Terrizzo o Pozzale (per il Pozzale servono almeno 4 passeggeri)"
+            ],
+            [
+              "Traghetto di linea",
+              "La Spezia",
+              "Terrizzo: nei fine settimana, 28 mar–31 mag e 14 set–1 nov. Pozzale: ven–dom 5 giu–12 lug, tutti i giorni 13 lug–6 set",
+              "Terrizzo o Pozzale"
+            ],
+            [
+              "Traghetto Giro del Golfo",
+              "Lerici, via Portovenere",
+              "29 giu–30 ago",
+              "Palmaria"
+            ],
+            [
+              "Barca privata",
+              "La Spezia, Portovenere, Lerici",
+              "Dalla primavera all'autunno, nel giorno che scegliete",
+              "Soste per il bagno nelle calette intorno all'isola"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Gli orari dei traghetti cambiano ogni anno e con mare mosso le barche saltano gli approdi, quindi prima di partire controllate il [calendario aggiornato della Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/). Il giro quotidiano in traghetto \"Giro 3 Isole\" circumnaviga Palmaria, Tino e Tinetto."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner organizza giri in barca privati da La Spezia, guidata dal Capitano Marco e da Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso. I nostri itinerari Golfo dei Poeti e Mezza giornata si fermano alla Palmaria per bagno e snorkeling, e possiamo imbarcarvi a Portovenere."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Se volete camminare sull'isola e fare il bagno, prendete il taxi boat la mattina e rientrate nel tardo pomeriggio. Se vi interessa soprattutto il mare, una barca raggiunge calette come Cala dello Schenello e Cala Fornace, che da terra non hanno sentiero."
+        }
+      ]
+    },
+    {
+      "id": "palmaria-beaches",
+      "h2": "Quali sono le spiagge migliori della Palmaria?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le spiagge migliori della Palmaria sono il Pozzale e Punta Secco, entrambe di ciottoli, più due piccole calette raggiungibili solo dal mare. Non ci sono spiagge di sabbia, quindi portate le scarpette da scoglio."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Spiaggia",
+            "Tipo",
+            "Come arrivare",
+            "Da sapere"
+          ],
+          "rows": [
+            [
+              "Punta Secco",
+              "Spiaggia libera di ciottoli",
+              "Taxi boat o a piedi",
+              "Di fronte a Portovenere, accanto a uno stabilimento attrezzato"
+            ],
+            [
+              "Pozzale",
+              "Ciottoli lisci",
+              "Traghetto d'estate, taxi boat o sentiero",
+              "Bar-ristorante all'inizio della spiaggia; consigliate le scarpette da scoglio"
+            ],
+            [
+              "Cala dello Schenello",
+              "Piccola caletta",
+              "Solo dal mare",
+              "Tranquilla e selvaggia"
+            ],
+            [
+              "Cala Fornace",
+              "Piccola caletta",
+              "Solo dal mare",
+              "Tranquilla e selvaggia"
+            ],
+            [
+              "Spiaggia dei Gabbiani",
+              "Spiaggia di ciottoli",
+              "Chiusa",
+              "Chiusa per rischio frane"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Due stabilimenti della Marina Militare vicino a Terrizzo sono ad accesso riservato, quindi non contateci per un bagno. L'accesso alle spiagge cambia dopo mareggiate e frane; informatevi sul posto prima di partire."
+        },
+        {
+          "type": "p",
+          "text": "Per altri posti dove fare il bagno lungo la costa, dalla Palmaria a Monterosso, leggete la nostra guida alle [spiagge più belle delle Cinque Terre in barca](/guides/cinque-terre-beaches-by-boat)."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Un bagno intorno alla Palmaria",
+          "text": "La nostra mezza giornata di 4 ore nel Golfo dei Poeti si ferma alla Palmaria per bagno e snorkeling, poi prosegue verso Lerici e Tellaro, con aperitivo italiano a bordo."
+        }
+      ]
+    },
+    {
+      "id": "palmaria-trail",
+      "h2": "Si può fare il giro della Palmaria a piedi?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sì. Il sentiero 510 fa il giro dell'isola in circa 6 km e 2 ore, con difficoltà E (escursionistico). Indossate scarpe adatte e portate acqua, soprattutto d'estate."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Partite da **Terrizzo**, dove approdano i traghetti.",
+            "Seguite la costa fino a **Punta della Maiella**.",
+            "Proseguite verso il **Pozzale** e le vecchie cave di marmo portoro.",
+            "Salite alla **sella a 186 m**, con vista sul mare aperto.",
+            "Scendete a **Punta Secco** e tornate a piedi a **Terrizzo**."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Valgono la pena due brevi deviazioni. Il sentiero 511, la \"Strada dei condannati\", sale per 1,5 km e circa 150 m su gradini di pietra ottocenteschi fino al Forte Cavour. Il sentiero 510C è una diramazione di 15 minuti verso la Grotta dei Colombi, a circa 30 m sul mare."
+        }
+      ]
+    },
+    {
+      "id": "blue-grotto",
+      "h2": "Cos'è la Grotta Azzurra della Palmaria?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La Grotta Azzurra è una grotta marina della Palmaria che si raggiunge dall'acqua, non dai sentieri. Non va confusa con la Grotta dei Colombi, la grotta con resti preistorici che si raggiunge a piedi."
+        },
+        {
+          "type": "p",
+          "text": "Nei nostri itinerari [Golfo dei Poeti](/booking/golfo-dei-poeti) e [Mezza giornata](/booking/half-day), la Palmaria è la sosta per bagno e snorkeling, con la Grotta Azzurra. Come ogni parte dell'itinerario, dipende dalle condizioni del mare quel giorno."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "golfo-poeti",
+          "title": "Tutte e tre le isole in un giorno",
+          "text": "Il nostro tour Golfo dei Poeti tocca Portovenere, Palmaria, Tino e Tinetto, poi San Terenzo, Lerici e Tellaro, con pranzo a bordo e attrezzatura da snorkeling pronta."
+        }
+      ]
+    },
+    {
+      "id": "tino-and-tinetto",
+      "h2": "Si possono visitare il Tino e il Tinetto?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sul Tino si può sbarcare solo due giorni l'anno, sul Tinetto mai. Entrambi si vedono meglio dalla barca."
+        },
+        {
+          "type": "p",
+          "text": "Il **Tino**, a circa 500 m dalla Palmaria, è zona militare gestita dalla Marina Militare. È l'isola del faro e dell'antico monastero: il faro di San Venerio e i resti di un monastero dell'XI secolo. Il pubblico può sbarcare solo il 13 settembre, festa di San Venerio, e la domenica successiva; il resto dell'anno le barche devono mantenere una distanza di sicurezza."
+        },
+        {
+          "type": "p",
+          "text": "Il **Tinetto** misura poco più di mezzo ettaro ed è alto 17 m, a circa 100 m dal Tino. Ospita i resti di un insediamento eremitico del VI secolo, uno dei più antichi della zona. Noi ci giriamo intorno in barca."
+        }
+      ]
+    },
+    {
+      "id": "eat-and-when",
+      "h2": "Dove mangiare sulla Palmaria e quando andare?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Il ristorante più noto dell'isola è la **Locanda Lorena**, un ristorante di pesce con una propria barca da Portovenere alle 12:00 e alle 19:00; verificate gli orari quando prenotate. Al Pozzale c'è un bar-ristorante all'inizio della spiaggia. Assaggiate i muscoli locali: tra Portovenere, Palmaria e Lerici si allevano dal 1887."
+        },
+        {
+          "type": "p",
+          "text": "Giugno e settembre sono i mesi migliori: il mare è caldo (circa 22,5 °C a giugno e 24 °C a settembre) e l'isola è più tranquilla che ad agosto. D'estate andate presto per spiagge e sentiero. Metà settembre è un momento speciale, quando il Tino apre per San Venerio."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Le scogliere occidentali della Palmaria guardano il mare aperto e prendono gli ultimi raggi di sole. Se potete, vedete l'isola a fine giornata: il nostro itinerario al tramonto passa davanti alla Palmaria mentre il sole cala, prima dell'aperitivo con vista sul castello di Lerici."
+        },
+        {
+          "type": "p",
+          "text": "La Palmaria si abbina bene a un pomeriggio a Portovenere o a Lerici. Le nostre guide a [Lerici, San Terenzo e Tellaro](/guides/lerici-boat-tour) e al [tramonto dal mare](/guides/sunset-boat-tour-la-spezia) vi danno altre idee, e la pagina del [Tour al tramonto](/booking/sunset) descrive l'itinerario."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Come si arriva all'isola Palmaria?",
+      "a": "Da Portovenere, il taxi boat dei barcaioli parte dal Molo Doria circa ogni 30 minuti tutto l'anno e approda a Punta Secco, Terrizzo o Pozzale. In stagione ci sono anche i traghetti di linea da La Spezia e, in piena estate, da Lerici. La terza opzione è una barca privata, con soste per il bagno intorno all'isola."
+    },
+    {
+      "q": "Vale la pena visitare la Palmaria?",
+      "a": "Sì, soprattutto se siete già a Portovenere. La Palmaria ha acqua limpida, spiagge di ciottoli, calette raggiungibili solo dal mare, vecchie cave di marmo e un sentiero ad anello di 6 km con vista sul golfo e sul mare aperto. Fa parte dello stesso sito Patrimonio dell'Umanità UNESCO di Portovenere e delle Cinque Terre."
+    },
+    {
+      "q": "Ci sono spiagge di sabbia sulla Palmaria?",
+      "a": "No. Le spiagge della Palmaria sono di ciottoli o scogli: Punta Secco è una spiaggia libera di ciottoli di fronte a Portovenere, e il Pozzale ha ciottoli lisci. Meglio portare le scarpette da scoglio. La Spiaggia dei Gabbiani è chiusa per rischio frane, e due stabilimenti della Marina vicino a Terrizzo sono ad accesso riservato."
+    },
+    {
+      "q": "Quanto ci vuole per fare il giro della Palmaria a piedi?",
+      "a": "Il sentiero ad anello, il numero 510, è lungo circa 6 km e richiede circa 2 ore. Parte da Terrizzo, passa per Punta della Maiella e il Pozzale, sale a una sella a 186 m e rientra da Punta Secco. Indossate scarpe da trekking e portate acqua, soprattutto d'estate."
+    },
+    {
+      "q": "Si possono vedere Palmaria e Portovenere in un giorno?",
+      "a": "Sì, facilmente. Il taxi boat da Portovenere passa circa ogni 30 minuti, quindi potete passare la mattina sull'isola e il pomeriggio nel borgo. Anche un giro in barca privato in partenza da Portovenere le unisce, con un bagno alla Palmaria e la vista sul Tino e sul Tinetto."
+    }
+  ],
+  "relatedTours": [
+    "golfo-poeti",
+    "half-day-choice",
+    "sunset"
+  ],
+  "relatedGuides": [
+    "portovenere-boat-tour",
+    "lerici-boat-tour",
+    "cinque-terre-beaches-by-boat",
+    "la-spezia-boat-tour"
+  ]
+}
