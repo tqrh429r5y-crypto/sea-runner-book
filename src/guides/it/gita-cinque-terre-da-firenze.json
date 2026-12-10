@@ -1,0 +1,280 @@
+{
+  "slug": "gita-cinque-terre-da-firenze",
+  "translationOf": "cinque-terre-day-trip-from-tuscany",
+  "category": "Gite in giornata",
+  "title": "Cinque Terre in giornata da Firenze e dalla Toscana, in barca privata",
+  "seoTitle": "Cinque Terre in giornata da Firenze o Pisa, in barca",
+  "metaDescription": "Gita alle Cinque Terre da Firenze, Pisa, Lucca o Versilia: tempi di viaggio reali, opzioni a confronto e transfer più barca privata con uno skipper del posto.",
+  "excerpt": "Siete a Firenze, Pisa, Lucca o in Versilia? Tempi reali, le alternative a confronto e come funziona una giornata alle Cinque Terre con transfer e barca privata.",
+  "readMinutes": 8,
+  "updated": "2026-12-10",
+  "heroImage": "cinque-terre",
+  "heroAlt": "Gita alle Cinque Terre da Firenze: Manarola vista da una barca privata sulla costa ligure",
+  "quickAnswer": "Sì, dalla Toscana le Cinque Terre si fanno bene in giornata. La Spezia, la loro porta sul mare, è a circa 1 ora e 45 in auto da Firenze, 1 ora da Pisa o Lucca e 40 minuti da Viareggio. Sea Runner organizza il transfer con aziende di fiducia e vi mostra i cinque borghi in barca, pranzo a bordo.",
+  "keyFacts": [
+    {
+      "label": "Da Firenze a La Spezia",
+      "value": "Circa 1 h 45 in auto"
+    },
+    {
+      "label": "Da Pisa o Lucca",
+      "value": "Circa 1 ora"
+    },
+    {
+      "label": "Da Forte dei Marmi, Viareggio",
+      "value": "Circa 40 minuti"
+    },
+    {
+      "label": "Transfer",
+      "value": "Organizzato da Sea Runner"
+    }
+  ],
+  "intro": [
+    "Che siate in una villa sulle colline toscane, in un appartamento a Firenze o in un hotel sul mare in Versilia, sulla cartina le Cinque Terre sembrano a portata di mano. E lo sono. Il difficile non è la distanza ma la logistica: treni con cambi, banchine affollate, parcheggi introvabili vicino ai borghi e una giornata che rischia di diventare più viaggio che visita.",
+    "Siamo il Capitano Marco e Paola, e organizziamo spesso la giornata per ospiti che alloggiano in Toscana, occupandoci anche del transfer. In questa guida trovate tempi di viaggio onesti, il confronto tra i modi realistici per fare le Cinque Terre in giornata da Firenze e dal resto della Toscana, e come si svolge davvero una giornata con transfer e barca privata."
+  ],
+  "sections": [
+    {
+      "id": "is-cinque-terre-in-tuscany",
+      "h2": "Le Cinque Terre sono in Toscana o in Liguria?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In Liguria. Le Cinque Terre si trovano in **Liguria**, in provincia della Spezia, appena oltre il confine con la Toscana. È una confusione frequente, soprattutto tra i turisti stranieri, e comprensibile: le due regioni condividono un tratto di costa, una valle di confine e molta storia."
+        },
+        {
+          "type": "p",
+          "text": "I legami sono profondi. La zona vinicola dei Colli di Luni sta a cavallo tra le due regioni, i testaroli (un antico piatto simile alla pasta) vengono dalla Lunigiana, proprio sul confine, e il poeta Shelley, che visse sul Golfo dei Poeti, annegò nel 1822 mentre tornava in barca dalla Toscana. Il suo corpo fu ritrovato sulla spiaggia di Viareggio."
+        }
+      ]
+    },
+    {
+      "id": "how-far",
+      "h2": "Quanto distano le Cinque Terre da Firenze, Pisa, Lucca e dalla Versilia?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Via mare, le Cinque Terre iniziano dalla Spezia, quindi è questa la distanza che conta. Questi sono i tempi tipici fino alla Spezia, traffico permettendo."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Da",
+            "In auto fino alla Spezia",
+            "In treno fino alla Spezia"
+          ],
+          "rows": [
+            [
+              "Firenze",
+              "Circa 1 h 40 – 1 h 45 (147 km, via A11 e A12)",
+              "Circa 2 h 10 con cambio a Pisa"
+            ],
+            [
+              "Pisa",
+              "Circa 1 ora (84 km)",
+              "Da 40 minuti a 1 h 15, a seconda del treno"
+            ],
+            [
+              "Lucca",
+              "Circa 1 ora (73 km)",
+              "Circa 1 h 40 passando da Viareggio"
+            ],
+            [
+              "Forte dei Marmi",
+              "Circa 35–40 minuti",
+              "Circa 40 minuti"
+            ],
+            [
+              "Viareggio",
+              "Circa 40–45 minuti",
+              "Circa 50 minuti"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Da La Spezia Centrale i treni raggiungono i borghi in 10–20 minuti. Nei weekend estivi calcolate più tempo sull'autostrada A12, che si riempie del traffico verso le spiagge in entrambe le direzioni."
+        }
+      ]
+    },
+    {
+      "id": "options-compared",
+      "h2": "Auto, treno, gita organizzata in pullman o transfer più barca: cosa conviene?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Da Firenze ci sono quattro modi realistici per organizzare la giornata. Ecco come si confrontano, guardando a ciò che decide davvero se la giornata sarà piacevole: il tempo passato in viaggio, il tempo passato alle Cinque Terre e lo stress."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Opzione",
+            "Viaggio da Firenze (andata e ritorno)",
+            "Il vostro tempo alle Cinque Terre",
+            "Il limite"
+          ],
+          "rows": [
+            [
+              "In auto da soli",
+              "Circa 3,5 ore, più il parcheggio",
+              "Treni o traghetti tra i borghi",
+              "Strada, pedaggi e parcheggi estivi; chi guida non può godersi il vino"
+            ],
+            [
+              "Treno",
+              "Circa 4,5 ore, con cambi",
+              "Da una stazione all'altra",
+              "Banchine affollate in stagione; gran parte della costa la vedete dalle gallerie"
+            ],
+            [
+              "Gita organizzata in pullman",
+              "Tempi di strada simili, in un gruppo numeroso",
+              "Treni o traghetti con il gruppo, con orari fissi",
+              "Poca libertà; seguite il ritmo del gruppo"
+            ],
+            [
+              "Transfer più barca privata",
+              "Circa 3,5 ore, senza guidare",
+              "Circa 7 ore in mare, tutti e cinque i borghi",
+              "Va prenotato per tempo, soprattutto in alta stagione"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La differenza non è tanto la velocità quanto quello che fate una volta arrivati. La maggior parte delle gite organizzate da Firenze, alle Cinque Terre, vi fa comunque salire su treni o traghetti. Con una barca privata, il tempo tra un borgo e l'altro diventa la parte più bella della giornata: bagni, pranzo e la costa vista come dovrebbe essere vista. La nostra guida su [come visitare le Cinque Terre: barca o treno](/guides/cinque-terre-boat-or-train) confronta ogni opzione nel dettaglio."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "h2": "Come funziona una giornata con transfer e barca privata dalla Toscana?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo, mai condiviso. Per chi alloggia in Toscana organizziamo anche il transfer, con aziende di transfer locali di fiducia con cui lavoriamo spesso. Pianificate tutta la giornata con noi."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Diteci dove alloggiate.** Firenze, Pisa, Lucca, le colline del Chianti, Forte dei Marmi, Viareggio: indicatelo nella vostra [richiesta di tour su misura](/booking/tailored), con la data e il numero di persone.",
+            "**Organizziamo il transfer.** Prenotiamo il vostro viaggio fino alla barca con un'azienda di transfer locale che conosciamo bene, con orari pensati per il tour.",
+            "**La vostra giornata in mare.** Salite a bordo di Sea Runner II, la nostra barca privata premium, e passate la giornata lungo la costa con il Capitano Marco e Paola.",
+            "**Il rientro.** Dopo il tour, il transfer vi riporta in Toscana in serata."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A bordo pensiamo a tutto noi: skipper, hostess, carburante, bevande (acqua, bibite, birra, vini locali e Prosecco), attrezzatura per lo snorkeling, teli e un pranzo italiano a bordo con specialità liguri."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "Diteci dove alloggiate",
+          "text": "Indicateci la località o la villa, la data e quante persone siete, e organizzeremo transfer e barca come un'unica giornata. Marco e Paola rispondono entro 24 ore, e per chiedere non serve alcun pagamento."
+        }
+      ]
+    },
+    {
+      "id": "sample-day",
+      "h2": "Com'è una gita alle Cinque Terre in giornata da Firenze?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ogni giornata è concordata con voi, e gli orari dipendono da traffico e mare. Come esempio, una giornata intera da Firenze con il nostro [giro in barca alle Cinque Terre](/booking/cinque-terre) potrebbe essere così:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Verso le 8:00** · Partenza da Firenze.",
+            "**Verso le 10:00** · A bordo a La Spezia. Passaggio panoramico davanti a Portovenere, poi la costa selvaggia fino a **Monesteroli** per il primo bagno.",
+            "**Tarda mattinata** · **Riomaggiore**, poi **Manarola** per lo snorkeling in acque cristalline.",
+            "**Mezzogiorno** · **Corniglia**, l'unico borgo arroccato in cima alla scogliera, vista dal mare. Poi **Vernazza**: sosta pranzo a bordo, con la possibilità di scendere a terra.",
+            "**Pomeriggio** · **Monterosso**, con la possibilità di scendere a terra, prima di riscendere lungo la costa.",
+            "**Verso le 17:00** · Rientro in porto e partenza con il transfer. A Firenze verso le 19:00, traffico permettendo."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Dalla Versilia** il tragitto è così breve che la giornata sembra quasi a chilometro zero: partite da Forte dei Marmi o Viareggio poco dopo le 9:00 e rientrerete prima di sera, con il tempo per una cena sul mare. Da Pisa o Lucca calcolate circa un'ora a tratta."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Non cercate di far stare un'escursione a piedi nella stessa giornata della barca. Venendo da Firenze, la barca è l'evento principale: vi mostra tutti e cinque i borghi e la costa che li unisce, cosa che nessun sentiero riesce a fare in una volta sola. Tenete le camminate per un'altra occasione, e indossate qualcosa di comodo per salire e scendere dalla plancia di poppa."
+        }
+      ]
+    },
+    {
+      "id": "which-villages",
+      "h2": "Quanti borghi delle Cinque Terre si vedono in un giorno?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dal mare, tutti e cinque. Il nostro itinerario standard di una giornata tocca Riomaggiore, Manarola, Corniglia, Vernazza e Monterosso, con la possibilità di scendere a terra a Vernazza e Monterosso. Corniglia non ha un porticciolo, quindi ve la mostriamo dal mare: a terra si trova a circa 100 metri d'altezza, 377 gradini sopra la stazione (sale anche un piccolo bus navetta)."
+        },
+        {
+          "type": "p",
+          "text": "In treno, tre borghi sono un obiettivo realistico per chi arriva in giornata da Firenze, una volta tolto il tempo del viaggio. I sentieri sono un'altra storia: il tratto da Manarola a Corniglia è chiuso dopo alcune frane, e altri chiudono con il maltempo o diventano a senso unico nei giorni di punta. Controllate sempre il sito del Parco Nazionale prima di programmare una camminata."
+        },
+        {
+          "type": "p",
+          "text": "Se a luglio e agosto vi preoccupa la folla, leggete la nostra guida alle [Cinque Terre senza folla](/guides/cinque-terre-without-crowds), e per scegliere il mese, [il periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
+        }
+      ]
+    },
+    {
+      "id": "portofino-instead",
+      "h2": "Meglio scegliere Portofino?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Per chi alloggia in Versilia, a Lucca o a Pisa, Portofino è un'ottima alternativa, o un secondo giorno. Il nostro [tour a Portofino](/booking/portofino) dura circa 10 ore (indicativamente dalle 9:00 alle 19:00): lungo la Riviera fino all'abbazia di San Fruttuoso per un bagno e una visita, una sosta per visitare Portofino, snorkeling nell'area marina protetta e le Cinque Terre dal mare sulla via del ritorno."
+        },
+        {
+          "type": "p",
+          "text": "Da Firenze diventa una giornata molto lunga, quindi di solito il tour delle Cinque Terre è la scelta migliore. Dalla costa toscana, invece, è facilmente raggiungibile. La nostra guida a [Portofino in barca da La Spezia](/guides/portofino-by-boat-from-la-spezia) spiega il percorso."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Tutti e cinque i borghi in un giorno dalla Toscana",
+          "text": "Il tour di una giornata alle Cinque Terre, con bagni, snorkeling e pranzo a bordo. Diteci dove alloggiate e organizzeremo il vostro transfer dalla Toscana."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Vale la pena fare le Cinque Terre in giornata da Firenze?",
+      "a": "Sì, se la organizzate bene. Firenze è a circa 1 ora e 45 in auto dalla Spezia, quindi il viaggio è sostenibile. La giornata funziona meglio quando guida qualcun altro e vedete i borghi dal mare, invece di passare ore tra treni e banchine. Transfer più barca privata vi lasciano circa 7 ore sulla costa."
+    },
+    {
+      "q": "Quanto distano le Cinque Terre da Firenze?",
+      "a": "La Spezia, porta d'accesso alle Cinque Terre, è a circa 147 km da Firenze, più o meno 1 ora e 40 – 1 ora e 45 in auto su A11 e A12. In treno servono circa 2 ore e 10 con cambio a Pisa, più 10–20 minuti dalla Spezia ai borghi."
+    },
+    {
+      "q": "Si può andare in auto alle Cinque Terre dalla Toscana?",
+      "a": "Fino alla Spezia si arriva facilmente in auto, ma alle Cinque Terre l'auto serve a poco: i borghi sono collegati soprattutto dal treno e dal mare, e d'estate i parcheggi lungo la costa si riempiono. La maggior parte dei visitatori parcheggia alla Spezia. Gli ospiti di Sea Runner possono usare due posti auto gratuiti accanto alla barca a Porto Mirabello."
+    },
+    {
+      "q": "Si possono vedere le Cinque Terre in barca con una gita in giornata da Firenze?",
+      "a": "Sì. Sea Runner organizza il transfer da Firenze con aziende di transfer locali di fiducia, poi porta il vostro gruppo in un giro in barca privato di una giornata ai cinque borghi, con bagni, snorkeling e pranzo a bordo. I tour sono privati, per un massimo di 8 ospiti, e la giornata si chiude con il rientro in Toscana."
+    },
+    {
+      "q": "Le Cinque Terre sono in Toscana?",
+      "a": "No. Le Cinque Terre sono in Liguria, in provincia della Spezia, appena oltre il confine con la Toscana settentrionale. Per questo sono una gita in giornata così amata da Firenze, Pisa, Lucca e dalla Versilia: La Spezia dista in auto tra circa 40 minuti e 1 ora e 45."
+    }
+  ],
+  "relatedTours": [
+    "cinque-terre",
+    "custom",
+    "portofino"
+  ],
+  "relatedGuides": [
+    "cinque-terre-boat-or-train",
+    "cinque-terre-without-crowds",
+    "portofino-by-boat-from-la-spezia",
+    "best-time-to-visit-cinque-terre"
+  ]
+}

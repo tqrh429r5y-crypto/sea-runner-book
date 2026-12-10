@@ -1,0 +1,453 @@
+{
+  "slug": "periodo-migliore-cinque-terre",
+  "translationOf": "best-time-to-visit-cinque-terre",
+  "category": "Guida pratica",
+  "title": "Quando andare alle Cinque Terre: il periodo migliore mese per mese",
+  "seoTitle": "Periodo migliore per le Cinque Terre, mese per mese",
+  "metaDescription": "Quando andare alle Cinque Terre mese per mese: temperature di aria e mare, folla, stagione di traghetti e barche, e il nostro consiglio: giugno e settembre.",
+  "excerpt": "Meteo, temperatura del mare, affollamento, orari del tramonto e stagione di traghetti e barche per ogni mese, con un consiglio onesto dal punto di vista dello skipper.",
+  "readMinutes": 11,
+  "updated": "2026-12-10",
+  "heroImage": "cinque-terre",
+  "heroAlt": "Periodo migliore per visitare le Cinque Terre: un borgo e il mare calmo in una limpida giornata di inizio estate, visti dalla barca",
+  "quickAnswer": "Il periodo migliore per le Cinque Terre va da fine maggio a giugno e da settembre a inizio ottobre: giornate calde, mare tra 18 e 24 °C circa, treni, traghetti e barche a pieno servizio. Sono però mesi affollati: partite presto. Per meno gente, fine aprile o fine ottobre; per il mare più caldo, agosto.",
+  "keyFacts": [
+    {
+      "label": "Periodo migliore",
+      "value": "Fine maggio–giugno, settembre"
+    },
+    {
+      "label": "Mare più caldo",
+      "value": "Circa 26 °C, agosto"
+    },
+    {
+      "label": "Più tranquilli",
+      "value": "Fine aprile, fine ottobre"
+    },
+    {
+      "label": "Traghetti a pieno servizio (2026)",
+      "value": "28 marzo – 1 novembre"
+    }
+  ],
+  "intro": [
+    "Non esiste un mese sbagliato per vedere le Cinque Terre, ma ce ne sono di molto diversi. Ad agosto il mare è al massimo e i treni sono pieni. A novembre i borghi sono tranquilli, la stagione delle piogge è nel vivo e molti ristoranti chiudono. A fine maggio la stagione dei bagni è appena cominciata.",
+    "Siamo il Capitano Marco e Paola. Organizziamo giri in barca privati lungo questa costa da marzo a novembre, quindi vediamo cambiare mare, meteo e affollamento nel corso della stagione. In questa guida trovate il quadro mese per mese, compresi i dati sul mare che molte guide trascurano, e il nostro consiglio sincero."
+  ],
+  "sections": [
+    {
+      "id": "short-answer",
+      "h2": "Qual è il periodo migliore per andare alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La nostra scelta è **da fine maggio a giugno** e **da settembre a inizio ottobre**. Ecco perché:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Meteo**: caldo, ma senza i picchi di luglio e agosto, quando le massime possono arrivare a 32–33 °C.",
+            "**Mare**: circa 22,5 °C a giugno e 24 °C a settembre, abbastanza caldo per bagni lunghi.",
+            "**Servizi**: treni (compreso il Cinque Terre Express), traghetti di linea e giri in barca sono tutti a pieno regime.",
+            "**Serate**: lunghe, con il sole che tramonta dopo le 20:45 da fine maggio a luglio."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Il rovescio della medaglia è che maggio, giugno e settembre sono anche tra i mesi più affollati, con luglio e agosto subito dietro. Se la folla vi preoccupa più del meteo, **fine aprile e fine ottobre** sono i periodi più tranquilli con treni e traghetti ancora in piena stagione."
+        }
+      ]
+    },
+    {
+      "id": "month-by-month",
+      "h2": "Che tempo fa alle Cinque Terre mese per mese?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La prima tabella riguarda meteo e mare. Le temperature del mare sono medie di lungo periodo per La Spezia (2011–2025); gli orari del tramonto si riferiscono al giorno 21 di ogni mese, ora locale."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Mese",
+            "Meteo",
+            "Temperatura del mare",
+            "Tramonto (il 21)"
+          ],
+          "rows": [
+            [
+              "Gennaio",
+              "Il mese più freddo, media di circa 9 °C",
+              "14 °C",
+              "17:16"
+            ],
+            [
+              "Febbraio",
+              "Fresco, giornate corte",
+              "13 °C",
+              "17:58"
+            ],
+            [
+              "Marzo",
+              "Da fresco a mite; ripartono i servizi",
+              "14 °C",
+              "18:33"
+            ],
+            [
+              "Aprile",
+              "Giornate primaverili miti",
+              "15 °C",
+              "20:12"
+            ],
+            [
+              "Maggio",
+              "Giornate calde, serate fresche",
+              "18 °C",
+              "20:47"
+            ],
+            [
+              "Giugno",
+              "Caldo, le giornate più lunghe",
+              "22,5 °C",
+              "21:08"
+            ],
+            [
+              "Luglio",
+              "Il più caldo e il più secco: media di circa 25 °C, picchi di 32–33 °C",
+              "25,5 °C",
+              "20:57"
+            ],
+            [
+              "Agosto",
+              "Caldo",
+              "**26 °C**, il più caldo",
+              "20:16"
+            ],
+            [
+              "Settembre",
+              "Caldo; la prima metà è particolarmente piacevole",
+              "24 °C",
+              "19:17"
+            ],
+            [
+              "Ottobre",
+              "Mite; inizia la stagione delle piogge",
+              "21 °C",
+              "18:27"
+            ],
+            [
+              "Novembre",
+              "Tra i più piovosi: circa 150 mm di pioggia",
+              "18,5 °C",
+              "16:49"
+            ],
+            [
+              "Dicembre",
+              "Fresco e piovoso; borghi tranquilli",
+              "16 °C",
+              "16:45"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La seconda tabella riguarda affollamento e trasporti. Le date dei servizi sono quelle dei calendari 2026."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Mese",
+            "Affollamento",
+            "Traghetti e giri in barca",
+            "Il nostro giudizio"
+          ],
+          "rows": [
+            [
+              "Gennaio",
+              "Tranquillo",
+              "Nessun traghetto di linea; niente giri in barca",
+              "Passeggiate tranquille nei borghi"
+            ],
+            [
+              "Febbraio",
+              "Tranquillo",
+              "Nessun traghetto di linea; niente giri in barca",
+              "Bassa stagione"
+            ],
+            [
+              "Marzo",
+              "Tranquillo, più affollato se Pasqua cade presto",
+              "Traghetto ridotto dal 1 marzo, servizio completo dal 28 marzo; inizia la nostra stagione in barca",
+              "Inizio primavera"
+            ],
+            [
+              "Aprile",
+              "Affollato a Pasqua e il 25 aprile; tranquillo a fine mese",
+              "Traghetti a pieno servizio; giri in barca",
+              "Ottimo per camminare"
+            ],
+            [
+              "Maggio",
+              "Affollato, soprattutto il 1 maggio e nei weekend di sagra",
+              "Pieno servizio",
+              "Molto buono"
+            ],
+            [
+              "Giugno",
+              "Affollato; il 2 giugno è festa",
+              "Pieno servizio",
+              "Eccellente"
+            ],
+            [
+              "Luglio",
+              "Affollato",
+              "Pieno servizio",
+              "Il migliore per il mare, se reggete il caldo"
+            ],
+            [
+              "Agosto",
+              "Affollato, con il picco intorno a Ferragosto",
+              "Pieno servizio",
+              "Mare più caldo, giornate più calde"
+            ],
+            [
+              "Settembre",
+              "Affollato",
+              "Pieno servizio",
+              "Eccellente"
+            ],
+            [
+              "Ottobre",
+              "Affollato all'inizio, tranquillo a fine mese",
+              "Traghetti a pieno servizio fino al 1 novembre",
+              "Molto buono"
+            ],
+            [
+              "Novembre",
+              "Tranquillo",
+              "Traghetto ridotto fino all'8 dicembre; finisce la nostra stagione in barca",
+              "Tranquillo, spesso piovoso"
+            ],
+            [
+              "Dicembre",
+              "Tranquillo; si accende il presepe di Manarola",
+              "Traghetto ridotto fino all'8 dicembre",
+              "Borghi tranquilli"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le date cambiano leggermente ogni anno, quindi controllate il [calendario di servizio di Navigazione Golfo dei Poeti](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) e il sito del [Parco Nazionale delle Cinque Terre](https://www.parconazionale5terre.it) prima di partire."
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "h2": "La primavera è un buon periodo per le Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sì, soprattutto per camminare. **Aprile** porta giornate miti e un mare intorno ai 15 °C, ancora troppo fresco per la maggior parte dei bagnanti ma perfetto per una giornata in barca con una giacca a bordo."
+        },
+        {
+          "type": "p",
+          "text": "Attenzione ai ponti. Pasqua, 25 aprile e 1 maggio portano moltissimi visitatori italiani (nel 2027 Pasqua cade presto, il 28 marzo), e nell'aprile 2025 la stampa locale ha parlato di un “muro di turisti” in attesa dei treni per i borghi. Nei giorni di punta primaverili il Parco ha reso il sentiero Vernazza–Monterosso a senso unico (Monterosso → Vernazza) dalle 9:00 alle 14:00, una regola applicata ogni anno dal 2023."
+        },
+        {
+          "type": "p",
+          "text": "Lo stato dei sentieri cambia durante l'anno. A fine 2026 la Via dell'Amore (Riomaggiore → Manarola) era aperta solo a senso unico, con fascia oraria prenotata e venduta insieme a una Cinque Terre Card; Corniglia–Vernazza e Vernazza–Monterosso erano aperti; Manarola–Corniglia era chiuso per frane."
+        },
+        {
+          "type": "p",
+          "text": "**Maggio** è il mese in cui la costa si risveglia. Il mare arriva a circa 18 °C, le serate si allungano oltre le 20:45 e Monterosso celebra la Sagra del Limone, che si tiene dal 1967 (16–17 maggio nel 2026)."
+        },
+        {
+          "type": "p",
+          "text": "**Giugno** è, per noi, l'inizio del periodo migliore: mare intorno ai 22,5 °C, le giornate più lunghe dell'anno e il tramonto dopo le 21:00. Nel 2026 la Sagra dell'Acciuga di Monterosso è caduta il 20 giugno. L'unica data da tenere presente è il 2 giugno, Festa della Repubblica."
+        }
+      ]
+    },
+    {
+      "id": "summer",
+      "h2": "Luglio e agosto alle Cinque Terre: troppo caldo e troppa gente?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Fa caldo e c'è gente, ma è anche il periodo migliore dell'anno per stare in acqua. **Luglio** ha una media di circa 25 °C, con picchi di 32–33 °C, ed è il mese più secco, con circa 35 mm di pioggia. **Agosto** ha il mare più caldo dell'anno, intorno ai 26 °C."
+        },
+        {
+          "type": "p",
+          "text": "La folla segue un ritmo quotidiano. Borghi e sentieri sono più affollati da tarda mattinata al tardo pomeriggio, quando arrivano i visitatori di giornata e i gruppi delle crociere. Il 30 giugno 2025 tre navi da crociera hanno portato alla Spezia oltre 12.000 passeggeri in un solo giorno."
+        },
+        {
+          "type": "p",
+          "text": "D'estate è tutto più facile se giocate con l'orologio:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Partite presto.** Le prime ore del giorno sono le più tranquille nei borghi e sui sentieri.",
+            "**Restate fino a tardi.** Dopo il tramonto i borghi si svuotano, e le serate sono lunghe: a fine luglio il sole tramonta verso le 20:57.",
+            "**Guardate la costa dal mare.** Un [giro in barca privato alle Cinque Terre](/booking/cinque-terre) vi evita banchine e carruggi stretti, e aggiunge soste per il bagno in acqua a 25–26 °C."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La nostra guida su [come visitare le Cinque Terre senza folla](/guides/cinque-terre-without-crowds) approfondisce il tema, e [il tramonto alle Cinque Terre](/guides/sunset-boat-tour-la-spezia) spiega come godersi al meglio le serate estive."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "A luglio e agosto, se per il mare avete mezza giornata, scegliete la fascia del mattino (9:30–13:30) o quella serale (17:00–21:00). Evitate le ore più calde, e la fascia serale si chiude con il tramonto sull'acqua."
+        }
+      ]
+    },
+    {
+      "id": "autumn",
+      "h2": "Settembre e ottobre sono un buon periodo per le Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sì. **Settembre** è uno dei mesi migliori dell'anno: il mare è ancora intorno ai 24 °C, la prima metà del mese è particolarmente piacevole e il sole tramonta verso le 19:15."
+        },
+        {
+          "type": "p",
+          "text": "È anche il tempo della vendemmia. Le uve per il bianco Cinque Terre DOC e per lo **Sciacchetrà**, il vino dolce del posto, si raccolgono a settembre e ottobre sui terrazzamenti ripidi, tutte a mano. Le uve dello Sciacchetrà appassiscono poi per oltre 70 giorni prima di diventare vino."
+        },
+        {
+          "type": "p",
+          "text": "Due date di settembre da conoscere. Lerici ospita la **Mytiliade**, festa dei muscoli del golfo (11–13 settembre nel 2026). Il **13 settembre**, festa di San Venerio, e la domenica successiva, l'isola del Tino apre al pubblico: gli unici giorni dell'anno in cui ci si può sbarcare."
+        },
+        {
+          "type": "p",
+          "text": "**Ottobre** è più tranquillo, soprattutto nella seconda metà. Il mare è ancora intorno ai 21 °C, quindi in una giornata calma un bagno si può fare, ma inizia la stagione più piovosa e le giornate si accorciano in fretta. A fine mese torna l'ora solare (il 25 ottobre nel 2026), e il servizio completo dei traghetti di linea finisce il 1 novembre."
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "h2": "Come sono le Cinque Terre d'inverno?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tranquille, spesso piovose e molto diverse. Novembre è tra i mesi più piovosi, con circa 150 mm di pioggia, e a gennaio la media è di circa 9 °C."
+        },
+        {
+          "type": "p",
+          "text": "I servizi si riducono. Nel 2026 il servizio completo dei traghetti è finito il 1 novembre, con un servizio ridotto fino all'8 dicembre; il Cinque Terre Express si ferma e i treni regionali sono meno frequenti. In alcune date invernali sono previste anche interruzioni programmate della linea tra Corniglia e La Spezia (per esempio il 19–20 dicembre 2026). Molti ristoranti e attività chiudono per la stagione."
+        },
+        {
+          "type": "p",
+          "text": "Le **mareggiate** invernali portano più chiusure dei sentieri. Un'allerta meteo arancione o rossa chiude **tutti** i sentieri, e la Via dell'Amore chiude anche con l'allerta gialla. Il suo orario invernale è stato 9:00–18:00 da fine ottobre 2026 a fine marzo 2027."
+        },
+        {
+          "type": "p",
+          "text": "La ricompensa sono i borghi quasi tutti per voi. Da circa l'8 dicembre al 6 gennaio Manarola accende un enorme presepe sulla collina sopra il borgo, e il 19 marzo La Spezia celebra la **Fiera di San Giuseppe**, con oltre 600 bancarelle in città."
+        },
+        {
+          "type": "p",
+          "text": "La nostra stagione in barca va da marzo a novembre, quindi d'inverno ci si muove in treno e a piedi."
+        }
+      ]
+    },
+    {
+      "id": "sea-and-boat-days",
+      "h2": "Quando il mare è migliore per i giri in barca e per fare il bagno?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Per fare il bagno, **da giugno a settembre** è il periodo sicuro, con temperature medie del mare tra 22,5 e 26 °C. Fine maggio (circa 18 °C) e ottobre (circa 21 °C) sono per i bagnanti più coraggiosi. Da novembre ad aprile il mare resta tra 13 e 18,5 °C."
+        },
+        {
+          "type": "p",
+          "text": "Per le giornate in barca va bene tutta la stagione, da marzo a novembre, con o senza bagno. L'Area Marina Protetta delle Cinque Terre, istituita nel 1997, tutela questa costa, e noi abbiamo tutte le autorizzazioni ufficiali necessarie per navigare e ancorare al suo interno."
+        },
+        {
+          "type": "p",
+          "text": "Il resto lo decide il mare. Con il mare mosso il traghetto di linea salta alcuni scali o cancella le corse, con aggiornamenti pubblicati ogni giorno dalle 8:00. Sulla nostra barca, il Capitano Marco segue con grande attenzione le previsioni e prende la decisione finale. Se non è sicuro o piacevole, spostiamo l'uscita a un'altra data a vostra scelta o vi rimborsiamo per intero."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Se le vostre date sono flessibili, ditecelo quando chiedete il preventivo. Ci dà più margine per organizzarci in base alle previsioni."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Verificate le vostre date con noi",
+          "text": "Tutti e cinque i borghi dal mare in circa 7 ore, con soste per il bagno e pranzo a bordo. Diteci le vostre date: Marco e Paola rispondono entro 24 ore, e per chiedere non serve alcun pagamento."
+        }
+      ]
+    },
+    {
+      "id": "dates-to-plan-around",
+      "h2": "Quali date evitare o tenere presenti?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Alcune date sono affollate per via delle feste, altre meritano di organizzarci un viaggio intorno. Queste sono quelle che teniamo d'occhio:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ponti e festività**: Pasqua, 25 aprile, 1 maggio, 2 giugno e Ferragosto portano la folla più numerosa di turisti italiani.",
+            "**Giornate con molte crociere**: nel 2025 La Spezia ha registrato il record di 195 scali e oltre 736.000 crocieristi, per lo più visitatori di giornata. Se potete scegliere tra più giorni, controllate il calendario del porto.",
+            "**19 marzo**: Fiera di San Giuseppe, la fiera cittadina della Spezia.",
+            "**Metà maggio**: Sagra del Limone, Monterosso.",
+            "**Giugno**: Sagra dell'Acciuga, Monterosso.",
+            "**Prima domenica di agosto**: Palio del Golfo, gara di voga tra 13 borgate del golfo davanti al lungomare della Spezia. Quella del 2026 è stata la 101ª edizione.",
+            "**17 agosto**: Festa della Madonna Bianca a Portovenere, una processione serale illuminata da migliaia di fiaccole.",
+            "**Metà settembre**: Mytiliade a Lerici e San Venerio (13 settembre), quando il Tino apre ai visitatori.",
+            "**Da circa l'8 dicembre al 6 gennaio**: il presepe illuminato di Manarola."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Arrivate in nave da crociera? La nostra guida [dal porto crociere di La Spezia alle Cinque Terre](/guides/la-spezia-cruise-port-cinque-terre) spiega come organizzare la giornata sugli orari della nave. E se state ancora scegliendo tra treno, traghetto e barca, leggete [come visitare le Cinque Terre](/guides/cinque-terre-boat-or-train)."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Venite in una data affollata?",
+          "text": "Quattro ore in mare la mattina, il pomeriggio o la sera, Cinque Terre o Golfo dei Poeti, con aperitivo italiano a bordo. Lasciate ai treni le ore di punta."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual è il mese migliore per visitare le Cinque Terre?",
+      "a": "Giugno e settembre sono i mesi migliori sotto tutti i punti di vista. Entrambi hanno un clima caldo senza i picchi di luglio e agosto, un mare tra circa 22,5 e 24 °C, serate lunghe e treni, traghetti e barche a pieno servizio. Sono però affollati, quindi iniziate la giornata presto o guardate la costa dal mare."
+    },
+    {
+      "q": "Vale la pena andare alle Cinque Terre a ottobre o a novembre?",
+      "a": "Ottobre ne vale decisamente la pena: il mare è ancora intorno ai 21 °C, la seconda metà del mese è tranquilla e il servizio completo dei traghetti va avanti fino al 1 novembre (date 2026). Novembre è ancora più tranquillo ma tra i mesi più piovosi, con circa 150 mm di pioggia, traghetti e treni ridotti e molti ristoranti chiusi."
+    },
+    {
+      "q": "Quando si può fare il bagno alle Cinque Terre?",
+      "a": "Il mare è abbastanza caldo per la maggior parte dei bagnanti da giugno a settembre, con una media alla Spezia tra 22,5 e 26 °C. Agosto è il mese più caldo, intorno ai 26 °C. A fine maggio (circa 18 °C) e a ottobre (circa 21 °C) entrano in acqua solo i più coraggiosi; da novembre ad aprile il mare è tra 13 e 18,5 °C."
+    },
+    {
+      "q": "Quando inizia e finisce la stagione di traghetti e barche alle Cinque Terre?",
+      "a": "Nel 2026 il traghetto di linea ha viaggiato a pieno servizio dal 28 marzo al 1 novembre, con un servizio ridotto a marzo e fino all'8 dicembre. I treni Cinque Terre Express hanno circolato dal 14 marzo al 1 novembre. I giri in barca privati di Sea Runner si svolgono da marzo a novembre, meteo permettendo. Le date cambiano leggermente ogni anno."
+    },
+    {
+      "q": "Vale la pena visitare le Cinque Terre d'inverno?",
+      "a": "Sì, se cercate borghi tranquilli e la pioggia non vi spaventa. L'inverno è fresco e spesso piovoso: il Cinque Terre Express e il servizio completo dei traghetti si fermano, i treni regionali sono meno frequenti e molti ristoranti chiudono. Le mareggiate possono chiudere i sentieri con poco preavviso. Da circa l'8 dicembre al 6 gennaio Manarola accende il suo enorme presepe sulla collina."
+    }
+  ],
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "sunset"
+  ],
+  "relatedGuides": [
+    "cinque-terre-without-crowds",
+    "cinque-terre-boat-or-train",
+    "sunset-boat-tour-la-spezia"
+  ]
+}

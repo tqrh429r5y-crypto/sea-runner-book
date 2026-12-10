@@ -1,0 +1,291 @@
+{
+  "slug": "coucher-de-soleil-cinque-terre-bateau",
+  "translationOf": "sunset-boat-tour-la-spezia",
+  "category": "Guide expérience",
+  "title": "Coucher de soleil aux Cinque Terre : pourquoi le voir depuis un bateau",
+  "seoTitle": "Coucher de soleil aux Cinque Terre en bateau",
+  "metaDescription": "Où le soleil se couche sur les Cinque Terre et le Golfe des Poètes, à quelle heure chaque mois, et comment se passe une sortie privée avec apéritif à bord.",
+  "excerpt": "Les heures du coucher du soleil mois par mois, les plus beaux points de vue à terre et en mer, et le vrai déroulé d'une sortie privée au coucher du soleil avec apéritif à bord.",
+  "readMinutes": 7,
+  "updated": "2026-12-10",
+  "heroImage": "sunset",
+  "heroAlt": "Sortie en bateau au coucher du soleil aux Cinque Terre : la côte près de Portovenere dans la lumière dorée du soir, vue depuis un bateau privé",
+  "quickAnswer": "Aux Cinque Terre, le soleil se couche au plus tard fin juin, vers 21 h 08, et avant 17 h fin novembre et en décembre. Les falaises ouest de Palmaria, Portovenere et du Tino captent la dernière lumière, à voir depuis la mer. Une sortie privée au coucher du soleil dure environ 3 h 30, avec apéritif et vins locaux.",
+  "keyFacts": [
+    {
+      "label": "Coucher du soleil le plus tardif",
+      "value": "Vers 21 h 08 (fin juin)"
+    },
+    {
+      "label": "Sortie coucher du soleil",
+      "value": "Environ 3 h 30"
+    },
+    {
+      "label": "À bord",
+      "value": "Apéritif et vins locaux"
+    },
+    {
+      "label": "Participants",
+      "value": "8 max., votre groupe seul"
+    }
+  ],
+  "intro": [
+    "Du printemps à l'automne, le soleil se couche sur le large, à l'ouest du golfe de La Spezia, et la côte des Cinque Terre (les « Cinq Terres ») se teinte d'ambre et de rose. C'est l'un des plus beaux spectacles de Ligurie, et l'un des plus difficiles à savourer au calme depuis une terrasse de village bondée.",
+    "Nous sommes le capitaine Marco et Paola, et nous proposons des sorties privées au coucher du soleil sur ces eaux. Ce guide explique à quelle heure le soleil se couche chaque mois, où l'admirer depuis la terre et depuis la mer, et comment se déroule vraiment une sortie en bateau au coucher du soleil aux Cinque Terre, y compris quand la météo ne joue pas le jeu."
+  ],
+  "sections": [
+    {
+      "id": "heure-coucher-soleil",
+      "h2": "À quelle heure le soleil se couche-t-il aux Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'heure varie de plus de quatre heures au fil de l'année. Voici les horaires approximatifs pour La Spezia le 21 de chaque mois ; les villages des Cinque Terre sont juste un peu plus haut sur la côte, les mêmes horaires s'appliquent donc."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Mois",
+            "Coucher du soleil (le 21, env.)",
+            "Ce que cela implique pour une sortie en bateau"
+          ],
+          "rows": [
+            [
+              "Janvier",
+              "17 h 16",
+              "Hors de notre saison en bateau"
+            ],
+            [
+              "Février",
+              "17 h 58",
+              "Hors de notre saison en bateau"
+            ],
+            [
+              "Mars",
+              "18 h 33",
+              "Début de notre saison ; passage à l'heure d'été en fin de mois"
+            ],
+            [
+              "Avril",
+              "20 h 12",
+              "Les soirées s'allongent avec l'heure d'été"
+            ],
+            [
+              "Mai",
+              "20 h 47",
+              "Horaire de départ calé sur le coucher du soleil"
+            ],
+            [
+              "Juin",
+              "**21 h 08**",
+              "Les couchers de soleil les plus tardifs de l'année ; l'horaire standard 17 h 30–21 h convient"
+            ],
+            [
+              "Juillet",
+              "20 h 57",
+              "L'horaire standard 17 h 30–21 h convient"
+            ],
+            [
+              "Août",
+              "20 h 16",
+              "Horaire de départ calé sur le coucher du soleil"
+            ],
+            [
+              "Septembre",
+              "19 h 17",
+              "Horaire de départ calé sur le coucher du soleil ; mer encore à environ 24 °C"
+            ],
+            [
+              "Octobre",
+              "18 h 27",
+              "Environ une heure plus tôt après le passage à l'heure d'hiver en fin de mois"
+            ],
+            [
+              "Novembre",
+              "16 h 49",
+              "Fin de notre saison"
+            ],
+            [
+              "Décembre",
+              "16 h 45",
+              "Hors de notre saison en bateau"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les horaires tiennent compte de l'heure d'été, en vigueur du 29 mars au 25 octobre en 2026. L'**heure dorée**, cette lumière chaude et rasante qu'attendent les photographes, correspond à peu près à la dernière heure avant que le soleil ne touche l'horizon."
+        }
+      ]
+    },
+    {
+      "id": "ou-admirer",
+      "h2": "Où admirer le plus beau coucher de soleil aux Cinque Terre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La côte regarde vers l'ouest et le sud-ouest, face au large : les points de vue sur le coucher du soleil ne manquent pas. Voici les plus connus à terre :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Riomaggiore** : la petite marina et les abords du château.",
+            "**Vernazza** : la vue depuis le début du sentier côtier au-dessus du village, en surplomb du port.",
+            "**Monterosso** : le promontoire de la Punta Mesco et la statue de saint François sur la colline des Capucins.",
+            "**Corniglia** : la terrasse de Santa Maria (Belvedere di Santa Maria), sur une falaise à environ 100 m au-dessus de la mer.",
+            "**Portovenere** (aussi écrit Porto Venere) : l'église San Pietro et la Grotte de Byron font face au large, à l'ouest."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le revers, honnêtement : les points de vue classiques sont exigus, et après le coucher du soleil la plupart des visiteurs à la journée filent vers la gare pendant que les villages se vident. Si vous ne dormez pas sur place, vérifiez votre train de retour avant de vous installer."
+        },
+        {
+          "type": "p",
+          "text": "Pour un dîner avec vue, le **Ristorante Belforte** à Vernazza, une adresse que nous recommandons souvent à nos hôtes, a des terrasses sur la falaise sous le château des Doria et offre une belle table à l'heure du coucher du soleil. D'autres idées dans notre guide [que manger aux Cinque Terre et à La Spezia](/guides/food-cinque-terre-la-spezia)."
+        }
+      ]
+    },
+    {
+      "id": "deroulement",
+      "h2": "Comment se passe une sortie en bateau au coucher du soleil ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Depuis la mer, vous embrassez toute la courbe de la côte dans la lumière du soir : falaises, terrasses et villages réunis, et pas seulement la vue d'une terrasse."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner est une société d'excursions privées en bateau basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 personnes maximum : un seul groupe à bord, jamais d'inconnus, et aucune ambiance de bateau-fête. Notre [sortie en bateau au coucher du soleil](/booking/sunset) dure environ 3 h 30 et suit l'un de deux itinéraires, choisi avec vous :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Les Cinque Terre au coucher du soleil.** Départ du point de rendez-vous de votre choix, Portovenere dans la lumière du soir, Riomaggiore avec le coucher du soleil vu depuis la mer, puis Manarola : apéritif à bord et dernière étape.",
+            "**Le Golfe des Poètes au coucher du soleil.** Portovenere dans la lumière du soir, Palmaria quand le soleil descend près de l'île, puis Lerici : apéritif avec vue sur le château."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Paola sert un apéritif italien avec un open bar : eau, sodas, bière, vins locaux et Prosecco. Des serviettes sont à bord, le bimini peut ombrager tout le pont arrière, et il y a des toilettes avec douche d'eau douce."
+        },
+        {
+          "type": "p",
+          "text": "Le retour est souvent le moment le plus paisible de la soirée, quand le ciel garde ses couleurs après la disparition du soleil. Il s'agit de l'itinéraire standard ; il peut varier selon la météo et vos envies."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "sunset",
+          "title": "Le coucher du soleil depuis la mer",
+          "text": "Environ 3 h 30 le long des Cinque Terre ou du Golfe des Poètes, avec un apéritif italien et des vins locaux à bord. Indiquez-nous votre date et nous vous proposerons le bon horaire de départ."
+        }
+      ]
+    },
+    {
+      "id": "horaires-et-meteo",
+      "h2": "À quelle heure part la sortie, et que se passe-t-il s'il y a des nuages ou du vent ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La sortie coucher du soleil standard a lieu à titre indicatif de **17 h 30 à 21 h**, ce qui convient aux longues soirées de juin et de juillet. Les autres mois, l'horaire de départ est calé sur le coucher du soleil et toujours convenu avec vous."
+        },
+        {
+          "type": "p",
+          "text": "Envie de plus de temps en mer ? Le créneau du soir de notre [excursion privée en bateau d'une demi-journée](/booking/half-day) dure quatre heures, à titre indicatif de 17 h à 21 h, avec apéritif à bord et possibilité de se baigner avant que la lumière ne décline."
+        },
+        {
+          "type": "p",
+          "text": "**Les nuages**, c'est toujours un pari : quelques nuages épars peuvent rendre le ciel plus spectaculaire, une couche grise compacte cache le soleil. Personne ne peut promettre les couleurs, alors nous ne le faisons jamais."
+        },
+        {
+          "type": "p",
+          "text": "**Le vent et la mer** comptent davantage. Le capitaine Marco suit les prévisions avec beaucoup d'attention et prend la décision finale. Si les conditions ne sont pas réunies, nous reportons à une autre date qui vous convient ou vous remboursons intégralement : sans pénalité, sans stress."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Réservez votre coucher de soleil en début de séjour, pas pour votre dernière soirée. Si les prévisions se dégradent, il reste du temps pour le déplacer à un autre soir."
+        }
+      ]
+    },
+    {
+      "id": "meilleurs-mois",
+      "h2": "Quel est le meilleur mois pour une sortie au coucher du soleil ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Juin et juillet** offrent les plus longues soirées, avec un coucher du soleil après 20 h 50 et un air doux bien après la tombée de la nuit."
+        },
+        {
+          "type": "p",
+          "text": "**Septembre** est une excellente alternative. La mer est encore à environ 24 °C, le soleil se couche vers 19 h 15 et vous êtes de retour à terre à temps pour le dîner. Pour le tableau complet, consultez [la meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre), mois par mois."
+        },
+        {
+          "type": "p",
+          "text": "Si vous séjournez à Portovenere, partez de là : c'est notre point de départ le plus demandé et l'un des plus beaux endroits de la côte pour la lumière du soir. Notre guide [Portovenere en bateau](/guides/portovenere-boat-tour) présente les îles en détail."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "En mai et fin septembre, prévoyez un pull ou une veste. Une fois le soleil couché, l'air se rafraîchit vite sur l'eau, et le retour est le moment dont vous voudrez profiter."
+        }
+      ]
+    },
+    {
+      "id": "occasions-speciales",
+      "h2": "Peut-on organiser une demande en mariage ou un anniversaire au coucher du soleil ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oui, et le coucher du soleil s'y prête naturellement. Le bateau étant à vous seuls, il n'y a pas de public, seulement les personnes que vous choisissez d'inviter."
+        },
+        {
+          "type": "p",
+          "text": "Demandes en mariage, voyages de noces, anniversaires de mariage et anniversaires : nous organisons toutes ces occasions. Prévenez-nous à l'avance et nous pouvons prévoir des fleurs, de la décoration, un gâteau ou de la musique, et un moment privé au coucher du soleil. Vous pouvez aussi apporter votre propre champagne ou un gâteau d'anniversaire : prévenez-nous simplement avant."
+        },
+        {
+          "type": "p",
+          "text": "Pour une célébration plus longue, un autre itinéraire ou un horaire de départ inhabituel, notre [excursion sur mesure](/booking/tailored) vous laisse choisir les destinations, la durée et le rythme."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "Vous préparez une demande en mariage ou un anniversaire ?",
+          "text": "Indiquez-nous la date et l'occasion, et Marco et Paola organiseront la soirée autour. Demandez un devis gratuit : nous répondons sous 24 heures."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "À quelle heure le soleil se couche-t-il aux Cinque Terre en été ?",
+      "a": "En été, le soleil se couche aux Cinque Terre entre 20 h 15 et 21 h 10 environ, heure locale. Vers le 21 juin, il se couche vers 21 h 08, vers le 21 juillet vers 20 h 57 et vers le 21 août vers 20 h 16. Fin septembre, c'est plutôt vers 19 h 15, et après le passage à l'heure d'hiver fin octobre, avant 17 h 30."
+    },
+    {
+      "q": "Où voir le plus beau coucher de soleil aux Cinque Terre ?",
+      "a": "À terre, les lieux prisés sont la marina et les abords du château à Riomaggiore, le début du sentier côtier au-dessus de Vernazza, ainsi que la Punta Mesco et la statue de saint François à Monterosso. Tout près, l'église San Pietro de Portovenere fait face au large, à l'ouest. Depuis un bateau, vous voyez d'un seul regard toute la côte tournée vers l'ouest, falaises de Palmaria comprises."
+    },
+    {
+      "q": "Combien de temps dure une sortie en bateau au coucher du soleil ?",
+      "a": "La sortie privée au coucher du soleil de Sea Runner dure environ 3 h 30, à titre indicatif de 17 h 30 à 21 h en juin et juillet, avec un départ calé sur le coucher du soleil les autres mois. Elle suit soit les Cinque Terre (Portovenere, Riomaggiore, Manarola), soit le Golfe des Poètes (Portovenere, Palmaria, Lerici), avec apéritif italien et vins locaux à bord."
+    },
+    {
+      "q": "Une sortie en bateau au coucher du soleil vaut-elle le coup ?",
+      "a": "Oui, si vous voulez le coucher du soleil sans points de vue bondés ni bateau-fête partagé. Lors d'une sortie privée, le bateau n'accueille que votre groupe, 8 personnes maximum, ce qui convient aux couples, aux familles et aux célébrations. Si vous voulez simplement jeter un œil au ciel, un point de vue à Riomaggiore ou à Portovenere est une belle alternative."
+    },
+    {
+      "q": "Que se passe-t-il si la météo est mauvaise le soir de la sortie ?",
+      "a": "Le capitaine Marco suit les prévisions avec beaucoup d'attention et prend la décision finale le jour même. Si le vent ou la mer rendent la sortie dangereuse ou désagréable, Sea Runner la reporte à une autre date qui vous convient ou vous rembourse intégralement, sans pénalité. Personne ne peut garantir les couleurs du ciel : la décision porte sur la sécurité et le confort en mer."
+    }
+  ],
+  "relatedTours": [
+    "sunset",
+    "half-day-choice",
+    "custom"
+  ],
+  "relatedGuides": [
+    "portovenere-boat-tour",
+    "best-time-to-visit-cinque-terre",
+    "food-cinque-terre-la-spezia"
+  ]
+}

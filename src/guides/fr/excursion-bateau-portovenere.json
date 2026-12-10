@@ -1,0 +1,282 @@
+{
+  "slug": "excursion-bateau-portovenere",
+  "translationOf": "portovenere-boat-tour",
+  "category": "Guide destination",
+  "title": "Portovenere en bateau : Palmaria, le Tino, le Tinetto et au-delà",
+  "seoTitle": "Excursion en bateau à Portovenere : îles et criques",
+  "metaDescription": "Portovenere en bateau, par un skipper local : Palmaria, le Tino et le Tinetto, le Golfe des Poètes et les Cinque Terre, avec départ au port de Portovenere.",
+  "excerpt": "Palmaria, le Tino et le Tinetto expliqués par un skipper local : ce que l'on voit, où se baigner, quels itinéraires partent de Portovenere et quand y aller.",
+  "readMinutes": 8,
+  "updated": "2026-12-10",
+  "heroImage": "golfo-poeti",
+  "heroAlt": "Excursion en bateau à Portovenere : l'église San Pietro et l'île de Palmaria vues depuis un bateau privé dans le Golfe des Poètes",
+  "quickAnswer": "Une excursion en bateau à Portovenere fait généralement le tour de Palmaria, du Tino et du Tinetto, puis gagne le Golfe des Poètes (Lerici, Tellaro) ou les Cinque Terre. Comptez 3 h 30 à 4 heures pour les îles et une partie du golfe, ou 7 heures environ avec déjeuner à bord. Sea Runner vous prend directement à Portovenere.",
+  "keyFacts": [
+    {
+      "label": "Îles",
+      "value": "Palmaria, Tino, Tinetto"
+    },
+    {
+      "label": "UNESCO depuis",
+      "value": "1997"
+    },
+    {
+      "label": "Durée de l'excursion",
+      "value": "De 3 h 30 à 7 heures"
+    },
+    {
+      "label": "Départ",
+      "value": "À Portovenere"
+    }
+  ],
+  "intro": [
+    "Portovenere, c'est là où le golfe de La Spezia rencontre le large, et c'est la meilleure place pour une journée en mer. Quelques minutes après avoir quitté le port, vous voilà entre trois îles, un phare, un ermitage paléochrétien et certaines des eaux les plus limpides de cette côte.",
+    "C'est aussi notre point de départ le plus demandé. Ce guide pour découvrir Portovenere en bateau présente ce que l'on peut voir, sur quelles îles on peut réellement débarquer, comment se comparent les différents bateaux, et comment choisir le bon moment."
+  ],
+  "sections": [
+    {
+      "id": "que-voir",
+      "h2": "Que voir lors d'une excursion en bateau au départ de Portovenere ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tout dépend du temps dont vous disposez. Les trois îles se trouvent juste en face du village : même une courte sortie est bien remplie. Avec une journée entière, vous pouvez ajouter le Golfe des Poètes ou les Cinque Terre."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Temps à bord",
+            "Excursion",
+            "Ce que vous voyez"
+          ],
+          "rows": [
+            [
+              "Environ 3 h 30",
+              "[Coucher du soleil](/booking/sunset)",
+              "Portovenere à la tombée du jour, Palmaria au soleil couchant, apéritif avec vue sur le château à Lerici"
+            ],
+            [
+              "Environ 4 heures",
+              "[Demi-journée](/booking/half-day)",
+              "Portovenere, une baignade à Palmaria, Lerici et Tellaro ; ou Riomaggiore, Manarola et Vernazza"
+            ],
+            [
+              "Environ 7 heures",
+              "[Golfo dei Poeti](/booking/golfo-dei-poeti) ou [Cinque Terre](/booking/cinque-terre)",
+              "Les trois îles, San Terenzo, Lerici et Tellaro ; ou les cinq villages des Cinque Terre, avec déjeuner à bord"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les horaires sont indicatifs et convenus avec vous. Chaque parcours est un itinéraire standard que nous adaptons à la mer et à vos envies."
+        }
+      ]
+    },
+    {
+      "id": "les-trois-iles",
+      "h2": "Palmaria, le Tino et le Tinetto : quelles îles peut-on visiter ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les trois îles forment une courte chaîne qui part vers le large depuis Portovenere. Elles font partie de la même inscription au patrimoine mondial de l'UNESCO que le village et les Cinque Terre, en 1997, mais chacune obéit à des règles très différentes."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Île",
+            "De quoi s'agit-il",
+            "Peut-on débarquer ?",
+            "Peut-on se baigner à proximité ?"
+          ],
+          "rows": [
+            [
+              "Palmaria",
+              "La plus grande des trois et la seule habitée, avec des falaises culminant à 188 m",
+              "Oui : les ferries publics accostent au Terrizzo",
+              "Oui : baignade et snorkeling, avec la Grotte bleue"
+            ],
+            [
+              "Tino",
+              "L'île du phare et de l'ancien monastère, à environ 500 m de Palmaria",
+              "Seulement le 13 septembre (San Venerio) et le dimanche suivant",
+              "Les bateaux gardent une distance de sécurité ; c'est une zone de la Marine"
+            ],
+            [
+              "Tinetto",
+              "La plus petite : à peine plus d'un demi-hectare et 17 m de haut, avec des vestiges d'ermitage du VIe siècle",
+              "Non",
+              "Nous en faisons le tour"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Palmaria** est celle où vous passerez du temps. Ses falaises occidentales, les anciennes carrières de marbre portoro du Pozzale et la Fortezza Umberto I lui donnent un caractère plus sauvage que ne le laisse penser sa proximité avec Portovenere. La Grotta dei Colombi, connue pour ses vestiges préhistoriques, s'atteint par la terre."
+        },
+        {
+          "type": "p",
+          "text": "Le **Tino** est une zone militaire gérée par la Marine. On découvre le phare de San Venerio et les ruines de son monastère du XIe siècle depuis la mer, et l'île n'ouvre au public que pour la fête de San Venerio, à la mi-septembre."
+        },
+        {
+          "type": "p",
+          "text": "Le **Tinetto** n'est guère plus qu'un rocher chargé d'histoire : les vestiges de l'un des plus anciens établissements d'ermites de la région. C'est l'un de ces lieux qui ne prennent vraiment sens que depuis un bateau."
+        }
+      ]
+    },
+    {
+      "id": "ferry-ou-bateau-prive",
+      "h2": "Ferry, bateau collectif ou bateau privé : que choisir à Portovenere ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En saison, la compagnie de ferries publics propose chaque jour un tour des trois îles (« Giro 3 Isole »), et la ligne 01 relie Portovenere à La Spezia en 45 minutes environ. C'est une façon simple et agréable de voir les îles depuis le pont. Vous suivez toutefois un horaire fixe, sans arrêt baignade."
+        },
+        {
+          "type": "p",
+          "text": "Les bateaux collectifs ajoutent une baignade, mais vous partagez le bateau, la musique et le rythme avec des inconnus. Le bateau privé est la seule option où l'itinéraire, le rythme et les arrêts sont décidés par vous."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner est une société d'excursions privées en bateau basée à La Spezia, dirigée par le capitaine Marco et Paola, pour 8 personnes maximum : un seul groupe, jamais partagé. Portovenere est notre point de départ le plus demandé : nous venons donc chercher nos hôtes directement au village et convenons avec vous de l'endroit exact après la réservation."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Si vous séjournez à Portovenere, partez de là plutôt que de rouler jusqu'à La Spezia. En été, le stationnement à Portovenere est limité et se remplit tôt : être pris en charge au village vous épargne l'heure la plus stressante de la journée."
+        }
+      ]
+    },
+    {
+      "id": "itineraires",
+      "h2": "Quels itinéraires en bateau partent de Portovenere ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portovenere se trouve entre deux côtes, et c'est précisément ce qui en fait un si bon point de départ. Trois itinéraires couvrent l'essentiel de ce que cette côte a à offrir."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Les îles.** Palmaria, le Tino et le Tinetto, avec une baignade au large de Palmaria. Le tour complet fait partie de la journée Golfo dei Poeti ; Palmaria figure aussi sur les itinéraires demi-journée et coucher du soleil du Golfe des Poètes.",
+            "**Le Golfe des Poètes.** Des îles, on traverse le golfe jusqu'à San Terenzo, le village de pêcheurs et son château, puis Lerici et Tellaro, le petit village au bord de la mer. C'est le golfe où Shelley a vécu en 1822 et que Byron, D.H. Lawrence et Virginia Woolf ont tous connu.",
+            "**Au nord-ouest vers les Cinque Terre (les « Cinq Terres »).** On sort du golfe pour longer la côte sauvage de Tramonti jusqu'à Monesteroli pour une première baignade, puis Riomaggiore, Manarola, Corniglia, Vernazza et Monterosso."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La journée complète dans le Golfe des Poètes (Golfo dei Poeti) dure environ 7 heures, avec déjeuner à bord, open bar, équipement de snorkeling et serviettes. Un excellent choix si vous avez déjà vu les Cinque Terre."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "golfo-poeti",
+          "title": "Commencez votre journée à Portovenere",
+          "text": "Notre excursion Golfo dei Poeti passe par les trois îles, Lerici et Tellaro, avec déjeuner à bord. Dites-nous où vous séjournez et nous vous retrouverons à Portovenere."
+        }
+      ]
+    },
+    {
+      "id": "meilleur-moment",
+      "h2": "À quelle heure et en quelle saison partir autour des îles ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Le matin**, la mer est souvent plus calme, ce qui convient à la baignade autour de Palmaria, et de nombreux jours d'été une brise se lève l'après-midi. Cela varie d'un jour à l'autre, et le capitaine Marco consulte les prévisions avant chaque sortie."
+        },
+        {
+          "type": "p",
+          "text": "**Le soir** appartient au côté ouest. Les falaises de Palmaria, l'église San Pietro et le phare du Tino font face au large, à l'ouest : ils reçoivent les derniers rayons du soleil. Fin juin, le soleil se couche vers 21 h ; fin septembre, plutôt vers 19 h 15. Notre guide [coucher de soleil aux Cinque Terre et dans le Golfe des Poètes](/guides/sunset-boat-tour-la-spezia) explique comment nous choisissons le moment."
+        },
+        {
+          "type": "p",
+          "text": "**Côté saison**, la mer est la plus chaude en août, autour de 26 °C, et encore à environ 24 °C en septembre. Deux dates se distinguent : le 17 août, quand Portovenere organise sa procession aux flambeaux pour la Madonna Bianca, et la mi-septembre, quand le Tino ouvre pour la fête de San Venerio. Pour une vue mois par mois, consultez [la meilleure période pour visiter les Cinque Terre](/guides/best-time-to-visit-cinque-terre)."
+        },
+        {
+          "type": "tip",
+          "title": "Le conseil de Marco",
+          "text": "Pour les îles, privilégiez un départ le matin si la baignade est votre priorité, et le soir si ce sont les photos. Les falaises occidentales de Palmaria dans la dernière heure de soleil offrent, pour nous, la plus belle vue de tout le golfe."
+        }
+      ]
+    },
+    {
+      "id": "portovenere-a-terre",
+      "h2": "Que voir à Portovenere même ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portovenere (aussi écrit Porto Venere) mérite une heure ou deux à pied, avant ou après votre sortie en mer. Ses incontournables sont regroupés et proches les uns des autres :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**San Pietro**, l'église rayée noir et blanc à la pointe du promontoire, consacrée en 1198 sur le site d'une église du Ve siècle.",
+            "**La Grotte de Byron (Grotta dell'Arpaia)**, la crique rocheuse sous San Pietro. Selon la légende, Byron a traversé le golfe à la nage depuis ici pour rendre visite à Shelley en 1822.",
+            "**Le château des Doria**, la forteresse génoise qui domine le village.",
+            "**San Lorenzo**, une église datant de 1098."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Rejoindre Portovenere depuis La Spezia est facile : les bus ATC 11 et P partent du centre-ville (achetez le billet avant de monter), la route SP530 se parcourt en moins de 25 minutes, et les ferries circulent de fin mars à début novembre. Si vous logez en ville, notre guide [que faire à La Spezia](/guides/la-spezia-boat-tour) vous dit tout le reste."
+        }
+      ]
+    },
+    {
+      "id": "ou-manger",
+      "h2": "Où manger à Portovenere avant ou après votre sortie en bateau ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ici, la spécialité locale, c'est la moule. En dialecte spezzino, on les appelle **muscoli**, et elles sont élevées dans le golfe depuis 1887, entre Lerici, Portovenere et la baie de Palmaria, où l'eau calme et les sources d'eau douce sous-marines leur conviennent. Commandez au moins une fois des **muscoli ripieni** (moules farcies)."
+        },
+        {
+          "type": "p",
+          "text": "Pour un dîner mémorable, la **Locanda Lorena**, sur Palmaria, est un restaurant de poisson réputé qui assure la traversée depuis Portovenere avec son propre bateau. Vérifiez les horaires en réservant."
+        },
+        {
+          "type": "p",
+          "text": "Plus haut sur la côte, les restaurants que nous connaissons le mieux et recommandons souvent à nos hôtes sont le **Ristorante Belforte** à Vernazza, **L'Ancora della Tortuga** à Monterosso et **Il Ciliegio** sur les hauteurs de Monterosso. Notre guide [que manger aux Cinque Terre et à La Spezia](/guides/food-cinque-terre-la-spezia) les présente en détail. Lors de nos excursions à la journée, le déjeuner est servi à bord, avec des vins locaux."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Vous n'avez que quelques heures ?",
+          "text": "Une demi-journée de 4 heures depuis Portovenere : baignade à Palmaria, puis Lerici et Tellaro, avec un apéritif italien à bord. Le matin, l'après-midi ou le soir : à vous de choisir."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien de temps dure une excursion en bateau autour des îles de Portovenere ?",
+      "a": "Les trois îles sont juste en face du village : la plupart des visiteurs les associent à une autre partie de la côte. Une sortie coucher du soleil d'environ 3 h 30 passe par Portovenere et Palmaria au soleil couchant, une demi-journée privée d'environ 4 heures ajoute Lerici et Tellaro, et une journée d'environ 7 heures couvre tout le Golfe des Poètes ou les Cinque Terre, avec déjeuner à bord."
+    },
+    {
+      "q": "Peut-on visiter l'île du Tino ?",
+      "a": "Seulement deux jours par an. Le Tino est une zone militaire gérée par la Marine italienne, et le public ne peut y débarquer que le 13 septembre, fête de San Venerio, et le dimanche suivant. Le reste de l'année, on admire le phare de San Venerio et les ruines du monastère du XIe siècle depuis un bateau, à une distance de sécurité."
+    },
+    {
+      "q": "Peut-on se baigner à Palmaria ?",
+      "a": "Oui. Palmaria est la plus grande des trois îles et celle où les bateaux s'arrêtent généralement pour la baignade. L'eau est limpide et la côte rocheuse se prête au snorkeling. Sur les itinéraires Golfo dei Poeti et demi-journée de Sea Runner, Palmaria est l'étape baignade et snorkeling, avec la Grotte bleue."
+    },
+    {
+      "q": "Peut-on aller de Portovenere aux Cinque Terre en bateau ?",
+      "a": "Oui. De fin mars à début novembre, le ferry public s'arrête à Portovenere en route vers Riomaggiore, Manarola, Vernazza et Monterosso. Un bateau privé au départ de Portovenere suit la même côte à votre rythme, avec des baignades le long de la côte de Tramonti et la possibilité de descendre à terre à Vernazza ou à Monterosso."
+    },
+    {
+      "q": "D'où partent les excursions en bateau privé à Portovenere ?",
+      "a": "Sea Runner vient chercher ses hôtes directement à Portovenere, son point de départ le plus demandé, et convient de l'endroit exact après la réservation. Les excursions peuvent aussi partir de Porto Mirabello à La Spezia, près du terminal de croisière ou de Lerici. Chaque sortie est privée, pour 8 personnes maximum."
+    }
+  ],
+  "relatedTours": [
+    "golfo-poeti",
+    "half-day-choice",
+    "sunset"
+  ],
+  "relatedGuides": [
+    "sunset-boat-tour-la-spezia",
+    "la-spezia-boat-tour",
+    "food-cinque-terre-la-spezia",
+    "best-time-to-visit-cinque-terre"
+  ]
+}

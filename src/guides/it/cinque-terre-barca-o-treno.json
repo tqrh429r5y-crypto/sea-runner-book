@@ -1,0 +1,346 @@
+{
+  "slug": "cinque-terre-barca-o-treno",
+  "translationOf": "cinque-terre-boat-or-train",
+  "category": "Guida pratica",
+  "title": "Barca, treno, traghetto o a piedi? Come visitare le Cinque Terre",
+  "seoTitle": "Come visitare le Cinque Terre: barca, treno o a piedi?",
+  "metaDescription": "Come girare le Cinque Terre? Treno, traghetto, barca privata o sentieri a confronto su tempi, costi, folla e panorami. E quando vince il treno, ve lo diciamo.",
+  "excerpt": "Treno, traghetto di linea, barca privata o sentiero: un confronto onesto su velocità, costi, folla e panorami, con le combinazioni migliori per uno, due o tre giorni.",
+  "readMinutes": 10,
+  "updated": "2026-12-10",
+  "heroImage": "drone-poster",
+  "heroAlt": "La costa delle Cinque Terre vista dal mare, il modo migliore per vedere i cinque borghi insieme",
+  "quickAnswer": "Il modo migliore per visitare le Cinque Terre è combinare i mezzi. Il treno è il più veloce tra i borghi (circa 20 minuti da La Spezia a Monterosso); il traghetto è panoramico ma stagionale e salta Corniglia. La barca privata aggiunge la vista dal mare e i bagni: molti passano un giorno in mare e uno a terra.",
+  "keyFacts": [
+    {
+      "label": "Treno La Spezia–Monterosso",
+      "value": "Circa 20 minuti"
+    },
+    {
+      "label": "Stagione dei traghetti (2026)",
+      "value": "28 marzo – 1 novembre"
+    },
+    {
+      "label": "Borgo senza approdo",
+      "value": "Corniglia"
+    },
+    {
+      "label": "Barca privata",
+      "value": "Fino a 8 ospiti, solo il vostro gruppo"
+    }
+  ],
+  "intro": [
+    "Cinque borghi su un tratto ripido di costa ligure, una linea ferroviaria, un traghetto stagionale e una rete di sentieri a strapiombo sul mare. Il modo in cui scegliete di muovervi alle Cinque Terre decide tutta la giornata: cosa vedete, quanta coda fate e quanto siete stanchi all'ora di cena.",
+    "Siamo il Capitano Marco e Paola. Dalla primavera all'autunno portiamo i nostri ospiti lungo questa costa in barca, e questo è un confronto onesto: ci sono giorni in cui vince il treno, e ve lo diciamo.",
+    "Se la vostra preoccupazione principale è la folla più che il mezzo di trasporto, leggete la nostra guida su [come visitare le Cinque Terre senza folla](/guides/cinque-terre-without-crowds)."
+  ],
+  "sections": [
+    {
+      "id": "comparison",
+      "h2": "Barca, treno, traghetto o a piedi: come si confrontano?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ogni opzione risolve un problema diverso. Il treno vi sposta in fretta, traghetto e barca vi mostrano la costa, i sentieri vi mostrano i terrazzamenti. Ecco come si confrontano sugli aspetti che contano di più."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Costo",
+            "Velocità tra i borghi",
+            "Cosa vedete"
+          ],
+          "rows": [
+            [
+              "**Treno**",
+              "Il più basso. Una card giornaliera copre treni regionali illimitati",
+              "Il più veloce: pochi minuti a tratta",
+              "Soprattutto gallerie. I borghi li vedete da dentro"
+            ],
+            [
+              "**Traghetto di linea**",
+              "Biglietto giornaliero di fascia media, venduto separatamente dalla Cinque Terre Card",
+              "Lento: oltre 2 ore da La Spezia a Monterosso",
+              "La costa dal mare, da un ponte condiviso"
+            ],
+            [
+              "**Barca privata**",
+              "Il più alto, ma il prezzo è per tutta la barca, non a persona",
+              "Il vostro ritmo: vi fermate dove e quando volete",
+              "Tutta la costa, calette e soste per il bagno"
+            ],
+            [
+              "**A piedi**",
+              "Basso: una Trekking Card per i sentieri a pagamento",
+              "Il più lento: circa 1,5–2 ore per ogni tratto aperto",
+              "Terrazzamenti, vigne e panorami dall'alto"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Folla",
+            "Rischio meteo",
+            "Stagione (2026)"
+          ],
+          "rows": [
+            [
+              "**Treno**",
+              "Banchine strapiene nelle ore di punta",
+              "Basso; alcune interruzioni programmate della linea in inverno",
+              "Tutto l'anno. Cinque Terre Express dal 14 marzo al 1 novembre"
+            ],
+            [
+              "**Traghetto di linea**",
+              "Fino a circa 400 passeggeri per battello",
+              "Scali saltati o corse cancellate con mare mosso",
+              "Servizio completo dal 28 marzo al 1 novembre"
+            ],
+            [
+              "**Barca privata**",
+              "Solo il vostro gruppo, fino a 8 ospiti",
+              "Dipende dal mare. Uscita spostata o rimborsata se le condizioni non sono giuste",
+              "Sea Runner naviga da marzo a novembre"
+            ],
+            [
+              "**A piedi**",
+              "Più affollati da tarda mattinata al tardo pomeriggio",
+              "Tutti i sentieri chiudono con allerta meteo arancione o rossa",
+              "Tutto l'anno, salvo chiusure"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**In una riga:** il treno per velocità e budget, il traghetto per la vista dal mare in una giornata calma, i sentieri per il paesaggio, la barca privata per la costa con i vostri tempi."
+        }
+      ]
+    },
+    {
+      "id": "by-train",
+      "h2": "Il treno è il modo migliore per girare le Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Per spostarsi da un borgo all'altro, sì. La ferrovia attraversa tutti e cinque i borghi tra Levanto e La Spezia. Da La Spezia Centrale servono circa **10 minuti per Riomaggiore** e circa **20 minuti per Monterosso**, e le tratte tra un borgo e l'altro sono ancora più brevi."
+        },
+        {
+          "type": "p",
+          "text": "In stagione (dal 14 marzo al 1 novembre nel 2026) il **Cinque Terre Express** aggiunge treni circa ogni 30 minuti oltre al normale servizio regionale. Il singolo biglietto Express vale 75 minuti senza fermate intermedie. L'alternativa è la **Cinque Terre Treno Card**, che dà treni regionali illimitati tra Levanto e La Spezia per tutta la giornata."
+        },
+        {
+          "type": "p",
+          "text": "Le tariffe seguono il calendario a colori del Parco (giorni verdi, gialli e rossi), quindi lo stesso biglietto costa di più nelle date più affollate. Controllate i prezzi aggiornati sul [sito ufficiale della Cinque Terre Card](https://card.parconazionale5terre.it) del Parco Nazionale prima di partire. Fuori stagione viaggiano solo i normali treni regionali, e meno spesso."
+        },
+        {
+          "type": "p",
+          "text": "I limiti sono concreti. Gran parte della linea è in galleria, quindi della costa si vede pochissimo. Nelle ore di punta le banchine si riempiono: nell'aprile 2025 la stampa locale ha parlato di un “muro di turisti” in attesa dei treni. E la stazione di Corniglia è sotto il borgo: la scalinata Lardarina ha 377 gradini, oppure si può prendere il piccolo bus navetta che sale dalla stazione."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Prendete il treno se** avete un budget ridotto o viaggiate da soli, se piove o se volete girare a piedi i carruggi di più borghi nello stesso giorno.",
+            "**È anche l'unico modo pratico** per visitare Corniglia, perché il borgo non ha un porticciolo. Dalla stazione salite a piedi o con la navetta; la Cinque Terre Card del Parco copre i bus dei borghi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "by-ferry",
+      "h2": "Il traghetto delle Cinque Terre ferma in tutti e cinque i borghi?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "No. Il traghetto di linea (Linea 02, gestita da Navigazione Golfo dei Poeti) parte da La Spezia in **passeggiata Morin** e ferma a Portovenere, Riomaggiore, Manarola, Vernazza e Monterosso, oltre a Lerici e Levanto. **Corniglia non ha un approdo**, perché il borgo si trova su una scogliera a circa 100 m sul mare."
+        },
+        {
+          "type": "p",
+          "text": "Nel 2026 il servizio completo è andato **dal 28 marzo al 1 novembre**. Un servizio ridotto, il “Cinque Terre Trip”, viaggia a marzo e da inizio novembre all'8 dicembre. Controllate il [calendario di servizio della compagnia](https://blog.navigazionegolfodeipoeti.it/calendario-di-servizio-2026/) per l'anno in corso."
+        },
+        {
+          "type": "p",
+          "text": "Non è un'opzione veloce. Da La Spezia a Monterosso servono **più di due ore**, perché il battello passa da Portovenere. I battelli portano fino a circa 400 passeggeri, e con mare mosso alcuni scali vengono saltati o le corse cancellate; la compagnia pubblica gli aggiornamenti ogni giorno dalle 8:00."
+        },
+        {
+          "type": "p",
+          "text": "I biglietti del traghetto si comprano separatamente dalla Cinque Terre Card. **Il traghetto è una buona scelta** in una giornata calma se volete la vista dal mare con un budget contenuto e non vi dispiace condividerla."
+        }
+      ]
+    },
+    {
+      "id": "by-private-boat",
+      "h2": "Vale la pena fare un giro in barca privato alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'immagine che tutti riconoscono, le case colorate una sopra l'altra intorno a un minuscolo porticciolo, è scattata dal mare. La barca è anche l'unico modo pratico per vedere certi tratti di questa costa: **Monesteroli** si raggiunge via terra solo con una scalinata di oltre 1.200 gradini, e la spiaggia di **Guvano** si può ammirare solo dall'acqua, perché lo sbarco è vietato."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei, con una valutazione di 5,0 su Google da oltre 100 ospiti. La nostra barca, Sea Runner II, è un Jeanneau Cap Camarat 9.0 WA con bagno, doccia di acqua dolce e bimini per l'ombra. Abbiamo tutte le autorizzazioni ufficiali necessarie per navigare e ancorare nell'Area Marina Protetta delle Cinque Terre."
+        },
+        {
+          "type": "p",
+          "text": "Il nostro [giro in barca privato alle Cinque Terre](/booking/cinque-terre) di una giornata dura circa 7 ore (indicativamente dalle 10:00 alle 17:00) e segue questo itinerario standard:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "**Partenza** dal punto d'incontro che preferite: Porto Mirabello a La Spezia, vicino al terminal crociere, Portovenere, Lerici o un altro punto su richiesta.",
+            "**Portovenere**: passaggio panoramico davanti al borgo.",
+            "**Monesteroli e Campiglia**: costa selvaggia e prima sosta per il bagno.",
+            "**Riomaggiore**, il primo dei cinque borghi.",
+            "**Manarola**: snorkeling in acque cristalline.",
+            "**Corniglia**, l'unico borgo arroccato in cima alla scogliera, visto dal mare.",
+            "**Vernazza**: sosta pranzo a bordo, con la possibilità di scendere a terra.",
+            "**Monterosso**: possibilità di scendere a terra, ultima tappa, poi rientro al punto di partenza."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Questo è l'itinerario standard; può variare in base al meteo e alle vostre preferenze. Pranzo a bordo con specialità liguri, bevande (acqua, bibite, birra, vini locali e Prosecco), attrezzatura per lo snorkeling e teli fanno sempre parte della giornata."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Tutti e cinque i borghi dal mare",
+          "text": "Soste per il bagno, pranzo a bordo e la possibilità di scendere a terra a Vernazza e Monterosso, senza nessun altro a bordo. Richiedete un preventivo gratuito: Marco e Paola rispondono entro 24 ore."
+        },
+        {
+          "type": "p",
+          "text": "**Quando la barca privata non conviene.** Se volete passare tutta la giornata a girare per i carruggi, il treno fa più al caso vostro. Se viaggiate da soli con un budget stretto, una barca con un prezzo per tutto il gruppo ha più senso per un gruppo da due a otto persone. E se il mare è mosso, Marco ve lo dirà: spostiamo l'uscita a un'altra data o vi rimborsiamo per intero, senza penali."
+        }
+      ]
+    },
+    {
+      "id": "on-foot",
+      "h2": "Si può andare a piedi da un borgo all'altro delle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In parte. Il sentiero costiero, il **Sentiero Azzurro**, collega i borghi, ma non tutti i tratti sono aperti. Questa era la situazione a fine novembre 2026:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tratto",
+            "Stato",
+            "Distanza e tempo"
+          ],
+          "rows": [
+            [
+              "Riomaggiore → Manarola (Via dell'Amore)",
+              "Aperto, **solo a senso unico**, con fascia oraria di 30 minuti prenotata e venduta insieme a una Cinque Terre Card",
+              "Circa 1 km, 25 min"
+            ],
+            [
+              "Manarola → Corniglia",
+              "**Chiuso** per frane",
+              "—"
+            ],
+            [
+              "Corniglia → Vernazza",
+              "Aperto",
+              "4,1 km, circa 1 h 30"
+            ],
+            [
+              "Vernazza ↔ Monterosso",
+              "Aperto; **senso unico Monterosso → Vernazza dalle 9:00 alle 14:00** nei giorni di punta",
+              "3,7 km, circa 2 h"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Per i sentieri a pagamento serve la Cinque Terre Trekking Card, e un'allerta meteo arancione o rossa li chiude tutti. La fascia oraria della Via dell'Amore si prenota sul sito ufficiale, [viadellamore.info](https://www.viadellamore.info/en/method-of-use). Lo stato dei sentieri cambia durante l'anno, quindi controllate il [sito del Parco Nazionale delle Cinque Terre](https://www.parconazionale5terre.it) prima di partire."
+        },
+        {
+          "type": "p",
+          "text": "**Camminate se** siete discretamente allenati e venite in primavera o in autunno. Partite presto: i sentieri sono più affollati da tarda mattinata al tardo pomeriggio, le stesse ore dei borghi."
+        }
+      ]
+    },
+    {
+      "id": "best-combination",
+      "h2": "Qual è la combinazione migliore per 1, 2 o 3 giorni?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Molti visitatori combinano i mezzi. Queste combinazioni funzionano bene."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Un giorno.** O una giornata intera in mare (tutti e cinque i borghi, soste per il bagno, pranzo a bordo), o un [giro in barca privato di mezza giornata](/booking/half-day) la mattina seguito dal treno il pomeriggio per girare a piedi uno o due borghi. Arrivate in nave da crociera? La nostra [guida al porto crociere di La Spezia](/guides/la-spezia-cruise-port-cinque-terre) spiega come incastrare tutto con l'orario di rientro a bordo.",
+            "**Due giorni.** Il primo giorno in mare. Il secondo in treno e a piedi: la mattina il sentiero da Monterosso a Vernazza, poi il treno per Corniglia, e la cena a Manarola o Riomaggiore.",
+            "**Tre giorni.** Aggiungete una giornata nel Golfo dei Poeti: Portovenere (o Porto Venere), le isole Palmaria e Tino, Lerici e Tellaro."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Se per il mare avete solo mezza giornata, scegliete la fascia del mattino (9:30–13:30). Vedete la costa prima che i borghi si riempiano, e nel pomeriggio, quando sono più affollati, potete decidere con calma quale merita una visita a piedi."
+        },
+        {
+          "type": "p",
+          "text": "Alloggiate a Firenze, Pisa o Lucca? La stessa logica funziona come gita lunga in giornata: leggete la nostra guida alle [Cinque Terre dalla Toscana](/guides/cinque-terre-day-trip-from-tuscany). Possiamo organizzare il transfer con aziende di transfer locali di fiducia con cui lavoriamo spesso."
+        }
+      ]
+    },
+    {
+      "id": "season",
+      "h2": "La stagione cambia la risposta?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sì, molto. Da metà marzo a inizio novembre sono disponibili tutte le opzioni: treni aggiuntivi, servizio completo dei traghetti e le nostre giornate in barca. In inverno l'Express e il servizio completo dei traghetti si fermano, i treni sono meno frequenti e le mareggiate possono chiudere i sentieri con poco preavviso."
+        },
+        {
+          "type": "p",
+          "text": "Anche il mare cambia. Con 22–26 °C da giugno a settembre, le soste per il bagno sono il momento clou di una giornata in barca; in primavera e a fine autunno la costa è più tranquilla ma l'acqua è più fresca. La nostra guida mese per mese sul [periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre) ha la tabella completa."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Poco tempo? Mezza giornata in mare",
+          "text": "Quattro ore la mattina, il pomeriggio o la sera, Cinque Terre o Golfo dei Poeti, con aperitivo italiano a bordo. Abbinatela al treno per il resto della giornata."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Meglio visitare le Cinque Terre in treno o in barca?",
+      "a": "Dipende da cosa cercate. Il treno è più veloce ed economico per spostarsi tra i borghi, ma gran parte della linea è in galleria. La barca vi mostra la costa, i borghi dal mare e luoghi come Monesteroli difficili da raggiungere a piedi, e vi permette di fare il bagno. Molti visitatori passano un giorno in mare e uno tra treno e sentieri."
+    },
+    {
+      "q": "Conviene la Cinque Terre Card?",
+      "a": "La Treno Card conviene se pensate di prendere il treno più volte nello stesso giorno, perché dà treni regionali illimitati tra Levanto e La Spezia. La Trekking Card copre i sentieri a pagamento, i bus dei borghi, i servizi igienici del Parco e il Wi-Fi. La fascia oraria della Via dell'Amore si vende solo insieme a una Cinque Terre Card. I prezzi variano tra giorni verdi, gialli e rossi, quindi controllateli prima di partire."
+    },
+    {
+      "q": "Il traghetto ferma in tutti e cinque i borghi?",
+      "a": "No. Il traghetto di linea da La Spezia ferma a Riomaggiore, Manarola, Vernazza e Monterosso, oltre a Portovenere, Lerici e Levanto. Corniglia non ha un approdo perché si trova su una scogliera a circa 100 m sul mare. Per visitarla prendete il treno e salite a piedi dalla stazione, oppure ammiratela dal mare con un giro in barca."
+    },
+    {
+      "q": "Si possono vedere tutti e cinque i borghi in un giorno?",
+      "a": "Sì. In treno potete fermarvi in tutti e cinque in una lunga giornata, passando un'ora o due in ciascuno. Con un giro in barca privato di una giornata da La Spezia li vedete tutti e cinque dal mare in circa 7 ore, con soste per il bagno, pranzo a bordo e la possibilità di scendere a terra a Vernazza e Monterosso."
+    },
+    {
+      "q": "I traghetti viaggiano in inverno o con il maltempo?",
+      "a": "Il servizio completo dei traghetti di linea va da fine marzo al 1 novembre (date 2026), con un servizio ridotto a marzo e fino all'8 dicembre. Con mare mosso alcuni scali vengono saltati o le corse cancellate, con aggiornamenti pubblicati dalle 8:00. Anche i giri in barca privati dipendono dal mare: Sea Runner sposta l'uscita o rimborsa per intero se le condizioni non sono quelle giuste."
+    }
+  ],
+  "relatedTours": [
+    "cinque-terre",
+    "half-day-choice",
+    "golfo-poeti"
+  ],
+  "relatedGuides": [
+    "cinque-terre-without-crowds",
+    "best-time-to-visit-cinque-terre",
+    "la-spezia-cruise-port-cinque-terre"
+  ]
+}

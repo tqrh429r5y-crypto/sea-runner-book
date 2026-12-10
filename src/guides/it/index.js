@@ -5,4 +5,14 @@
 // Per pubblicarla: aggiungere qui UNA riga con lo slug italiano, poi npm run guides:sync.
 // Finché l'elenco è vuoto non esiste nessuna pagina /it/guide (e nessun link GUIDE nel piè di pagina italiano).
 export default [
+  'porto-crociere-la-spezia-cinque-terre',
+  'giro-in-barca-portovenere',
+  'cosa-fare-a-la-spezia',
+  'gita-cinque-terre-da-firenze',
+  'cinque-terre-senza-folla',
+  'cinque-terre-barca-o-treno',
+  'cosa-mangiare-cinque-terre-la-spezia',
+  'tramonto-in-barca-cinque-terre',
+  'portofino-in-barca-da-la-spezia',
+  'periodo-migliore-cinque-terre',
 ];

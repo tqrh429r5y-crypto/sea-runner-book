@@ -178,6 +178,94 @@
       "destination": "/guides/best-time-to-visit-cinque-terre/index.html"
     },
     {
+      "source": "/it/guide",
+      "destination": "/it/guide/index.html"
+    },
+    {
+      "source": "/it/guide/porto-crociere-la-spezia-cinque-terre",
+      "destination": "/it/guide/porto-crociere-la-spezia-cinque-terre/index.html"
+    },
+    {
+      "source": "/it/guide/giro-in-barca-portovenere",
+      "destination": "/it/guide/giro-in-barca-portovenere/index.html"
+    },
+    {
+      "source": "/it/guide/cosa-fare-a-la-spezia",
+      "destination": "/it/guide/cosa-fare-a-la-spezia/index.html"
+    },
+    {
+      "source": "/it/guide/gita-cinque-terre-da-firenze",
+      "destination": "/it/guide/gita-cinque-terre-da-firenze/index.html"
+    },
+    {
+      "source": "/it/guide/cinque-terre-senza-folla",
+      "destination": "/it/guide/cinque-terre-senza-folla/index.html"
+    },
+    {
+      "source": "/it/guide/cinque-terre-barca-o-treno",
+      "destination": "/it/guide/cinque-terre-barca-o-treno/index.html"
+    },
+    {
+      "source": "/it/guide/cosa-mangiare-cinque-terre-la-spezia",
+      "destination": "/it/guide/cosa-mangiare-cinque-terre-la-spezia/index.html"
+    },
+    {
+      "source": "/it/guide/tramonto-in-barca-cinque-terre",
+      "destination": "/it/guide/tramonto-in-barca-cinque-terre/index.html"
+    },
+    {
+      "source": "/it/guide/portofino-in-barca-da-la-spezia",
+      "destination": "/it/guide/portofino-in-barca-da-la-spezia/index.html"
+    },
+    {
+      "source": "/it/guide/periodo-migliore-cinque-terre",
+      "destination": "/it/guide/periodo-migliore-cinque-terre/index.html"
+    },
+    {
+      "source": "/fr/guides",
+      "destination": "/fr/guides/index.html"
+    },
+    {
+      "source": "/fr/guides/port-croisiere-la-spezia-cinque-terre",
+      "destination": "/fr/guides/port-croisiere-la-spezia-cinque-terre/index.html"
+    },
+    {
+      "source": "/fr/guides/excursion-bateau-portovenere",
+      "destination": "/fr/guides/excursion-bateau-portovenere/index.html"
+    },
+    {
+      "source": "/fr/guides/que-faire-la-spezia-excursion-bateau",
+      "destination": "/fr/guides/que-faire-la-spezia-excursion-bateau/index.html"
+    },
+    {
+      "source": "/fr/guides/excursion-cinque-terre-depuis-florence-toscane",
+      "destination": "/fr/guides/excursion-cinque-terre-depuis-florence-toscane/index.html"
+    },
+    {
+      "source": "/fr/guides/cinque-terre-sans-la-foule",
+      "destination": "/fr/guides/cinque-terre-sans-la-foule/index.html"
+    },
+    {
+      "source": "/fr/guides/cinque-terre-bateau-ou-train",
+      "destination": "/fr/guides/cinque-terre-bateau-ou-train/index.html"
+    },
+    {
+      "source": "/fr/guides/que-manger-cinque-terre-la-spezia",
+      "destination": "/fr/guides/que-manger-cinque-terre-la-spezia/index.html"
+    },
+    {
+      "source": "/fr/guides/coucher-de-soleil-cinque-terre-bateau",
+      "destination": "/fr/guides/coucher-de-soleil-cinque-terre-bateau/index.html"
+    },
+    {
+      "source": "/fr/guides/portofino-en-bateau-depuis-la-spezia",
+      "destination": "/fr/guides/portofino-en-bateau-depuis-la-spezia/index.html"
+    },
+    {
+      "source": "/fr/guides/meilleure-periode-visiter-cinque-terre",
+      "destination": "/fr/guides/meilleure-periode-visiter-cinque-terre/index.html"
+    },
+    {
       "source": "/booking/:path*",
       "destination": "/shell.html"
     },
@@ -203,6 +291,14 @@
     },
     {
       "source": "/guides/:path*",
+      "destination": "/shell.html"
+    },
+    {
+      "source": "/it/guide/:path*",
+      "destination": "/shell.html"
+    },
+    {
+      "source": "/fr/guides/:path*",
       "destination": "/shell.html"
     }
   ],

@@ -1,0 +1,291 @@
+{
+  "slug": "tramonto-in-barca-cinque-terre",
+  "translationOf": "sunset-boat-tour-la-spezia",
+  "category": "Guida all'esperienza",
+  "title": "Il tramonto alle Cinque Terre: perché è più bello visto dalla barca",
+  "seoTitle": "Tramonto in barca alle Cinque Terre: quando e dove",
+  "metaDescription": "Dove tramonta il sole tra Cinque Terre e Golfo dei Poeti, a che ora mese per mese, e com'è davvero un giro in barca privato al tramonto con aperitivo a bordo.",
+  "excerpt": "Orari del tramonto mese per mese, i punti panoramici migliori a terra e in mare, e com'è davvero un tour privato al tramonto con aperitivo a bordo.",
+  "readMinutes": 7,
+  "updated": "2026-12-10",
+  "heroImage": "sunset",
+  "heroAlt": "Tramonto in barca alle Cinque Terre: la costa vicino a Portovenere nella luce dorata della sera, vista da una barca privata",
+  "quickAnswer": "Alle Cinque Terre il sole tramonta più tardi a fine giugno, verso le 21:08, e prima delle 17:00 tra fine novembre e dicembre. Le falesie di Palmaria, Portovenere e Tino, rivolte a ovest, prendono l'ultima luce: si vedono meglio dal mare. Un tour privato al tramonto dura circa 3,5 ore, con aperitivo e vini locali a bordo.",
+  "keyFacts": [
+    {
+      "label": "Tramonto più tardo",
+      "value": "Verso le 21:08 (fine giugno)"
+    },
+    {
+      "label": "Tour al tramonto",
+      "value": "Circa 3,5 ore"
+    },
+    {
+      "label": "A bordo",
+      "value": "Aperitivo e vini locali"
+    },
+    {
+      "label": "Ospiti",
+      "value": "Fino a 8, solo il vostro gruppo"
+    }
+  ],
+  "intro": [
+    "Dalla primavera all'autunno il sole cala sul mare aperto a ovest del golfo della Spezia, e la costa delle Cinque Terre si tinge d'ambra e di rosa. È uno degli spettacoli più belli della Liguria, e uno dei più difficili da godersi in pace dalla terrazza affollata di un borgo.",
+    "Siamo il Capitano Marco e Paola, e in queste acque organizziamo tour privati al tramonto. In questa guida trovate a che ora tramonta il sole mese per mese, da dove guardarlo a terra e in mare, e com'è davvero un tramonto in barca alle Cinque Terre, compreso cosa succede quando il meteo non collabora."
+  ],
+  "sections": [
+    {
+      "id": "sunset-times",
+      "h2": "A che ora tramonta il sole alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nel corso dell'anno l'orario cambia di oltre quattro ore. Questi sono orari indicativi per La Spezia il giorno 21 di ogni mese; i borghi delle Cinque Terre sono poco più a nord lungo la costa, quindi valgono anche per loro."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Mese",
+            "Tramonto (il 21, circa)",
+            "Cosa significa per un tour in barca"
+          ],
+          "rows": [
+            [
+              "Gennaio",
+              "17:16",
+              "Fuori dalla nostra stagione"
+            ],
+            [
+              "Febbraio",
+              "17:58",
+              "Fuori dalla nostra stagione"
+            ],
+            [
+              "Marzo",
+              "18:33",
+              "Inizia la nostra stagione; a fine mese scatta l'ora legale"
+            ],
+            [
+              "Aprile",
+              "20:12",
+              "Con l'ora legale arrivano le serate più lunghe"
+            ],
+            [
+              "Maggio",
+              "20:47",
+              "Orario di partenza fissato in base al tramonto"
+            ],
+            [
+              "Giugno",
+              "**21:08**",
+              "I tramonti più tardi dell'anno; l'orario standard 17:30–21:00 è perfetto"
+            ],
+            [
+              "Luglio",
+              "20:57",
+              "L'orario standard 17:30–21:00 è perfetto"
+            ],
+            [
+              "Agosto",
+              "20:16",
+              "Orario di partenza fissato in base al tramonto"
+            ],
+            [
+              "Settembre",
+              "19:17",
+              "Orario di partenza fissato in base al tramonto; mare ancora sui 24 °C"
+            ],
+            [
+              "Ottobre",
+              "18:27",
+              "Circa un'ora prima dopo il ritorno all'ora solare, a fine mese"
+            ],
+            [
+              "Novembre",
+              "16:49",
+              "La fine della nostra stagione"
+            ],
+            [
+              "Dicembre",
+              "16:45",
+              "Fuori dalla nostra stagione"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Gli orari tengono conto dell'ora legale, che nel 2026 è andata dal 29 marzo al 25 ottobre. La **golden hour**, la luce calda e radente che i fotografi aspettano, è più o meno l'ultima ora prima che il sole tocchi l'orizzonte."
+        }
+      ]
+    },
+    {
+      "id": "where-to-watch",
+      "h2": "Dove vedere il tramonto più bello alle Cinque Terre?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La costa guarda a ovest e a sud-ovest sul mare aperto, quindi i punti da cui vedere il tramonto non mancano. Questi sono i più noti a terra:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Riomaggiore**: il porticciolo e la zona intorno al castello.",
+            "**Vernazza**: la vista dall'inizio del sentiero costiero sopra il borgo, con il porticciolo ai vostri piedi.",
+            "**Monterosso**: il promontorio di Punta Mesco e la statua di San Francesco sulla collina dei Cappuccini.",
+            "**Corniglia**: il Belvedere di Santa Maria, su una scogliera a circa 100 m sul mare.",
+            "**Portovenere** (o Porto Venere): la chiesa di San Pietro e la Grotta di Byron guardano il mare aperto verso ovest."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Il limite, a dirla tutta: i belvedere classici sono piccoli e dopo il tramonto la maggior parte dei visitatori corre in stazione, mentre i borghi si svuotano. Se non dormite lì, controllate il treno del ritorno prima di mettervi comodi."
+        },
+        {
+          "type": "p",
+          "text": "Per una cena con vista, il **Ristorante Belforte** a Vernazza, che consigliamo spesso ai nostri ospiti, ha terrazze sulla scogliera sotto il castello Doria e un buon tavolo per l'ora del tramonto. Altre idee nella nostra guida su [cosa mangiare alle Cinque Terre e a La Spezia](/guides/food-cinque-terre-la-spezia)."
+        }
+      ]
+    },
+    {
+      "id": "what-is-it-like",
+      "h2": "Com'è un giro in barca al tramonto?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dal mare vedete tutto l'arco della costa nella luce della sera: scogliere, terrazzamenti e borghi insieme, non solo la vista da una terrazza."
+        },
+        {
+          "type": "p",
+          "text": "Sea Runner organizza escursioni in barca private da La Spezia, con il Capitano Marco e Paola, per un massimo di 8 ospiti: un solo gruppo a bordo, mai estranei, e niente atmosfera da barca-festa. Il nostro [tour in barca al tramonto](/booking/sunset) dura circa 3,5 ore e segue uno di due itinerari, scelto insieme a voi:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Cinque Terre al tramonto.** Partenza dal punto d'incontro che preferite, Portovenere nella luce della sera, Riomaggiore con il tramonto visto dal mare, poi Manarola: aperitivo a bordo e ultima tappa.",
+            "**Golfo dei Poeti al tramonto.** Portovenere nella luce della sera, la Palmaria mentre il sole cala accanto all'isola, poi Lerici: aperitivo con vista sul castello."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Paola serve un aperitivo italiano con open bar: acqua, bibite, birra, vini locali e Prosecco. A bordo trovate i teli, il bimini può ombreggiare tutto il pozzetto di poppa e c'è un bagno con doccia di acqua dolce."
+        },
+        {
+          "type": "p",
+          "text": "Il rientro è spesso il momento più tranquillo della serata, quando il cielo conserva i suoi colori anche dopo che il sole è sparito. Questo è l'itinerario standard; può variare in base al meteo e alle vostre preferenze."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "sunset",
+          "title": "Il tramonto visto dal mare",
+          "text": "Circa 3,5 ore lungo le Cinque Terre o il Golfo dei Poeti, con aperitivo italiano e vini locali a bordo. Diteci la data e vi suggeriamo l'orario di partenza giusto."
+        }
+      ]
+    },
+    {
+      "id": "timing-and-weather",
+      "h2": "A che ora parte il tour al tramonto, e se c'è vento o è nuvoloso?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Il tour al tramonto standard si svolge indicativamente **dalle 17:30 alle 21:00**, perfetto per le lunghe serate di giugno e luglio. Negli altri mesi l'orario di partenza si fissa in base al tramonto ed è sempre concordato con voi."
+        },
+        {
+          "type": "p",
+          "text": "Volete più tempo in mare? La fascia serale del nostro [giro in barca privato di mezza giornata](/booking/half-day) dura quattro ore, indicativamente 17:00–21:00, con aperitivo a bordo e la possibilità di un bagno prima che cali la luce."
+        },
+        {
+          "type": "p",
+          "text": "Le **nuvole** sono sempre un'incognita: qualche nuvola sparsa rende il cielo più scenografico, una cappa grigia compatta nasconde il sole. Nessuno può promettere i colori, e noi infatti non lo facciamo."
+        },
+        {
+          "type": "p",
+          "text": "**Vento e mare** contano di più. Il Capitano Marco segue con grande attenzione le previsioni e prende la decisione finale. Se le condizioni non sono quelle giuste, spostiamo l'uscita a un'altra data a vostra scelta o vi rimborsiamo per intero: nessuna penale, nessuno stress."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "Prenotate il tramonto all'inizio della vacanza, non l'ultima sera. Se le previsioni cambiano, c'è ancora tempo per spostarlo a un'altra serata."
+        }
+      ]
+    },
+    {
+      "id": "best-months",
+      "h2": "Qual è il mese migliore per un tramonto in barca?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Giugno e luglio** hanno le serate più lunghe, con il sole che tramonta dopo le 20:50 e l'aria tiepida fino a notte."
+        },
+        {
+          "type": "p",
+          "text": "**Settembre** è un'ottima alternativa. Il mare è ancora sui 24 °C, il sole tramonta verso le 19:15 e si rientra a terra in tempo per cena. Per il quadro completo, leggete [il periodo migliore per visitare le Cinque Terre](/guides/best-time-to-visit-cinque-terre), mese per mese."
+        },
+        {
+          "type": "p",
+          "text": "Se alloggiate a Portovenere, partite da lì: è il nostro punto di partenza più richiesto e uno dei posti migliori della costa per la luce della sera. La nostra [guida al giro in barca a Portovenere](/guides/portovenere-boat-tour) racconta le isole nel dettaglio."
+        },
+        {
+          "type": "tip",
+          "title": "Il consiglio di Marco",
+          "text": "A maggio e a fine settembre portate un maglione o una giacca. Quando il sole se ne va, l'aria sull'acqua si rinfresca in fretta, e il rientro è proprio il momento che vorrete godervi."
+        }
+      ]
+    },
+    {
+      "id": "special-occasions",
+      "h2": "Si può organizzare una proposta di matrimonio o un anniversario al tramonto in barca?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sì, e il tramonto è il momento naturale per farlo. La barca è solo vostra, quindi non c'è pubblico: solo le persone che scegliete di portare."
+        },
+        {
+          "type": "p",
+          "text": "Proposte di matrimonio, viaggi di nozze, anniversari e compleanni sono tutte occasioni che organizziamo volentieri. Avvisateci prima e possiamo preparare fiori, decorazioni, una torta o la musica, e un momento tutto vostro al tramonto. Potete anche portare il vostro champagne o una torta di compleanno: basta dircelo in anticipo."
+        },
+        {
+          "type": "p",
+          "text": "Per una festa più lunga, un percorso diverso o un orario di partenza insolito, il nostro [tour su misura](/booking/tailored) vi permette di scegliere mete, durata e ritmo."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "custom",
+          "title": "State organizzando una proposta o un anniversario?",
+          "text": "Diteci la data e l'occasione, e Marco e Paola costruiranno la serata intorno a voi. Richiedete un preventivo gratuito: rispondiamo entro 24 ore."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "A che ora tramonta il sole alle Cinque Terre d'estate?",
+      "a": "D'estate alle Cinque Terre il sole tramonta più o meno tra le 20:15 e le 21:10, ora locale. Intorno al 21 giugno tramonta verso le 21:08, intorno al 21 luglio verso le 20:57 e intorno al 21 agosto verso le 20:16. A fine settembre è più vicino alle 19:15, e dopo il ritorno all'ora solare, a fine ottobre, arriva prima delle 17:30."
+    },
+    {
+      "q": "Dove si vede il tramonto più bello alle Cinque Terre?",
+      "a": "A terra, i punti più amati sono il porticciolo e la zona del castello a Riomaggiore, l'inizio del sentiero costiero sopra Vernazza, Punta Mesco e la statua di San Francesco a Monterosso. Poco lontano, la chiesa di San Pietro a Portovenere guarda il mare aperto verso ovest. Dalla barca si vede tutta la costa esposta a ovest in un colpo d'occhio, comprese le falesie della Palmaria."
+    },
+    {
+      "q": "Quanto dura un giro in barca al tramonto?",
+      "a": "Il tour privato al tramonto di Sea Runner dura circa 3,5 ore, indicativamente dalle 17:30 alle 21:00 a giugno e luglio, mentre negli altri mesi la partenza si fissa in base al tramonto. Segue la costa delle Cinque Terre (Portovenere, Riomaggiore, Manarola) o il Golfo dei Poeti (Portovenere, Palmaria, Lerici), con aperitivo italiano e vini locali a bordo."
+    },
+    {
+      "q": "Vale la pena fare un giro in barca al tramonto?",
+      "a": "Sì, se volete il tramonto senza belvedere affollati né una barca-festa condivisa. In un tour privato la barca porta solo il vostro gruppo, fino a 8 ospiti, ed è ideale per coppie, famiglie e ricorrenze. Se vi basta dare un'occhiata al cielo, un belvedere a Riomaggiore o a Portovenere è un'ottima alternativa."
+    },
+    {
+      "q": "Cosa succede se il giorno del tour al tramonto c'è brutto tempo?",
+      "a": "Il Capitano Marco segue con grande attenzione le previsioni e prende la decisione finale il giorno stesso. Se vento o mare rendono l'uscita poco sicura o poco piacevole, Sea Runner la sposta a un'altra data a vostra scelta o vi rimborsa per intero, senza penali. Nessuno può garantire i colori del cielo: la decisione riguarda la sicurezza e il comfort in mare."
+    }
+  ],
+  "relatedTours": [
+    "sunset",
+    "half-day-choice",
+    "custom"
+  ],
+  "relatedGuides": [
+    "portovenere-boat-tour",
+    "best-time-to-visit-cinque-terre",
+    "food-cinque-terre-la-spezia"
+  ]
+}
