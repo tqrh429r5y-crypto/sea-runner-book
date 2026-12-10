@@ -3317,7 +3317,7 @@ function BoatPage() {
 
 
 // ============ PAGINA PER I CROCIERISTI (route /shore-excursion, /it/shore-excursion, /fr/shore-excursion) ============
-// pagina breve per chi arriva a La Spezia in crociera (lavoro 6.13): incontro vicino al terminal (~7 minuti a piedi),
+// pagina breve per chi arriva a La Spezia in crociera (lavoro 6.13): incontro vicino al terminal (~5 minuti a piedi),
 // rientro al porto con largo anticipo, quali tour stanno nei tempi della nave. Testi in src/i18n (chiavi 'cruise.*').
 // Regole di scrittura del 18/11: niente prezzi, niente elenco del non incluso, "possibilità di scendere a terra".
 // ⚠️ è una pagina già pronta (prerender): se si cambia l'indirizzo aggiornare anche scripts/prerender.mjs,
