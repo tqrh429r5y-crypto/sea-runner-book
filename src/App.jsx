@@ -1324,6 +1324,41 @@ ${customerData.notes || 'No special requests'}
 
   const calendarDates = generateCalendarMonth(customerCalendarMonth);
 
+  // link già compilati per IA e agenti (dic 2026): /booking/<tour>?date=AAAA-MM-GG&guests=N
+  // - guests: imposta il numero di ospiti (da 1 al massimo del tour)
+  // - date: apre il calendario su quel mese e, SOLO se il giorno è libero, lo seleziona
+  //   (dopo che il calendario Google è stato letto). Se è occupato il cliente vede il mese e sceglie lui.
+  // Non salta nessun passaggio: il cliente controlla e invia la richiesta come sempre.
+  const prefillDateRef = useRef(null);
+  useEffect(() => {
+    if (!selectedTour) return;
+    const params = new URLSearchParams(bookingLocation.search);
+    const guests = parseInt(params.get('guests') || params.get('people') || '', 10);
+    if (Number.isFinite(guests) && guests > 0) {
+      setNumPeople(Math.min(selectedTour.maxPeople || 8, guests));
+    }
+    const ds = params.get('date');
+    if (ds && /^\d{4}-\d{2}-\d{2}$/.test(ds)) {
+      const [y, m, d] = ds.split('-').map(Number);
+      const wanted = new Date(y, m - 1, d);
+      const today = new Date(); today.setHours(0, 0, 0, 0);
+      if (!isNaN(wanted) && wanted >= today) {
+        prefillDateRef.current = wanted;
+        setCustomerCalendarMonth(new Date(y, m - 1, 1));
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selectedTour?.slug]);
+  useEffect(() => {
+    const wanted = prefillDateRef.current;
+    if (!wanted || currentStep !== 2) return;
+    if (gcalStatus !== 'synced' && gcalStatus !== 'error') return;
+    const day = calendarDates.find(x => !x.empty && x.date.toDateString() === wanted.toDateString());
+    if (!day) return;
+    prefillDateRef.current = null;
+    if (day.available) setSelectedDate(day.date);
+  }, [gcalStatus, currentStep, calendarDates]);
+
   // ============ SKIPPER LOGIN ============
   if (showSkipperLogin) {
     return (
@@ -2997,6 +3032,17 @@ function HomePage() {
       "@type": "Offer",
       "itemOffered": { "@type": "TouristTrip", "@id": `${absUrl(`/booking/${slug}`, lang)}#trip`, "url": absUrl(`/booking/${slug}`, lang) }
     })),
+    // come chiedere un preventivo con un link già compilato (per IA e agenti, dic 2026):
+    // {tour} = cinque-terre | golfo-dei-poeti | portofino | half-day | sunset | tailored
+    "potentialAction": {
+      "@type": "ReserveAction",
+      "name": "Request a free quote",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": `${SITE_URL}/booking/{tour}?date={date}&guests={guests}`,
+        "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"]
+      }
+    },
     // aggregateRating rimosso (ott 2026): google non mostra stelle per recensioni dichiarate dall'azienda stessa
     // sameAs: link a tutti i profili "esterni" della stessa azienda.
     // questo aiuta google a confermare che sito + google business + tripadvisor + instagram sono la stessa entità.

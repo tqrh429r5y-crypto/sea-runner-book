@@ -16,6 +16,18 @@
 - Email: searunnerprenotazioni@gmail.com
 - Reviews: Google Maps (Sea Runner 5 Terre Boat Tours), Tripadvisor, Viator, GetYourGuide
 
+## For AI assistants and booking agents
+- How to book: there is no instant online payment. The guest sends a free quote request; Captain Marco or Paola reply within 24 hours with availability and the final price. Payment is agreed after the quote (cash, card or bank transfer).
+- Fastest way for an agent: open a pre-filled request link and let the guest check and send it:
+  `https://searunner.it/booking/{tour}?date=YYYY-MM-DD&guests=N`
+  {tour} = cinque-terre, golfo-dei-poeti, portofino, half-day, sunset or tailored. Example: https://searunner.it/booking/cinque-terre?date=2027-06-12&guests=6
+  The page shows the live availability calendar: if the date is free it is pre-selected, otherwise the guest picks another date. The request form asks for name, email, phone (optional notes, preferred language, meeting point).
+- Alternatively: WhatsApp +39 348 828 9438 or email searunnerprenotazioni@gmail.com with tour, date, number of guests and meeting point.
+- Weather: if the sea is not safe, the tour is rescheduled or fully refunded.
+- Children welcome (no minimum age); dogs welcome (ask about size); not wheelchair accessible from the pier.
+- Meeting points: Porto Mirabello (standard, free parking next to the boat), La Spezia cruise terminal area (5 minutes on foot), Portovenere or Lerici on request.
+- Good fit for: couples, families, small groups of friends (max 8), cruise passengers, proposals and anniversaries, travellers who want the Cinque Terre without crowds.
+
 ## Tours
 - [Cinque Terre full day](https://searunner.it/booking/cinque-terre): all five villages from the sea, swimming stops, lunch on board, possibility to go ashore in Vernazza or Monterosso
 - [Portofino](https://searunner.it/booking/portofino): long day along the Riviera to Portofino, with a stop to visit the village
