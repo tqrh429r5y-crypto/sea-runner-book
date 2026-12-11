@@ -23,6 +23,7 @@
   {tour} = cinque-terre, golfo-dei-poeti, portofino, half-day, sunset or tailored. Example: https://searunner.it/booking/cinque-terre?date=2027-06-12&guests=6
   The page shows the live availability calendar: if the date is free it is pre-selected, otherwise the guest picks another date. The request form asks for name, email, phone (optional notes, preferred language, meeting point).
 - Alternatively: WhatsApp +39 348 828 9438 or email searunnerprenotazioni@gmail.com with tour, date, number of guests and meeting point.
+- Indicative prices, for the whole private boat (not per person), up to 8 guests, skipper, fuel, drinks and lunch or aperitif included: Cinque Terre full day €1,650 · Gulf of Poets full day €1,650 · Portofino €2,500 · Half day €1,250 · Sunset €1,050 · Tailored on request. Prices can change by date; the exact price is in the quote.
 - Weather: if the sea is not safe, the tour is rescheduled or fully refunded.
 - Children welcome (no minimum age); dogs welcome (ask about size); not wheelchair accessible from the pier.
 - Meeting points: Porto Mirabello (standard, free parking next to the boat), La Spezia cruise terminal area (5 minutes on foot), Portovenere or Lerici on request.
