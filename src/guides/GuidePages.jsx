@@ -4,7 +4,7 @@
 // i testi dell'interfaccia (In breve, FAQ, pulsanti...) in src/i18n/<lingua>.js, chiavi 'guides.*'.
 // Servono per Google / ricerche AI e portano il lettore al tour giusto.
 import React, { useEffect, useRef, useState } from 'react';
-import './guides.css';
+// (guides.css è caricato da App.jsx insieme al resto dello stile: così le guide aperte direttamente non appaiono per un attimo senza stile)
 import { Link, useParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Clock, ChevronDown, ChevronRight, Lightbulb, ArrowRight, Users, Calendar, Anchor, Star, Check } from 'lucide-react';

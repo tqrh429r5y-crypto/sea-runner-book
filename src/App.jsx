@@ -2,8 +2,31 @@ import React, { useState, useEffect, useRef } from 'react';
 import { BrowserRouter, Routes, Route, Link, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { HelmetProvider, Helmet } from 'react-helmet-async';
 import { createClient } from '@supabase/supabase-js';
-import { GuidesIndexPage, GuidePage } from './guides/GuidePages.jsx';
-import { GUIDE_BASE, guidePath, parseGuidePath, getGuide, guideInLang, hasGuides } from './guides/index.js';
+import { GUIDE_BASE, guidePath, parseGuidePath, getGuide, guideInLang, hasGuides } from './guides/catalog.js';
+import './guides/guides.css'; // stile delle guide: piccolo, sta con il resto dello stile del sito
+
+// ============ PAGINE DELLE GUIDE: SCARICATE SOLO QUANDO SERVONO ============
+// Le pagine delle guide (src/guides/GuidePages.jsx, con foto e testi) sono un file a parte:
+// il browser lo scarica solo quando si apre una guida, così home, barca e tour restano leggere.
+// Nel prerender (src/entry-server.jsx) vengono registrate subito con registerGuidePages.
+// Se si arriva direttamente su una guida, src/main.jsx le scarica prima di disegnare la pagina.
+let guidePagesModule = null;
+export function registerGuidePages(mod) { guidePagesModule = mod; }
+export function loadGuidePages() {
+  if (guidePagesModule) return Promise.resolve(guidePagesModule);
+  return import('./guides/GuidePages.jsx').then(mod => (guidePagesModule = mod));
+}
+function LazyGuidePage({ which }) {
+  const [mod, setMod] = useState(guidePagesModule);
+  useEffect(() => {
+    if (!mod) loadGuidePages().then(setMod).catch(() => {});
+  }, [mod]);
+  if (!mod) return <div className="min-h-screen bg-slate-950" aria-busy="true" />;
+  const Page = mod[which];
+  return <Page />;
+}
+const GuidesIndexPage = () => <LazyGuidePage which="GuidesIndexPage" />;
+const GuidePage = () => <LazyGuidePage which="GuidePage" />;
 import { useLang, LANGS, LANG_CODES, stripLang, localizePath, switchLangPath, translate } from './i18n/index.js';
 import { Calendar, Clock, Users, MapPin, Check, Wine, Utensils, Lock, LogOut, X, CheckCircle, XCircle, Globe, Sparkles, Info, Edit2, Save, Euro, Sunset, Sun, AlertCircle, Accessibility, RefreshCw, Menu, Anchor, Phone, Mail, Star, Droplets, Umbrella, ChevronLeft, ChevronRight, ChevronDown } from 'lucide-react';
 

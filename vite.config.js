@@ -21,11 +21,14 @@ const guideMeta = () => ({
   name: 'guide-meta',
   enforce: 'pre',
   load(id) {
-    if (!id.endsWith('.json?guide-meta')) return null
-    const file = id.slice(0, -'?guide-meta'.length)
+    // "?guide-key" = solo slug e traduzione (elenco leggero del sito normale, src/guides/catalog.js)
+    const q = id.endsWith('.json?guide-meta') ? '?guide-meta' : id.endsWith('.json?guide-key') ? '?guide-key' : null
+    if (!q) return null
+    const file = id.slice(0, -q.length)
     this.addWatchFile(file)
     const data = JSON.parse(readFileSync(file, 'utf8'))
-    return JSON.stringify(Object.fromEntries(GUIDE_META_FIELDS.map(k => [k, data[k]])))
+    const fields = q === '?guide-key' ? ['slug', 'translationOf'] : GUIDE_META_FIELDS
+    return JSON.stringify(Object.fromEntries(fields.map(k => [k, data[k]])))
   },
 })
 

@@ -5,7 +5,10 @@
 import React from 'react';
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
-import { AppRoutes } from './App.jsx';
+import { AppRoutes, registerGuidePages } from './App.jsx';
+import * as GuidePages from './guides/GuidePages.jsx';
+// nel prerender le pagine delle guide servono subito (nel browser invece si scaricano solo quando si apre una guida)
+registerGuidePages(GuidePages);
 
 export function render(url) {
   const helmetContext = {};
