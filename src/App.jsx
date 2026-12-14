@@ -1353,10 +1353,10 @@ ${customerData.notes || 'No special requests'}
     const wanted = prefillDateRef.current;
     if (!wanted || currentStep !== 2) return;
     if (gcalStatus !== 'synced' && gcalStatus !== 'error') return;
-    const day = calendarDates.find(x => !x.empty && x.date.toDateString() === wanted.toDateString());
-    if (!day) return;
+    // una sola prova, appena il calendario è pronto: se nel frattempo il cliente ha cambiato mese, non si sceglie niente
     prefillDateRef.current = null;
-    if (day.available) setSelectedDate(day.date);
+    const day = calendarDates.find(x => !x.empty && x.date.toDateString() === wanted.toDateString());
+    if (day && day.available && !selectedDate) setSelectedDate(day.date);
   }, [gcalStatus, currentStep, calendarDates]);
 
   // ============ SKIPPER LOGIN ============
