@@ -1342,7 +1342,9 @@ ${customerData.notes || 'No special requests'}
       const [y, m, d] = ds.split('-').map(Number);
       const wanted = new Date(y, m - 1, d);
       const today = new Date(); today.setHours(0, 0, 0, 0);
-      if (!isNaN(wanted) && wanted >= today) {
+      // data vera (niente 31 febbraio o mese 13) e non nel passato
+      const isRealDate = wanted.getFullYear() === y && wanted.getMonth() === m - 1 && wanted.getDate() === d;
+      if (isRealDate && wanted >= today) {
         prefillDateRef.current = wanted;
         setCustomerCalendarMonth(new Date(y, m - 1, 1));
       }
