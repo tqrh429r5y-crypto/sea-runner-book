@@ -294,7 +294,7 @@ const it = {
   "cruise.whatsapp": "Ciao! Arrivo a La Spezia in crociera e vorrei un tour privato in barca.",
   "footer.cruise": "CROCIERISTI",
 
-  'boat.seoTitle': "La barca — Jeanneau Cap Camarat 9.0 WA per tour privati",
+  'boat.seoTitle': "La barca con skipper — Jeanneau Cap Camarat 9.0 WA",
   'boat.seoDescription': "Sea Runner II, la nostra Jeanneau Cap Camarat 9.0 WA: bimini per l'ombra, bagno con doccia, pannelli solari. La barca dei nostri tour privati da La Spezia.",
   'boat.breadcrumb': 'La barca',
   'boat.kicker': 'LA BARCA',

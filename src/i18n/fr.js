@@ -292,7 +292,7 @@ const fr = {
   "cruise.whatsapp": "Bonjour ! J'arrive à La Spezia en croisière et je voudrais une excursion privée en bateau.",
   "footer.cruise": "CROISIÉRISTES",
 
-  'boat.seoTitle': "Notre bateau privé : Jeanneau Cap Camarat 9.0 WA",
+  'boat.seoTitle': "Notre bateau avec skipper : Jeanneau Cap Camarat 9.0 WA",
   'boat.seoDescription': "Sea Runner II, notre Jeanneau Cap Camarat 9.0 WA : bimini, toilettes avec douche, panneaux solaires. Le bateau de nos excursions privées depuis La Spezia.",
   'boat.breadcrumb': 'Le bateau',
   'boat.kicker': 'LE BATEAU',

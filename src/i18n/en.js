@@ -293,7 +293,7 @@ const en = {
   "cruise.whatsapp": "Hi! I'm arriving in La Spezia on a cruise ship and I'd like a private boat tour.",
   "footer.cruise": "CRUISE PASSENGERS",
 
-  'boat.seoTitle': "The Boat — Jeanneau Cap Camarat 9.0 WA for Private Tours",
+  'boat.seoTitle': "Our Boat with Skipper — Jeanneau Cap Camarat 9.0 WA",
   'boat.seoDescription': "Sea Runner II, our Jeanneau Cap Camarat 9.0 WA: bimini for shade, bathroom with shower, solar panels. The boat of our private tours from La Spezia.",
   'boat.breadcrumb': 'The Boat',
   'boat.kicker': 'THE BOAT',
