@@ -43,6 +43,14 @@ const en = {
   'schema.tripName': (name) => `${name} — Private Boat Tour`,
   'schema.touristType': 'Private boat tour',
   'schema.tours': 'Tours',
+  'about.seoTitle': "About Us — Captain Marco and Paola",
+  'about.seoDescription': "Meet Captain Marco and Paola, who run Sea Runner private boat tours from La Spezia since 2021, aboard their Jeanneau Cap Camarat 9.0 WA.",
+  'about.kicker': "ABOUT US",
+  'about.h1': "Marco and Paola",
+  'about.breadcrumb': "About us",
+  'about.footer': "ABOUT US",
+  'about.cta': "SEE OUR TOURS",
+  'about.paragraphs': ["We are Marco and Paola. Since June 2021 we have been taking small groups out from La Spezia to discover the Cinque Terre, Portovenere, the Golfo dei Poeti and Portofino from the sea.", "Marco is the captain: he has held his nautical licence for over 30 years and knows every cove of this coast. Paola looks after you on board, in English, Italian or French.", "Our boat is Sea Runner II, a Jeanneau Cap Camarat 9.0 WA built in 2021, with a bathroom, shower, bimini for shade and solar panels. We take one group at a time, up to 8 guests: never shared tours.", "We hold the authorisations to navigate and anchor in the Cinque Terre Marine Protected Area, and the boat carries all the required safety equipment, including AIS tracking.", "We depart from Porto Mirabello, in the centre of La Spezia, and we can meet you near the cruise terminal, in Portovenere or in Lerici."],
   'schema.offerNote': 'Price for the whole private boat (not per person), up to 8 guests, skipper and fuel included.',
 
   // --- prenotazione: passi ---

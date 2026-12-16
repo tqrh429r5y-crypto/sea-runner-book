@@ -16,7 +16,7 @@ const ssrDir = resolve(root, 'dist-ssr');
 
 // pagine da preparare: le stesse 30 della sitemap (10 per lingua) + le guide in ogni lingua che ne ha (sotto)
 const SLUGS = ['cinque-terre', 'golfo-dei-poeti', 'portofino', 'half-day', 'sunset', 'tailored'];
-const BASE = ['/', '/boat', '/shore-excursion', '/booking', ...SLUGS.map(s => `/booking/${s}`)];
+const BASE = ['/', '/boat', '/about', '/shore-excursion', '/booking', ...SLUGS.map(s => `/booking/${s}`)];
 const PREFIXES = ['', '/it', '/fr'];
 const template = readFileSync(resolve(dist, 'index.html'), 'utf8');
 const { render, GUIDE_ROUTES } = await import(pathToFileURL(resolve(ssrDir, 'entry-server.js')).href);

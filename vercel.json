@@ -22,6 +22,10 @@
       "destination": "/boat/index.html"
     },
     {
+      "source": "/about",
+      "destination": "/about/index.html"
+    },
+    {
       "source": "/shore-excursion",
       "destination": "/shore-excursion/index.html"
     },
@@ -62,6 +66,10 @@
       "destination": "/it/boat/index.html"
     },
     {
+      "source": "/it/about",
+      "destination": "/it/about/index.html"
+    },
+    {
       "source": "/it/shore-excursion",
       "destination": "/it/shore-excursion/index.html"
     },
@@ -100,6 +108,10 @@
     {
       "source": "/fr/boat",
       "destination": "/fr/boat/index.html"
+    },
+    {
+      "source": "/fr/about",
+      "destination": "/fr/about/index.html"
     },
     {
       "source": "/fr/shore-excursion",

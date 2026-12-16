@@ -44,6 +44,14 @@ const it = {
   'schema.tripName': (name) => `${name} — Tour privato in barca`,
   'schema.touristType': 'Tour privato in barca',
   'schema.tours': 'Tour',
+  'about.seoTitle': "Chi siamo — Il capitano Marco e Paola",
+  'about.seoDescription': "Il capitano Marco e Paola guidano i tour privati in barca di Sea Runner da La Spezia dal 2021, a bordo della loro Jeanneau Cap Camarat 9.0 WA.",
+  'about.kicker': "CHI SIAMO",
+  'about.h1': "Marco e Paola",
+  'about.breadcrumb': "Chi siamo",
+  'about.footer': "CHI SIAMO",
+  'about.cta': "SCOPRI I NOSTRI TOUR",
+  'about.paragraphs': ["Siamo Marco e Paola. Da giugno 2021 accompagniamo piccoli gruppi da La Spezia alla scoperta delle Cinque Terre, di Portovenere, del Golfo dei Poeti e di Portofino dal mare.", "Marco è il capitano: ha la patente nautica da oltre 30 anni e conosce ogni caletta di questa costa. Paola si prende cura di voi a bordo, in italiano, inglese o francese.", "La nostra barca è Sea Runner II, una Jeanneau Cap Camarat 9.0 WA del 2021, con bagno, doccia, bimini per l'ombra e pannelli solari. Portiamo un gruppo alla volta, fino a 8 ospiti: mai tour condivisi.", "Abbiamo le autorizzazioni per navigare e ancorare nell'Area marina protetta delle Cinque Terre e la barca ha tutte le dotazioni di sicurezza richieste, compreso il sistema AIS.", "Partiamo da Porto Mirabello, nel centro di La Spezia, e possiamo incontrarvi vicino al terminal crociere, a Portovenere o a Lerici."],
   'schema.offerNote': 'Prezzo per la barca intera (non a persona), fino a 8 ospiti, skipper e carburante inclusi.',
 
   // --- prenotazione: passi ---
