@@ -190,7 +190,7 @@ const it = {
   'faq.items': [
     {
       q: 'Cibo e bevande sono inclusi a bordo?',
-      a: `Sì. Ogni tour include open bar e un aperitivo con prodotti tipici. Nei tour di una giornata intera (Cinque Terre, Golfo dei Poeti, Portofino) è previsto anche un pranzo leggero servito a bordo. In caso di allergie o preferenze alimentari, basta avvisarci in anticipo: adatteremo il menu alle vostre esigenze.`
+      a: `Sì. Ogni tour include open bar e un aperitivo con prodotti tipici. Nei tour di una giornata intera (Cinque Terre, Golfo dei Poeti, Portofino) è previsto anche un pranzo servito a bordo. In caso di allergie o preferenze alimentari, basta avvisarci in anticipo: adatteremo il menu alle vostre esigenze.`
     },
     {
       q: 'Cosa succede se il tempo è brutto?',
@@ -253,7 +253,7 @@ const it = {
   'home.storyKicker': 'LA NOSTRA STORIA',
   'home.storyTitle': 'La Liguria vista dal mare',
   'home.storyText1': "Siamo Marco e Paola e vi accogliamo a bordo per un'esperienza interamente privata. Nessuna folla, nessun orario imposto: solo voi e le persone a cui tenete, alla scoperta della costa con i vostri tempi.",
-  'home.storyText2': "Calette nascoste, irraggiungibili per le barche più grandi. Snorkeling nell'area marina protetta, con chi la conosce da sempre. Un pranzo leggero servito a bordo, con prodotti tipici e vini liguri, davanti alle iconiche Cinque Terre. Ogni giornata è pensata su misura per voi.",
+  'home.storyText2': "Calette nascoste, irraggiungibili per le barche più grandi. Snorkeling nell'area marina protetta, con chi la conosce da sempre. Un pranzo servito a bordo, con prodotti tipici e vini liguri, davanti alle iconiche Cinque Terre. Ogni giornata è pensata su misura per voi.",
   'home.reviewsKicker': "LE PAROLE DEI NOSTRI OSPITI",
   'home.reviewsTitle': '5,0 su Google · oltre 100 recensioni',
   'home.reviewsText': "Non lo diciamo noi: leggi i racconti degli ospiti che, da tutto il mondo, hanno trascorso con noi una giornata in mare.",
@@ -432,7 +432,7 @@ const it = {
       h1: 'Tour privato in barca alle Cinque Terre (giornata intera)',
       seoName: 'alle Cinque Terre',
       shortDesc: "I cinque borghi visti dal mare, con soste per il bagno, snorkeling e pranzo servito a bordo.",
-      longDesc: "Una giornata intera dedicata alle Cinque Terre, patrimonio UNESCO, da scoprire dal mare: Riomaggiore, Manarola, Corniglia, Vernazza e Monterosso. Soste per il bagno nelle calette più suggestive, snorkeling nelle acque dell'area marina protetta e un pranzo leggero servito a bordo, con prodotti tipici liguri. A Vernazza e a Monterosso avrete il tempo di scendere a terra e passeggiare tra i vicoli.",
+      longDesc: "Una giornata intera dedicata alle Cinque Terre, patrimonio UNESCO, da scoprire dal mare: Riomaggiore, Manarola, Corniglia, Vernazza e Monterosso. Soste per il bagno nelle calette più suggestive, snorkeling nelle acque dell'area marina protetta e un pranzo servito a bordo, con prodotti tipici liguri. A Vernazza e a Monterosso avrete il tempo di scendere a terra e passeggiare tra i vicoli.",
       itinerary: [
         { place: "Punto d'incontro", note: "Dal punto da voi scelto" },
         { place: 'Portovenere', note: "Passaggio panoramico davanti al borgo" },
@@ -445,7 +445,7 @@ const it = {
         { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
       ],
       itineraryFootnote: 'Circa 7 ore • Orari flessibili',
-      includes: ['Pranzo leggero con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
+      includes: ['Pranzo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
     },
     'golfo-poeti': {
       name: 'Golfo dei Poeti',
@@ -454,7 +454,7 @@ const it = {
       h1: 'Tour privato in barca nel Golfo dei Poeti (giornata intera)',
       seoName: 'nel Golfo dei Poeti',
       shortDesc: "Portovenere, le isole, Lerici e Tellaro: il golfo che incantò Byron e Shelley.",
-      longDesc: "Il golfo che incantò Byron e Shelley, in una giornata tutta per voi. Dalla Portovenere medievale, patrimonio UNESCO, alle isole Palmaria, Tino e Tinetto, con soste per il bagno e lo snorkeling in acque limpidissime. Poi la traversata verso San Terenzo e Lerici, dominata dal suo castello, fino al piccolo borgo di Tellaro. Pranzo leggero servito a bordo.",
+      longDesc: "Il golfo che incantò Byron e Shelley, in una giornata tutta per voi. Dalla Portovenere medievale, patrimonio UNESCO, alle isole Palmaria, Tino e Tinetto, con soste per il bagno e lo snorkeling in acque limpidissime. Poi la traversata verso San Terenzo e Lerici, dominata dal suo castello, fino al piccolo borgo di Tellaro. Pranzo servito a bordo.",
       itinerary: [
         { place: "Punto d'incontro", note: "Dal punto da voi scelto" },
         { place: 'Portovenere', note: "Borgo UNESCO • Possibilità di scendere a terra" },
@@ -467,7 +467,7 @@ const it = {
         { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
       ],
       itineraryFootnote: 'Circa 7 ore • Orari flessibili',
-      includes: ['Pranzo leggero con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
+      includes: ['Pranzo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
     },
     'portofino': {
       name: 'Portofino',
@@ -487,7 +487,7 @@ const it = {
         { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
       ],
       itineraryFootnote: 'Circa 10 ore • Pranzo al ristorante non incluso',
-      includes: ['Pranzo leggero a bordo', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
+      includes: ['Pranzo a bordo', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
     },
     'half-day-choice': {
       name: 'Mezza giornata',

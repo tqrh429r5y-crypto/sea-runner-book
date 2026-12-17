@@ -16,6 +16,9 @@ export function loadGuidePages() {
   if (guidePagesModule) return Promise.resolve(guidePagesModule);
   return import('./guides/GuidePages.jsx').then(mod => (guidePagesModule = mod));
 }
+// inizio stagione per il calendario dei clienti (dic 2026, Luca): prima di questa data niente mesi né giorni prenotabili
+const CUSTOMER_SEASON_START = new Date(2027, 2, 1);
+
 function LazyGuidePage({ which }) {
   const [mod, setMod] = useState(guidePagesModule);
   useEffect(() => {
@@ -394,7 +397,7 @@ const initialTours = [
     cardImageSmall: '/cinque-terre-1000.webp', imageTitle: 'Full Day Tour Cinque Terre',
     itineraryAccent: '#d4a355',
     shortDesc: 'All five villages by sea. Swim, snorkel, Italian lunch on board.',
-    longDesc: 'Cruise the entire UNESCO coastline past Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso. Swim in hidden coves, snorkel the marine reserve, and enjoy a light Italian lunch on board in front of the iconic Cinque Terre.',
+    longDesc: 'Cruise the entire UNESCO coastline past Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso. Swim in hidden coves, snorkel the marine reserve, and enjoy an Italian lunch on board in front of the iconic Cinque Terre.',
     itinerary: [
       { place: 'Pickup point', note: "From the meeting point of your choice" },
       { place: 'Portovenere', note: "Scenic cruise past the village" },
@@ -407,7 +410,7 @@ const initialTours = [
       { place: 'Drop-off point', note: "We bring you back to where we started" }
     ],
     itineraryFootnote: 'Approx. 7 hours • Flexible schedule',
-    includes: ['Light Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
+    includes: ['Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
   },
   {
     id: 'golfo-poeti', slug: 'golfo-dei-poeti', name: 'Golfo dei poeti', subtitle: 'Full day Tour',
@@ -418,7 +421,7 @@ const initialTours = [
     cardImageSmall: '/golfo-poeti-1000.webp', imageTitle: 'Full Day Tour Golfo dei Poeti',
     itineraryAccent: '#d4a355',
     shortDesc: "Byron's gulf. Portovenere, Palmaria island, Lerici and hidden Tellaro.",
-    longDesc: 'Explore the gulf that enchanted Byron and Shelley. Medieval Portovenere, the wild islands of Palmaria and Tino, elegant Lerici and the hidden gem of Tellaro, with swim stops and a light lunch on board.',
+    longDesc: 'Explore the gulf that enchanted Byron and Shelley. Medieval Portovenere, the wild islands of Palmaria and Tino, elegant Lerici and the hidden gem of Tellaro, with swim stops and lunch on board.',
     itinerary: [
       { place: 'Pickup point', note: "From the meeting point of your choice" },
       { place: 'Portovenere', note: "UNESCO village • Option to go ashore" },
@@ -431,7 +434,7 @@ const initialTours = [
       { place: 'Drop-off point', note: "We bring you back to where we started" }
     ],
     itineraryFootnote: 'Approx. 7 hours • Flexible schedule',
-    includes: ['Light Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
+    includes: ['Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
   },
   {
     id: 'portofino', slug: 'portofino', name: 'Portofino', subtitle: 'San Fruttuoso & Cinque Terre',
@@ -453,7 +456,7 @@ const initialTours = [
       { place: 'Drop-off point', note: "We bring you back to where we started" }
     ],
     itineraryFootnote: 'Approx. 10 hours • Restaurant lunch not included',
-    includes: ['Light lunch on board', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
+    includes: ['Lunch on board', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
   },
   {
     id: 'half-day-choice', slug: 'half-day', name: 'Half day', subtitle: 'Cinque Terre or Golfo dei Poeti',
@@ -622,11 +625,14 @@ function BookingApp() {
   const [gcalLastSync, setGcalLastSync] = useState(null);
 
   // mese visualizzato nel calendario cliente (step 2)
-  const [customerCalendarMonth, setCustomerCalendarMonth] = useState(() => {
+  // dic 2026 (Luca): il calendario dei clienti parte da marzo 2027 (inizio stagione) e non si torna a dic/gen/feb.
+  // Dopo marzo 2027 il primo mese mostrato torna a essere il mese corrente.
+  const customerFirstMonth = () => {
     const d = new Date();
-    d.setDate(1);
-    return d;
-  });
+    d.setDate(1); d.setHours(0, 0, 0, 0);
+    return d < CUSTOMER_SEASON_START ? new Date(CUSTOMER_SEASON_START) : d;
+  };
+  const [customerCalendarMonth, setCustomerCalendarMonth] = useState(customerFirstMonth);
 
   // calendario skipper — date bloccate e moltiplicatori prezzo
   const [skipperCalendarMonth, setSkipperCalendarMonth] = useState(() => {
@@ -642,8 +648,10 @@ function BookingApp() {
   const changeCustomerMonth = (delta) => {
     const d = new Date(customerCalendarMonth);
     d.setMonth(d.getMonth() + delta);
+    if (d < customerFirstMonth()) return; // niente mesi prima dell'inizio stagione
     setCustomerCalendarMonth(d);
   };
+  const canGoPrevCustomerMonth = customerCalendarMonth > customerFirstMonth();
 
   // helpers calendario skipper
   const dateToKey = (date) => date.toISOString().split('T')[0];
@@ -1302,7 +1310,7 @@ ${customerData.notes || 'No special requests'}
 
     for (let d = 1; d <= lastDay.getDate(); d++) {
       const date = new Date(year, month, d);
-      const isPast = date < today;
+      const isPast = date < today || date < CUSTOMER_SEASON_START;
       const availInfo = selectedTour && !isPast ? isTourAvailableOnDate(selectedTour, date) : { available: !isPast };
       // pallino verde SOLO per sconti: prezzo effettivo < prezzo base del tour.
       // non segnaliamo i prezzi maggiorati (scelta editoriale: evitiamo ancoraggio negativo).
@@ -1344,7 +1352,7 @@ ${customerData.notes || 'No special requests'}
       const today = new Date(); today.setHours(0, 0, 0, 0);
       // data vera (niente 31 febbraio o mese 13) e non nel passato
       const isRealDate = wanted.getFullYear() === y && wanted.getMonth() === m - 1 && wanted.getDate() === d;
-      if (isRealDate && wanted >= today) {
+      if (isRealDate && wanted >= today && wanted >= CUSTOMER_SEASON_START) {
         prefillDateRef.current = wanted;
         setCustomerCalendarMonth(new Date(y, m - 1, 1));
       }
@@ -2067,7 +2075,7 @@ ${customerData.notes || 'No special requests'}
               <div className="flex items-center justify-between mb-4">
                 <p className="text-amber-400 text-[10px] tracking-[0.3em] flex items-center gap-2"><Calendar className="w-3 h-3" /> {t('step2.selectDate')}</p>
                 <div className="flex items-center gap-1">
-                  <button onClick={() => changeCustomerMonth(-1)} className="w-7 h-7 flex items-center justify-center bg-slate-800 hover:bg-slate-700 text-slate-300 transition text-sm">‹</button>
+                  <button onClick={() => changeCustomerMonth(-1)} disabled={!canGoPrevCustomerMonth} aria-disabled={!canGoPrevCustomerMonth} className={`w-7 h-7 flex items-center justify-center bg-slate-800 text-slate-300 transition text-sm ${canGoPrevCustomerMonth ? 'hover:bg-slate-700' : 'opacity-30 cursor-default'}`}>‹</button>
                   <button onClick={() => changeCustomerMonth(1)} className="w-7 h-7 flex items-center justify-center bg-slate-800 hover:bg-slate-700 text-slate-300 transition text-sm">›</button>
                 </div>
               </div>

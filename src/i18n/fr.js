@@ -188,7 +188,7 @@ const fr = {
   'faq.items': [
     {
       q: 'Les repas et les boissons sont-ils inclus à bord ?',
-      a: `Oui. Chaque excursion comprend un open bar et un apéritif avec des produits typiques. Pour les excursions à la journée (Cinque Terre, Golfe des Poètes, Portofino), un déjeuner léger est également servi à bord. En cas d'allergies ou de préférences alimentaires, il suffit de nous prévenir à l'avance : nous adapterons le menu à vos besoins.`
+      a: `Oui. Chaque excursion comprend un open bar et un apéritif avec des produits typiques. Pour les excursions à la journée (Cinque Terre, Golfe des Poètes, Portofino), un déjeuner est également servi à bord. En cas d'allergies ou de préférences alimentaires, il suffit de nous prévenir à l'avance : nous adapterons le menu à vos besoins.`
     },
     {
       q: 'Que se passe-t-il en cas de mauvais temps ?',
@@ -251,7 +251,7 @@ const fr = {
   'home.storyKicker': 'NOTRE HISTOIRE',
   'home.storyTitle': 'La Ligurie vue de la mer',
   'home.storyText1': "Nous sommes Marco et Paola, et nous vous accueillons à bord pour une expérience entièrement privée. Pas de foule, pas d'horaires imposés : juste vous et vos proches, à la découverte de la côte à votre rythme.",
-  'home.storyText2': "Des criques cachées, inaccessibles aux grands bateaux. Du snorkeling dans l'aire marine protégée, avec ceux qui la connaissent depuis toujours. Un déjeuner léger servi à bord, avec des produits typiques et des vins de Ligurie, face aux emblématiques Cinque Terre. Chaque journée est pensée sur mesure pour vous.",
+  'home.storyText2': "Des criques cachées, inaccessibles aux grands bateaux. Du snorkeling dans l'aire marine protégée, avec ceux qui la connaissent depuis toujours. Un déjeuner servi à bord, avec des produits typiques et des vins de Ligurie, face aux emblématiques Cinque Terre. Chaque journée est pensée sur mesure pour vous.",
   'home.reviewsKicker': 'NOS PASSAGERS EN PARLENT',
   'home.reviewsTitle': '5,0 sur Google · plus de 100 avis',
   'home.reviewsText': 'Ne nous croyez pas sur parole : lisez ce que des passagers du monde entier racontent de leur journée en mer avec nous.',
@@ -428,7 +428,7 @@ const fr = {
       h1: 'Excursion privée en bateau aux Cinque Terre (journée complète)',
       seoName: 'aux Cinque Terre',
       shortDesc: "Les cinq villages vus de la mer, avec arrêts baignade, snorkeling et déjeuner servi à bord.",
-      longDesc: "Une journée entière consacrée aux Cinque Terre, classées à l'UNESCO, à découvrir depuis la mer : Riomaggiore, Manarola, Corniglia, Vernazza et Monterosso. Baignade dans les plus belles criques, snorkeling dans les eaux de l'aire marine protégée et déjeuner léger servi à bord, avec des produits typiques de Ligurie. À Vernazza et à Monterosso, vous aurez le temps de descendre à terre et de flâner dans les ruelles.",
+      longDesc: "Une journée entière consacrée aux Cinque Terre, classées à l'UNESCO, à découvrir depuis la mer : Riomaggiore, Manarola, Corniglia, Vernazza et Monterosso. Baignade dans les plus belles criques, snorkeling dans les eaux de l'aire marine protégée et déjeuner servi à bord, avec des produits typiques de Ligurie. À Vernazza et à Monterosso, vous aurez le temps de descendre à terre et de flâner dans les ruelles.",
       itinerary: [
         { place: 'Point de rendez-vous', note: "Depuis le point de rendez-vous de votre choix" },
         { place: 'Portovenere', note: "Passage panoramique devant le village" },
@@ -441,7 +441,7 @@ const fr = {
         { place: 'Retour', note: "On vous ramène au point de départ" }
       ],
       itineraryFootnote: 'Environ 7 heures • Horaires flexibles',
-      includes: ['Déjeuner italien léger', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
+      includes: ['Déjeuner italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
     },
     'golfo-poeti': {
       name: 'Golfe des Poètes',
@@ -450,7 +450,7 @@ const fr = {
       h1: 'Excursion privée en bateau dans le Golfe des Poètes (journée complète)',
       seoName: 'dans le Golfe des Poètes',
       shortDesc: "Portovenere, les îles, Lerici et Tellaro : le golfe qui a charmé Byron et Shelley.",
-      longDesc: "Le golfe qui a charmé Byron et Shelley, le temps d'une journée rien qu'à vous. De Portovenere la médiévale, classée à l'UNESCO, aux îles Palmaria, Tino et Tinetto, avec arrêts baignade et snorkeling dans une eau limpide. Puis la traversée vers San Terenzo et Lerici, dominée par son château, jusqu'au petit village de Tellaro. Déjeuner léger servi à bord.",
+      longDesc: "Le golfe qui a charmé Byron et Shelley, le temps d'une journée rien qu'à vous. De Portovenere la médiévale, classée à l'UNESCO, aux îles Palmaria, Tino et Tinetto, avec arrêts baignade et snorkeling dans une eau limpide. Puis la traversée vers San Terenzo et Lerici, dominée par son château, jusqu'au petit village de Tellaro. Déjeuner servi à bord.",
       itinerary: [
         { place: 'Point de rendez-vous', note: "Depuis le point de rendez-vous de votre choix" },
         { place: 'Portovenere', note: "Village classé à l'UNESCO • Possibilité de descendre à terre" },
@@ -463,7 +463,7 @@ const fr = {
         { place: 'Retour', note: "On vous ramène au point de départ" }
       ],
       itineraryFootnote: 'Environ 7 heures • Horaires flexibles',
-      includes: ['Déjeuner italien léger', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
+      includes: ['Déjeuner italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
     },
     'portofino': {
       name: 'Portofino',
@@ -483,7 +483,7 @@ const fr = {
         { place: 'Retour', note: "On vous ramène au point de départ" }
       ],
       itineraryFootnote: 'Environ 10 heures • Déjeuner au restaurant non inclus',
-      includes: ['Déjeuner léger à bord', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
+      includes: ['Déjeuner à bord', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
     },
     'half-day-choice': {
       name: 'Demi-journée',

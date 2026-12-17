@@ -189,7 +189,7 @@ const en = {
   'faq.items': [
     {
       q: 'Are food and drinks included on board?',
-      a: `Yes. Every tour includes an open bar and a light Italian aperitivo. On full day tours (Cinque Terre, Golfo dei Poeti, Portofino) we also serve a light Italian lunch on board. If you have allergies or dietary preferences, just let us know in advance and we'll adapt everything for you.`
+      a: `Yes. Every tour includes an open bar and a light Italian aperitivo. On full day tours (Cinque Terre, Golfo dei Poeti, Portofino) we also serve an Italian lunch on board. If you have allergies or dietary preferences, just let us know in advance and we'll adapt everything for you.`
     },
     {
       q: 'What happens if the weather is bad?',
@@ -252,7 +252,7 @@ const en = {
   'home.storyKicker': 'OUR STORY',
   'home.storyTitle': 'Liguria, seen from the sea',
   'home.storyText1': 'Captain Marco and Paola welcome you aboard for a fully private experience. No crowds, no fixed schedules. Just you and those you love, with the coastline unfolding at your own pace.',
-  'home.storyText2': 'Swim in hidden coves the big boats never reach. Snorkel the marine reserve with a guide. Enjoy a light Italian lunch on board with local wine, right in front of the iconic Cinque Terre. Every day at sea is crafted around you.',
+  'home.storyText2': 'Swim in hidden coves the big boats never reach. Snorkel the marine reserve with a guide. Enjoy an Italian lunch on board with local wine, right in front of the iconic Cinque Terre. Every day at sea is crafted around you.',
   'home.reviewsKicker': 'LOVED BY OUR GUESTS',
   'home.reviewsTitle': '5.0 on Google · 100+ reviews',
   'home.reviewsText': "Don't take our word for it, read what guests from all over the world have to say about their day at sea with us.",
