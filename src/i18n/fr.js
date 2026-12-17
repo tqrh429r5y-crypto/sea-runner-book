@@ -251,7 +251,7 @@ const fr = {
   'home.storyKicker': 'NOTRE HISTOIRE',
   'home.storyTitle': 'La Ligurie vue de la mer',
   'home.storyText1': "Nous sommes Marco et Paola, et nous vous accueillons à bord pour une expérience entièrement privée. Pas de foule, pas d'horaires imposés : juste vous et vos proches, à la découverte de la côte à votre rythme.",
-  'home.storyText2': "Des criques cachées, inaccessibles aux grands bateaux. Du snorkeling dans l'aire marine protégée, avec ceux qui la connaissent depuis toujours. Un déjeuner léger servi à bord, avec des produits typiques et des vins de Ligurie, face aux villages colorés. Chaque journée est pensée sur mesure pour vous.",
+  'home.storyText2': "Des criques cachées, inaccessibles aux grands bateaux. Du snorkeling dans l'aire marine protégée, avec ceux qui la connaissent depuis toujours. Un déjeuner léger servi à bord, avec des produits typiques et des vins de Ligurie, face aux emblématiques Cinque Terre. Chaque journée est pensée sur mesure pour vous.",
   'home.reviewsKicker': 'NOS PASSAGERS EN PARLENT',
   'home.reviewsTitle': '5,0 sur Google · plus de 100 avis',
   'home.reviewsText': 'Ne nous croyez pas sur parole : lisez ce que des passagers du monde entier racontent de leur journée en mer avec nous.',

@@ -394,7 +394,7 @@ const initialTours = [
     cardImageSmall: '/cinque-terre-1000.webp', imageTitle: 'Full Day Tour Cinque Terre',
     itineraryAccent: '#d4a355',
     shortDesc: 'All five villages by sea. Swim, snorkel, Italian lunch on board.',
-    longDesc: 'Cruise the entire UNESCO coastline past Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso. Swim in hidden coves, snorkel the marine reserve, and enjoy a light Italian lunch on board as the colourful villages drift by.',
+    longDesc: 'Cruise the entire UNESCO coastline past Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso. Swim in hidden coves, snorkel the marine reserve, and enjoy a light Italian lunch on board in front of the iconic Cinque Terre.',
     itinerary: [
       { place: 'Pickup point', note: "From the meeting point of your choice" },
       { place: 'Portovenere', note: "Scenic cruise past the village" },

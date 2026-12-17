@@ -253,7 +253,7 @@ const it = {
   'home.storyKicker': 'LA NOSTRA STORIA',
   'home.storyTitle': 'La Liguria vista dal mare',
   'home.storyText1': "Siamo Marco e Paola e vi accogliamo a bordo per un'esperienza interamente privata. Nessuna folla, nessun orario imposto: solo voi e le persone a cui tenete, alla scoperta della costa con i vostri tempi.",
-  'home.storyText2': "Calette nascoste, irraggiungibili per le barche più grandi. Snorkeling nell'area marina protetta, con chi la conosce da sempre. Un pranzo leggero servito a bordo, con prodotti tipici e vini liguri, davanti ai borghi colorati. Ogni giornata è pensata su misura per voi.",
+  'home.storyText2': "Calette nascoste, irraggiungibili per le barche più grandi. Snorkeling nell'area marina protetta, con chi la conosce da sempre. Un pranzo leggero servito a bordo, con prodotti tipici e vini liguri, davanti alle iconiche Cinque Terre. Ogni giornata è pensata su misura per voi.",
   'home.reviewsKicker': "LE PAROLE DEI NOSTRI OSPITI",
   'home.reviewsTitle': '5,0 su Google · oltre 100 recensioni',
   'home.reviewsText': "Non lo diciamo noi: leggi i racconti degli ospiti che, da tutto il mondo, hanno trascorso con noi una giornata in mare.",

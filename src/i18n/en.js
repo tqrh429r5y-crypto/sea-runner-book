@@ -252,7 +252,7 @@ const en = {
   'home.storyKicker': 'OUR STORY',
   'home.storyTitle': 'Liguria, seen from the sea',
   'home.storyText1': 'Captain Marco and Paola welcome you aboard for a fully private experience. No crowds, no fixed schedules. Just you and those you love, with the coastline unfolding at your own pace.',
-  'home.storyText2': 'Swim in hidden coves the big boats never reach. Snorkel the marine reserve with a guide. Enjoy a light Italian lunch on board with local wine while the colourful villages drift by. Every day at sea is crafted around you.',
+  'home.storyText2': 'Swim in hidden coves the big boats never reach. Snorkel the marine reserve with a guide. Enjoy a light Italian lunch on board with local wine, right in front of the iconic Cinque Terre. Every day at sea is crafted around you.',
   'home.reviewsKicker': 'LOVED BY OUR GUESTS',
   'home.reviewsTitle': '5.0 on Google · 100+ reviews',
   'home.reviewsText': "Don't take our word for it, read what guests from all over the world have to say about their day at sea with us.",
