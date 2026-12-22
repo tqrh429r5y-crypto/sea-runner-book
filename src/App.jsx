@@ -133,11 +133,37 @@ const CORS_PROXIES = [
   (url) => `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(url)}`
 ];
 
-// converte una stringa UTC del formato "20260616T070000Z" in un oggetto Date
-function parseIcsDate(str) {
-  const m = str.match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z?$/);
+// tempo massimo di attesa per leggere il calendario da ogni indirizzo: senza limite,
+// una risposta che non arriva lasciava il calendario fermo su "stiamo verificando"
+const CALENDAR_TIMEOUT_MS = 10000;
+
+// giorno in Italia (anno, mese, giorno) di un istante
+function romeDay(date) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Europe/Rome', year: 'numeric', month: 'numeric', day: 'numeric'
+  }).formatToParts(date);
+  const get = (type) => +parts.find(x => x.type === type).value;
+  return [get('year'), get('month'), get('day')];
+}
+
+// istante corrispondente a un orario scritto in ora italiana (tiene conto dell'ora legale)
+function romeTimeToDate(y, m, d, hh, mm, ss) {
+  const asUtc = Date.UTC(y, m - 1, d, hh, mm, ss);
+  const shown = new Date(new Date(asUtc).toLocaleString('en-US', { timeZone: 'Europe/Rome' }) + ' UTC');
+  return new Date(asUtc - (shown.getTime() - asUtc));
+}
+
+// legge DTSTART / DTEND di un evento. Formati possibili:
+//   DTSTART:20260616T070000Z                       → orario UTC
+//   DTSTART;TZID=Europe/Rome:20260616T090000       → orario italiano
+//   DTSTART;VALUE=DATE:20260616                    → evento "tutto il giorno"
+function parseIcsDate(block, field) {
+  const m = block.match(new RegExp(`^${field}[^:\\r\\n]*:(\\d{4})(\\d{2})(\\d{2})(?:T(\\d{2})(\\d{2})(\\d{2})(Z?))?`, 'm'));
   if (!m) return null;
-  return new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]));
+  const [y, mo, d, hh, mm, ss] = m.slice(1, 7).map(Number);
+  if (m[4] === undefined) return { allDay: true, date: romeTimeToDate(y, mo, d, 0, 0, 0) };
+  if (m[7] === 'Z') return { allDay: false, date: new Date(Date.UTC(y, mo - 1, d, hh, mm, ss)) };
+  return { allDay: false, date: romeTimeToDate(y, mo, d, hh, mm, ss) };
 }
 
 // dato un evento (DTSTART, DTEND in UTC), determina il tipo di slot in ora italiana.
@@ -172,9 +198,13 @@ async function fetchGoogleCalendarEvents() {
   let lastError = null;
 
   for (const proxyFn of CORS_PROXIES) {
+    let timer;
     try {
       const proxyUrl = proxyFn(GOOGLE_CALENDAR_ICS_URL);
-      const response = await fetch(proxyUrl);
+      // AbortController e non AbortSignal.timeout: quest'ultimo manca sugli iPhone meno recenti
+      const controller = new AbortController();
+      timer = setTimeout(() => controller.abort(), CALENDAR_TIMEOUT_MS);
+      const response = await fetch(proxyUrl, { signal: controller.signal });
       if (!response.ok) {
         lastError = `proxy returned ${response.status}`;
         continue;
@@ -191,6 +221,8 @@ async function fetchGoogleCalendarEvents() {
     } catch (err) {
       lastError = err.message || String(err);
       continue;
+    } finally {
+      clearTimeout(timer);
     }
   }
 
@@ -203,13 +235,13 @@ async function fetchGoogleCalendarEvents() {
     const events = [];
     const blocks = icsText.split('BEGIN:VEVENT').slice(1);
     for (const block of blocks) {
-      const startMatch = block.match(/DTSTART[^:]*:([0-9TZ]+)/);
-      const endMatch = block.match(/DTEND[^:]*:([0-9TZ]+)/);
-      if (!startMatch || !endMatch) continue;
-
-     const startUtc = parseIcsDate(startMatch[1]);
-      const endUtc = parseIcsDate(endMatch[1]);
-      if (!startUtc || !endUtc) continue;
+      // eventi annullati o segnati come "disponibile" non occupano la barca
+      if (/^STATUS:CANCELLED/m.test(block) || /^TRANSP:TRANSPARENT/m.test(block)) continue;
+      const start = parseIcsDate(block, 'DTSTART');
+      const end = parseIcsDate(block, 'DTEND');
+      if (!start || !end) continue;
+      const startUtc = start.date;
+      const endUtc = end.date;
 
       // ignoriamo gli eventi molto brevi (< 2 ore): sono "check"/promemoria interni,
       // non prenotazioni reali. il tour piu' corto (sunset) dura 3,5 ore.
@@ -227,12 +259,15 @@ async function fetchGoogleCalendarEvents() {
         normalizedSlot = 'half-day-choice';
       }
 
-      events.push({
-        date: new Date(startUtc),
-        slotType: normalizedSlot,
-        part,
-        source: 'gcal'
-      });
+      // il giorno occupato è quello ITALIANO, qualunque sia il fuso di chi guarda il sito
+      // (prima, da California o Hawaii, una partenza del mattino finiva sul giorno prima).
+      const [y, m, d] = romeDay(startUtc);
+      // eventi "tutto il giorno" o di più giorni: occupano ogni giorno, dal primo all'ultimo
+      const [ly, lm, ld] = romeDay(new Date(endUtc.getTime() - 1));
+      const lastDay = start.allDay || eventDurationHours >= 24 ? new Date(ly, lm - 1, ld) : new Date(y, m - 1, d);
+      for (let day = new Date(y, m - 1, d); day <= lastDay; day = new Date(day.getFullYear(), day.getMonth(), day.getDate() + 1)) {
+        events.push({ date: day, slotType: normalizedSlot, part, source: 'gcal' });
+      }
     }
     return events;
   } catch (error) {
@@ -553,12 +588,6 @@ const addOns = [
 
 const defaultPickupPoints = ['Porto Mirabello (La Spezia)', 'Portovenere', 'Lerici'];
 
-const initialBookings = [
-  { id: 1, tourId: 'cinque-terre', tourName: 'Cinque Terre', customerName: 'Marco Rossi', email: 'marco@email.com', phone: '+39 333 1234567', date: new Date(Date.now() + 3*86400000), timeSlot: '10:00 – 17:00', slotType: 'full-day', people: 4, notes: 'Wedding anniversary', addOns: ['wine'], status: 'pending', basePrice: 1500, finalPrice: null, language: 'IT' },
-  { id: 2, tourId: 'sunset', tourName: 'Sunset Tour', customerName: 'Sarah Johnson', email: 'sarah.j@email.com', phone: '+44 7700 900123', date: new Date(Date.now() + 5*86400000), timeSlot: '17:30 – 21:00', slotType: 'sunset', people: 2, notes: 'Vegetarian aperitivo', addOns: [], status: 'pending', basePrice: 800, finalPrice: null, language: 'EN' },
-  { id: 3, tourId: 'golfo-poeti', tourName: 'Golfo dei poeti', customerName: 'Heinrich Mueller', email: 'h.mueller@email.de', phone: '+49 151 23456789', date: new Date(Date.now() + 7*86400000), timeSlot: '10:00 – 17:00', slotType: 'full-day', people: 6, notes: '', addOns: ['restaurant'], status: 'confirmed', basePrice: 1400, finalPrice: 1600, language: 'DE' }
-];
-
 // ============ BOOKING APP (route /booking) ============
 // l'intero flusso a 3 step + dashboard skipper + schermata conferma
 function BookingApp() {
@@ -612,7 +641,7 @@ function BookingApp() {
   const [password, setPassword] = useState('');
   const [loginError, setLoginError] = useState('');
   const [loginSubmitting, setLoginSubmitting] = useState(false); // disabilita il form durante la chiamata auth
-  const [bookings, setBookings] = useState(initialBookings);
+  const [bookings, setBookings] = useState([]); // vuoto per i clienti; le richieste vere le carica reloadBookings solo per lo staff
   const [skipperTab, setSkipperTab] = useState('calendar');
   const [editingPriceId, setEditingPriceId] = useState(null);
   const [tempPrice, setTempPrice] = useState('');
@@ -819,8 +848,17 @@ function BookingApp() {
 
   useEffect(() => { reloadTours(); }, []);
   useEffect(() => { reloadDateOverrides(); }, []);
-  useEffect(() => { syncGoogleCalendar(); }, []);
+  // sulla pagina di un tour ci pensa già la riga sotto (prima il calendario si scaricava due volte)
+  useEffect(() => { if (currentStep !== 2) syncGoogleCalendar(); }, []);
   useEffect(() => { if (currentStep === 2) syncGoogleCalendar(); }, [currentStep]);
+  // il tour aperto prende il prezzo aggiornato del database appena arriva: chi entrava direttamente
+  // dalla pagina di un tour continuava a vedere il prezzo scritto nel codice
+  useEffect(() => {
+    setSelectedTour(cur => {
+      const fresh = cur && tours.find(x => x.id === cur.id);
+      return fresh && fresh.basePrice !== cur.basePrice ? fresh : cur;
+    });
+  }, [tours]);
   // scroll in cima ogni volta che cambia lo step (l'animazione smooth parte dopo il render)
   useEffect(() => { window.scrollTo({ top: 0, behavior: 'smooth' }); }, [currentStep]);
 
@@ -1092,6 +1130,8 @@ function BookingApp() {
     }
     if (tour.slotType === 'half-day-choice') {
       if (hasConfirmedExtended || hasConfirmedFullDay) return { available: false };
+      // mattina, pomeriggio e sera già occupati: non resta nessun orario da scegliere
+      if (hasConfirmedHalfMorning && hasConfirmedHalfAfternoon && (hasConfirmedHalfEvening || hasConfirmedSunset)) return { available: false };
       if (anyExtended || anyFullDay) return { available: true, needsConfirmation: true, reason: pendingConflictReason };
       return { available: true, bookedParts: {
         morning: hasConfirmedHalfMorning,
@@ -1368,6 +1408,16 @@ ${customerData.notes || 'No special requests'}
     const day = calendarDates.find(x => !x.empty && x.date.toDateString() === wanted.toDateString());
     if (day && day.available && !selectedDate) setSelectedDate(day.date);
   }, [gcalStatus, currentStep, calendarDates]);
+
+  // la data o l'orario scelti prima possono non andare più bene (cambio di tour, altro giorno, calendario
+  // riletto): in quel caso si tolgono, così non parte una richiesta per un posto già occupato
+  useEffect(() => {
+    if (currentStep !== 2 || !selectedTour || !selectedDate) return;
+    if (gcalStatus !== 'synced' && gcalStatus !== 'error') return;
+    const info = isTourAvailableOnDate(selectedTour, selectedDate);
+    if (!info.available) setSelectedDate(null);
+    else if (halfDayChoiceTime && info.bookedParts?.[halfDayChoiceTime]) setHalfDayChoiceTime(null);
+  }, [currentStep, selectedTour, selectedDate, halfDayChoiceTime, gcalStatus, gcalEvents, dateOverrides]);
 
   // ============ SKIPPER LOGIN ============
   if (showSkipperLogin) {

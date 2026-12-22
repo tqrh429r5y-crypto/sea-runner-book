@@ -9,6 +9,9 @@
 const GOOGLE_CALENDAR_ICS_URL =
   'https://calendar.google.com/calendar/ical/searunnerprenotazioni%40gmail.com/public/basic.ics';
 
+// tempo massimo di attesa della risposta di Google
+const TIMEOUT_MS = 8000;
+
 export default async function handler(req, res) {
   // permettiamo al browser di leggere la risposta (header CORS)
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -21,7 +24,7 @@ export default async function handler(req, res) {
   }
 
   try {
-    const response = await fetch(GOOGLE_CALENDAR_ICS_URL);
+    const response = await fetch(GOOGLE_CALENDAR_ICS_URL, { signal: AbortSignal.timeout(TIMEOUT_MS) });
     if (!response.ok) {
       res.status(502).json({ error: `Google returned ${response.status}` });
       return;
