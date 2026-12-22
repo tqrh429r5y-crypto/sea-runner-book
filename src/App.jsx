@@ -3862,6 +3862,18 @@ function CruisePage() {
         </ul>
       </section>
 
+      {/* GUIDE UTILI per chi arriva in crociera */}
+      <section className="max-w-4xl mx-auto px-4 mb-12 sm:mb-16">
+        <p className="text-amber-400 text-xs tracking-[0.3em] mb-4">{t('cruise.guidesKicker')}</p>
+        <ul className="space-y-3">
+          {guideLinks(CRUISE_GUIDES, lang, t).map(g => (
+            <li key={g.to}>
+              <Link to={g.to} className="text-slate-300 hover:text-amber-400 underline underline-offset-4 decoration-slate-600 transition">{g.label}</Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       {/* CTA */}
       <section className="max-w-4xl mx-auto px-4 mb-16">
         <div className="text-center border-t border-slate-800 pt-12">
@@ -3878,6 +3890,18 @@ function CruisePage() {
   );
 }
 
+
+// ============ LINK ALLE GUIDE PIÙ UTILI ============
+// Google trova le guide soprattutto dai link delle pagine che conosce già (controllo del 22/12/2026: nessuna guida letta).
+// slug inglese → stessa guida nella lingua della pagina; una guida che manca in quella lingua non viene mostrata.
+const FOOTER_GUIDES = ['which-boat-tour-cinque-terre', 'portovenere-boat-tour', 'la-spezia-boat-tour', 'sunset-boat-tour-la-spezia', 'cinque-terre-day-trip-from-tuscany'];
+const CRUISE_GUIDES = ['la-spezia-cruise-port-cinque-terre', 'which-boat-tour-cinque-terre', 'cinque-terre-boat-or-train', 'cinque-terre-with-kids'];
+function guideLinks(slugs, lang, t) {
+  return slugs
+    .map(slug => ({ slug, guide: guideInLang(getGuide('en', slug), lang) }))
+    .filter(x => x.guide)
+    .map(x => ({ to: guidePath(lang, x.guide.slug), label: t(`guideLink.${x.slug}`) }));
+}
 
 // ============ FOOTER CONDIVISO ============
 // telefono e Instagram del footer, cliccabili (usato da entrambi i footer: prenotazione e resto del sito)
@@ -3902,6 +3926,14 @@ function FooterLinks() {
         <a href="mailto:searunnerprenotazioni@gmail.com" className={cls}>EMAIL</a>
         <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className={cls}>WHATSAPP</a>
         <a href="https://share.google/6jVbuTak13P75aq2Y" target="_blank" rel="noopener noreferrer" className={cls}>{t('footer.reviews')}</a>
+      </p>
+      <p>
+        {guideLinks(FOOTER_GUIDES, lang, t).map((g, i) => (
+          <React.Fragment key={g.to}>
+            {i > 0 && <span aria-hidden="true"> · </span>}
+            <Link to={g.to} className={cls}>{g.label.toUpperCase()}</Link>
+          </React.Fragment>
+        ))}
       </p>
     </nav>
   );
