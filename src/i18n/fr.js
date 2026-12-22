@@ -125,6 +125,35 @@ const fr = {
   'step3.requestsPlaceholderCustom': "Racontez-nous la journée dont vous rêvez...",
   'step3.requestsPlaceholder': "Occasion spéciale, préférences ou toute autre demande...",
 
+  // --- avvisi, punto d'incontro crociere, prezzo per barca intera (dic 2026) ---
+  'card.requestQuote': "DEMANDER UN DEVIS →",
+  'price.wholeBoat': "Pour le bateau entier, jusqu’à 8 personnes",
+  'step2.prevMonth': "Mois précédent",
+  'step2.nextMonth': "Mois suivant",
+  'step2.fewerGuests': "Moins de passagers",
+  'step2.moreGuests': "Plus de passagers",
+  'step2.cruiseTerminal': "Terminal de croisière (La Spezia)",
+  'step2.cruiseTerminal1': "Terminal de croisière",
+  'step2.cruiseTerminal2': "(La Spezia)",
+  'step2.cruiseNote': "Nous vous retrouvons à environ 5 minutes à pied du terminal et vous ramenons au port bien avant l’heure de retour à bord. À l’étape suivante, indiquez-nous votre navire et ses horaires.",
+  'step3.phonePlaceholder': "+33 6 12 34 56 78",
+  'step3.requestsPlaceholderCruise': "Nom du navire, heure d'arrivée et de retour à bord...",
+  'step3.sending': "ENVOI EN COURS…",
+  'recap.includes': "Inclus :",
+  'missing.title': "Vous y êtes presque, il manque :",
+  'missing.itinerary': "l'itinéraire",
+  'missing.date': "la date",
+  'missing.time': "un moment de la journée disponible à cette date",
+  'missing.meeting': "le point de rendez-vous",
+  'missing.name': "vos nom et prénom",
+  'missing.email': "une adresse e-mail valide",
+  'missing.phone': "un numéro de téléphone avec indicatif",
+  'missing.allergies': "les allergies ou intolérances",
+  'missing.mobility': "les besoins de mobilité",
+  'missing.notes': "quelques mots sur la journée que vous imaginez (demandes particulières)",
+  'missing.privacy': "la case de la Politique de confidentialité",
+  'missing.health': "votre accord pour les données de santé",
+
   // --- riepilogo della richiesta ---
   'recap.title': 'VOTRE DEMANDE',
   'recap.tour': 'Excursion',
@@ -243,7 +272,7 @@ const fr = {
   'home.schemaDescription': 'Excursions privées en bateau au départ de La Spezia le long de la Riviera italienne. Cinque Terre, Portofino, Portovenere et le Golfe des Poètes à bord de notre Cap Camarat 9.0 WA primé, avec le capitaine Marco et Paola : bateau entièrement privatisé, jamais partagé. Départs de Porto Mirabello.',
   'home.heroKicker': 'LA SPEZIA · RIVIERA ITALIENNE',
   'home.heroTitle': 'Excursions privées en bateau sur la',
-  'home.heroTitleScript': 'riviera italienne',
+  'home.heroTitleScript': 'Riviera italienne',
   'home.heroText': "Les Cinque Terre, Portofino et le Golfe des Poètes, à bord d'un bateau rien que pour vous, avec le capitaine Marco et Paola.",
   'home.ctaQuote': 'DEMANDER UN DEVIS',
   'home.ctaBoat': 'DÉCOUVRIR LE BATEAU',
@@ -281,7 +310,7 @@ const fr = {
   "cruise.specWalkLabel": "À PIED",
   "cruise.specWalkNote": "du terminal de croisière",
   "cruise.specGuestsValue": "Jusqu'à 8",
-  "cruise.specGuestsLabel": "INVITÉS",
+  "cruise.specGuestsLabel": "PASSAGERS",
   "cruise.specGuestsNote": "un seul groupe",
   "cruise.specBackValue": "En avance",
   "cruise.specBackLabel": "AU PORT",
@@ -428,7 +457,7 @@ const fr = {
       h1: 'Excursion privée en bateau aux Cinque Terre (journée complète)',
       seoName: 'aux Cinque Terre',
       shortDesc: "Les cinq villages vus de la mer, avec arrêts baignade, snorkeling et déjeuner servi à bord.",
-      longDesc: "Une journée entière consacrée aux Cinque Terre, classées à l'UNESCO, à découvrir depuis la mer : Riomaggiore, Manarola, Corniglia, Vernazza et Monterosso. Baignade dans les plus belles criques, snorkeling dans les eaux de l'aire marine protégée et déjeuner servi à bord, avec des produits typiques de Ligurie. À Vernazza et à Monterosso, vous aurez le temps de descendre à terre et de flâner dans les ruelles.",
+      longDesc: "Une journée entière consacrée aux Cinque Terre, classées à l'UNESCO, à découvrir depuis la mer : Riomaggiore, Manarola, Corniglia, Vernazza et Monterosso. Baignade dans les plus belles criques, snorkeling dans les eaux de l'aire marine protégée et déjeuner servi à bord, avec des produits typiques de Ligurie. À Vernazza et à Monterosso, vous pourrez descendre à terre et flâner dans les ruelles.",
       itinerary: [
         { place: 'Point de rendez-vous', note: "Depuis le point de rendez-vous de votre choix" },
         { place: 'Portovenere', note: "Passage panoramique devant le village" },
@@ -438,10 +467,10 @@ const fr = {
         { place: 'Corniglia', note: "Le seul village perché en haut de la falaise" },
         { place: 'Vernazza', note: "Pause déjeuner • Possibilité de descendre à terre" },
         { place: 'Monterosso', note: "Possibilité de descendre à terre • Dernière étape" },
-        { place: 'Retour', note: "On vous ramène au point de départ" }
+        { place: 'Retour', note: "Nous vous ramenons au point de départ" }
       ],
       itineraryFootnote: 'Environ 7 heures • Horaires flexibles',
-      includes: ['Déjeuner italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
+      includes: ['Déjeuner italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé gratuit', 'Serviettes et équipement de snorkeling']
     },
     'golfo-poeti': {
       name: 'Golfe des Poètes',
@@ -456,14 +485,14 @@ const fr = {
         { place: 'Portovenere', note: "Village classé à l'UNESCO • Possibilité de descendre à terre" },
         { place: 'Palmaria', note: "Baignade et snorkeling, avec la Grotte Bleue" },
         { place: 'Tino', note: "L'île du phare et de l'ancien monastère" },
-        { place: 'Tinetto', note: "On fait le tour du plus petit des trois îlots" },
+        { place: 'Tinetto', note: "Nous faisons le tour du plus petit des trois îlots" },
         { place: 'San Terenzo', note: "Le village de pêcheurs et son château" },
         { place: 'Lerici', note: "Pause déjeuner • Vue sur le château" },
         { place: 'Tellaro', note: "Le petit village au bord de la mer" },
-        { place: 'Retour', note: "On vous ramène au point de départ" }
+        { place: 'Retour', note: "Nous vous ramenons au point de départ" }
       ],
       itineraryFootnote: 'Environ 7 heures • Horaires flexibles',
-      includes: ['Déjeuner italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
+      includes: ['Déjeuner italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé gratuit', 'Serviettes et équipement de snorkeling']
     },
     'portofino': {
       name: 'Portofino',
@@ -472,18 +501,18 @@ const fr = {
       h1: 'Excursion privée en bateau à Portofino (journée complète)',
       seoName: 'à Portofino',
       shortDesc: "Portofino et l'abbaye de San Fruttuoso, avec les Cinque Terre sur la route du retour.",
-      longDesc: "Une journée le long de la Riviera du Levant, jusqu'à l'un des ports les plus célèbres au monde. Première escale à San Fruttuoso et son abbaye au bord de l'eau, puis Portofino, avec du temps libre pour une promenade et le déjeuner au restaurant. Baignade et snorkeling dans l'aire marine protégée et, au retour, la côte des Cinque Terre vue de la mer.",
+      longDesc: "Une journée le long de la Riviera du Levant, jusqu'à l'un des ports les plus célèbres au monde. Première escale à San Fruttuoso et son abbaye au bord de l'eau, puis Portofino, avec du temps libre pour une promenade. Le déjeuner est servi à bord. Baignade et snorkeling dans l'aire marine protégée et, au retour, la côte des Cinque Terre vue de la mer.",
       itinerary: [
         { place: 'Point de rendez-vous', note: "Depuis le point de rendez-vous de votre choix" },
-        { place: 'Côte ligure', note: "On longe la Riviera jusqu'à Portofino" },
+        { place: 'Côte ligure', note: "Nous longeons la Riviera jusqu'à Portofino" },
         { place: 'San Fruttuoso', note: "L'abbaye au fond de la baie : baignade et visite" },
         { place: 'Portofino', note: "Escale • Visite du village" },
         { place: 'Réserve marine', note: "Snorkeling dans une eau cristalline" },
         { place: 'Cinque Terre', note: "Les Cinque Terre vues de la mer, sur le chemin du retour" },
-        { place: 'Retour', note: "On vous ramène au point de départ" }
+        { place: 'Retour', note: "Nous vous ramenons au point de départ" }
       ],
-      itineraryFootnote: 'Environ 10 heures • Déjeuner au restaurant non inclus',
-      includes: ['Déjeuner à bord', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes et équipement']
+      itineraryFootnote: 'Environ 10 heures • Horaires flexibles',
+      includes: ['Déjeuner à bord', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé gratuit', 'Serviettes et équipement de snorkeling']
     },
     'half-day-choice': {
       name: 'Demi-journée',
@@ -502,7 +531,7 @@ const fr = {
             { place: 'Riomaggiore', note: "Le premier des cinq villages" },
             { place: 'Manarola', note: "Snorkeling dans une eau cristalline" },
             { place: 'Vernazza', note: "Possibilité de descendre à terre • Dernière étape" },
-            { place: 'Retour', note: "On vous ramène au point de départ" }
+            { place: 'Retour', note: "Nous vous ramenons au point de départ" }
           ]
         },
         golfo: {
@@ -513,7 +542,7 @@ const fr = {
             { place: 'Palmaria', note: "Baignade et snorkeling, avec la Grotte Bleue" },
             { place: 'Lerici', note: "Vue sur le château • Possibilité de descendre à terre" },
             { place: 'Tellaro', note: "Petit village au bord de la mer • Dernière étape" },
-            { place: 'Retour', note: "On vous ramène au point de départ" }
+            { place: 'Retour', note: "Nous vous ramenons au point de départ" }
           ]
         }
       },
@@ -523,7 +552,7 @@ const fr = {
         afternoon: { label: 'Après-midi' },
         evening: { label: 'Soir' }
       },
-      includes: ['Apéritif italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes']
+      includes: ['Apéritif italien', 'Open bar', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé gratuit', 'Serviettes et équipement de snorkeling']
     },
     'sunset': {
       name: 'Coucher de soleil',
@@ -541,7 +570,7 @@ const fr = {
             { place: 'Portovenere', note: "Le village dans la lumière du soir" },
             { place: 'Riomaggiore', note: "Le coucher de soleil vu de la mer" },
             { place: 'Manarola', note: "Apéritif • Dernière étape" },
-            { place: 'Retour', note: "On vous ramène au point de départ" }
+            { place: 'Retour', note: "Nous vous ramenons au point de départ" }
           ]
         },
         golfo: {
@@ -551,12 +580,12 @@ const fr = {
             { place: 'Portovenere', note: "Le village dans la lumière du soir" },
             { place: 'Palmaria', note: "Le soleil qui descend près de l'île" },
             { place: 'Lerici', note: "Apéritif avec vue sur le château" },
-            { place: 'Retour', note: "On vous ramène au point de départ" }
+            { place: 'Retour', note: "Nous vous ramenons au point de départ" }
           ]
         }
       },
       itineraryFootnote: 'Environ 3 h 30 • Horaires flexibles',
-      includes: ['Apéritif italien', 'Open bar avec vins locaux', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé', 'Serviettes']
+      includes: ['Apéritif italien', 'Open bar avec vins locaux', 'Hôtesse multilingue', 'Carburant et skipper', 'Parking privé gratuit', 'Serviettes et équipement de snorkeling']
     },
     'custom': {
       name: 'Sur mesure',

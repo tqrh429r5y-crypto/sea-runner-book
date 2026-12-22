@@ -127,6 +127,35 @@ const it = {
   'step3.requestsPlaceholderCustom': "Raccontaci la giornata che immagini...",
   'step3.requestsPlaceholder': "Occasioni speciali, preferenze o qualsiasi altra richiesta...",
 
+  // --- avvisi, punto d'incontro crociere, prezzo per barca intera (dic 2026) ---
+  'card.requestQuote': "CHIEDI UN PREVENTIVO →",
+  'price.wholeBoat': "Per la barca intera, fino a 8 ospiti",
+  'step2.prevMonth': "Mese precedente",
+  'step2.nextMonth': "Mese successivo",
+  'step2.fewerGuests': "Meno ospiti",
+  'step2.moreGuests': "Più ospiti",
+  'step2.cruiseTerminal': "Terminal crociere (La Spezia)",
+  'step2.cruiseTerminal1': "Terminal crociere",
+  'step2.cruiseTerminal2': "(La Spezia)",
+  'step2.cruiseNote': "Ci incontriamo a circa 5 minuti a piedi dal terminal e vi riportiamo al porto con largo anticipo. Nel prossimo passo scrivici il nome della nave e i suoi orari.",
+  'step3.phonePlaceholder': "+39 333 123 4567",
+  'step3.requestsPlaceholderCruise': "Nome della nave, orario di arrivo e di rientro a bordo...",
+  'step3.sending': "INVIO IN CORSO…",
+  'recap.includes': "Incluso:",
+  'missing.title': "Ci siamo quasi, manca solo:",
+  'missing.itinerary': "l'itinerario",
+  'missing.date': "la data",
+  'missing.time': "un momento della giornata libero in quella data",
+  'missing.meeting': "il punto d'incontro",
+  'missing.name': "nome e cognome",
+  'missing.email': "un indirizzo email valido",
+  'missing.phone': "un numero di telefono completo",
+  'missing.allergies': "quali allergie o intolleranze",
+  'missing.mobility': "le esigenze di mobilità",
+  'missing.notes': "due parole sulla giornata che immagini (richieste speciali)",
+  'missing.privacy': "la spunta sulla Privacy Policy",
+  'missing.health': "il consenso per i dati sulla salute",
+
   // --- riepilogo della richiesta ---
   'recap.title': 'LA TUA RICHIESTA',
   'recap.tour': 'Tour',
@@ -245,7 +274,7 @@ const it = {
   'home.schemaDescription': 'Tour privati in barca da La Spezia lungo la Riviera Ligure. Cinque Terre, Portofino, Portovenere e il Golfo dei Poeti a bordo della pluripremiata Cap Camarat 9.0 WA con il capitano Marco e Paola: barca completamente privata, mai condivisa. Partenze da Porto Mirabello.',
   'home.heroKicker': 'LA SPEZIA · RIVIERA LIGURE',
   'home.heroTitle': 'Tour privati in barca lungo la',
-  'home.heroTitleScript': 'riviera ligure',
+  'home.heroTitleScript': 'Riviera Ligure',
   'home.heroText': "Cinque Terre, Portofino e il Golfo dei Poeti, a bordo di una barca tutta per voi, con il capitano Marco e Paola.",
   'home.ctaQuote': 'RICHIEDI UN PREVENTIVO',
   'home.ctaBoat': 'SCOPRI LA BARCA',
@@ -432,7 +461,7 @@ const it = {
       h1: 'Tour privato in barca alle Cinque Terre (giornata intera)',
       seoName: 'alle Cinque Terre',
       shortDesc: "I cinque borghi visti dal mare, con soste per il bagno, snorkeling e pranzo servito a bordo.",
-      longDesc: "Una giornata intera dedicata alle Cinque Terre, patrimonio UNESCO, da scoprire dal mare: Riomaggiore, Manarola, Corniglia, Vernazza e Monterosso. Soste per il bagno nelle calette più suggestive, snorkeling nelle acque dell'area marina protetta e un pranzo servito a bordo, con prodotti tipici liguri. A Vernazza e a Monterosso avrete il tempo di scendere a terra e passeggiare tra i vicoli.",
+      longDesc: "Una giornata intera dedicata alle Cinque Terre, patrimonio UNESCO, da scoprire dal mare: Riomaggiore, Manarola, Corniglia, Vernazza e Monterosso. Soste per il bagno nelle calette più suggestive, snorkeling nelle acque dell'area marina protetta e un pranzo servito a bordo, con prodotti tipici liguri. A Vernazza e a Monterosso c'è la possibilità di scendere a terra e passeggiare tra i vicoli.",
       itinerary: [
         { place: "Punto d'incontro", note: "Dal punto da voi scelto" },
         { place: 'Portovenere', note: "Passaggio panoramico davanti al borgo" },
@@ -445,7 +474,7 @@ const it = {
         { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
       ],
       itineraryFootnote: 'Circa 7 ore • Orari flessibili',
-      includes: ['Pranzo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
+      includes: ['Pranzo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato gratuito', 'Teli mare e attrezzatura snorkeling']
     },
     'golfo-poeti': {
       name: 'Golfo dei Poeti',
@@ -467,7 +496,7 @@ const it = {
         { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
       ],
       itineraryFootnote: 'Circa 7 ore • Orari flessibili',
-      includes: ['Pranzo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
+      includes: ['Pranzo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato gratuito', 'Teli mare e attrezzatura snorkeling']
     },
     'portofino': {
       name: 'Portofino',
@@ -476,7 +505,7 @@ const it = {
       h1: 'Tour privato in barca a Portofino (giornata intera)',
       seoName: 'a Portofino',
       shortDesc: "Portofino e l'abbazia di San Fruttuoso, con le Cinque Terre sulla rotta del ritorno.",
-      longDesc: "Una giornata lungo la Riviera di Levante, fino a uno dei porti più celebri al mondo. Prima tappa a San Fruttuoso, con la sua abbazia affacciata sul mare; poi Portofino, con tempo libero per una passeggiata e il pranzo al ristorante. Bagno e snorkeling nell'area marina protetta e, al rientro, la costa delle Cinque Terre vista dal mare.",
+      longDesc: "Una giornata lungo la Riviera di Levante, fino a uno dei porti più celebri al mondo. Prima tappa a San Fruttuoso, con la sua abbazia affacciata sul mare; poi Portofino, con tempo libero per una passeggiata. Il pranzo è servito a bordo. Bagno e snorkeling nell'area marina protetta e, al rientro, la costa delle Cinque Terre vista dal mare.",
       itinerary: [
         { place: "Punto d'incontro", note: "Dal punto da voi scelto" },
         { place: 'Costa ligure', note: "Navighiamo lungo la riviera verso Portofino" },
@@ -486,8 +515,8 @@ const it = {
         { place: 'Cinque Terre', note: "Le Cinque Terre dal mare, sulla via del ritorno" },
         { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
       ],
-      itineraryFootnote: 'Circa 10 ore • Pranzo al ristorante non incluso',
-      includes: ['Pranzo a bordo', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare e attrezzatura']
+      itineraryFootnote: 'Circa 10 ore • Orari flessibili',
+      includes: ['Pranzo a bordo', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato gratuito', 'Teli mare e attrezzatura snorkeling']
     },
     'half-day-choice': {
       name: 'Mezza giornata',
@@ -527,7 +556,7 @@ const it = {
         afternoon: { label: 'Pomeriggio' },
         evening: { label: 'Sera' }
       },
-      includes: ['Aperitivo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare']
+      includes: ['Aperitivo con prodotti tipici', 'Open bar', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato gratuito', 'Teli mare e attrezzatura snorkeling']
     },
     'sunset': {
       name: 'Tour al tramonto',
@@ -560,7 +589,7 @@ const it = {
         }
       },
       itineraryFootnote: 'Circa 3 ore e mezza • Orari flessibili',
-      includes: ['Aperitivo con prodotti tipici', 'Open bar con vini del territorio', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato', 'Teli mare']
+      includes: ['Aperitivo con prodotti tipici', 'Open bar con vini del territorio', 'Hostess multilingue', 'Carburante e skipper', 'Parcheggio privato gratuito', 'Teli mare e attrezzatura snorkeling']
     },
     'custom': {
       name: 'Su misura',

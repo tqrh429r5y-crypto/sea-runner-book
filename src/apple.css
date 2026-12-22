@@ -400,3 +400,15 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
 @media (max-width: 339.98px) {
   .sr-nav .sr-lang { display: none; }
 }
+
+/* ---------- 11. Rifiniture (22/12): forme uguali ovunque ---------- */
+/* video, foto grandi, pianta della barca, avvisi: stessi angoli delle schede */
+.sr-media, .sr-note { border-radius: var(--sr-radius-lg); }
+/* pagina del tour: foto e testo in un'unica scheda (prima la foto era squadrata e staccata) */
+.sr-tour-sheet { border-radius: var(--sr-radius-lg); isolation: isolate; }
+.sr-tour-sheet > .bg-slate-900 { border-radius: 0; }
+/* piè di pagina: link spaziati invece dei puntini, che a capo restavano da soli */
+.sr-footer-row { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 14px; }
+/* campi da completare */
+[aria-invalid="true"]:not([type="checkbox"]) { border-color: #f87171 !important; }
+[aria-invalid="true"][type="checkbox"] { outline: 2px solid #f87171; outline-offset: 2px; }
