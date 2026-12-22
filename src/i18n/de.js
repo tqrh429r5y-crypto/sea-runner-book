@@ -37,7 +37,7 @@ const de = {
 
   // --- prenotazione: SEO e dati per Google ---
   'booking.seoTitle': 'Private Bootstouren ab La Spezia – Angebot anfragen',
-  'booking.seoDescription': 'Private Bootstour zu den Cinque Terre, nach Portofino oder im Golf der Dichter: kostenloses Angebot, Antwort innerhalb von 24 Stunden, keine Anzahlung.',
+  'booking.seoDescription': 'Private Bootstour zu den Cinque Terre, nach Portofino oder im Golf der Dichter: kostenloses Angebot, Antwort innerhalb von 24 Stunden, keine Zahlung bei der Anfrage.',
   'booking.seoTitleTour': (tour) => `Private Bootstour ${tour.seoName} ab La Spezia`,
   'booking.seoDescriptionTour': (tour) => `${tour.shortDesc} Kostenloses Angebot, Antwort innerhalb von 24 Stunden.`,
   'booking.h1': 'Private Bootstouren ab La Spezia',
@@ -139,7 +139,7 @@ const de = {
   'missing.meeting': 'der Treffpunkt',
   'missing.name': 'Vor- und Nachname',
   'missing.email': 'eine gültige E-Mail-Adresse',
-  'missing.phone': 'eine vollständige Telefonnummer',
+  'missing.phone': 'eine Telefonnummer mit Ländervorwahl',
   'missing.allergies': 'welche Allergien oder Unverträglichkeiten',
   'missing.mobility': 'die Angaben zur Mobilität',
   'missing.notes': 'ein paar Worte zu eurem Wunschtag (besondere Wünsche)',
@@ -211,7 +211,7 @@ const de = {
     },
     {
       q: 'Sind Essen und Getränke an Bord inklusive?',
-      a: `Ja. Bei jeder Tour sind die Getränke und ein Aperitif mit regionalen Spezialitäten inklusive. Bei den Ganztagestouren (Cinque Terre, Golf der Dichter, Portofino) servieren wir außerdem ein Mittagessen an Bord. Bei Allergien oder besonderen Wünschen sagt uns einfach vorher Bescheid: Wir passen das Menü an.`
+      a: `Ja. Bei jeder Tour sind eine Open Bar und ein kleiner italienischer Aperitif inklusive. Bei den Ganztagestouren (Cinque Terre, Golf der Dichter, Portofino) servieren wir außerdem ein Mittagessen an Bord. Bei Allergien oder besonderen Wünschen sagt uns einfach vorher Bescheid: Wir passen das Menü an.`
     },
     {
       q: 'Was passiert bei schlechtem Wetter?',
@@ -285,7 +285,7 @@ const de = {
   'home.viewAllTours': 'ALLE TOUREN ANSEHEN →',
   'home.boatImageAlt': 'Das private Boot Sea Runner am Leuchtturm der Insel Tino, Küste der Cinque Terre',
   'home.boatKicker': 'DAS BOOT',
-  'home.boatText': 'Ruhe vor Anker dank Solarmodulen, ruhige und stabile Fahrt dank automatischer Trimmklappen. Ausziehbares Bimini, WC an Bord und aller Komfort für einen ganzen Tag auf dem Meer.',
+  'home.boatText': 'Ruhe vor Anker dank Solarmodulen, ruhige und stabile Fahrt dank automatischer Trimmklappen. Ausziehbares Sonnendach (Bimini), WC an Bord und aller Komfort für einen ganzen Tag auf dem Meer.',
   'home.boatCta': 'DAS BOOT ENTDECKEN →',
   'home.contactKicker': 'KONTAKT',
   'home.contactTitle': 'Schreibt uns direkt',
@@ -428,7 +428,7 @@ const de = {
         { place: 'Rückfahrt', note: 'Wir bringen euch zum Ausgangspunkt zurück' }
       ],
       itineraryFootnote: 'Etwa 7 Stunden • Flexible Zeiten',
-      includes: ['Mittagessen mit regionalen Spezialitäten', 'Getränke an Bord', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
+      includes: ['Mittagessen mit regionalen Spezialitäten', 'Open Bar', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
     },
     'golfo-poeti': {
       name: 'Golf der Dichter',
@@ -450,7 +450,7 @@ const de = {
         { place: 'Rückfahrt', note: 'Wir bringen euch zum Ausgangspunkt zurück' }
       ],
       itineraryFootnote: 'Etwa 7 Stunden • Flexible Zeiten',
-      includes: ['Mittagessen mit regionalen Spezialitäten', 'Getränke an Bord', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
+      includes: ['Mittagessen mit regionalen Spezialitäten', 'Open Bar', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
     },
     'portofino': {
       name: 'Portofino',
@@ -470,7 +470,7 @@ const de = {
         { place: 'Rückfahrt', note: 'Wir bringen euch zum Ausgangspunkt zurück' }
       ],
       itineraryFootnote: 'Etwa 10 Stunden • Flexible Zeiten',
-      includes: ['Mittagessen an Bord', 'Getränke an Bord', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
+      includes: ['Mittagessen an Bord', 'Open Bar', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
     },
     'half-day-choice': {
       name: 'Halbtagestour',
@@ -510,7 +510,7 @@ const de = {
         afternoon: { label: 'Nachmittag' },
         evening: { label: 'Abend' }
       },
-      includes: ['Aperitif mit regionalen Spezialitäten', 'Getränke an Bord', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
+      includes: ['Aperitif mit regionalen Spezialitäten', 'Open Bar', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
     },
     'sunset': {
       name: 'Sonnenuntergangstour',
@@ -543,7 +543,7 @@ const de = {
         }
       },
       itineraryFootnote: 'Etwa 3,5 Stunden • Flexible Zeiten',
-      includes: ['Aperitif mit regionalen Spezialitäten', 'Getränke mit regionalen Weinen', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
+      includes: ['Aperitif mit regionalen Spezialitäten', 'Open Bar mit regionalen Weinen', 'Hostess (Englisch, Italienisch, Französisch)', 'Treibstoff und Skipper', 'Kostenloser Privatparkplatz', 'Handtücher und Schnorchelausrüstung']
     },
     'custom': {
       name: 'Nach Maß',
