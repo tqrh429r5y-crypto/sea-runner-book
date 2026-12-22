@@ -3032,7 +3032,7 @@ function YouTubeIcon({ className = 'w-7 h-7' }) {
 function SocialSection() {
   const { t } = useLang();
   const socials = [
-    { name: 'Instagram', handle: '@searunner_laspezia', url: 'https://www.instagram.com/searunner_laspezia/', Icon: InstagramIcon },
+    { name: 'Instagram', handle: '@searunner_boat_tours', url: 'https://www.instagram.com/searunner_boat_tours/', Icon: InstagramIcon },
     { name: 'TikTok', handle: '@searunner.5terre', url: 'https://www.tiktok.com/@searunner.5terre', Icon: TikTokIcon },
     // Facebook e YouTube aperti il 16/12/2026
     { name: 'Facebook', handle: 'Sea Runner 5 Terre Boat Tours', url: 'https://www.facebook.com/profile.php?id=61597887110603', Icon: FacebookIcon },
@@ -3195,7 +3195,7 @@ function HomePage() {
     // sameAs: link a tutti i profili "esterni" della stessa azienda.
     // questo aiuta google a confermare che sito + google business + tripadvisor + instagram sono la stessa entità.
 "sameAs": [
-      "https://www.instagram.com/searunner_laspezia/",
+      "https://www.instagram.com/searunner_boat_tours/",
       "https://www.tiktok.com/@searunner.5terre",
       "https://www.facebook.com/profile.php?id=61597887110603",
       "https://www.youtube.com/channel/UCDFkt2lI0gSUd2XJ6cPAJmQ",
@@ -3944,7 +3944,7 @@ function FooterContacts() {
     <p className="sr-footer-contacts text-slate-400 text-xs tracking-[0.3em]">
       <a href="tel:+393488289438" className="hover:text-amber-400 transition">+39 348 828 9438</a>
       {' • '}
-      <a href="https://www.instagram.com/searunner_laspezia/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition">@SEARUNNER_LASPEZIA</a>
+      <a href="https://www.instagram.com/searunner_boat_tours/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition">@SEARUNNER_BOAT_TOURS</a>
     </p>
   );
 }
