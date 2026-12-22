@@ -410,7 +410,7 @@ const initialTours = [
       { place: 'Drop-off point', note: "We bring you back to where we started" }
     ],
     itineraryFootnote: 'Approx. 7 hours • Flexible schedule',
-    includes: ['Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
+    includes: ['Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Free private parking', 'Towels & snorkeling gear']
   },
   {
     id: 'golfo-poeti', slug: 'golfo-dei-poeti', name: 'Golfo dei poeti', subtitle: 'Full day Tour',
@@ -434,7 +434,7 @@ const initialTours = [
       { place: 'Drop-off point', note: "We bring you back to where we started" }
     ],
     itineraryFootnote: 'Approx. 7 hours • Flexible schedule',
-    includes: ['Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
+    includes: ['Italian lunch', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Free private parking', 'Towels & snorkeling gear']
   },
   {
     id: 'portofino', slug: 'portofino', name: 'Portofino', subtitle: 'San Fruttuoso & Cinque Terre',
@@ -455,8 +455,8 @@ const initialTours = [
       { place: 'Cinque Terre', note: "The Cinque Terre from the sea, on the way back" },
       { place: 'Drop-off point', note: "We bring you back to where we started" }
     ],
-    itineraryFootnote: 'Approx. 10 hours • Restaurant lunch not included',
-    includes: ['Lunch on board', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels & equipment']
+    itineraryFootnote: 'Approx. 10 hours • Flexible schedule',
+    includes: ['Lunch on board', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Free private parking', 'Towels & snorkeling gear']
   },
   {
     id: 'half-day-choice', slug: 'half-day', name: 'Half day', subtitle: 'Cinque Terre or Golfo dei Poeti',
@@ -496,7 +496,7 @@ const initialTours = [
       { id: 'afternoon', label: 'Afternoon', time: '14:00 – 18:00', icon: 'sun' },
       { id: 'evening', label: 'Evening', time: '17:00 – 21:00', icon: 'sunset' }
     ],
-    includes: ['Italian aperitivo', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels']
+    includes: ['Italian aperitivo', 'Open bar', 'Multilingual hostess', 'Fuel & skipper', 'Free private parking', 'Towels & snorkeling gear']
   },
   {
     id: 'sunset', slug: 'sunset', name: 'Sunset Tour', subtitle: 'Golden hour aperitivo',
@@ -507,7 +507,7 @@ const initialTours = [
     cardImageSmall: '/sunset-1000.webp', imageTitle: 'Sunset Tour',
     itineraryAccent: '#fdba74',
     shortDesc: 'Aperitivo at sea while the coast turns amber and rose.',
-    longDesc: 'The most romantic way to end the day. Sail the Golfo dei Poeti as the sun melts behind Palmaria, sip a Ligurian aperitivo with local wines, and let the colours do the rest.',
+    longDesc: 'The most romantic way to end the day. Choose the Cinque Terre or the Golfo dei Poeti, sip a Ligurian aperitivo with local wines as the sun goes down over the sea, and let the colors do the rest.',
     // sunset ora ha 2 varianti come l'half-day
     itineraryOptions: [
       { id: 'cinque', name: 'Cinque Terre at sunset', desc: 'Portovenere → Riomaggiore → Manarola',
@@ -530,7 +530,7 @@ const initialTours = [
       }
     ],
     itineraryFootnote: 'Approx. 3.5 hours • Flexible schedule',
-    includes: ['Italian aperitivo', 'Open bar with local wines', 'Multilingual hostess', 'Fuel & skipper', 'Private parking', 'Towels']
+    includes: ['Italian aperitivo', 'Open bar with local wines', 'Multilingual hostess', 'Fuel & skipper', 'Free private parking', 'Towels & snorkeling gear']
   },
   {
     id: 'custom', slug: 'tailored', name: 'Tailored', subtitle: 'Your day, your way',
@@ -551,13 +551,36 @@ const addOns = [
   { id: 'cooking', name: 'Ligurian Cooking Class', desc: 'Traditional Italian cuisine with local chef', icon: Sparkles }
 ];
 
-const defaultPickupPoints = ['Porto Mirabello (La Spezia)', 'Portovenere', 'Lerici'];
+// valori in inglese: sono quelli che finiscono nell'email e nel database (a schermo si traduce il terminal crociere)
+const CRUISE_PICKUP = 'La Spezia cruise terminal';
+const defaultPickupPoints = ['Porto Mirabello (La Spezia)', CRUISE_PICKUP, 'Portovenere', 'Lerici'];
+
+// prezzo scritto come si usa nella lingua della pagina: €1,650 · 1.650 € · 1 650 €
+const formatPrice = (n, locale) => new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' }).format(n);
 
 const initialBookings = [
   { id: 1, tourId: 'cinque-terre', tourName: 'Cinque Terre', customerName: 'Marco Rossi', email: 'marco@email.com', phone: '+39 333 1234567', date: new Date(Date.now() + 3*86400000), timeSlot: '10:00 – 17:00', slotType: 'full-day', people: 4, notes: 'Wedding anniversary', addOns: ['wine'], status: 'pending', basePrice: 1500, finalPrice: null, language: 'IT' },
   { id: 2, tourId: 'sunset', tourName: 'Sunset Tour', customerName: 'Sarah Johnson', email: 'sarah.j@email.com', phone: '+44 7700 900123', date: new Date(Date.now() + 5*86400000), timeSlot: '17:30 – 21:00', slotType: 'sunset', people: 2, notes: 'Vegetarian aperitivo', addOns: [], status: 'pending', basePrice: 800, finalPrice: null, language: 'EN' },
   { id: 3, tourId: 'golfo-poeti', tourName: 'Golfo dei poeti', customerName: 'Heinrich Mueller', email: 'h.mueller@email.de', phone: '+49 151 23456789', date: new Date(Date.now() + 7*86400000), timeSlot: '10:00 – 17:00', slotType: 'full-day', people: 6, notes: '', addOns: ['restaurant'], status: 'confirmed', basePrice: 1400, finalPrice: 1600, language: 'DE' }
 ];
+
+// ============ AVVISI DEL MODULO ============
+// riga rossa sotto un campo da completare
+function FieldError({ id, text }) {
+  if (!text) return null;
+  return <p id={id} className="mt-2 text-xs text-red-300 first-letter:uppercase">{text}</p>;
+}
+// riquadro sopra il pulsante: elenca tutto quello che manca, ogni voce porta al suo punto
+function MissingList({ title, items }) {
+  return (
+    <div className="sr-note mb-4 p-4 bg-red-950/30 border border-red-400/50" role="alert">
+      <p className="text-sm text-red-200 font-semibold mb-1">{title}</p>
+      <ul className="text-sm text-slate-200 leading-relaxed list-disc pl-5">
+        {items.map(x => <li key={x.id}>{x.text}</li>)}
+      </ul>
+    </div>
+  );
+}
 
 // ============ BOOKING APP (route /booking) ============
 // l'intero flusso a 3 step + dashboard skipper + schermata conferma
@@ -603,6 +626,12 @@ function BookingApp() {
   const [submitted, setSubmitted] = useState(false);
   // diagnostica invio email — visibile on-page se qualcosa va storto
   const [submitError, setSubmitError] = useState(null);
+  // invio in corso: blocca il doppio clic (nel 2026 una richiesta su sette arrivava doppia)
+  const [sending, setSending] = useState(false);
+  const sendingRef = useRef(false);
+  // dopo un clic su "Continua" o "Invia" con qualcosa che manca, si mostra cosa manca
+  const [showMissing2, setShowMissing2] = useState(false);
+  const [showMissing3, setShowMissing3] = useState(false);
   const [showSkipperLogin, setShowSkipperLogin] = useState(false);
   // skipperUser: null = non loggato; oggetto utente = loggato.
   // al mount controlliamo se c'è una sessione salvata e la ripristiniamo.
@@ -654,7 +683,9 @@ function BookingApp() {
   const canGoPrevCustomerMonth = customerCalendarMonth > customerFirstMonth();
 
   // helpers calendario skipper
-  const dateToKey = (date) => date.toISOString().split('T')[0];
+  // giorno come lo vede chi clicca (NON toISOString: in Italia la mezzanotte locale è ancora il giorno prima in UTC,
+  // quindi date chiuse, prezzi speciali e richieste finivano sul giorno sbagliato)
+  const dateToKey = (date) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
 
   // prezzo effettivo per un tour su una data:
   // se per quella data c'è un prezzo custom impostato dallo skipper, usa quello;
@@ -1132,9 +1163,64 @@ function BookingApp() {
     if (selectedTour.isCustom) return t('tour.toAgree');
     return '';
   };
-  const displayMeetingPoint = () => meetingPoint === 'Other' ? `${t('step2.other')}: ${customMeetingPoint}` : meetingPoint;
+  const displayMeetingPoint = () => meetingPoint === 'Other' ? `${t('step2.other')}: ${customMeetingPoint}`
+    : meetingPoint === CRUISE_PICKUP ? t('step2.cruiseTerminal') : meetingPoint;
 
+  // mezza giornata: la fascia oraria è già occupata nel giorno scelto?
+  const isPartBooked = (partId) => {
+    if (!selectedDate) return false;
+    const booked = getBookedSlotsOnDate(selectedDate);
+    if (partId === 'evening') return booked.some(b => b.slotType === 'sunset' || (b.slotType === 'half-day-choice' && b.part === 'evening'));
+    return booked.some(b => (b.slotType === 'half-day' || b.slotType === 'half-day-choice') && b.part === partId);
+  };
+
+  // cosa manca per andare avanti, nell'ordine della pagina: { id dell'elemento, testo }
+  const missingStep2 = () => {
+    if (!selectedTour) return [];
+    const m = [];
+    if (selectedTour.itineraryOptions?.length > 0 && !halfDayChoiceItinerary) m.push({ id: 'sr-itinerary', text: t('missing.itinerary') });
+    if (!selectedDate) m.push({ id: 'sr-date', text: t('missing.date') });
+    if (selectedTour.slotType === 'half-day-choice' && (!halfDayChoiceTime || isPartBooked(halfDayChoiceTime))) m.push({ id: 'sr-time', text: t('missing.time') });
+    if (meetingPoint === 'Other' && !customMeetingPoint.trim()) m.push({ id: 'sr-meeting-other', text: t('missing.meeting') });
+    return m;
+  };
+  const missingStep3 = () => {
+    const m = [];
+    if (customerData.name.trim().length < 2) m.push({ id: 'sr-name', text: t('missing.name') });
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customerData.email.trim())) m.push({ id: 'sr-email', text: t('missing.email') });
+    if (customerData.phone.replace(/\D/g, '').length < 8) m.push({ id: 'sr-phone', text: t('missing.phone') });
+    if (customerData.hasAllergies && !customerData.allergiesDetails.trim()) m.push({ id: 'sr-allergies', text: t('missing.allergies') });
+    if (customerData.reducedMobility && !customerData.mobilityDetails.trim()) m.push({ id: 'sr-mobility', text: t('missing.mobility') });
+    if (selectedTour?.isCustom && !customerData.notes.trim()) m.push({ id: 'sr-notes', text: t('missing.notes') });
+    if (!privacyConsent) m.push({ id: 'sr-privacy', text: t('missing.privacy') });
+    if ((customerData.hasAllergies || customerData.reducedMobility) && !healthConsent) m.push({ id: 'sr-health', text: t('missing.health') });
+    return m;
+  };
+  // porta il cliente al primo punto da completare
+  const goToMissing = (list) => {
+    const el = document.getElementById(list[0].id);
+    if (!el) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+    el.focus?.({ preventScroll: true });
+  };
+  // tour nuovo: niente avvisi del tour precedente
+  useEffect(() => { setShowMissing2(false); setShowMissing3(false); }, [selectedTour?.slug]);
+  const missing2 = showMissing2 ? missingStep2() : [];
+  const missing3 = showMissing3 ? missingStep3() : [];
+  const fieldError = (id) => missing3.find(x => x.id === id)?.text;
+
+  // un solo invio alla volta: finché il primo non è finito, gli altri clic non fanno niente
   const handleSubmit = async () => {
+    if (sendingRef.current) return;
+    const missing = missingStep3();
+    if (missing.length > 0) { setShowMissing3(true); goToMissing(missing); return; }
+    sendingRef.current = true;
+    setSending(true);
+    try { await sendRequest(); } finally { sendingRef.current = false; setSending(false); }
+  };
+
+  const sendRequest = async () => {
     setSubmitError(null); // reset diagnostica precedente
     const addOnsText = selectedAddOns.length > 0 ? selectedAddOns.map(id => addOns.find(a => a.id === id)?.name).join(', ') : 'None';
     const allergiesText = customerData.hasAllergies ? (customerData.allergiesDetails || 'Yes (details to discuss)') : 'None';
@@ -1157,9 +1243,9 @@ ${getFinalTimeSlot()} (${selectedTour.duration})
 ${numPeople} ${numPeople === 1 ? 'guest' : 'guests'}
 
 CUSTOMER
-${customerData.name}
-Phone: ${customerData.phone}
-Email: ${customerData.email}
+${customerData.name.trim()}
+Phone: ${customerData.phone.trim()}
+Email: ${customerData.email.trim()}
 Language: ${customerData.language}
 
 TOUR
@@ -1190,7 +1276,7 @@ ${customerData.notes || 'No special requests'}
             access_key: WEB3FORMS_KEY,
             subject: `New Booking: ${selectedTour.name} - ${customerData.name}`,
             from_name: `Sea Runner - ${customerData.name}`,
-            email: customerData.email,
+            email: customerData.email.trim(),
             message: emailBody
           })
         });
@@ -1217,6 +1303,7 @@ ${customerData.notes || 'No special requests'}
       // salva diagnostica on-page invece di alert bloccante
       setSubmitError({
         message: emailErrorDetail,
+        emailBody, // per il pulsante EMAIL già compilato: la richiesta non si perde
         rawResponse,
         timestamp: new Date().toLocaleString('it-IT')
       });
@@ -1239,13 +1326,14 @@ ${customerData.notes || 'No special requests'}
     // quindi non blocchiamo il submit se il db fallisce: logghiamo soltanto.
     try {
       const { error: dbError } = await supabase.from('bookings').insert({
-        tour_id: selectedTour.id,
+        // 'custom' (su misura) non esiste nella tabella tours: con quell'id il salvataggio falliva sempre
+        tour_id: selectedTour.isCustom ? null : selectedTour.id,
         tour_name: selectedTour.name,
         customer_name: customerData.name,
-        email: customerData.email,
-        phone: customerData.phone,
+        email: customerData.email.trim(),
+        phone: customerData.phone.trim(),
         language: customerData.language,
-        date: selectedDate.toISOString().split('T')[0],
+        date: dateToKey(selectedDate),
         time_slot: getFinalTimeSlot(),
         slot_type: selectedTour.slotType,
         people: numPeople,
@@ -1284,6 +1372,7 @@ ${customerData.notes || 'No special requests'}
     setSubmitted(false); setCurrentStep(1); setSelectedTour(null); setSelectedDate(null);
     setHalfDayChoiceItinerary(null); setHalfDayChoiceTime(null);
     setSelectedAddOns([]); setNumPeople(2); setMeetingPoint('Porto Mirabello (La Spezia)'); setCustomMeetingPoint('');
+    setShowMissing2(false); setShowMissing3(false);
     setCustomerData({ name: '', email: '', phone: '', notes: '', language: formLang, hasAllergies: false, allergiesDetails: '', reducedMobility: false, mobilityDetails: '' });
   };
 
@@ -1345,6 +1434,8 @@ ${customerData.notes || 'No special requests'}
     if (Number.isFinite(guests) && guests > 0) {
       setNumPeople(Math.min(selectedTour.maxPeople || 8, guests));
     }
+    // dalla pagina per i crocieristi: punto d'incontro già sul terminal
+    if (bookingLocation.state?.meet === 'cruise') setMeetingPoint(CRUISE_PICKUP);
     const ds = params.get('date');
     if (ds && /^\d{4}-\d{2}-\d{2}$/.test(ds)) {
       const [y, m, d] = ds.split('-').map(Number);
@@ -1964,7 +2055,7 @@ ${customerData.notes || 'No special requests'}
                       <span className="text-[10px] text-slate-500 tracking-widest">{t('card.privateFlexible')}</span>
                     )}
                     <div className="border border-amber-400 text-amber-400 px-3 sm:px-4 py-2 text-[10px] sm:text-xs tracking-widest group-hover:bg-amber-400 group-hover:text-slate-950 transition whitespace-nowrap">
-                      {t('card.checkPrice')}
+                      {t(tour.isCustom ? 'card.requestQuote' : 'card.checkPrice')}
                     </div>
                   </div>
                 </div>
@@ -1988,16 +2079,16 @@ ${customerData.notes || 'No special requests'}
           <Link to={p('/booking')} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="inline-block text-amber-400 hover:text-amber-300 text-xs tracking-widest mb-6">{t('step2.changeTour')}</Link>
 
           {/* box rassicurazione: il cliente sta solo richiedendo un preventivo, niente obblighi */}
-          <div className="mb-6 p-4 bg-amber-400/5 border border-amber-400/20 flex items-start gap-3">
+          <div className="sr-note mb-6 p-4 bg-amber-400/5 border border-amber-400/20 flex items-start gap-3">
             <Info className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
               <span className="text-amber-400">{t('step2.noticeStrong')}</span>{t('step2.noticeText')}
             </p>
           </div>
 
-          <div className="mb-8">
+          <div className="sr-tour-sheet mb-8 border border-slate-800 overflow-hidden">
             <TourCardImage tour={lt} large />
-            <div className="bg-slate-900 border border-slate-800 border-t-0 p-8">
+            <div className="bg-slate-900 p-5 sm:p-8">
               <p className="text-slate-300 leading-relaxed max-w-3xl mb-6">{lt.longDesc}</p>
               <div className="flex flex-wrap gap-4 text-sm text-slate-300 pt-4 border-t border-slate-800">
                 <span className="flex items-center gap-1"><Clock className="w-4 h-4 text-amber-400" /> {lt.duration}{selectedTour.fixedTime && t('step2.flexibleTime', selectedTour.fixedTime)}</span>
@@ -2006,12 +2097,9 @@ ${customerData.notes || 'No special requests'}
 
               {/* TIMELINE ITINERARIO */}
               {(() => {
-                // se il tour ha varianti (half-day-choice, sunset), mostro quella selezionata se presente
-                let activeItinerary = lt.itinerary;
-                if (lt.itineraryOptions && halfDayChoiceItinerary) {
-                  const opt = lt.itineraryOptions.find(o => o.id === halfDayChoiceItinerary);
-                  if (opt?.itinerary) activeItinerary = opt.itinerary;
-                }
+                // i tour con varianti (half-day-choice, sunset) mostrano le tappe sotto la scelta dell'itinerario:
+                // qui sopra il cliente non le vedrebbe comparire e la pagina farebbe un salto
+                const activeItinerary = lt.itinerary;
                 if (!activeItinerary) return null;
                 return (
                   <>
@@ -2055,28 +2143,38 @@ ${customerData.notes || 'No special requests'}
 
           {/* ITINERARY CHOICE — half-day-choice e sunset hanno entrambi itineraryOptions */}
           {selectedTour.itineraryOptions && selectedTour.itineraryOptions.length > 0 && (
-            <div className="bg-slate-900 border border-slate-800 p-6 mb-6">
+            <div id="sr-itinerary" className={`bg-slate-900 border p-6 mb-6 ${missing2.some(x => x.id === 'sr-itinerary') ? 'border-red-400' : 'border-slate-800'}`}>
               <p className="text-amber-400 text-[10px] tracking-[0.3em] mb-4 flex items-center gap-2"><MapPin className="w-3 h-3" /> {t('step2.chooseItinerary')}</p>
               <div className="grid md:grid-cols-2 gap-3">
                 {lt.itineraryOptions.map(opt => (
-                  <button key={opt.id} onClick={() => setHalfDayChoiceItinerary(opt.id)}
+                  <button key={opt.id} type="button" onClick={() => setHalfDayChoiceItinerary(opt.id)} aria-pressed={halfDayChoiceItinerary === opt.id}
                     className={`text-left p-4 border transition ${halfDayChoiceItinerary === opt.id ? 'border-amber-400 bg-amber-400/5' : 'border-slate-700 hover:border-slate-600'}`}>
                     <p className={`text-base mb-1 ${halfDayChoiceItinerary === opt.id ? 'text-white' : 'text-slate-300'}`}>{opt.name}</p>
                     <p className="text-xs text-slate-500">{opt.desc}</p>
                   </button>
                 ))}
               </div>
+              {(() => {
+                const stops = lt.itineraryOptions.find(o => o.id === halfDayChoiceItinerary)?.itinerary;
+                if (!stops) return null;
+                return (
+                  <div className="mt-6">
+                    <ItineraryTimeline itinerary={stops} accentColor={selectedTour.itineraryAccent || '#d4a355'} footnote={lt.itineraryFootnote} />
+                    <p className="mt-4 text-center text-xs text-slate-400 italic leading-relaxed">{t('step2.itineraryNote')}</p>
+                  </div>
+                );
+              })()}
             </div>
           )}
 
           {/* DATE + TIME + GUESTS */}
           <div className="grid md:grid-cols-2 gap-6 mb-6">
-            <div className="bg-slate-900 border border-slate-800 p-4 sm:p-6">
+            <div id="sr-date" className={`bg-slate-900 border p-4 sm:p-6 ${missing2.some(x => x.id === 'sr-date') ? 'border-red-400' : 'border-slate-800'}`}>
               <div className="flex items-center justify-between mb-4">
                 <p className="text-amber-400 text-[10px] tracking-[0.3em] flex items-center gap-2"><Calendar className="w-3 h-3" /> {t('step2.selectDate')}</p>
                 <div className="flex items-center gap-1">
-                  <button onClick={() => changeCustomerMonth(-1)} disabled={!canGoPrevCustomerMonth} aria-disabled={!canGoPrevCustomerMonth} className={`w-7 h-7 flex items-center justify-center bg-slate-800 text-slate-300 transition text-sm ${canGoPrevCustomerMonth ? 'hover:bg-slate-700' : 'opacity-30 cursor-default'}`}>‹</button>
-                  <button onClick={() => changeCustomerMonth(1)} className="w-7 h-7 flex items-center justify-center bg-slate-800 hover:bg-slate-700 text-slate-300 transition text-sm">›</button>
+                  <button type="button" aria-label={t('step2.prevMonth')} onClick={() => changeCustomerMonth(-1)} disabled={!canGoPrevCustomerMonth} aria-disabled={!canGoPrevCustomerMonth} className={`w-7 h-7 flex items-center justify-center bg-slate-800 text-slate-300 transition text-sm ${canGoPrevCustomerMonth ? 'hover:bg-slate-700' : 'opacity-30 cursor-default'}`}>‹</button>
+                  <button type="button" aria-label={t('step2.nextMonth')} onClick={() => changeCustomerMonth(1)} className="w-7 h-7 flex items-center justify-center bg-slate-800 hover:bg-slate-700 text-slate-300 transition text-sm">›</button>
                 </div>
               </div>
               <p className="text-center text-white text-base mb-3">
@@ -2139,22 +2237,26 @@ ${customerData.notes || 'No special requests'}
                 const isDiscount = eff < base;
                 const isSurcharge = eff > base;
                 return (
-                  <div className="mt-3 p-3 bg-slate-800/50 border border-slate-700 flex items-center justify-between gap-3">
+                  <div className="mt-3 p-3 bg-slate-800/50 border border-slate-700" aria-live="polite">
+                  <div className="flex items-center justify-between gap-3">
                     <div className="text-[11px] text-slate-400 tracking-wider">
                       {selectedDate.toLocaleDateString(locale, { weekday: 'short', day: 'numeric', month: 'short' }).toUpperCase()}
                     </div>
                     <div className="flex items-center gap-2 text-right">
                       {isDiscount && (
-                        <span className="text-[10px] text-slate-500 line-through">€{base.toLocaleString()}</span>
+                        <span className="text-[10px] text-slate-500 line-through">{formatPrice(base, locale)}</span>
                       )}
-                      <span className={`text-sm font-semibold ${isDiscount ? 'text-emerald-400' : isSurcharge ? 'text-white' : 'text-white'}`}>
+                      <span className={`text-lg font-semibold ${isDiscount ? 'text-emerald-400' : isSurcharge ? 'text-white' : 'text-white'}`}>
                         {/* ≈ = prezzo indicativo, confermato poi dallo skipper */}
-                        ≈ €{eff.toLocaleString()}
+                        ≈ {formatPrice(eff, locale)}
                       </span>
                       {note && isDiscount && (
                         <span className="text-[10px] text-emerald-400/80 italic">· {note}</span>
                       )}
                     </div>
+                  </div>
+                  {/* chi legge un prezzo pensa "a persona": qui si dice subito che è la barca intera */}
+                  <p className="mt-1 text-xs text-slate-300 text-right">{t('price.wholeBoat')}</p>
                   </div>
                 );
               })()}
@@ -2188,34 +2290,16 @@ ${customerData.notes || 'No special requests'}
 
             <div className="space-y-6">
               {selectedTour.slotType === 'half-day-choice' ? (
-                <div className="bg-slate-900 border border-slate-800 p-6">
+                <div id="sr-time" className={`bg-slate-900 border p-6 ${missing2.some(x => x.id === 'sr-time') ? 'border-red-400' : 'border-slate-800'}`}>
                   <p className="text-amber-400 text-[10px] tracking-[0.3em] mb-4 flex items-center gap-2"><Clock className="w-3 h-3" /> {t('step2.timeOfDay')}</p>
                   <div className="space-y-2">
                     {lt.timeOfDay.map(td => {
-                      // calcolo robusto: guardo direttamente cosa è prenotato nella selectedDate,
-                      // senza dipendere dall'oggetto calendarDates (che può essere di un mese diverso)
-                      let partBooked = false;
-                      if (selectedDate) {
-                        const bookedOnThatDate = getBookedSlotsOnDate(selectedDate);
-                        if (td.id === 'morning') {
-                          partBooked = bookedOnThatDate.some(b => 
-                            (b.slotType === 'half-day' || b.slotType === 'half-day-choice') && b.part === 'morning'
-                          );
-                        } else if (td.id === 'afternoon') {
-                          partBooked = bookedOnThatDate.some(b => 
-                            (b.slotType === 'half-day' || b.slotType === 'half-day-choice') && b.part === 'afternoon'
-                          );
-                        } else if (td.id === 'evening') {
-                          partBooked = bookedOnThatDate.some(b => 
-                            b.slotType === 'sunset' || (b.slotType === 'half-day-choice' && b.part === 'evening')
-                          );
-                        }
-                      }
+                      const partBooked = isPartBooked(td.id);
                       const Icon = td.icon === 'sunset' ? Sunset : Sun;
                       return (
                         <button key={td.id} onClick={() => !partBooked && setHalfDayChoiceTime(td.id)} disabled={partBooked}
                           className={`w-full text-left px-4 py-3 text-sm transition flex items-center justify-between ${
-                            halfDayChoiceTime === td.id ? 'bg-amber-400 text-slate-950'
+                            halfDayChoiceTime === td.id && !partBooked ? 'bg-amber-400 text-slate-950'
                             : partBooked ? 'bg-slate-900 text-slate-600 cursor-not-allowed line-through' 
                             : 'bg-slate-800 text-slate-300 hover:bg-slate-700'
                           }`}>
@@ -2236,69 +2320,64 @@ ${customerData.notes || 'No special requests'}
               <div className="bg-slate-900 border border-slate-800 p-6">
                 <p className="text-amber-400 text-[10px] tracking-[0.3em] mb-4 flex items-center gap-2"><Users className="w-3 h-3" /> {t('step2.guests')}</p>
                 <div className="flex items-center gap-4">
-                  <button onClick={() => setNumPeople(Math.max(1, numPeople - 1))} className="w-12 h-12 border border-slate-700 text-white text-xl hover:border-amber-400 hover:text-amber-400 transition">−</button>
+                  <button onClick={() => setNumPeople(Math.max(1, numPeople - 1))} aria-label={t('step2.fewerGuests')} className="w-12 h-12 border border-slate-700 text-white text-xl hover:border-amber-400 hover:text-amber-400 transition">−</button>
                   <div className="flex-1 text-center">
                     <div className="text-4xl text-white">{numPeople}</div>
                     <div className="text-[10px] text-slate-500 tracking-wider">{t('step2.max')} {selectedTour.maxPeople}</div>
                   </div>
-                  <button onClick={() => setNumPeople(Math.min(selectedTour.maxPeople, numPeople + 1))} className="w-12 h-12 border border-slate-700 text-white text-xl hover:border-amber-400 hover:text-amber-400 transition">+</button>
+                  <button onClick={() => setNumPeople(Math.min(selectedTour.maxPeople, numPeople + 1))} aria-label={t('step2.moreGuests')} className="w-12 h-12 border border-slate-700 text-white text-xl hover:border-amber-400 hover:text-amber-400 transition">+</button>
                 </div>
               </div>
-            </div>
-          </div>
 
-          {/* MEETING POINT con "Other" */}
-          <div className="bg-slate-900 border border-slate-800 p-6 mb-6">
-            <p className="text-amber-400 text-[10px] tracking-[0.3em] mb-4 flex items-center gap-2"><MapPin className="w-3 h-3" /> {t('step2.meetingPoint')}</p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
-              {[...defaultPickupPoints, 'Other'].map(point => {
-                // Porto Mirabello va spezzato su 2 righe con "(La Spezia)" intero sotto
-                const isMirabello = point === 'Porto Mirabello (La Spezia)';
-                return (
-                  <button key={point} onClick={() => setMeetingPoint(point)}
-                    className={`px-3 py-2 text-sm transition leading-tight ${meetingPoint === point ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-slate-300 hover:bg-slate-700'}`}>
-                    {isMirabello ? (
-                      <>Porto Mirabello<br/><span className="text-xs opacity-80">(La Spezia)</span></>
-                    ) : (point === 'Other' ? t('step2.other') : point)}
-                  </button>
-                );
-              })}
-            </div>
-            {meetingPoint === 'Other' && (
-              <div className="mt-3">
-                <input type="text" value={customMeetingPoint} onChange={(e) => setCustomMeetingPoint(e.target.value)}
-                  className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none text-sm"
-                  placeholder={t('step2.otherPlaceholder')} />
-                <p className="text-[10px] text-slate-500 tracking-wider mt-2">{t('step2.feasibility')}</p>
+              {/* MEETING POINT con "Other" */}
+              <div className="bg-slate-900 border border-slate-800 p-6">
+                <p className="text-amber-400 text-[10px] tracking-[0.3em] mb-4 flex items-center gap-2"><MapPin className="w-3 h-3" /> {t('step2.meetingPoint')}</p>
+                <div className="grid grid-cols-2 gap-2">
+                  {[...defaultPickupPoints, 'Other'].map(point => {
+                    // Porto Mirabello va spezzato su 2 righe con "(La Spezia)" intero sotto
+                    const isMirabello = point === 'Porto Mirabello (La Spezia)';
+                    return (
+                      <button key={point} type="button" onClick={() => setMeetingPoint(point)} aria-pressed={meetingPoint === point}
+                        className={`px-3 py-2 text-sm transition leading-tight ${point === 'Other' ? 'col-span-2' : ''} ${meetingPoint === point ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-slate-300 hover:bg-slate-700'}`}>
+                        {isMirabello ? (
+                          <>Porto Mirabello<br/><span className="text-xs opacity-80">(La Spezia)</span></>
+                        ) : point === CRUISE_PICKUP ? (
+                          <>{t('step2.cruiseTerminal1')}<br/><span className="text-xs opacity-80">{t('step2.cruiseTerminal2')}</span></>
+                        ) : (point === 'Other' ? t('step2.other') : point)}
+                      </button>
+                    );
+                  })}
+                </div>
+                {meetingPoint === CRUISE_PICKUP && (
+                  <p className="text-xs text-slate-300 leading-relaxed mt-3">{t('step2.cruiseNote')}</p>
+                )}
+                {meetingPoint === 'Other' && (
+                  <div className="mt-3">
+                    <input id="sr-meeting-other" type="text" value={customMeetingPoint} onChange={(e) => setCustomMeetingPoint(e.target.value)}
+                      aria-label={t('step2.otherPlaceholder')} aria-invalid={missing2.some(x => x.id === 'sr-meeting-other') || undefined}
+                      className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none text-base sm:text-sm"
+                      placeholder={t('step2.otherPlaceholder')} />
+                    <p className="text-[10px] text-slate-500 tracking-wider mt-2">{t('step2.feasibility')}</p>
+                  </div>
+                )}
               </div>
-            )}
+            </div>
           </div>
 
-          <button onClick={() => {
-              if (!selectedDate) return;
-              if (selectedTour.slotType === 'half-day-choice' && (!halfDayChoiceItinerary || !halfDayChoiceTime)) return;
-              // sunset: richiede la scelta dell'itinerario (no orario, è fisso)
-              if (selectedTour.slotType === 'sunset' && selectedTour.itineraryOptions && !halfDayChoiceItinerary) return;
-              if (meetingPoint === 'Other' && !customMeetingPoint.trim()) return;
+          {/* sempre attivo: se manca qualcosa lo dice e porta lì, invece di restare grigio senza spiegazioni */}
+          {missing2.length > 0 && <MissingList title={t('missing.title')} items={missing2} />}
+          <button type="button" onClick={() => {
+              const missing = missingStep2();
+              if (missing.length > 0) { setShowMissing2(true); goToMissing(missing); return; }
+              setShowMissing2(false);
               setCurrentStep(3); window.scrollTo({ top: 0, behavior: 'smooth' });
               // #details nell'indirizzo: il tasto "indietro" del telefono riporta al passo 2 invece di uscire dal tour
               detailsPushed.current = true;
               navigate(`${bookingLocation.pathname}#details`);
-            }} 
-            disabled={
-              !selectedDate ||
-              (selectedTour.slotType === 'half-day-choice' && (!halfDayChoiceItinerary || !halfDayChoiceTime)) ||
-              (selectedTour.slotType === 'sunset' && selectedTour.itineraryOptions && !halfDayChoiceItinerary) ||
-              (meetingPoint === 'Other' && !customMeetingPoint.trim())
-            }
-            className={`w-full py-4 tracking-[0.3em] text-sm transition ${
-              selectedDate &&
-              !(selectedTour.slotType === 'half-day-choice' && (!halfDayChoiceItinerary || !halfDayChoiceTime)) &&
-              !(selectedTour.slotType === 'sunset' && selectedTour.itineraryOptions && !halfDayChoiceItinerary) &&
-              !(meetingPoint === 'Other' && !customMeetingPoint.trim())
-                ? 'bg-amber-400 text-slate-950 hover:bg-amber-300' 
-                : 'bg-slate-800 text-slate-600 cursor-not-allowed'
-            }`}>
+              // quanti arrivano all'ultimo passo (solo con cookie accettati): si confronta con generate_lead
+              if (window.gtag) window.gtag('event', 'begin_checkout', { tour: selectedTour.name });
+            }}
+            className="w-full py-4 tracking-[0.3em] text-sm transition bg-amber-400 text-slate-950 hover:bg-amber-300">
             {t('step2.continue')}
           </button>
 
@@ -2318,8 +2397,7 @@ ${customerData.notes || 'No special requests'}
                       setSelectedDate(null);
                       setHalfDayChoiceItinerary(null);
                       setHalfDayChoiceTime(null);
-                      setMeetingPoint('Porto Mirabello (La Spezia)');
-                      setCustomMeetingPoint('');
+                      // il punto d'incontro resta: chi parte dal terminal crociere ci parte con qualsiasi tour
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
                     className="block text-left bg-slate-900 hover:shadow-2xl hover:shadow-amber-400/10 transition overflow-hidden border border-slate-800 hover:border-amber-400 group">
@@ -2378,27 +2456,30 @@ ${customerData.notes || 'No special requests'}
 
           <div className="bg-slate-900 border border-slate-800 p-6 space-y-5">
             <div>
-              <label className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.name')}</label>
-              <input type="text" value={customerData.name} onChange={(e) => setCustomerData({ ...customerData, name: e.target.value })}
+              <label htmlFor="sr-name" className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.name')}</label>
+              <input id="sr-name" name="name" type="text" autoComplete="name" aria-invalid={!!fieldError('sr-name') || undefined} aria-describedby={fieldError('sr-name') ? 'sr-name-err' : undefined} value={customerData.name} onChange={(e) => setCustomerData({ ...customerData, name: e.target.value })}
                 className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none" placeholder={t('step3.namePlaceholder')} />
+              <FieldError id="sr-name-err" text={fieldError('sr-name')} />
             </div>
             <div className="grid md:grid-cols-2 gap-4">
               <div>
-                <label className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.email')}</label>
-                <input type="email" value={customerData.email} onChange={(e) => setCustomerData({ ...customerData, email: e.target.value })}
+                <label htmlFor="sr-email" className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.email')}</label>
+                <input id="sr-email" name="email" type="email" autoComplete="email" inputMode="email" autoCapitalize="none" spellCheck={false} aria-invalid={!!fieldError('sr-email') || undefined} aria-describedby={fieldError('sr-email') ? 'sr-email-err' : undefined} value={customerData.email} onChange={(e) => setCustomerData({ ...customerData, email: e.target.value })}
                   className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none" placeholder={t('step3.emailPlaceholder')} />
+                <FieldError id="sr-email-err" text={fieldError('sr-email')} />
               </div>
               <div>
-                <label className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.phone')}</label>
-                <input type="tel" value={customerData.phone} onChange={(e) => setCustomerData({ ...customerData, phone: e.target.value })}
-                  className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none" placeholder="+39 333 123 4567" />
+                <label htmlFor="sr-phone" className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.phone')}</label>
+                <input id="sr-phone" name="phone" type="tel" autoComplete="tel" inputMode="tel" aria-invalid={!!fieldError('sr-phone') || undefined} aria-describedby={fieldError('sr-phone') ? 'sr-phone-err' : undefined} value={customerData.phone} onChange={(e) => setCustomerData({ ...customerData, phone: e.target.value })}
+                  className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none" placeholder={t('step3.phonePlaceholder')} />
+                <FieldError id="sr-phone-err" text={fieldError('sr-phone')} />
               </div>
             </div>
             <div>
               <label className="text-[10px] text-amber-400 tracking-widest mb-2 flex items-center gap-2"><Globe className="w-3 h-3" /> {t('step3.language')}</label>
-              <div className="grid grid-cols-4 gap-2">
-                {[{code:'EN',label:'English'},{code:'IT',label:'Italiano'},{code:'FR',label:'Français'},{code:'DE',label:'Deutsch'}].map(lang => (
-                  <button key={lang.code} onClick={() => setCustomerData({ ...customerData, language: lang.code })}
+              <div className="grid grid-cols-3 gap-2">
+                {[{code:'EN',label:'English'},{code:'IT',label:'Italiano'},{code:'FR',label:'Français'}].map(lang => (
+                  <button key={lang.code} type="button" aria-pressed={customerData.language === lang.code} onClick={() => setCustomerData({ ...customerData, language: lang.code })}
                     className={`py-2 text-xs transition ${customerData.language === lang.code ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-slate-400 hover:bg-slate-700'}`}>{lang.label}</button>
                 ))}
               </div>
@@ -2416,9 +2497,10 @@ ${customerData.notes || 'No special requests'}
               {customerData.hasAllergies && (
                 <div className="mt-3">
                   <label className="block text-[10px] text-slate-500 tracking-widest mb-2">{t('step3.allergiesLabel')}</label>
-                  <textarea value={customerData.allergiesDetails} onChange={(e) => setCustomerData({ ...customerData, allergiesDetails: e.target.value })}
+                  <textarea id="sr-allergies" aria-label={t('step3.allergiesLabel')} aria-invalid={!!fieldError('sr-allergies') || undefined} value={customerData.allergiesDetails} onChange={(e) => setCustomerData({ ...customerData, allergiesDetails: e.target.value })}
                     className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none resize-none text-sm" rows="2"
                     placeholder={t('step3.allergiesPlaceholder')} />
+                  <FieldError text={fieldError('sr-allergies')} />
                 </div>
               )}
             </div>
@@ -2435,18 +2517,20 @@ ${customerData.notes || 'No special requests'}
               {customerData.reducedMobility && (
                 <div className="mt-3">
                   <label className="block text-[10px] text-slate-500 tracking-widest mb-2">{t('step3.mobilityLabel')}</label>
-                  <textarea value={customerData.mobilityDetails} onChange={(e) => setCustomerData({ ...customerData, mobilityDetails: e.target.value })}
+                  <textarea id="sr-mobility" aria-label={t('step3.mobilityLabel')} aria-invalid={!!fieldError('sr-mobility') || undefined} value={customerData.mobilityDetails} onChange={(e) => setCustomerData({ ...customerData, mobilityDetails: e.target.value })}
                     className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none resize-none text-sm" rows="2"
                     placeholder={t('step3.mobilityPlaceholder')} />
+                  <FieldError text={fieldError('sr-mobility')} />
                 </div>
               )}
             </div>
 
             <div className="border-t border-slate-800 pt-5">
               <label className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.requests')} {selectedTour?.isCustom && '*'}</label>
-              <textarea value={customerData.notes} onChange={(e) => setCustomerData({ ...customerData, notes: e.target.value })}
+              <textarea id="sr-notes" aria-label={t('step3.requests')} aria-invalid={!!fieldError('sr-notes') || undefined} value={customerData.notes} onChange={(e) => setCustomerData({ ...customerData, notes: e.target.value })}
                 className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none resize-none" rows="3"
-                placeholder={selectedTour?.isCustom ? t('step3.requestsPlaceholderCustom') : t('step3.requestsPlaceholder')} />
+                placeholder={meetingPoint === CRUISE_PICKUP ? t('step3.requestsPlaceholderCruise') : selectedTour?.isCustom ? t('step3.requestsPlaceholderCustom') : t('step3.requestsPlaceholder')} />
+              <FieldError text={fieldError('sr-notes')} />
             </div>
           </div>
 
@@ -2469,14 +2553,14 @@ ${customerData.notes || 'No special requests'}
                 const dateNote = selectedDate ? (dateOverrides[dateToKey(selectedDate)]?.note || '') : '';
                 return (
                   <div className="pt-4 mt-4 border-t border-slate-700 space-y-2">
-                    <div className="flex justify-between">
-                      <span className="text-slate-400">{t('recap.tourBase')}</span>
-                      <span className={isCustomPrice ? 'text-slate-500 line-through' : 'text-white'}>
-                        €{selectedTour.basePrice.toLocaleString()}
-                      </span>
-                    </div>
                     {isCustomPrice && (
                       <>
+                        {effectivePrice < selectedTour.basePrice && (
+                          <div className="flex justify-between">
+                            <span className="text-slate-400">{t('recap.tourBase')}</span>
+                            <span className="text-slate-500 line-through">{formatPrice(selectedTour.basePrice, locale)}</span>
+                          </div>
+                        )}
                         <div className="flex justify-between items-baseline gap-3">
                           <span className="text-amber-400 flex items-center gap-2 flex-wrap">
                             {t('recap.datePrice')}
@@ -2486,14 +2570,18 @@ ${customerData.notes || 'No special requests'}
                               </span>
                             )}
                           </span>
-                          <span className="text-amber-400 flex-shrink-0">≈ €{effectivePrice.toLocaleString()}</span>
+                          <span className="text-amber-400 flex-shrink-0">≈ {formatPrice(effectivePrice, locale)}</span>
                         </div>
                       </>
                     )}
-                    <div className="flex justify-between pt-2 border-t border-slate-700/50">
+                    <div className="flex justify-between items-baseline">
                       <span className="text-slate-300">{t('recap.indicative')}</span>
-                      <span className="text-white text-lg">≈ €{effectivePrice.toLocaleString()}</span>
+                      <span className="text-white text-xl">≈ {formatPrice(effectivePrice, locale)}</span>
                     </div>
+                    <p className="text-xs text-slate-300 text-right">{t('price.wholeBoat')}</p>
+                    {lt.includes?.length > 0 && (
+                      <p className="text-xs text-slate-400 leading-relaxed">{t('recap.includes')} {lt.includes.join(', ')}.</p>
+                    )}
                     <div className="mt-3 p-3 bg-amber-400/10 border border-amber-400/20">
                       <p className="text-[11px] text-amber-400 leading-relaxed flex items-start gap-2">
                         <Info className="w-3 h-3 mt-0.5 flex-shrink-0" />
@@ -2542,7 +2630,7 @@ ${customerData.notes || 'No special requests'}
                     <a href="tel:+393488289438" className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-400 px-4 py-2 text-xs tracking-wider transition">
                       +39 348 828 9438
                     </a>
-                    <a href="mailto:searunnerprenotazioni@gmail.com" className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-400 px-4 py-2 text-xs tracking-wider transition">
+                    <a href={`mailto:searunnerprenotazioni@gmail.com?subject=${encodeURIComponent(`Booking request: ${selectedTour?.name || ''} - ${customerData.name}`)}&body=${encodeURIComponent(submitError.emailBody || '')}`} className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-400 px-4 py-2 text-xs tracking-wider transition">
                       EMAIL
                     </a>
                   </div>
@@ -2561,9 +2649,9 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
           )}
 
           {/* PRESA VISIONE INFORMATIVA (obbligatoria, art. 13 GDPR). Non è un "consenso": la base giuridica è il contratto (art. 6.1.b) */}
-          <div className="mb-4 p-4 bg-slate-900/50 border border-slate-800 space-y-3">
+          <div className={`mb-4 p-4 bg-slate-900/50 border space-y-3 ${fieldError('sr-privacy') || fieldError('sr-health') ? 'border-red-400' : 'border-slate-800'}`}>
             <label className="flex items-start gap-3 cursor-pointer">
-              <input type="checkbox" checked={privacyConsent} onChange={(e) => setPrivacyConsent(e.target.checked)}
+              <input id="sr-privacy" type="checkbox" aria-invalid={!!fieldError('sr-privacy') || undefined} checked={privacyConsent} onChange={(e) => setPrivacyConsent(e.target.checked)}
                 className="mt-1 w-4 h-4 accent-amber-400 flex-shrink-0" />
               <span className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                 {t('consent.privacy1')}<Link to={p('/privacy')} target="_blank" className="text-amber-400 hover:underline">{t('consent.privacyLink')}</Link>{t('consent.privacy2')}<span className="text-red-400">*</span>
@@ -2573,7 +2661,7 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
             {/* consenso esplicito per dati sanitari — compare solo se uno ha flaggato allergie o mobility */}
             {(customerData.hasAllergies || customerData.reducedMobility) && (
               <label className="flex items-start gap-3 cursor-pointer pt-3 border-t border-slate-800">
-                <input type="checkbox" checked={healthConsent} onChange={(e) => setHealthConsent(e.target.checked)}
+                <input id="sr-health" type="checkbox" aria-invalid={!!fieldError('sr-health') || undefined} checked={healthConsent} onChange={(e) => setHealthConsent(e.target.checked)}
                   className="mt-1 w-4 h-4 accent-amber-400 flex-shrink-0" />
                 <span className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                   {t('consent.health')}<span className="text-red-400">*</span>
@@ -2582,28 +2670,10 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
             )}
           </div>
 
-          <button onClick={handleSubmit} disabled={
-              !customerData.name || customerData.name.trim().length < 2 ||
-              !customerData.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customerData.email) ||
-              !customerData.phone || customerData.phone.replace(/\D/g, '').length < 8 ||
-              (customerData.hasAllergies && !customerData.allergiesDetails.trim()) ||
-              (customerData.reducedMobility && !customerData.mobilityDetails.trim()) ||
-              (selectedTour?.isCustom && !customerData.notes) ||
-              !privacyConsent ||
-              ((customerData.hasAllergies || customerData.reducedMobility) && !healthConsent)
-            }
-            className={`w-full py-4 tracking-[0.3em] text-sm transition ${
-              customerData.name && customerData.name.trim().length >= 2 &&
-              customerData.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customerData.email) &&
-              customerData.phone && customerData.phone.replace(/\D/g, '').length >= 8 &&
-              (!customerData.hasAllergies || customerData.allergiesDetails.trim()) &&
-              (!customerData.reducedMobility || customerData.mobilityDetails.trim()) &&
-              (!selectedTour?.isCustom || customerData.notes) &&
-              privacyConsent &&
-              (!(customerData.hasAllergies || customerData.reducedMobility) || healthConsent)
-                ? 'bg-amber-400 text-slate-950 hover:bg-amber-300' : 'bg-slate-800 text-slate-600 cursor-not-allowed'
-            }`}>
-            {t('step3.submit')}
+          {missing3.length > 0 && <MissingList title={t('missing.title')} items={missing3} />}
+          <button type="button" onClick={handleSubmit} disabled={sending} aria-busy={sending}
+            className={`w-full py-4 tracking-[0.3em] text-sm transition bg-amber-400 text-slate-950 hover:bg-amber-300 ${sending ? 'opacity-70 cursor-wait' : ''}`}>
+            {sending ? t('step3.sending') : t('step3.submit')}
           </button>
           {/* microdisclaimer che abbassa l'ansia da impegno */}
           <div className="mt-4 text-center space-y-1">
@@ -2982,7 +3052,7 @@ function HomeVideoSection() {
   return (
     <section ref={wrapRef} className="border-t border-slate-800 py-14 sm:py-20">
       <div className="max-w-5xl mx-auto px-4">
-        <div className="relative overflow-hidden" style={{ aspectRatio: '16/9' }}>
+        <div className="sr-media relative overflow-hidden" style={{ aspectRatio: '16/9' }}>
           <video
             ref={videoRef}
             poster="/drone-poster.webp"
@@ -3199,7 +3269,7 @@ function HomePage() {
           <div className="grid sm:grid-cols-2 gap-4 mb-10 max-w-3xl mx-auto">
             {[
               { name: 'Google', url: 'https://share.google/6jVbuTak13P75aq2Y', cta: t('home.readOnGoogle') },
-              { name: 'TripAdvisor', url: 'https://www.tripadvisor.it/AttractionProductReview-g187824-d25176464-Cinque_Terre_and_Portovenere_Private_Boat_Tour_from_La_Spezia-La_Spezia_Province_o.html', cta: t('home.readOnTripadvisor') }
+              { name: 'TripAdvisor', url: `https://www.tripadvisor.${{ it: 'it', fr: 'fr' }[lang] || 'com'}/Attraction_Review-g187824-d23569863-Reviews-Sea_Runner_5_Terre_Boat_Tours-La_Spezia_Province_of_La_Spezia_Liguria.html`, cta: t('home.readOnTripadvisor') }
             ].map(p => (
               <a key={p.name} href={p.url} target="_blank" rel="noopener noreferrer"
                 className="bg-slate-900 border border-slate-800 p-6 text-center hover:border-amber-400 transition block group">
@@ -3237,7 +3307,7 @@ function HomePage() {
                       <span className="flex items-center gap-1"><Users className="w-3 h-3" /> 1-{tour.maxPeople}</span>
                     </div>
                     <div className="border border-amber-400 text-amber-400 px-3 sm:px-4 py-2 text-[10px] sm:text-xs tracking-widest group-hover:bg-amber-400 group-hover:text-slate-950 transition whitespace-nowrap">
-                      {t('card.checkPrice')}
+                      {t(tour.isCustom ? 'card.requestQuote' : 'card.checkPrice')}
                     </div>
                   </div>
                 </div>
@@ -3413,7 +3483,7 @@ function BoatLayoutSection() {
         <h2 className="text-2xl mb-2">{t('boat.layoutTitle')}</h2>
         <div className="w-16 h-px bg-amber-400/50 mx-auto"></div>
       </div>
-      <div className="bg-white p-6 md:p-10">
+      <div className="sr-media bg-white p-6 md:p-10">
         {imgError ? (
           <div style={{ aspectRatio: '16/9' }} className="flex items-center justify-center bg-slate-100 text-slate-500 text-xs tracking-widest">
             {t('boat.layoutComingSoon')}
@@ -3468,7 +3538,7 @@ function AboutPage() {
         </div>
         <img src="/boat-1-small.webp" srcSet="/boat-1-small.webp 1000w, /boat-1.webp 1737w" sizes="(min-width: 768px) 768px, 100vw"
           alt="Sea Runner II, Jeanneau Cap Camarat 9.0 WA, Cinque Terre" width="1737" height="1158"
-          className="w-full h-auto mb-8 sm:mb-10 border border-slate-800" fetchpriority="high" />
+          className="sr-media w-full h-auto mb-8 sm:mb-10 border border-slate-800" fetchpriority="high" />
         <div className="space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed">
           {Array.isArray(paragraphs) && paragraphs.map((txt, i) => <p key={i}>{txt}</p>)}
         </div>
@@ -3542,18 +3612,18 @@ function BoatPage() {
         <div className="grid grid-cols-3 gap-2 sm:gap-4">
           <div className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
             <Users className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
-            <p className="text-lg sm:text-2xl mb-1 leading-tight">{t('boat.specGuestsValue')}</p>
+            <p className="text-[15px] sm:text-2xl mb-1 leading-tight">{t('boat.specGuestsValue')}</p>
             <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{t('boat.specGuestsLabel')}</p>
             <p className="text-[8px] sm:text-[10px] text-slate-400 tracking-wider mt-1 sm:mt-2">{t('boat.specGuestsNote')}</p>
           </div>
           <div className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
             <Droplets className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
-            <p className="text-lg sm:text-2xl mb-1 leading-tight">{t('boat.specBathValue')}</p>
+            <p className="text-[15px] sm:text-2xl mb-1 leading-tight">{t('boat.specBathValue')}</p>
             <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{t('boat.specBathLabel')}</p>
           </div>
           <div className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
             <Sun className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
-            <p className="text-lg sm:text-2xl mb-1 leading-tight">{t('boat.specBiminiValue')}</p>
+            <p className="text-[15px] sm:text-2xl mb-1 leading-tight">{t('boat.specBiminiValue')}</p>
             <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{t('boat.specBiminiLabel')}</p>
           </div>
         </div>
@@ -3675,7 +3745,7 @@ function CruisePage() {
           srcSet="/cinque-terre-1000.webp 1000w, /cinque-terre.webp 1877w"
           sizes="(min-width: 1024px) 1000px, 100vw"
           alt={t('cruise.imageAlt')}
-          className="w-full aspect-[16/9] object-cover border border-slate-800"
+          className="sr-media w-full aspect-[16/9] object-cover border border-slate-800"
           loading="eager"
         />
       </section>
@@ -3686,7 +3756,7 @@ function CruisePage() {
           {specs.map(({ Icon, v, l, n }) => (
             <div key={l} className="bg-slate-900 border border-slate-800 p-3 sm:p-6 text-center">
               <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 mx-auto mb-2 sm:mb-3" />
-              <p className="text-lg sm:text-2xl mb-1 leading-tight">{v}</p>
+              <p className="text-[15px] sm:text-2xl mb-1 leading-tight">{v}</p>
               <p className="text-[9px] sm:text-xs text-slate-500 tracking-widest">{l}</p>
               <p className="text-[8px] sm:text-[10px] text-slate-400 tracking-wider mt-1 sm:mt-2">{n}</p>
             </div>
@@ -3701,7 +3771,7 @@ function CruisePage() {
         <ol className="space-y-4">
           {steps.map((s, i) => (
             <li key={i} className="flex gap-4">
-              <span className="flex-shrink-0 w-8 h-8 border border-amber-400 text-amber-400 flex items-center justify-center text-sm">{i + 1}</span>
+              <span className="flex-shrink-0 w-8 h-8 rounded-full border border-amber-400 text-amber-400 flex items-center justify-center text-sm">{i + 1}</span>
               <p className="text-slate-300 leading-relaxed pt-1">{s}</p>
             </li>
           ))}
@@ -3714,7 +3784,7 @@ function CruisePage() {
         <h2 className="text-xl sm:text-2xl mb-6">{t('cruise.toursTitle')}</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {tours.map(tour => (
-            <Link key={tour.id} to={p(`/booking/${tour.slug}`)}
+            <Link key={tour.id} to={p(`/booking/${tour.slug}`)} state={{ meet: 'cruise' }}
               className="group bg-slate-900 border border-slate-800 hover:border-amber-400 transition flex flex-col">
               <img src={tour.cardImageSmall} alt={`${tour.imageTitle || tour.name}${t('tour.altSuffix')}`}
                 className="w-full aspect-[16/9] object-cover" loading="lazy" />
@@ -3767,29 +3837,20 @@ function FooterLinks() {
   const cls = 'hover:text-amber-400 transition';
   return (
     <nav className="mt-5 text-[10px] text-slate-400 tracking-widest leading-loose" aria-label="Footer">
-      <p>
-        {initialTours.map(tr).map((tour, i) => (
-          <React.Fragment key={tour.id}>
-            {i > 0 && <span aria-hidden="true"> · </span>}
-            <Link to={p(`/booking/${tour.slug}`)} className={cls}>{tour.name.toUpperCase()}</Link>
-          </React.Fragment>
+      <p className="sr-footer-row">
+        {initialTours.map(tr).map(tour => (
+          <Link key={tour.id} to={p(`/booking/${tour.slug}`)} className={cls}>{tour.name.toUpperCase()}</Link>
         ))}
       </p>
-      <p>
+      <p className="sr-footer-row">
         <Link to={p('/boat')} className={cls}>{t('nav.boat').toUpperCase()}</Link>
-        <span aria-hidden="true"> · </span>
         <Link to={p('/shore-excursion')} className={cls}>{t('footer.cruise')}</Link>
-        <span aria-hidden="true"> · </span>
         <Link to={p('/about')} className={cls}>{t('about.footer')}</Link>
-        <span aria-hidden="true"> · </span>
         {/* guide: link solo nelle lingue che hanno almeno una guida (src/guides/<lingua>/index.js) */}
-        {hasGuides(lang) && <><Link to={guidePath(lang)} className={cls}>{t('guides.footer')}</Link><span aria-hidden="true"> · </span></>}
+        {hasGuides(lang) && <Link to={guidePath(lang)} className={cls}>{t('guides.footer')}</Link>}
         <Link to={p('/#faq')} className={cls}>{t('footer.faq')}</Link>
-        <span aria-hidden="true"> · </span>
         <a href="mailto:searunnerprenotazioni@gmail.com" className={cls}>EMAIL</a>
-        <span aria-hidden="true"> · </span>
         <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className={cls}>WHATSAPP</a>
-        <span aria-hidden="true"> · </span>
         <a href="https://share.google/6jVbuTak13P75aq2Y" target="_blank" rel="noopener noreferrer" className={cls}>{t('footer.reviews')}</a>
       </p>
     </nav>
