@@ -6,7 +6,7 @@
   "metaDescription": "Where the sun sets over the Cinque Terre and Gulf of Poets, at what time each month, and what a private sunset cruise with aperitivo on board is really like.",
   "excerpt": "Sunset times through the season, why the sea beats a crowded viewpoint, and what a private sunset boat tour with aperitivo on board is really like.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "sunset",
   "heroAlt": "Cinque Terre sunset boat tour: the coast near Portovenere in golden evening light, seen from a private boat",
   "quickAnswer": "The best place to watch the Cinque Terre sunset is from the sea. In June the sun sets at about 21:08, and from a private Sea Runner boat you see the whole coast turn amber and rose, with an Italian aperitivo and local wines on board. The tour lasts about 3.5 hours. Book early: evenings fill first.",
@@ -96,13 +96,13 @@
         {
           "type": "list",
           "items": [
-            "**Cinque Terre at sunset:** Portovenere in the evening light, Riomaggiore with the sunset seen from the sea, then Manarola: aperitivo and final stop.",
-            "**Gulf of Poets at sunset:** Portovenere, Palmaria as the sun goes down by the island, then Lerici: aperitivo with castle views."
+            "**Cinque Terre at sunset:** Portovenere in the evening light, Riomaggiore with the sunset seen from the sea, then Manarola as the final stop.",
+            "**Gulf of Poets at sunset:** Portovenere, Palmaria as the sun goes down by the island, then Lerici and its castle."
           ]
         },
         {
           "type": "p",
-          "text": "Paola serves an Italian aperitivo with an open bar of water, soft drinks, beer, local wines and Prosecco. Your group only, up to 8 guests, never a party boat."
+          "text": "Wherever you prefer, Paola serves an Italian aperitivo with an open bar of water, soft drinks, beer, local wines and Prosecco. Your group only, up to 8 guests, never a party boat."
         },
         {
           "type": "tourCta",
@@ -143,7 +143,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Yes, and the boat is yours alone, so there is no audience. Tell us in advance and we can arrange flowers, decorations, a cake or music and a private moment at sunset. You are welcome to bring your own champagne."
+          "text": "Yes, and the boat is yours alone, so there is no audience. Tell us what you have in mind, a photographer or flowers for example, and Paola will find the right solution with you. See our guide to [proposing on a private boat](/guides/private-boat-proposal-cinque-terre)."
         },
         {
           "type": "tourCta",

@@ -7,7 +7,7 @@
   "metaDescription": "Organiser une demande en mariage, une lune de miel ou un anniversaire en bateau privé aux Cinque Terre : quelle sortie, quelle heure, la surprise, le plan B.",
   "excerpt": "Le guide pratique pour une demande en mariage, un anniversaire ou une lune de miel en bateau privé aux Cinque Terre et dans le golfe des Poètes, de l'horaire au plan B.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "sunset",
   "heroAlt": "Bateau privé au coucher du soleil au large de Portovenere, dans le golfe des Poètes, cadre d'une demande en mariage",
   "quickAnswer": "Pour une demande en mariage aux Cinque Terre, choisissez un Sunset Tour privé : environ 3 h 30, un apéritif à bord et Portovenere dans la lumière du soir, sans personne d'autre à bord. Prévenez l'équipage que c'est une surprise et convenez du moment ensemble. Réservez en début de séjour, pour qu'une mauvaise météo ne gâche pas la date.",
@@ -69,6 +69,20 @@
       ]
     },
     {
+      "id": "we-organise-it",
+      "h2": "Pouvez-vous organiser la demande en mariage pour nous ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oui. Dites-nous ce que vous imaginez : un photographe, des fleurs, un lieu précis ou un détail que vous seuls comprendrez. Paola cherche la bonne solution et la prépare avec vous."
+        },
+        {
+          "type": "p",
+          "text": "Il n'y a pas de formule toute faite, car chaque demande est différente. [Écrivez-nous](/booking/tailored) votre date et votre idée, même encore vague : nous répondons sous 24 heures."
+        }
+      ]
+    },
+    {
       "id": "keep-the-surprise",
       "h2": "Comment garder la surprise ?",
       "blocks": [
@@ -82,7 +96,7 @@
             "Envoyez vous-même la demande de devis en précisant qu'il s'agit d'une demande en mariage surprise.",
             "Dites-nous comment vous imaginez le moment : au mouillage ou sur le retour, avec de la musique, un toast juste après.",
             "Convenez d'un signal discret, pour que nous sachions quand nous éclipser et quand apporter les coupes.",
-            "Apportez votre champagne ou un gâteau si vous le souhaitez ; nous pouvons aussi prévoir des fleurs ou une décoration. Prévenez-nous simplement à l'avance."
+            "Apportez votre champagne ou un gâteau si vous le souhaitez. Prévenez-nous simplement à l'avance."
           ]
         },
         {
@@ -93,7 +107,7 @@
     },
     {
       "id": "honeymoon-anniversary",
-      "h2": "Quelle sortie pour une lune de miel, un anniversaire de mariage ou d'âge ?",
+      "h2": "Quelle sortie pour une lune de miel, un anniversaire de mariage ou un anniversaire ?",
       "blocks": [
         {
           "type": "p",

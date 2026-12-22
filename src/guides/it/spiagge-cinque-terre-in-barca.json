@@ -7,7 +7,7 @@
   "metaDescription": "Alle Cinque Terre il mare più bello è nelle calette raggiungibili solo in barca. Spiagge dei borghi, snorkeling, temperature del mare e bagni in privato.",
   "excerpt": "Dove fare il bagno alle Cinque Terre e nel Golfo dei Poeti: le spiagge affollate dei borghi, le calette che si raggiungono solo dal mare, lo snorkeling e quando l'acqua è calda.",
   "readMinutes": 3,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "drone-poster",
   "heroAlt": "Acqua limpida lungo la costa delle Cinque Terre vista dal mare, con calette raggiungibili solo in barca",
   "quickAnswer": "Alle Cinque Terre il bagno più bello si fa dalla barca. Le spiagge dei borghi sono di ciottoli e affollate d'estate, mentre l'acqua più limpida è nelle calette raggiungibili solo dal mare, come Canneto e la costa selvaggia sotto Monesteroli. La barca privata Sea Runner vi porta lì, con l'attrezzatura da snorkeling. Le date estive vanno via per prime.",
@@ -30,7 +30,7 @@
     }
   ],
   "intro": [
-    "I borghi delle Cinque Terre poggiano sulla roccia e quasi tutta la costa scende dritta in un'acqua profonda e trasparente. Per questo il mare qui è splendido, a patto di arrivarci dal mare."
+    "I borghi delle Cinque Terre poggiano sulla roccia e quasi tutta la costa scende dritta in un'acqua profonda e trasparente. Per questo il mare qui è splendido, a patto di arrivarci in barca."
   ],
   "sections": [
     {
@@ -84,7 +84,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "I bagni più belli a piedi sono semplicemente irraggiungibili:"
+          "text": "I posti più belli per il bagno non si raggiungono a piedi:"
         },
         {
           "type": "list",

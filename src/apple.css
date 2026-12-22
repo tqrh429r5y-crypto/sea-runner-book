@@ -412,3 +412,10 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
 /* campi da completare */
 [aria-invalid="true"]:not([type="checkbox"]) { border-color: #f87171 !important; }
 [aria-invalid="true"][type="checkbox"] { outline: 2px solid #f87171; outline-offset: 2px; }
+
+/* calendario navi (pagina crocieristi): mesi che si aprono, la freccia ruota */
+.sr-cal summary::-webkit-details-marker { display: none; }
+.sr-cal summary .lucide { transition: transform 420ms var(--sr-spring-bounce); }
+.sr-cal details[open] summary .lucide { transform: rotate(180deg); }
+@media (hover: hover) and (pointer: fine) { .sr-cal-link:hover { color: #fcd34d; } }
+@media (prefers-reduced-motion: reduce) { .sr-cal summary .lucide { transition: none; } }

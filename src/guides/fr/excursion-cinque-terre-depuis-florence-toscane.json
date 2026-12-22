@@ -7,7 +7,7 @@
   "metaDescription": "Excursion aux Cinque Terre depuis Florence, Pise, Lucques ou la Versilia : transfert organisé, puis les cinq villages en bateau privé, déjeuner à bord.",
   "excerpt": "Vous logez à Florence, Pise, Lucques ou en Versilia ? Un transfert et une journée en bateau privé font des Cinque Terre une excursion facile et reposante.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "cinque-terre",
   "heroAlt": "Excursion aux Cinque Terre depuis Florence : Manarola vue depuis un bateau privé sur la côte ligure",
   "quickAnswer": "Les Cinque Terre se visitent facilement à la journée depuis la Toscane. La Spezia est à environ 1 h 45 de route de Florence et à une heure de Pise. Sea Runner organise votre transfert avec des sociétés locales de confiance, puis vous montre les cinq villages en bateau privé, baignades et déjeuner à bord compris. Dites-nous où vous logez.",
@@ -111,7 +111,7 @@
           "type": "tourCta",
           "tourId": "custom",
           "title": "Dites-nous où vous logez",
-          "text": "Envoyez-nous votre ville ou votre villa, votre date et le nombre de personnes : nous organisons le transfert et le bateau comme une seule journée. Marco et Paola répondent sous 24 heures, sans paiement pour demander."
+          "text": "Envoyez-nous votre ville ou votre villa, votre date et le nombre de personnes : nous organisons le transfert et le bateau comme une seule journée. Marco et Paola répondent sous 24 heures, et la demande est sans engagement."
         }
       ]
     },

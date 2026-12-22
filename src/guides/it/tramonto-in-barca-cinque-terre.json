@@ -7,7 +7,7 @@
   "metaDescription": "Dove tramonta il sole sulle Cinque Terre e sul Golfo dei Poeti, a che ora mese per mese, e com'è davvero un tour privato al tramonto con aperitivo a bordo.",
   "excerpt": "Gli orari del tramonto stagione per stagione, perché il mare batte un belvedere affollato e com'è davvero un tour privato al tramonto con aperitivo a bordo.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "sunset",
   "heroAlt": "Tramonto in barca alle Cinque Terre: la costa vicino a Portovenere nella luce dorata della sera, vista da una barca privata",
   "quickAnswer": "Il posto migliore per vedere il tramonto alle Cinque Terre è il mare. A giugno il sole tramonta verso le 21:08, e dalla barca privata di Sea Runner vedete tutta la costa tingersi d'ambra e di rosa, con aperitivo e vini locali a bordo. Il tour dura circa 3,5 ore. Prenotate presto: le serate si riempiono per prime.",
@@ -97,13 +97,13 @@
         {
           "type": "list",
           "items": [
-            "**Cinque Terre al tramonto:** Portovenere nella luce della sera, Riomaggiore con il tramonto visto dal mare, poi Manarola: aperitivo e ultima tappa.",
-            "**Golfo dei Poeti al tramonto:** Portovenere, Palmaria mentre il sole cala accanto all'isola, poi Lerici: aperitivo con vista sul castello."
+            "**Cinque Terre al tramonto:** Portovenere nella luce della sera, Riomaggiore con il tramonto visto dal mare, poi Manarola come ultima tappa.",
+            "**Golfo dei Poeti al tramonto:** Portovenere, Palmaria mentre il sole cala accanto all'isola, poi Lerici con il suo castello."
           ]
         },
         {
           "type": "p",
-          "text": "Paola serve un aperitivo italiano con open bar di acqua, bibite, birra, vini locali e Prosecco. Solo il vostro gruppo, fino a 8 ospiti, mai una barca da festa."
+          "text": "Nel punto che preferite, Paola serve un aperitivo italiano con open bar di acqua, bibite, birra, vini locali e Prosecco. Solo il vostro gruppo, fino a 8 ospiti, mai una barca da festa."
         },
         {
           "type": "tourCta",
@@ -144,7 +144,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sì, e la barca è solo vostra, quindi non c'è pubblico. Avvisateci prima e possiamo organizzare fiori, decorazioni, una torta o musica e un momento tutto vostro al tramonto. Potete anche portare il vostro champagne."
+          "text": "Sì, e la barca è solo vostra, quindi non c'è pubblico. Raccontateci cosa avete in mente, per esempio un fotografo o dei fiori, e Paola troverà con voi la soluzione giusta. Leggete la nostra guida alla [proposta di matrimonio in barca](/guides/private-boat-proposal-cinque-terre)."
         },
         {
           "type": "tourCta",

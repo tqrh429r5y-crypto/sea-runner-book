@@ -7,7 +7,7 @@
   "metaDescription": "Cinque Terre senza folla: le ore e i giorni da evitare, gli angoli tranquilli che quasi tutti si perdono e perché le ore di punta è meglio passarle in mare.",
   "excerpt": "Quando arriva la folla, dove non arriva mai e perché le ore di punta è meglio passarle in mare: la guida di uno skipper del posto a Cinque Terre più tranquille.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "drone-poster",
   "heroAlt": "Cinque Terre senza folla: una caletta tranquilla sulla costa selvaggia vicino a Monesteroli vista da una barca privata",
   "quickAnswer": "Il modo più semplice di godersi le Cinque Terre senza folla è dal mare. I borghi sono pieni più o meno dalle 10:00 alle 17:00: passate quelle ore su una barca privata Sea Runner, facendo il bagno in calette tranquille, e scendete a terra quando vi va. Le date estive si riempiono presto, quindi prenotate ora la vostra.",
@@ -77,7 +77,7 @@
             "**Monesteroli:** un minuscolo borgo che da terra si raggiunge solo con una scalinata di oltre 1.200 gradini. È la nostra prima sosta per il bagno.",
             "**La costa di Tramonti:** terrazze di vigneti che scendono a picco sul mare, senza strade fino all'acqua.",
             "**Corniglia vista dal basso:** l'unico borgo arroccato in cima alla scogliera, visto come è stato costruito, su una roccia sopra il mare.",
-            "**La spiaggia di Guvano:** chiusa da terra, da ammirare dalla barca."
+            "**La spiaggia di Guvano:** chiusa al pubblico, da ammirare dalla barca."
           ]
         },
         {
@@ -93,7 +93,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sea Runner organizza giri in barca privati da La Spezia, con il Capitano Marco e Paola, e ha 5.0 su Google da oltre 100 ospiti. A bordo c'è solo il vostro gruppo, fino a 8 ospiti, con open bar, attrezzatura da snorkeling, teli e pranzo a bordo nella giornata intera."
+          "text": "Sea Runner organizza giri in barca privati da La Spezia, con il Capitano Marco e Paola, ed è valutata 5,0 su Google da oltre 100 ospiti. A bordo c'è solo il vostro gruppo, fino a 8 ospiti, con open bar, attrezzatura da snorkeling, teli e pranzo a bordo nella giornata intera."
         },
         {
           "type": "p",
@@ -123,7 +123,7 @@
           "type": "tourCta",
           "tourId": "custom",
           "title": "Una giornata pensata per la tranquillità",
-          "text": "Raccontateci cosa avete in mente e Marco e Paola vi prepareranno una giornata su misura. Chiedete un preventivo gratuito, senza alcun pagamento per chiedere."
+          "text": "Raccontateci cosa avete in mente e Marco e Paola vi prepareranno una giornata su misura. Chiedete un preventivo gratuito e senza impegno."
         }
       ]
     }

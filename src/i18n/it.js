@@ -251,7 +251,7 @@ const it = {
     },
     {
       q: "Potete organizzare la giornata per un'occasione speciale?",
-      a: `Con piacere. Molti ospiti ci scelgono per una proposta di matrimonio, un viaggio di nozze, un anniversario o un compleanno: il mare è la cornice ideale per un momento da ricordare. Raccontateci cosa avete in mente e ci occuperemo noi dei dettagli: fiori, decorazioni, una torta, la musica o un momento tutto vostro al tramonto.`
+      a: `Con piacere. Molti ospiti ci scelgono per una proposta di matrimonio, un viaggio di nozze, un anniversario o un compleanno: il mare è la cornice ideale per un momento da ricordare. Raccontateci cosa avete in mente, per esempio un fotografo o dei fiori, e Paola troverà con voi la soluzione giusta.`
     },
     {
       q: 'C’è un numero minimo di ospiti?',
@@ -320,6 +320,25 @@ const it = {
   "cruise.howKicker": "COME FUNZIONA",
   "cruise.howTitle": "Una giornata costruita sugli orari della nave",
   "cruise.steps": ["Mandateci una richiesta con la data e scrivete nelle richieste speciali l'orario di arrivo e di rientro a bordo della nave.", "Marco e Paola vi rispondono entro 24 ore e vi propongono il tour adatto ai vostri orari.", "Il giorno del tour ci incontriamo nel punto concordato vicino al terminal crociere, a circa 5 minuti a piedi.", "Bagni, snorkeling e bevande a bordo, poi rientro al porto con tutto il tempo che serve."],
+  "cruise.calKicker": "NAVI A LA SPEZIA NEL 2027",
+  "cruise.calTitle": "Trovate la vostra nave e l'orario giusto",
+  "cruise.calIntro": "Per ogni scalo trovate gli orari della nave in porto e un orario consigliato per il tour, con almeno due ore di margine prima della partenza. Toccatelo per chiedere quel giorno.",
+  "cruise.calSearch": "Cercate la vostra nave",
+  "cruise.calPlaceholder": "es. MSC World Europa",
+  "cruise.calNotFound": "Questa nave non è nel nostro elenco, ma potrebbe arrivare lo stesso: scriveteci la data e gli orari.",
+  "cruise.calMonths": ["Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre"],
+  "cruise.calDays": ["dom", "lun", "mar", "mer", "gio", "ven", "sab"],
+  "cruise.calCalls": "scali",
+  "cruise.calInPort": "In porto",
+  "cruise.calTimesUnknown": "Orari da confermare",
+  "cruise.calNextDay": "del giorno dopo",
+  "cruise.calAsk": "Chiedeteci",
+  "cruise.calFull": "Giornata, 7 ore",
+  "cruise.calHalf": "Mezza giornata, 4 ore",
+  "cruise.calTailored": "Tour su misura",
+  "cruise.calRequest": "Chiedete questo giorno",
+  "cruise.calNoteShip": "Nave:",
+  "cruise.calDisclaimer": "Date e orari vengono dai calendari pubblici delle crociere, controllati il 22 dicembre 2026, e possono cambiare. Fanno sempre fede gli orari della vostra compagnia: l'orario definitivo del tour lo concordiamo insieme.",
   "cruise.toursKicker": "QUALE TOUR SCEGLIERE",
   "cruise.toursTitle": "In base al tempo che avete",
   "cruise.tourText": {"half-day-choice": "La scelta più semplice per quasi tutti gli scali: la costa delle Cinque Terre o il Golfo dei Poeti, con una sosta per il bagno e l'aperitivo a bordo.", "cinque-terre": "Se la nave riparte in serata: i cinque borghi dal mare, soste per il bagno, pranzo a bordo e possibilità di scendere a terra.", "golfo-poeti": "Portovenere e le isole Palmaria, Tino e Tinetto, vicino al porto, con pranzo a bordo.", "custom": "Scalo breve o con orari particolari? Diteci gli orari e costruiamo il giro intorno a quelli."},
@@ -582,7 +601,7 @@ const it = {
             { place: "Punto d'incontro", note: "Dal punto da voi scelto" },
             { place: 'Portovenere', note: "Il borgo con la luce della sera" },
             { place: 'Riomaggiore', note: "Il tramonto visto dal mare" },
-            { place: 'Manarola', note: "Aperitivo • Ultima tappa" },
+            { place: 'Manarola', note: "Ultima tappa • Aperitivo dove preferite" },
             { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
           ]
         },
@@ -592,7 +611,7 @@ const it = {
             { place: "Punto d'incontro", note: "Dal punto da voi scelto" },
             { place: 'Portovenere', note: "Il borgo con la luce della sera" },
             { place: 'Palmaria', note: "Il sole che cala vicino all'isola" },
-            { place: 'Lerici', note: "Aperitivo con vista sul castello" },
+            { place: 'Lerici', note: "Vista sul castello • Aperitivo dove preferite" },
             { place: 'Rientro', note: "Vi riportiamo al punto di partenza" }
           ]
         }

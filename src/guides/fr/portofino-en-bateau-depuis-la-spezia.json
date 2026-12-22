@@ -7,7 +7,7 @@
   "metaDescription": "De La Spezia à Portofino en bateau privé : San Fruttuoso, Portofino et les Cinque Terre vus de la mer en une journée, baignades et déjeuner à bord compris.",
   "excerpt": "Pourquoi la plus belle façon d'aller de La Spezia à Portofino passe par la mer, avec San Fruttuoso et les Cinque Terre dans la même journée.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "portofino-v2",
   "heroAlt": "De La Spezia à Portofino en bateau : le port de Portofino vu de la mer lors d'une excursion en bateau privé",
   "quickAnswer": "La plus belle façon d'aller de La Spezia à Portofino, c'est la mer : environ 35 milles nautiques le long de toute la côte des Cinque Terre. La journée Portofino de Sea Runner réunit San Fruttuoso, une escale à Portofino et les cinq villages vus de la mer, avec baignades et déjeuner à bord. Une journée unique : réservez votre date tôt.",
@@ -117,7 +117,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "C'est une longue journée, mais rythmée par les baignades, deux escales et le déjeuner à bord. Le Sea Runner II, notre Jeanneau Cap Camarat 9.0 WA, dispose de flaps pour une navigation souple, d'un taud qui ombrage tout le pont et d'une salle d'eau avec douche d'eau douce. Le trajet se fait en pleine mer : le capitaine Marco a le dernier mot, et si les conditions ne sont pas réunies, nous reportons ou vous remboursons intégralement."
+          "text": "C'est une longue journée, mais rythmée par les baignades, deux escales et le déjeuner à bord. Le Sea Runner II, notre Jeanneau Cap Camarat 9.0 WA, dispose de flaps pour une navigation plus confortable, d'un bimini qui ombrage tout le pont arrière et d'une salle d'eau avec douche d'eau douce. Le trajet se fait en pleine mer : le capitaine Marco a le dernier mot, et si les conditions ne sont pas réunies, nous reportons ou vous remboursons intégralement."
         },
         {
           "type": "tip",
@@ -128,7 +128,7 @@
           "type": "tourCta",
           "tourId": "custom",
           "title": "Envie d'une autre version de la journée ?",
-          "text": "Portofino seul, un autre horaire de départ ou un autre point de rendez-vous : notre excursion sur mesure se construit autour de vous. Demandez un devis gratuit, sans paiement."
+          "text": "Portofino seul, un autre horaire de départ ou un autre point de rendez-vous : notre excursion sur mesure se construit autour de vous. Demandez un devis gratuit et sans engagement."
         }
       ]
     }
@@ -140,7 +140,7 @@
     },
     {
       "q": "Comment aller de La Spezia à Portofino ?",
-      "a": "En bateau. Par la terre, c'est des trains bondés et des correspondances en plus, puisque Portofino n'a pas de gare. Un bateau privé vous y emmène d'un seul trajet le long des Cinque Terre et ajoute San Fruttuoso et les cinq villages à la même journée."
+      "a": "En bateau. Par la terre, ce sont des trains bondés et des correspondances en plus, puisque Portofino n'a pas de gare. Un bateau privé vous y emmène d'un seul trajet le long des Cinque Terre et ajoute San Fruttuoso et les cinq villages à la même journée."
     },
     {
       "q": "Peut-on faire les Cinque Terre et Portofino dans la même journée ?",

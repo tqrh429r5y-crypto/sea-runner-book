@@ -7,10 +7,10 @@
   "metaDescription": "Escale à La Spezia ? Découvrez les Cinque Terre ou Portovenere depuis la mer en bateau privé, à 5 min à pied du terminal, retour bien avant l'heure à bord.",
   "excerpt": "Escale d'une journée à La Spezia ? Comment voir les Cinque Terre depuis la mer en bateau privé, en fonction de l'heure de retour à bord de votre paquebot.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "half-day-v2",
   "heroAlt": "Bateau privé longeant la côte des Cinque Terre lors d'une escale au port de croisière de La Spezia",
-  "quickAnswer": "Oui, vous pouvez voir les Cinque Terre pendant une escale et rentrer largement à temps. Sea Runner vous retrouve à 5 minutes à pied du terminal de croisière de La Spezia et vous montre les villages depuis la mer en bateau privé, avec baignades, en partant de votre heure de retour à bord. Envoyez vos horaires pour réserver.",
+  "quickAnswer": "Oui, vous pouvez voir les Cinque Terre pendant une escale et rentrer largement à temps. Sea Runner vous retrouve à 5 minutes à pied du terminal de croisière de La Spezia et vous montre les villages depuis la mer en bateau privé, avec baignades, selon un programme calé sur votre heure de retour à bord. Envoyez vos horaires pour réserver.",
   "keyFacts": [
     {
       "label": "Du terminal au bateau",
@@ -26,7 +26,7 @@
     },
     {
       "label": "Règle d'or",
-      "value": "Partir de l'heure de retour à bord"
+      "value": "Tout caler sur l'heure de retour à bord"
     }
   ],
   "intro": [
@@ -124,7 +124,7 @@
           "type": "steps",
           "items": [
             "**Demandez un devis gratuit** sur notre [page excursions d'escale](/shore-excursion) avec votre navire, la date, l'heure d'arrivée et l'heure de retour à bord.",
-            "**Nous répondons sous 24 heures** avec l'excursion adaptée à votre escale. Aucun paiement n'est demandé pour faire la demande.",
+            "**Nous répondons sous 24 heures** avec l'excursion adaptée à votre escale. La demande est gratuite et sans engagement.",
             "**Nous vous retrouvons près du terminal** et vous ramenons bien avant l'heure de retour à bord."
           ]
         },
@@ -152,7 +152,7 @@
     },
     {
       "q": "Comment réserver un bateau privé pour mon escale ?",
-      "a": "Demandez un devis gratuit sur notre page excursions d'escale en indiquant votre navire, la date, l'heure d'arrivée et l'heure de retour à bord. Le capitaine Marco et Paola répondent sous 24 heures avec l'excursion adaptée, sans aucun paiement. Réservez tôt pour les jours de forte affluence."
+      "a": "Demandez un devis gratuit sur notre page excursions d'escale en indiquant votre navire, la date, l'heure d'arrivée et l'heure de retour à bord. Le capitaine Marco et Paola répondent sous 24 heures avec l'excursion adaptée, sans engagement. Réservez tôt pour les jours de forte affluence."
     },
     {
       "q": "Portovenere ou les Cinque Terre pour une escale courte ?",

@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Link, useNavigate, useLocation, useParams
 import { HelmetProvider, Helmet } from 'react-helmet-async';
 import { createClient } from '@supabase/supabase-js';
 import { GUIDE_BASE, guidePath, parseGuidePath, getGuide, guideInLang, hasGuideHub } from './guides/catalog.js';
+import { CRUISE_MONTHS, CRUISE_CALLS_YEAR, clock } from './cruise-calls-2027.js';
 import './guides/guides.css'; // stile delle guide: piccolo, sta con il resto dello stile del sito
 
 // ============ PAGINE DELLE GUIDE: SCARICATE SOLO QUANDO SERVONO ============
@@ -550,7 +551,7 @@ const initialTours = [
           { place: 'Pickup point', note: "From the meeting point of your choice" },
           { place: 'Portovenere', note: "The village in the evening light" },
           { place: 'Riomaggiore', note: "The sunset seen from the sea" },
-          { place: 'Manarola', note: "Aperitivo • Final stop" },
+          { place: 'Manarola', note: "Final stop • Aperitivo where you prefer" },
           { place: 'Drop-off point', note: "We bring you back to where we started" }
         ]
       },
@@ -559,7 +560,7 @@ const initialTours = [
           { place: 'Pickup point', note: "From the meeting point of your choice" },
           { place: 'Portovenere', note: "The village in the evening light" },
           { place: 'Palmaria', note: "The sun going down by the island" },
-          { place: 'Lerici', note: "Aperitivo with castle views" },
+          { place: 'Lerici', note: "Castle views • Aperitivo where you prefer" },
           { place: 'Drop-off point', note: "We bring you back to where we started" }
         ]
       }
@@ -1476,6 +1477,9 @@ ${customerData.notes || 'No special requests'}
     }
     // dalla pagina per i crocieristi: punto d'incontro già sul terminal
     if (bookingLocation.state?.meet === 'cruise') setMeetingPoint(CRUISE_PICKUP);
+    // dal calendario navi: nave e orari già scritti nelle richieste speciali (senza coprire quello che il cliente ha scritto)
+    const shipNotes = bookingLocation.state?.notes;
+    if (shipNotes) setCustomerData(c => (c.notes ? c : { ...c, notes: shipNotes }));
     const ds = params.get('date');
     if (ds && /^\d{4}-\d{2}-\d{2}$/.test(ds)) {
       const [y, m, d] = ds.split('-').map(Number);
@@ -3745,6 +3749,81 @@ function BoatPage() {
 // Regole di scrittura del 18/11: niente prezzi, niente elenco del non incluso, "possibilità di scendere a terra".
 // ⚠️ è una pagina già pronta (prerender): se si cambia l'indirizzo aggiornare anche scripts/prerender.mjs,
 // vercel.json, public/sitemap.xml e public/llms.txt.
+// ============ CALENDARIO NAVI 2027 (sezione della pagina crocieristi) ============
+// date e orari in src/cruise-calls-2027.js; il link apre la prenotazione con la data, il punto d'incontro al terminal
+// e nave e orari già scritti nelle richieste speciali. Un mese per volta (chiusi all'inizio), oppure si cerca la nave.
+const CRUISE_TOUR_BY_KIND = { full: 'cinque-terre', half: 'half-day', custom: 'tailored' };
+
+function CruiseCallRow({ call, month }) {
+  const { t, p } = useLang();
+  const { ship, arr, dep, overnight, tour, iso } = call;
+  const inPort = arr === null ? t('cruise.calTimesUnknown') : `${clock(arr)}–${clock(dep)}${overnight ? ` ${t('cruise.calNextDay')}` : ''}`;
+  const suggested = tour ? `${clock(tour.from)}–${clock(tour.to)}` : t('cruise.calAsk');
+  const tourName = tour ? t(tour.kind === 'full' ? 'cruise.calFull' : 'cruise.calHalf') : t('cruise.calTailored');
+  const notes = `${t('cruise.calNoteShip')} ${ship}${arr === null ? '' : `, ${inPort}`}${tour ? ` · Tour: ${suggested}` : ''}`;
+  return (
+    <li className="grid grid-cols-[3.25rem_1fr_auto] sm:grid-cols-[4rem_1fr_auto] gap-x-3 items-center py-3 border-t border-slate-800">
+      <div className="text-center leading-tight">
+        <p className="text-lg sm:text-xl">{call.day}</p>
+        <p className="text-[11px] text-slate-400">{t('cruise.calDays')[call.weekday]}{month ? ` · ${month}` : ''}</p>
+      </div>
+      <div className="min-w-0">
+        <p className="text-[15px] sm:text-base leading-snug">{ship}</p>
+        <p className="text-xs text-slate-400 mt-0.5">{arr === null ? inPort : `${t('cruise.calInPort')} ${inPort}`}</p>
+      </div>
+      <Link to={`${p(`/booking/${CRUISE_TOUR_BY_KIND[tour ? tour.kind : 'custom']}`)}?date=${iso}`} rel="nofollow"
+        state={{ meet: 'cruise', notes }}
+        aria-label={`${t('cruise.calRequest')}: ${ship}, ${call.day} ${t('cruise.calMonths')[Number(iso.slice(5, 7)) - 3]}`}
+        className="sr-cal-link flex flex-col items-end justify-center text-right min-h-[44px] pl-2 text-amber-400">
+        <span className="text-[15px] sm:text-base">{suggested} <span aria-hidden="true">→</span></span>
+        <span className="text-[11px] text-slate-400">{tourName}</span>
+      </Link>
+    </li>
+  );
+}
+
+function CruiseCalendar() {
+  const { t } = useLang();
+  const [query, setQuery] = useState('');
+  const months = t('cruise.calMonths');
+  const q = query.trim().toLowerCase();
+  const found = q.length > 1 ? CRUISE_MONTHS.flatMap(m => m.calls.filter(c => c.ship.toLowerCase().includes(q))) : null;
+  return (
+    <section id="ships" className="max-w-4xl mx-auto px-4 mb-12 sm:mb-16 pt-10 sm:pt-12 border-t border-slate-800">
+      <p className="text-amber-400 text-xs tracking-[0.3em] mb-3">{t('cruise.calKicker')}</p>
+      <h2 className="text-xl sm:text-2xl mb-3">{t('cruise.calTitle')}</h2>
+      <p className="text-slate-300 leading-relaxed mb-6">{t('cruise.calIntro')}</p>
+      <label htmlFor="sr-ship" className="block text-sm text-slate-300 mb-2">{t('cruise.calSearch')}</label>
+      <input id="sr-ship" type="text" autoComplete="off" value={query} onChange={(e) => setQuery(e.target.value)}
+        placeholder={t('cruise.calPlaceholder')}
+        className="w-full px-4 py-3 mb-6 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none" />
+      <div aria-live="polite">
+        {found && (found.length > 0
+          ? <ul className="bg-slate-900 border border-slate-800 px-4 pb-1 [&>li:first-child]:border-t-0">
+              {found.map(c => <CruiseCallRow key={c.iso + c.ship} call={c} month={months[Number(c.iso.slice(5, 7)) - 3].slice(0, 3).toLowerCase()} />)}
+            </ul>
+          : <p className="bg-slate-900 border border-slate-800 p-4 text-slate-300">{t('cruise.calNotFound')}</p>)}
+      </div>
+      <div className={`sr-cal space-y-2 ${found ? 'hidden' : ''}`}>
+        {CRUISE_MONTHS.map(({ month, calls }) => (
+          <details key={month} className="bg-slate-900 border border-slate-800">
+            <summary className="flex items-center justify-between gap-3 min-h-[52px] px-4 cursor-pointer list-none">
+              <h3 className="text-base sm:text-lg">{months[month - 3]} {CRUISE_CALLS_YEAR}</h3>
+              <span className="flex items-center gap-3 text-sm text-slate-400">
+                {calls.length} {t('cruise.calCalls')} <ChevronDown className="w-4 h-4 text-amber-400" aria-hidden="true" />
+              </span>
+            </summary>
+            <ul className="px-4 pb-1">
+              {calls.map(c => <CruiseCallRow key={c.iso + c.ship} call={c} />)}
+            </ul>
+          </details>
+        ))}
+      </div>
+      <p className="text-sm text-slate-400 leading-relaxed mt-5">{t('cruise.calDisclaimer')}</p>
+    </section>
+  );
+}
+
 const CRUISE_TOUR_IDS = ['half-day-choice', 'cinque-terre', 'golfo-poeti', 'custom'];
 
 function CruisePage() {
@@ -3827,6 +3906,8 @@ function CruisePage() {
           ))}
         </ol>
       </section>
+
+      <CruiseCalendar />
 
       {/* QUALE TOUR: card con link alle pagine dei tour */}
       <section className="max-w-5xl mx-auto px-4 mb-12 sm:mb-16 pt-10 sm:pt-12 border-t border-slate-800">

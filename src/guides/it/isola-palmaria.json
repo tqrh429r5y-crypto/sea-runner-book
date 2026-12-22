@@ -7,7 +7,7 @@
   "metaDescription": "L'isola Palmaria davanti a Portovenere vista dal mare, in barca privata: calette raggiungibili solo via mare, bagni, la Grotta Azzurra, il Tino e il Tinetto.",
   "excerpt": "L'isola Palmaria dal mare: calette senza sentiero da terra, cave di marmo e forti, la Grotta Azzurra, Tino e Tinetto, e una giornata di bagni in barca privata.",
   "readMinutes": 3,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "golfo-poeti",
   "heroAlt": "L'isola Palmaria e Portovenere viste da una barca privata nel Golfo dei Poeti",
   "quickAnswer": "Palmaria è la più grande delle tre isole davanti a Portovenere, senza auto e con acqua limpida tutto intorno. Il modo migliore per viverla è in barca privata: fate il bagno e snorkeling in calette senza sentiero da terra, vedete la Grotta Azzurra e proseguite verso Tino e Tinetto. Le giornate estive vanno a ruba: chiedete presto il preventivo.",
@@ -39,7 +39,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Per l'acqua, le scogliere selvagge e la vista su Portovenere. Palmaria è l'unica isola abitata di un piccolo arcipelago con il Tino e il minuscolo Tinetto, tutte parte del sito UNESCO di Portovenere, Cinque Terre e Isole. Le scogliere a ovest guardano il mare aperto; dalla barca vedete anche:"
+          "text": "Per l'acqua, le scogliere selvagge e la vista su Portovenere. Palmaria è l'unica isola abitata di un piccolo arcipelago con il Tino e il minuscolo Tinetto, e tutte e tre le isole fanno parte del sito UNESCO di Portovenere, Cinque Terre e Isole. Le scogliere a ovest guardano il mare aperto; dalla barca vedete anche:"
         },
         {
           "type": "list",
@@ -106,7 +106,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Giugno e settembre sono ideali: mare caldo e calette più tranquille che ad agosto. La nostra stagione va da marzo a novembre. Al tramonto le scogliere di Palmaria prendono l'ultima luce: il nostro [tour al tramonto](/booking/sunset) passa dall'isola prima di un aperitivo con vista sul castello di Lerici. Leggete anche la nostra guida a [Lerici, San Terenzo e Tellaro](/guides/lerici-boat-tour)."
+          "text": "Giugno e settembre sono ideali: mare caldo e calette più tranquille che ad agosto. La nostra stagione va da marzo a novembre. Al tramonto le scogliere di Palmaria prendono l'ultima luce: il nostro [tour al tramonto](/booking/sunset) passa dall'isola e l'aperitivo lo facciamo dove preferite. Leggete anche la nostra guida a [Lerici, San Terenzo e Tellaro](/guides/lerici-boat-tour)."
         },
         {
           "type": "tourCta",

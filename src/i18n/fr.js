@@ -249,7 +249,7 @@ const fr = {
     },
     {
       q: 'Pouvez-vous organiser la journée pour une occasion spéciale ?',
-      a: `Avec plaisir. De nombreux passagers nous choisissent pour une demande en mariage, un voyage de noces, un anniversaire de mariage ou un anniversaire : la mer est le cadre idéal pour un moment inoubliable. Dites-nous ce que vous imaginez et nous nous occupons des détails : fleurs, décoration, gâteau, musique ou un moment rien qu'à vous au coucher du soleil.`
+      a: `Avec plaisir. De nombreux passagers nous choisissent pour une demande en mariage, un voyage de noces, un anniversaire de mariage ou un anniversaire : la mer est le cadre idéal pour un moment inoubliable. Dites-nous ce que vous imaginez, par exemple un photographe ou des fleurs, et Paola trouvera avec vous la bonne solution.`
     },
     {
       q: 'Y a-t-il un nombre minimum de passagers ?',
@@ -318,6 +318,25 @@ const fr = {
   "cruise.howKicker": "COMMENT ÇA SE PASSE",
   "cruise.howTitle": "Une journée organisée selon les horaires du navire",
   "cruise.steps": ["Envoyez-nous une demande avec la date et indiquez dans les demandes particulières l'heure d'arrivée et l'heure de retour à bord du navire.", "Marco et Paola vous répondent sous 24 heures et vous proposent l'excursion adaptée à vos horaires.", "Le jour J, nous nous retrouvons au point convenu près du terminal de croisière, à environ 5 minutes à pied.", "Baignade, snorkeling et boissons à bord, puis retour au port avec tout le temps nécessaire."],
+  "cruise.calKicker": "NAVIRES À LA SPEZIA EN 2027",
+  "cruise.calTitle": "Trouvez votre navire et le bon horaire",
+  "cruise.calIntro": "Pour chaque escale, vous trouvez les heures du navire au port et un horaire conseillé pour l'excursion, avec au moins deux heures de marge avant le départ. Touchez-le pour demander ce jour-là.",
+  "cruise.calSearch": "Cherchez votre navire",
+  "cruise.calPlaceholder": "ex. MSC World Europa",
+  "cruise.calNotFound": "Ce navire n'est pas dans notre liste, mais il fait peut-être escale quand même : écrivez-nous la date et vos horaires.",
+  "cruise.calMonths": ["Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre"],
+  "cruise.calDays": ["dim", "lun", "mar", "mer", "jeu", "ven", "sam"],
+  "cruise.calCalls": "escales",
+  "cruise.calInPort": "Au port",
+  "cruise.calTimesUnknown": "Horaires à confirmer",
+  "cruise.calNextDay": "le lendemain",
+  "cruise.calAsk": "Demandez-nous",
+  "cruise.calFull": "Journée, 7 heures",
+  "cruise.calHalf": "Demi-journée, 4 heures",
+  "cruise.calTailored": "Sur mesure",
+  "cruise.calRequest": "Demander ce jour",
+  "cruise.calNoteShip": "Navire :",
+  "cruise.calDisclaimer": "Les dates et les horaires viennent de calendriers de croisières publics, vérifiés le 22 décembre 2026, et peuvent changer. Seuls les horaires de votre compagnie font foi : nous fixons l'heure définitive de l'excursion avec vous.",
   "cruise.toursKicker": "QUELLE EXCURSION CHOISIR",
   "cruise.toursTitle": "Selon le temps dont vous disposez",
   "cruise.tourText": {"half-day-choice": "Le choix le plus simple pour la plupart des escales : la côte des Cinque Terre ou le golfe des Poètes, avec une pause baignade et l'apéritif à bord.", "cinque-terre": "Si votre navire repart le soir : les cinq villages depuis la mer, pauses baignade, déjeuner à bord et possibilité de descendre à terre.", "golfo-poeti": "Portovenere et les îles de Palmaria, Tino et Tinetto, tout près du port, avec déjeuner à bord.", "custom": "Escale courte ou horaires particuliers ? Donnez-nous vos horaires et nous construisons l'itinéraire autour."},
@@ -578,7 +597,7 @@ const fr = {
             { place: 'Point de rendez-vous', note: "Depuis le point de rendez-vous de votre choix" },
             { place: 'Portovenere', note: "Le village dans la lumière du soir" },
             { place: 'Riomaggiore', note: "Le coucher de soleil vu de la mer" },
-            { place: 'Manarola', note: "Apéritif • Dernière étape" },
+            { place: 'Manarola', note: "Dernière étape • Apéritif où vous préférez" },
             { place: 'Retour', note: "Nous vous ramenons au point de départ" }
           ]
         },
@@ -588,7 +607,7 @@ const fr = {
             { place: 'Point de rendez-vous', note: "Depuis le point de rendez-vous de votre choix" },
             { place: 'Portovenere', note: "Le village dans la lumière du soir" },
             { place: 'Palmaria', note: "Le soleil qui descend près de l'île" },
-            { place: 'Lerici', note: "Apéritif avec vue sur le château" },
+            { place: 'Lerici', note: "Vue sur le château • Apéritif où vous préférez" },
             { place: 'Retour', note: "Nous vous ramenons au point de départ" }
           ]
         }

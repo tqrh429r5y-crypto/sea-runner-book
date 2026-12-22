@@ -7,10 +7,10 @@
   "metaDescription": "Fate scalo a La Spezia? Vedete le Cinque Terre o Portovenere dal mare in barca privata, a 5 minuti a piedi dal terminal, e rientrate con largo anticipo.",
   "excerpt": "Una giornata di scalo a La Spezia? Come vedere le Cinque Terre dal mare in barca privata, con il programma costruito sull'orario di rientro a bordo.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "half-day-v2",
   "heroAlt": "Barca privata lungo la costa delle Cinque Terre durante una giornata di scalo dal porto crociere della Spezia",
-  "quickAnswer": "Sì, in un giorno di scalo si vedono le Cinque Terre e si torna in nave con calma. Sea Runner vi aspetta a 5 minuti a piedi dal terminal crociere e vi mostra i borghi dal mare in barca privata, con soste per il bagno, partendo dall'orario di rientro a bordo. Mandateci gli orari della nave e fissate la data.",
+  "quickAnswer": "Sì, in un giorno di scalo si vedono le Cinque Terre e si torna in nave con calma. Sea Runner vi aspetta a 5 minuti a piedi dal terminal crociere e vi mostra i borghi dal mare in barca privata, con soste per il bagno, con il programma costruito sull'orario di rientro a bordo. Mandateci gli orari della nave e fissate la data.",
   "keyFacts": [
     {
       "label": "Dal terminal alla barca",
@@ -26,7 +26,7 @@
     },
     {
       "label": "Regola d'oro",
-      "value": "Partire dall'orario di rientro a bordo"
+      "value": "Tutto si organizza sull'orario di rientro a bordo"
     }
   ],
   "intro": [
@@ -124,7 +124,7 @@
           "type": "steps",
           "items": [
             "**Richiedete un preventivo gratuito** sulla nostra [pagina per i crocieristi](/shore-excursion), con nave, data, orario di arrivo e di rientro a bordo.",
-            "**Rispondiamo entro 24 ore** con il tour adatto al vostro scalo. Per chiedere non serve alcun pagamento.",
+            "**Rispondiamo entro 24 ore** con il tour adatto al vostro scalo. La richiesta è gratuita e senza impegno.",
             "**Vi aspettiamo vicino al terminal** e vi riportiamo con largo anticipo sul rientro a bordo."
           ]
         },
@@ -152,7 +152,7 @@
     },
     {
       "q": "Come si prenota una barca privata per il giorno di scalo?",
-      "a": "Richiedete un preventivo gratuito sulla nostra pagina per i crocieristi con nave, data, orario di arrivo e di rientro a bordo. Il Capitano Marco e Paola rispondono entro 24 ore con il tour adatto, senza pagamenti per chiedere. Nei giorni di molte navi conviene prenotare presto."
+      "a": "Richiedete un preventivo gratuito sulla nostra pagina per i crocieristi con nave, data, orario di arrivo e di rientro a bordo. Il Capitano Marco e Paola rispondono entro 24 ore con il tour adatto e la richiesta è senza impegno. Nei giorni di molte navi conviene prenotare presto."
     },
     {
       "q": "In uno scalo breve è meglio Portovenere o le Cinque Terre?",

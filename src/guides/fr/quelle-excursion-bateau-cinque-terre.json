@@ -7,7 +7,7 @@
   "metaDescription": "Demi-journée, journée, golfe des Poètes, Portofino, coucher de soleil ou sur mesure ? Bien choisir son bateau privé aux Cinque Terre selon temps et groupe.",
   "excerpt": "Six excursions en bateau privé depuis La Spezia comparées : durées, horaires, itinéraires, et laquelle convient aux couples, familles, croisiéristes et amis.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "half-day-v2",
   "heroAlt": "Excursion en bateau privé le long de la côte des Cinque Terre, avec un village coloré vu de la mer",
   "quickAnswer": "Choisissez selon votre temps. Avec environ 4 heures, prenez la demi-journée ; pour les cinq villages et le déjeuner à bord, l'excursion Cinque Terre de 7 heures ; pour les îles et Lerici, Golfo dei Poeti ; pour la plus longue journée, Portofino. Les couples adorent le Sunset Tour. Tout est privé : donnez-nous vos dates, nous vous conseillons.",
@@ -125,7 +125,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Choisissez les Cinque Terre pour une première visite ; le golfe des Poètes (Golfo dei Poeti) si vous connaissez déjà les villages ou si la baignade compte avant tout. La journée **Cinque Terre** va de Portovenere à Monesteroli pour une première baignade, puis Riomaggiore, Manarola, Corniglia, Vernazza et Monterosso, avec la possibilité de descendre à terre dans les deux derniers. La journée **Golfo dei Poeti** reste dans le golfe qui a charmé Byron et Shelley : Portovenere, Palmaria, Tino et Tinetto, San Terenzo, Lerici et Tellaro."
+          "text": "Choisissez les Cinque Terre pour une première visite ; le golfe des Poètes (Golfo dei Poeti) si vous connaissez déjà les villages ou si la baignade compte avant tout. La journée **Cinque Terre** va de Portovenere à Monesteroli pour une première baignade, puis Riomaggiore, Manarola, Corniglia, Vernazza et Monterosso, avec la possibilité de descendre à terre dans ces deux derniers villages. La journée **Golfo dei Poeti** reste dans le golfe qui a charmé Byron et Shelley : Portovenere, Palmaria, Tino et Tinetto, San Terenzo, Lerici et Tellaro."
         }
       ]
     },

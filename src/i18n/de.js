@@ -243,7 +243,7 @@ const de = {
     },
     {
       q: 'Könnt ihr den Tag für einen besonderen Anlass gestalten?',
-      a: `Sehr gern. Viele Gäste kommen zu uns für einen Heiratsantrag, die Flitterwochen, einen Jahrestag oder einen Geburtstag. Erzählt uns, was ihr euch vorstellt, und wir kümmern uns um die Details: Blumen, Dekoration, eine Torte, Musik oder einen Moment nur für euch bei Sonnenuntergang.`
+      a: `Sehr gern. Viele Gäste kommen zu uns für einen Heiratsantrag, die Flitterwochen, einen Jahrestag oder einen Geburtstag. Erzählt uns, was ihr euch vorstellt, zum Beispiel einen Fotografen oder Blumen, und Paola findet mit euch die passende Lösung.`
     },
     {
       q: 'Gibt es eine Mindestanzahl an Gästen?',
@@ -334,6 +334,25 @@ const de = {
   'cruise.howKicker': 'SO FUNKTIONIERT ES',
   'cruise.howTitle': 'Ein Tag nach dem Fahrplan eures Schiffs',
   'cruise.steps': ['Schickt uns eine Anfrage mit eurem Datum und schreibt bei den besonderen Wünschen die Ankunftszeit und die „Alle an Bord“-Zeit dazu.', 'Marco und Paola antworten innerhalb von 24 Stunden und schlagen euch die passende Tour vor.', 'Am Tag der Tour treffen wir uns am vereinbarten Punkt, etwa 5 Gehminuten vom Kreuzfahrtterminal.', 'Baden, Schnorcheln und Getränke an Bord, dann zurück zum Hafen mit genügend Zeit.'],
+  "cruise.calKicker": "SCHIFFE IN LA SPEZIA 2027",
+  "cruise.calTitle": "Findet euer Schiff und die passende Zeit",
+  "cruise.calIntro": "Zu jedem Anlauf seht ihr die Liegezeit und eine empfohlene Zeit für die Tour, mit mindestens zwei Stunden Puffer vor der Abfahrt. Tippt darauf, um diesen Tag anzufragen.",
+  "cruise.calSearch": "Sucht euer Schiff",
+  "cruise.calPlaceholder": "z. B. AIDAcosma",
+  "cruise.calNotFound": "Dieses Schiff steht nicht in unserer Liste, es kann aber trotzdem kommen: Schreibt uns Datum und Zeiten.",
+  "cruise.calMonths": ["März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November"],
+  "cruise.calDays": ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"],
+  "cruise.calCalls": "Anläufe",
+  "cruise.calInPort": "Im Hafen",
+  "cruise.calTimesUnknown": "Zeiten noch offen",
+  "cruise.calNextDay": "am nächsten Tag",
+  "cruise.calAsk": "Fragt uns",
+  "cruise.calFull": "Ganzer Tag, 7 Stunden",
+  "cruise.calHalf": "Halber Tag, 4 Stunden",
+  "cruise.calTailored": "Tour nach Maß",
+  "cruise.calRequest": "Diesen Tag anfragen",
+  "cruise.calNoteShip": "Schiff:",
+  "cruise.calDisclaimer": "Daten und Zeiten stammen aus öffentlichen Kreuzfahrtkalendern, geprüft am 22. Dezember 2026, und können sich ändern. Es gelten immer die Zeiten eurer Reederei: Die endgültige Uhrzeit der Tour stimmen wir mit euch ab.",
   'cruise.toursKicker': 'WELCHE TOUR PASST ZU EUREM SCHIFF',
   'cruise.toursTitle': 'Je nachdem, wie viel Zeit ihr habt',
   'cruise.tourText': {
@@ -527,7 +546,7 @@ const de = {
             { place: 'Treffpunkt', note: 'An dem von euch gewählten Ort' },
             { place: 'Portovenere', note: 'Das Dorf im Abendlicht' },
             { place: 'Riomaggiore', note: 'Der Sonnenuntergang vom Meer aus' },
-            { place: 'Manarola', note: 'Aperitif • Letzter Halt' },
+            { place: 'Manarola', note: 'Letzter Halt • Aperitif, wo ihr möchtet' },
             { place: 'Rückfahrt', note: 'Wir bringen euch zum Ausgangspunkt zurück' }
           ]
         },
@@ -537,7 +556,7 @@ const de = {
             { place: 'Treffpunkt', note: 'An dem von euch gewählten Ort' },
             { place: 'Portovenere', note: 'Das Dorf im Abendlicht' },
             { place: 'Palmaria', note: 'Die Sonne versinkt nahe der Insel' },
-            { place: 'Lerici', note: 'Aperitif mit Blick auf die Burg' },
+            { place: 'Lerici', note: 'Blick auf die Burg • Aperitif, wo ihr möchtet' },
             { place: 'Rückfahrt', note: 'Wir bringen euch zum Ausgangspunkt zurück' }
           ]
         }

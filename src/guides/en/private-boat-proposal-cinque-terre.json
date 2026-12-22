@@ -6,7 +6,7 @@
   "metaDescription": "How to plan a marriage proposal, honeymoon or anniversary on a private boat in the Cinque Terre: best tour and time, keeping the surprise, weather plan B.",
   "excerpt": "A practical guide to proposing, celebrating an anniversary or a honeymoon on a private boat in the Cinque Terre and the Gulf of Poets, from timing to plan B.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "sunset",
   "heroAlt": "Private boat at sunset off Portovenere in the Gulf of Poets, a setting for a marriage proposal",
   "quickAnswer": "For a proposal in the Cinque Terre, choose a private Sunset Tour: about 3.5 hours, an aperitivo on board and Portovenere in the evening light, with nobody else on board. Tell the crew it is a surprise and agree the moment together. Book early in your stay, so a bad forecast can't spoil the date.",
@@ -68,6 +68,20 @@
       ]
     },
     {
+      "id": "we-organise-it",
+      "h2": "Can you organise the proposal for us?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yes. Tell us what you have in mind: a photographer, flowers, a particular place or a detail only the two of you will understand. Paola will look for the right solution and put it together with you."
+        },
+        {
+          "type": "p",
+          "text": "There is no fixed package, because no two proposals are alike. [Write to us](/booking/tailored) with your date and your idea, even if it is still vague: we reply within 24 hours."
+        }
+      ]
+    },
+    {
       "id": "keep-the-surprise",
       "h2": "How do you keep the proposal a surprise?",
       "blocks": [
@@ -81,7 +95,7 @@
             "Send the quote request yourself and write that it is a proposal and a surprise.",
             "Tell us how you'd like the moment: at anchor or on the way back, with music, a toast straight afterwards.",
             "Agree a discreet signal, so we know when to give you space and when to bring the glasses.",
-            "Bring your own champagne or a cake if you like; we can also arrange flowers or decorations. Just let us know in advance."
+            "Bring your own champagne or a cake if you like. Just let us know in advance."
           ]
         },
         {

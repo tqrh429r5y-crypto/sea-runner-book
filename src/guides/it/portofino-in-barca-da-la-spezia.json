@@ -7,7 +7,7 @@
   "metaDescription": "Da La Spezia a Portofino in barca privata: San Fruttuoso, Portofino e le Cinque Terre dal mare in un giorno, con bagni e pranzo a bordo. Senza cambi.",
   "excerpt": "Perché il modo migliore per andare da La Spezia a Portofino è la barca, con San Fruttuoso e le Cinque Terre dal mare nella stessa giornata.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "portofino-v2",
   "heroAlt": "Da La Spezia a Portofino in barca: il porto di Portofino visto dal mare durante una gita in barca privata",
   "quickAnswer": "Il modo migliore per andare da La Spezia a Portofino è via mare: circa 35 miglia nautiche lungo tutta la costa delle Cinque Terre. La giornata privata di Sea Runner unisce San Fruttuoso, una sosta a Portofino e i cinque borghi dal mare, con bagni e pranzo a bordo. È la giornata del viaggio: fissate presto la data.",
@@ -117,7 +117,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "È una giornata lunga, ma spezzata da bagni, due soste e il pranzo a bordo. Sea Runner II, il nostro Jeanneau Cap Camarat 9.0 WA, ha un sistema di flap per una navigazione morbida, ombra su tutto il pozzetto e un bagno con doccia di acqua dolce. Il tragitto è in mare aperto, quindi la decisione finale spetta al Capitano Marco: se le condizioni non sono adatte, spostiamo la data o vi rimborsiamo per intero."
+          "text": "È una giornata lunga, ma spezzata da bagni, due soste e il pranzo a bordo. Sea Runner II, il nostro Jeanneau Cap Camarat 9.0 WA, ha i flap per una navigazione più confortevole, ombra su tutto il pozzetto e un bagno con doccia di acqua dolce. Il tragitto è in mare aperto, quindi la decisione finale spetta al Capitano Marco: se le condizioni non sono adatte, spostiamo la data o vi rimborsiamo per intero."
         },
         {
           "type": "tip",
@@ -128,7 +128,7 @@
           "type": "tourCta",
           "tourId": "custom",
           "title": "Volete una giornata diversa?",
-          "text": "Solo Portofino, un altro orario di partenza o un altro punto d'incontro: il nostro tour su misura è costruito su di voi. Richiedete un preventivo gratuito, senza alcun pagamento."
+          "text": "Solo Portofino, un altro orario di partenza o un altro punto d'incontro: il nostro tour su misura è costruito su di voi. Richiedete un preventivo gratuito e senza impegno."
         }
       ]
     }

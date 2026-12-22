@@ -7,7 +7,7 @@
   "metaDescription": "Où le soleil se couche sur les Cinque Terre et le golfe des Poètes, à quelle heure selon le mois, et comment se passe une sortie privée avec apéritif à bord.",
   "excerpt": "Les heures du coucher de soleil au fil de la saison, pourquoi la mer vaut mieux qu'un belvédère bondé, et comment se passe une sortie privée avec apéritif à bord.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "sunset",
   "heroAlt": "Coucher de soleil aux Cinque Terre en bateau : la côte près de Portovenere dans la lumière dorée du soir, vue d'un bateau privé",
   "quickAnswer": "Le plus beau coucher de soleil des Cinque Terre se voit depuis la mer. En juin, le soleil se couche vers 21 h 08 : depuis un bateau privé Sea Runner, toute la côte se teinte d'ambre et de rose, apéritif et vins locaux à la main. Comptez environ 3 h 30. Réservez tôt, les soirées partent en premier.",
@@ -97,13 +97,13 @@
         {
           "type": "list",
           "items": [
-            "**Cinque Terre au coucher du soleil :** Portovenere dans la lumière du soir, Riomaggiore et le coucher de soleil vu de la mer, puis Manarola : apéritif et dernier arrêt.",
-            "**Golfe des Poètes au coucher du soleil :** Portovenere, Palmaria où le soleil disparaît près de l'île, puis Lerici : apéritif face au château."
+            "**Cinque Terre au coucher du soleil :** Portovenere dans la lumière du soir, Riomaggiore et le coucher de soleil vu de la mer, puis Manarola comme dernière étape.",
+            "**Golfe des Poètes au coucher du soleil :** Portovenere, Palmaria où le soleil disparaît près de l'île, puis Lerici et son château."
           ]
         },
         {
           "type": "p",
-          "text": "Paola sert un apéritif à l'italienne avec un open bar : eau, sodas, bière, vins locaux et Prosecco. Votre groupe seul, jusqu'à 8 personnes, jamais un bateau festif bondé."
+          "text": "À l'endroit que vous préférez, Paola sert un apéritif à l'italienne avec un open bar : eau, sodas, bière, vins locaux et Prosecco. Votre groupe seul, jusqu'à 8 personnes, jamais un bateau festif bondé."
         },
         {
           "type": "tourCta",
@@ -144,7 +144,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, et le bateau est à vous seuls : aucun public. Prévenez-nous à l'avance et nous pouvons prévoir des fleurs, une décoration, un gâteau ou de la musique, et un moment rien qu'à vous au coucher du soleil. Vous pouvez aussi apporter votre champagne."
+          "text": "Oui, et le bateau est à vous seuls : aucun public. Dites-nous ce que vous imaginez, par exemple un photographe ou des fleurs, et Paola trouvera avec vous la bonne solution. Lisez notre guide de la [demande en mariage en bateau](/guides/private-boat-proposal-cinque-terre)."
         },
         {
           "type": "tourCta",

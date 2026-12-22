@@ -7,7 +7,7 @@
   "metaDescription": "Excursion en bateau partagé ou privé aux Cinque Terre ? Ce qui change vraiment (arrêts, baignades, rythme, repas, qui est à bord) et les questions à poser.",
   "excerpt": "Bateau partagé ou privé aux Cinque Terre : ce qui change vraiment sur l'eau, les questions à poser à tout opérateur, et pourquoi le privé en vaut la peine.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "boat-3",
   "heroAlt": "Un bateau privé au mouillage dans une eau limpide au pied des falaises des Cinque Terre, avec un seul groupe à bord",
   "quickAnswer": "Choisissez un bateau privé si vous voulez les Cinque Terre à votre façon : votre groupe seul, un itinéraire pensé pour vous, des baignades dans des criques inaccessibles par la terre et un déjeuner ou un apéritif à bord. Une sortie partagée vend une place sur un horaire fixe. En saison, les dates privées partent vite : demandez votre devis tôt.",
@@ -30,7 +30,7 @@
     }
   ],
   "intro": [
-    "Avec qui vous partagez le bateau change tout : où vous vous arrêtez, combien de temps vous nagez, quand vous mangez et l'ambiance de la journée. Voici une liste de contrôle honnête, et pourquoi nous pensons qu'un bateau rien qu'à vous fait la différence."
+    "Avec qui vous partagez le bateau change tout : où vous vous arrêtez, combien de temps vous nagez, quand vous mangez et l'ambiance de la journée. Voici une comparaison honnête, et pourquoi nous pensons qu'un bateau rien qu'à vous fait la différence."
   ],
   "sections": [
     {
@@ -84,7 +84,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Oui, pour les familles, les amis, les croisiéristes tenus par l'heure de retour à bord et tous ceux qui ont quelque chose à fêter. Les villages sont bondés à midi, et leur plus belle vue est depuis la mer. Sur votre propre bateau, vous vous attardez là où les couleurs sont les plus belles, vous vous baignez dans des criques inaccessibles par la terre et vous donnez vous-même le rythme."
+          "text": "Oui, pour les familles, les amis, les croisiéristes tenus par l'heure de retour à bord et tous ceux qui ont quelque chose à fêter. Les villages sont bondés à midi, et c'est depuis la mer qu'ils sont les plus beaux. Sur votre propre bateau, vous vous attardez là où les couleurs sont les plus belles, vous vous baignez dans des criques inaccessibles par la terre et vous donnez vous-même le rythme."
         },
         {
           "type": "list",
@@ -147,7 +147,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Nous vous retrouvons à Porto Mirabello à La Spezia, avec deux places de parking gratuites à côté du bateau, à 5 minutes à pied du terminal de croisière, à Portovenere, à Lerici ou ailleurs sur demande. Demandez un devis gratuit avec vos dates et le nombre de personnes ; aucun paiement n'est demandé pour faire la demande."
+          "text": "Nous vous retrouvons à Porto Mirabello à La Spezia, avec deux places de parking gratuites à côté du bateau, à 5 minutes à pied du terminal de croisière, à Portovenere, à Lerici ou ailleurs sur demande. Demandez un devis gratuit avec vos dates et le nombre de personnes ; la demande est sans engagement."
         },
         {
           "type": "tourCta",
@@ -169,7 +169,7 @@
     },
     {
       "q": "Le déjeuner est-il compris dans une excursion privée aux Cinque Terre ?",
-      "a": "Cela varie selon l'opérateur, posez la question avant de réserver. Lors des sorties à la journée de Sea Runner, le déjeuner à bord aux spécialités ligures fait toujours partie de la journée, avec vins locaux et Prosecco. Les demi-journées et couchers de soleil comprennent un apéritif à bord."
+      "a": "Cela varie selon l'opérateur, posez la question avant de réserver. Lors des sorties à la journée de Sea Runner, le déjeuner à bord aux spécialités ligures fait toujours partie de la journée, avec vins locaux et Prosecco. Les demi-journées et les sorties au coucher du soleil comprennent un apéritif à bord."
     },
     {
       "q": "Le bateau privé vaut-il mieux que le ferry pour les Cinque Terre ?",

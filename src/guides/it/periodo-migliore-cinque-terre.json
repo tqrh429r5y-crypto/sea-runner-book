@@ -7,7 +7,7 @@
   "metaDescription": "Quando andare alle Cinque Terre? Clima, temperatura del mare e folla mese per mese, la nostra stagione in barca e il consiglio di Marco: giugno e settembre.",
   "excerpt": "Clima, temperatura del mare e folla durante l'anno, con il consiglio sincero di chi questa costa la vive dal mare, per scegliere i giorni migliori.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "cinque-terre",
   "heroAlt": "Periodo migliore per visitare le Cinque Terre: un borgo e il mare calmo in una limpida giornata d'inizio estate, visti dalla barca",
   "quickAnswer": "Il periodo migliore per visitare le Cinque Terre va da fine maggio a giugno e da settembre a inizio ottobre: giornate calde e mare tra 18 e 24 °C, ideale per vedere i borghi da una barca privata Sea Runner con soste per il bagno. Sono anche i mesi più richiesti, quindi prenotate presto la vostra data.",
@@ -111,7 +111,7 @@
           "type": "tourCta",
           "tourId": "cinque-terre",
           "title": "Verificate con noi le vostre date",
-          "text": "Tutti e cinque i borghi dal mare in circa 7 ore, con soste per il bagno e pranzo a bordo. Diteci le vostre date: Marco e Paola rispondono entro 24 ore, senza alcun pagamento per chiedere."
+          "text": "Tutti e cinque i borghi dal mare in circa 7 ore, con soste per il bagno e pranzo a bordo. Diteci le vostre date: Marco e Paola rispondono entro 24 ore e chiedere non costa nulla."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sì. Ad **aprile** le terrazze sono verdissime e le calette tranquille; il bagno è per i più coraggiosi, ma la vista dei borghi dal mare è freschissima. A terra evitate Pasqua, il 25 aprile e il primo maggio: i treni sono strapieni. **Ottobre** permette ancora il bagno nei giorni calmi, è più quieto nella seconda metà e sulle terrazze c'è la vendemmia."
+          "text": "Sì. Ad **aprile** le terrazze sono verdissime e le calette tranquille; il bagno è per i più coraggiosi, ma la vista dei borghi dal mare è limpidissima. A terra evitate Pasqua, il 25 aprile e il primo maggio: i treni sono strapieni. **Ottobre** permette ancora il bagno nei giorni calmi, è più quieto nella seconda metà e sulle terrazze c'è la vendemmia."
         }
       ]
     },
@@ -131,7 +131,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Tranquillo, spesso piovoso, e molti ristoranti chiudono. Da dicembre a febbraio le nostre barche restano ferme, perché i bagni e la vista dall'acqua appartengono ai mesi da marzo a novembre. Se venite d'inverno, mettete in conto di tornare in primavera o in autunno."
+          "text": "Tranquillo, spesso piovoso, e molti ristoranti chiudono. Da dicembre a febbraio la nostra barca resta ferma, perché i bagni e la vista dall'acqua appartengono ai mesi da marzo a novembre. Se venite d'inverno, mettete in conto di tornare in primavera o in autunno."
         }
       ]
     },
@@ -141,7 +141,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sea Runner organizza giri in barca privati da La Spezia, con il Capitano Marco e Paola, per gruppi fino a 8 ospiti, con 5.0 su Google da oltre 100 ospiti. Marco segue le previsioni e prende la decisione finale: se il mare non è adatto, spostiamo la data o vi rimborsiamo per intero. Nei ponti festivi e nei giorni con tante navi da crociera, il mare è il posto tranquillo dove stare."
+          "text": "Sea Runner organizza giri in barca privati da La Spezia, con il Capitano Marco e Paola, per gruppi fino a 8 ospiti, con un punteggio di 5,0 su Google da oltre 100 ospiti. Marco segue le previsioni e prende la decisione finale: se il mare non è adatto, spostiamo la data o vi rimborsiamo per intero. Nei ponti festivi e nei giorni con tante navi da crociera, il mare è il posto tranquillo dove stare."
         },
         {
           "type": "tourCta",

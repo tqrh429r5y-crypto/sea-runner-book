@@ -7,10 +7,10 @@
   "metaDescription": "Cinque Terre in barca o in treno? Perché una barca privata batte treni e traghetti affollati: i cinque borghi dal mare, soste per il bagno e pranzo a bordo.",
   "excerpt": "Barca o treno? Perché il modo più bello di vedere le Cinque Terre è dal mare, su una barca privata con soste per il bagno, pranzo a bordo e niente folla.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "drone-poster",
   "heroAlt": "La costa delle Cinque Terre vista dal mare, il modo migliore per vedere i cinque borghi insieme",
-  "quickAnswer": "La barca. I treni sono spesso pieni e corrono quasi sempre in galleria, e i traghetti di linea saltano da un borgo all'altro. Una barca privata Sea Runner vi mostra i cinque borghi dal mare, da dove nasce la vista famosa, con bagni in calette tranquille e pranzo a bordo. Le date estive vanno via presto: chiedete la vostra ora.",
+  "quickAnswer": "La barca. I treni sono spesso pieni e corrono quasi sempre in galleria, e i traghetti di linea saltano da un borgo all'altro. Una barca privata Sea Runner vi mostra i cinque borghi dal mare, da dove nasce la vista famosa, con bagni in calette tranquille e pranzo a bordo. Le date estive vanno via presto: chiedete subito la vostra data.",
   "keyFacts": [
     {
       "label": "Vista migliore sui borghi",
@@ -68,7 +68,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sea Runner organizza giri in barca privati da La Spezia, con il Capitano Marco e Paola, e ha 5.0 su Google da oltre 100 ospiti. Il nostro [tour delle Cinque Terre](/booking/cinque-terre) di una giornata dura circa 7 ore (indicativamente dalle 10:00 alle 17:00, orario flessibile):"
+          "text": "Sea Runner organizza giri in barca privati da La Spezia, con il Capitano Marco e Paola, ed è valutata 5,0 su Google da oltre 100 ospiti. Il nostro [tour delle Cinque Terre](/booking/cinque-terre) di una giornata dura circa 7 ore (indicativamente dalle 10:00 alle 17:00, orario flessibile):"
         },
         {
           "type": "steps",
@@ -113,7 +113,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Dalla barca. Il punto d'incontro standard è **Porto Mirabello** a La Spezia, con **2 posti auto gratuiti accanto alla barca**. Incontriamo gli ospiti anche a 5 minuti a piedi dal terminal crociere, a Portovenere, a Lerici e altrove su richiesta. Siete in Toscana? Organizziamo il vostro transfer con aziende locali di fiducia."
+          "text": "Direttamente dal porto. Il punto d'incontro standard è **Porto Mirabello** a La Spezia, con **2 posti auto gratuiti accanto alla barca**. Incontriamo gli ospiti anche a 5 minuti a piedi dal terminal crociere, a Portovenere, a Lerici e altrove su richiesta. Siete in Toscana? Organizziamo il vostro transfer con aziende locali di fiducia."
         }
       ]
     },

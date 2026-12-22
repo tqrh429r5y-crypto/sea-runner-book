@@ -7,10 +7,10 @@
   "metaDescription": "Come organizzare una proposta di matrimonio, un viaggio di nozze o un anniversario in barca privata alle Cinque Terre: tour, orario, sorpresa e piano B meteo.",
   "excerpt": "Guida pratica per una proposta, un anniversario o un viaggio di nozze in barca privata alle Cinque Terre e nel Golfo dei Poeti, dall'orario al piano B.",
   "readMinutes": 4,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "heroImage": "sunset",
   "heroAlt": "Barca privata al tramonto al largo di Portovenere nel Golfo dei Poeti, cornice per una proposta di matrimonio",
-  "quickAnswer": "Per una proposta di matrimonio alle Cinque Terre scegliete il tour privato al tramonto: circa 3,5 ore, aperitivo a bordo e Portovenere nella luce della sera, senza nessun altro a bordo. Dite all'equipaggio che è una sorpresa e scegliete insieme il momento. Prenotate all'inizio del soggiorno, così una previsione brutta non rovina la data.",
+  "quickAnswer": "Per una proposta di matrimonio alle Cinque Terre scegliete il tour privato al tramonto: circa 3,5 ore, aperitivo a bordo e Portovenere nella luce della sera, senza nessun altro a bordo. Dite all'equipaggio che è una sorpresa e scegliete insieme il momento. Prenotate all'inizio del soggiorno, così il maltempo non rovina i piani.",
   "keyFacts": [
     {
       "label": "Il tour ideale",
@@ -69,6 +69,20 @@
       ]
     },
     {
+      "id": "we-organise-it",
+      "h2": "Potete organizzare voi la proposta di matrimonio?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sì. Raccontateci cosa avete in mente: un fotografo, dei fiori, un posto preciso o un dettaglio che capirete solo voi due. Paola cerca la soluzione giusta e la costruisce insieme a voi."
+        },
+        {
+          "type": "p",
+          "text": "Non c'è un pacchetto già pronto, perché ogni proposta è diversa. [Scriveteci](/booking/tailored) la data e la vostra idea, anche se è ancora vaga: rispondiamo entro 24 ore."
+        }
+      ]
+    },
+    {
       "id": "keep-the-surprise",
       "h2": "Come mantenere la sorpresa?",
       "blocks": [
@@ -82,7 +96,7 @@
             "Inviate voi la richiesta di preventivo e scrivete che si tratta di una proposta a sorpresa.",
             "Diteci come immaginate il momento: all'ancora o sulla via del ritorno, con la musica, un brindisi subito dopo.",
             "Concordiamo un segnale discreto, così sappiamo quando lasciarvi spazio e quando portare i calici.",
-            "Se volete, portate il vostro champagne o una torta; possiamo anche organizzare fiori o decorazioni. Basta avvisarci prima."
+            "Portate pure il vostro champagne o una torta. Basta avvisarci prima."
           ]
         },
         {
