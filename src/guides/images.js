@@ -178,8 +178,16 @@ export function guideImage(k) {
 export function heroKeyFor(enSlug, heroImage) {
   return HERO_BY_SLUG[enSlug] || (GUIDE_IMAGES[heroImage] ? heroImage : 'boat-1');
 }
+// testi in tedesco delle foto usate nell'unica guida tedesca (foto-luca.js è generato da uno script: per questo stanno qui)
+const TEXT_DE = {
+  'boat-helm-cockpit': { alt: 'Steuerrad, Displays und gepolsterte Sitze eines überdachten Motorboots vor grünen Klippen', caption: 'Der Steuerstand unseres privaten Boots' },
+  'captain-at-helm': { alt: 'Kapitän mit weißer Mütze und weißem Hemd am Steuer, Klippen und Meer hinter der Windschutzscheibe', caption: 'Euer Skipper am Steuer' },
+  'aperitivo-fruit-stern': { alt: 'Schalen mit Wassermelone, Heidelbeeren und Snacks und eine Flasche Prosecco auf dem Tisch am Heck', caption: 'Frisches Obst und Prosecco vor Anker' },
+  'sunset-guests-hats': { alt: 'Zwei Gäste mit Sonnenhüten von hinten am Bug, vor ihnen der Sonnenuntergang über dem Meer', caption: 'Sonnenuntergangstour an den Cinque Terre' },
+};
 // testo alternativo della foto in una lingua
 export function imageAlt(k, lang = 'en') {
+  if (lang === 'de' && TEXT_DE[k]) return TEXT_DE[k].alt;
   const a = guideImage(k).alt || {};
   return a[lang] || a.en || '';
 }
@@ -191,6 +199,7 @@ export function ogImageFor(k) {
 
 // didascalia di una foto nella lingua della pagina ('' se non c'è)
 export function imageCaption(k, lang = 'en') {
+  if (lang === 'de' && TEXT_DE[k]) return TEXT_DE[k].caption;
   const c = guideImage(k).caption;
   if (!c) return '';
   return typeof c === 'string' ? c : (c[lang] || c.en || '');

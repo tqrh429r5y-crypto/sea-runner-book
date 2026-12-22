@@ -1,0 +1,141 @@
+{
+  "slug": "bootstour-la-spezia-cinque-terre",
+  "translationOf": "which-boat-tour-cinque-terre",
+  "category": "Planung",
+  "title": "Bootstour ab La Spezia: Welche passt zu euch?",
+  "seoTitle": "Bootstour La Spezia: Welche Tour passt zu euch?",
+  "metaDescription": "Bootstouren ab La Spezia im Vergleich: halber Tag, Cinque Terre, Portovenere, Portofino oder Sonnenuntergang. Dauer, Route und für wen sich welche Tour lohnt.",
+  "excerpt": "Private Bootstouren ab La Spezia im Vergleich: Dauer, übliche Zeiten, Routen und welche Tour zu Paaren, Familien, Kreuzfahrtgästen und Freunden passt.",
+  "readMinutes": 4,
+  "updated": "2026-12-22",
+  "heroImage": "half-day-v2",
+  "heroAlt": "Private Bootstour an der Küste der Cinque Terre mit einem bunten Dorf vom Meer aus",
+  "quickAnswer": "Entscheidet nach der Zeit, die ihr habt. Mit etwa 4 Stunden nehmt die Halbtagestour; für alle fünf Dörfer und Mittagessen an Bord die 7-stündige Tour Cinque Terre; für die Inseln und Lerici den Golf der Dichter; für den längsten Tag Portofino. Paare lieben die Sonnenuntergangstour.",
+  "keyFacts": [
+    { "label": "Touren", "value": "Sechs, alle privat" },
+    { "label": "Dauer", "value": "3,5 bis 10 Stunden" },
+    { "label": "Gäste", "value": "Bis zu 8, nur eure Gruppe" },
+    { "label": "Saison", "value": "März bis November" }
+  ],
+  "intro": [
+    "Welche Tour die richtige ist, hängt von drei Dingen ab: wie viel Zeit ihr habt, wer mitkommt und was ihr vom Wasser aus sehen möchtet."
+  ],
+  "sections": [
+    {
+      "id": "touren-im-vergleich",
+      "h2": "Welche Bootstouren gibt es ab La Spezia?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sea Runner bietet private Bootstouren ab La Spezia an, geführt von Kapitän Marco und Paola, für bis zu 8 Gäste: immer nur eine Gruppe, nie geteilt. In der Saison sind die Züge oft sehr voll, die Linienschiffe halten nur an den Dörfern, und mittags drängen sich dort die Besucher. Vom eigenen Boot aus seht ihr die Cinque Terre vom Wasser und badet in Buchten, die man an Land nicht erreicht."
+        },
+        {
+          "type": "table",
+          "head": ["Tour", "Dauer", "Ideal für"],
+          "rows": [
+            ["[Halbtagestour](/booking/half-day)", "4 Stunden: 9:30–13:30, 14:00–18:00 oder 17:00–21:00 Uhr", "Wenig Zeit, die meisten Kreuzfahrtstopps, kleine Kinder"],
+            ["[Cinque Terre](/booking/cinque-terre)", "7 Stunden, 10:00–17:00 Uhr", "Den ersten Besuch, alle fünf Dörfer"],
+            ["[Golf der Dichter](/booking/golfo-dei-poeti)", "7 Stunden, 10:00–17:00 Uhr", "Inseln, Baden, Lerici und Tellaro"],
+            ["[Portofino](/booking/portofino)", "10 Stunden, 9:00–19:00 Uhr", "Portofino, San Fruttuoso und die Cinque Terre"],
+            ["[Sonnenuntergangstour](/booking/sunset)", "3,5 Stunden, 17:30–21:00 Uhr", "Paare, Feiern, ein Abend auf dem Meer"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Die Zeiten sind Richtwerte und werden mit euch abgesprochen, die Route kann sich je nach Wetter ändern. Bei Ganztagestouren ist das Mittagessen an Bord dabei, bei der Halbtages- und der Sonnenuntergangstour ein italienischer Aperitif. Getränke, Schnorchelausrüstung und Handtücher sind immer inklusive."
+        },
+        {
+          "type": "p",
+          "text": "**Gut zu wissen:** An Bord sprechen wir Englisch, Italienisch und Französisch, kein Deutsch. Einfaches Englisch reicht völlig aus."
+        }
+      ]
+    },
+    {
+      "id": "wenig-zeit",
+      "h2": "Welche Bootstour lohnt sich, wenn ihr nur ein paar Stunden habt?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Halbtagestour: lieber eine Küste richtig sehen und baden als zwei im Eiltempo. Die Route Cinque Terre führt über Portovenere, Riomaggiore und Manarola, wo ihr schnorcheln könnt, bis Vernazza, wo ein Landgang möglich ist. Die Route Golf der Dichter führt nach Portovenere, zum Baden und Schnorcheln nach Palmaria mit der Blauen Grotte, dann nach Lerici und Tellaro. Habt ihr nur den Abend frei, nehmt die Sonnenuntergangstour: Hier geht es um das goldene Licht, weniger ums Baden."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "half-day-choice",
+          "title": "Vier Stunden, die Küste wählt ihr",
+          "text": "Cinque Terre oder Golf der Dichter, am Vormittag, Nachmittag oder Abend, mit italienischem Aperitif an Bord. Nennt uns euer Datum und wir schlagen euch die beste Zeit vor."
+        }
+      ]
+    },
+    {
+      "id": "fuer-wen",
+      "h2": "Welche Tour passt zu Paaren, Familien, Kreuzfahrtgästen und Freunden?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Paare:** die Sonnenuntergangstour mit Aperitif im goldenen Licht oder die Cinque Terre für einen langen Tag zu zweit.",
+            "**Familien mit kleinen Kindern:** die Halbtagestour am Vormittag, mit Schatten unter dem Bimini und Kinderschwimmwesten an Bord.",
+            "**Familien mit größeren Kindern:** der Golf der Dichter, mit mehr Badestopps und ruhigerem Tempo.",
+            "**Kreuzfahrtgäste:** die Halbtagestour, oder die Cinque Terre, wenn das Schiff bis zum Abend bleibt. Wir treffen euch 5 Gehminuten vom Terminal und bringen euch rechtzeitig zurück. Mehr dazu auf der Seite [Landausflug La Spezia](/shore-excursion).",
+            "**Freunde:** Cinque Terre oder Portofino, ein ganzer Tag mit Mittagessen an Bord und regionalen Weinen."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Marcos Tipp",
+          "text": "Mit kleinen Kindern nehmt die Halbtagestour am Vormittag. Das Meer ist früh am Tag oft ruhiger, und ihr seid vor der Nachmittagshitze zurück."
+        }
+      ]
+    },
+    {
+      "id": "cinque-terre-oder-golf",
+      "h2": "Cinque Terre oder Golf der Dichter: Welche Küste ist schöner?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Beim ersten Besuch die Cinque Terre. Kennt ihr die Dörfer schon oder ist euch das Baden am wichtigsten, dann der Golf der Dichter (Golfo dei Poeti). Der Tag **Cinque Terre** führt von Portovenere nach Monesteroli zum ersten Bad, dann nach Riomaggiore, Manarola, Corniglia, Vernazza und Monterosso, mit möglichem Landgang in den letzten beiden. Der Tag **Golf der Dichter** bleibt in der Bucht, die Byron und Shelley verzauberte: Portovenere, Palmaria, Tino und Tinetto, San Terenzo, Lerici und Tellaro."
+        }
+      ]
+    },
+    {
+      "id": "portofino-nach-mass",
+      "h2": "Wann lohnt sich Portofino oder eine Tour nach Maß?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portofino passt, wenn ihr einen ganzen Tag frei habt und die Riviera in voller Länge sehen möchtet: San Fruttuoso mit der Abtei in der Bucht, ein Halt in Portofino, Schnorcheln im Meeresschutzgebiet und die Cinque Terre auf dem Rückweg. Für einen Kreuzfahrtstopp empfehlen wir diese Tour nicht. Die [Tour nach Maß](/booking/tailored) ist richtig bei besonderen Zeiten, für einen Heiratsantrag oder Jahrestag oder für einen zweiten Tag mit uns: Ihr wählt die Ziele, wir planen den Tag darum herum."
+        },
+        {
+          "type": "tourCta",
+          "tourId": "cinque-terre",
+          "title": "Alle fünf Dörfer vom Meer aus",
+          "text": "Etwa 7 Stunden entlang der Cinque Terre, mit Badestopps, Mittagessen an Bord und möglichem Landgang in Vernazza und Monterosso. Fragt ein kostenloses Angebot an: Wir antworten innerhalb von 24 Stunden."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Welche Bootstour zu den Cinque Terre ist für den ersten Besuch am besten?",
+      "a": "Die Ganztagestour Cinque Terre ist die vollständigste: etwa 7 Stunden, alle fünf Dörfer vom Meer aus, Badestopps, Mittagessen an Bord und möglicher Landgang in Vernazza und Monterosso. Mit weniger Zeit zeigt euch die 4-stündige Halbtagestour Riomaggiore, Manarola und Vernazza."
+    },
+    {
+      "q": "Wie lange dauert eine private Bootstour ab La Spezia?",
+      "a": "Die Touren von Sea Runner dauern etwa 3,5 Stunden (Sonnenuntergang), 4 Stunden (Halbtagestour), 7 Stunden (Cinque Terre oder Golf der Dichter) und 10 Stunden (Portofino). Die Zeiten werden mit jeder Gruppe abgesprochen, die Tour nach Maß ist flexibel."
+    },
+    {
+      "q": "Welche Bootstour eignet sich für Kreuzfahrtgäste in La Spezia?",
+      "a": "Für die meisten Landgänge ist die 4-stündige Halbtagestour die einfachste Wahl. Bleibt das Schiff bis zum Abend, passt auch die Ganztagestour Cinque Terre. Der Treffpunkt liegt 5 Gehminuten vom Terminal, und wir bringen euch rechtzeitig vor „Alle an Bord“ zurück."
+    },
+    {
+      "q": "Reicht ein halber Tag für die Cinque Terre mit dem Boot?",
+      "a": "Für einen Teil der Küste ja. Die Halbtagestour führt in etwa 4 Stunden nach Portovenere, Riomaggiore, Manarola und Vernazza, mit Badestopp und Aperitif an Bord. Möchtet ihr auch Corniglia und Monterosso sehen, wählt die 7-stündige Ganztagestour."
+    },
+    {
+      "q": "Wird an Bord Deutsch gesprochen?",
+      "a": "Nein. Marco und Paola sprechen Englisch, Italienisch und Französisch, auch bei der Antwort auf eure Anfrage. Einfaches Englisch reicht völlig aus."
+    }
+  ],
+  "relatedTours": ["half-day-choice", "cinque-terre", "golfo-poeti", "sunset"],
+  "relatedGuides": []
+}

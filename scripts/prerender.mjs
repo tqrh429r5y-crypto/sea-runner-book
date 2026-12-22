@@ -17,13 +17,12 @@ const ssrDir = resolve(root, 'dist-ssr');
 // pagine da preparare: le stesse 30 della sitemap (10 per lingua) + le guide in ogni lingua che ne ha (sotto)
 const SLUGS = ['cinque-terre', 'golfo-dei-poeti', 'portofino', 'half-day', 'sunset', 'tailored'];
 const BASE = ['/', '/boat', '/about', '/shore-excursion', '/booking', ...SLUGS.map(s => `/booking/${s}`)];
-const PREFIXES = ['', '/it', '/fr'];
 const template = readFileSync(resolve(dist, 'index.html'), 'utf8');
-const { render, GUIDE_ROUTES } = await import(pathToFileURL(resolve(ssrDir, 'entry-server.js')).href);
+const { render, GUIDE_ROUTES, PAGE_LANGS } = await import(pathToFileURL(resolve(ssrDir, 'entry-server.js')).href);
 
 // + le guide: /guides, /it/guide, /fr/guides e una pagina per guida (dagli elenchi src/guides/<lingua>/index.js).
 // Una lingua con elenco vuoto non genera nessuna pagina.
-const ROUTES = [...PREFIXES.flatMap(pre => BASE.map(p => (pre ? (p === '/' ? pre : pre + p) : p))), ...GUIDE_ROUTES];
+const ROUTES = [...PAGE_LANGS.flatMap(({ prefix: pre, has }) => BASE.filter(has).map(p => (pre ? (p === '/' ? pre : pre + p) : p))), ...GUIDE_ROUTES];
 
 // controllo: sitemap.xml, vercel.json e llms.txt devono essere allineati alle guide (si sistemano con: npm run guides:sync)
 {
@@ -38,7 +37,7 @@ const ROUTES = [...PREFIXES.flatMap(pre => BASE.map(p => (pre ? (p === '/' ? pre
     if (!vercel.some(v => v.source === r.source && v.destination === r.destination)) warn(`manca in vercel.json la rewrite ${r.source}`);
   }
   if (data.entries.length && !sitemap.includes(sitemapBlock(data.entries))) warn('il blocco GUIDE di public/sitemap.xml non è aggiornato (indirizzi, hreflang, date o foto)');
-  for (const m of sitemap.matchAll(/<loc>https:\/\/searunner\.it((?:\/guides|\/it\/guide|\/fr\/guides)[^<]*)<\/loc>/g)) {
+  for (const m of sitemap.matchAll(/<loc>https:\/\/searunner\.it((?:\/guides|\/it\/guide|\/fr\/guides|\/de\/guides)[^<]*)<\/loc>/g)) {
     if (!GUIDE_ROUTES.includes(m[1])) warn(`${m[1]} è nella sitemap ma la guida non esiste`);
   }
   for (const r of GUIDE_ROUTES) if (!llms.includes(`https://searunner.it${r})`)) warn(`manca in public/llms.txt la riga di ${r}`);
@@ -60,7 +59,7 @@ for (const url of ROUTES) {
     helmet.link.toString(),
     helmet.script.toString(),
   ].join('\n    ');
-  const lang = (url.startsWith('/it') ? 'it' : url.startsWith('/fr') ? 'fr' : 'en');
+  const lang = PAGE_LANGS.find(l => l.prefix && (url === l.prefix || url.startsWith(`${l.prefix}/`)))?.code || 'en';
   const page = baseHead
     .replace('<html lang="en">', `<html lang="${lang}">`)
     .replace('</head>', `    ${head}\n  </head>`)

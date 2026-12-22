@@ -11,11 +11,12 @@
 import EN from './en/index.js';
 import IT from './it/index.js';
 import FR from './fr/index.js';
-import { GUIDE_LANGS, GUIDE_BASE, guidePath, parseGuidePath } from './paths.js';
+import DE from './de/index.js';
+import { GUIDE_LANGS, GUIDE_NO_HUB, GUIDE_BASE, guidePath, parseGuidePath } from './paths.js';
 
 export { GUIDE_LANGS, GUIDE_BASE, guidePath, parseGuidePath };
 
-const ORDERS = { en: EN, it: IT, fr: FR };
+const ORDERS = { en: EN, it: IT, fr: FR, de: DE };
 const key = (lang, slug) => `./${lang}/${slug}.json`;
 // dati brevi (solo alcuni campi del JSON: vedi il plugin "guide-meta" in vite.config.js)
 const META = import.meta.glob('./*/*.json', { eager: true, query: '?guide-meta', import: 'default' });
@@ -36,6 +37,8 @@ export const GUIDES = GUIDES_BY_LANG.en;
 export const getGuides = (lang) => GUIDES_BY_LANG[lang] || [];
 // lingue che hanno almeno una guida (solo queste hanno la pagina elenco e il link nel piè di pagina)
 export const hasGuides = (lang) => getGuides(lang).length > 0;
+// lingue che hanno anche la pagina elenco delle guide
+export const hasGuideHub = (lang) => hasGuides(lang) && !GUIDE_NO_HUB.includes(lang);
 
 // dati brevi di una guida (per card, titolo, meta)
 export function getGuide(lang, slug) {
@@ -99,12 +102,13 @@ const MONTHS = {
   en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
   it: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
   fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+  de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
 };
 export function formatGuideDate(iso, lang = 'en') {
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || '');
   if (!m) return iso || '';
   const day = Number(m[3]);
-  const dayTxt = lang === 'fr' && day === 1 ? '1er' : String(day);
+  const dayTxt = lang === 'fr' && day === 1 ? '1er' : lang === 'de' ? `${day}.` : String(day);
   return `${dayTxt} ${(MONTHS[lang] || MONTHS.en)[Number(m[2]) - 1]} ${m[1]}`;
 }
 

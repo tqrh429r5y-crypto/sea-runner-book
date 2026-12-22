@@ -3,6 +3,7 @@
 //   inglese  → searunner.it/...      (lingua principale, nessun prefisso)
 //   italiano → searunner.it/it/...
 //   francese → searunner.it/fr/...
+//   tedesco  → searunner.it/de/...  (solo alcune pagine: vedi "missing" in LANGS)
 // Per aggiungere un'altra lingua: nuovo file (es. es.js), una riga in LANGS, rotte in vercel.json, pagine nella sitemap.
 //
 // I testi stanno in un file per lingua (en.js, it.js, ...) con le STESSE chiavi.
@@ -14,14 +15,18 @@ import { useLocation } from 'react-router-dom';
 import en from './en.js';
 import it from './it.js';
 import fr from './fr.js';
+import de from './de.js';
 
 export const LANGS = {
   en: { prefix: '', label: 'EN', name: 'English', htmlLang: 'en', locale: 'en-GB', ogLocale: 'en_US', formLang: 'EN' },
   it: { prefix: '/it', label: 'IT', name: 'Italiano', htmlLang: 'it', locale: 'it-IT', ogLocale: 'it_IT', formLang: 'IT' },
   fr: { prefix: '/fr', label: 'FR', name: 'Français', htmlLang: 'fr', locale: 'fr-FR', ogLocale: 'fr_FR', formLang: 'FR' },
+  // tedesco: missing = pagine che non esistono in tedesco (i link portano alla versione inglese).
+  // formLang EN: a bordo si parla inglese, italiano e francese, quindi il modulo parte dall'inglese.
+  de: { prefix: '/de', label: 'DE', name: 'Deutsch', htmlLang: 'de', locale: 'de-DE', ogLocale: 'de_DE', formLang: 'EN', missing: ['/boat', '/about', '/privacy'] },
 };
 
-const DICTS = { en, it, fr };
+const DICTS = { en, it, fr, de };
 
 export const DEFAULT_LANG = 'en';
 export const LANG_CODES = Object.keys(LANGS);
@@ -42,10 +47,15 @@ export function stripLang(pathname = '/') {
   return pathname.slice(pre.length) || '/';
 }
 
-// aggiunge il prefisso della lingua: ('/booking', 'it') → '/it/booking' · ('/#faq', 'it') → '/it#faq'
+// la pagina (indirizzo senza prefisso) esiste in questa lingua?
+export function langHasPage(code, path = '/') {
+  return !(LANGS[code]?.missing || []).includes(path.replace(/[?#].*$/, ''));
+}
+
+// aggiunge il prefisso della lingua (se la pagina in quella lingua non esiste, resta quella inglese): ('/booking', 'it') → '/it/booking' · ('/#faq', 'it') → '/it#faq'
 export function localizePath(path, code) {
   const pre = LANGS[code]?.prefix || '';
-  if (!pre) return path;
+  if (!pre || !langHasPage(code, path)) return path;
   const m = path.match(/^([^?#]*)(.*)$/);
   const base = m[1] || '/';
   return (base === '/' ? pre : pre + base) + m[2];
@@ -53,7 +63,9 @@ export function localizePath(path, code) {
 
 // lo stesso indirizzo in un'altra lingua (per il selettore EN / IT)
 export function switchLangPath(pathname, search, hash, code) {
-  return localizePath(stripLang(pathname) + (search || '') + (hash || ''), code);
+  const base = stripLang(pathname);
+  if (!langHasPage(code, base)) return LANGS[code].prefix; // pagina che manca in quella lingua → la sua home
+  return localizePath(base + (search || '') + (hash || ''), code);
 }
 
 export function translate(code, key, ...args) {

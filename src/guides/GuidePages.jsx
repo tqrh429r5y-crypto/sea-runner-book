@@ -15,7 +15,7 @@ import {
 import { useLang, LANGS, getLangFromPath } from '../i18n/index.js';
 import {
   getGuides, getGuide, getLoadedGuide, loadGuide, guideImage, guideHeroKey, guideOgImage, imageAlt, guideKey,
-  guideInLang, guideVersions, resolveGuide, hasGuides, guidePath, parseGuidePath, planGuidePhotos, imageCaption,
+  guideInLang, guideVersions, resolveGuide, hasGuideHub, guidePath, parseGuidePath, planGuidePhotos, imageCaption,
   TOUR_PATHS, formatGuideDate, plainText, GUIDE_LANGS,
 } from './index.js';
 
@@ -55,7 +55,7 @@ function SmartLink({ href, children, plain }) {
   if (plain) return <>{children}</>;
   const gp = href.startsWith('/') ? parseGuidePath(href) : null;
   if (gp) {
-    if (!gp.slug) return hasGuides(lang) ? <Link to={guidePath(lang)} className={linkCls}>{children}</Link>
+    if (!gp.slug) return hasGuideHub(lang) ? <Link to={guidePath(lang)} className={linkCls}>{children}</Link>
       : <Link to={guidePath(gp.lang)} className={linkCls}>{children}</Link>;
     const here = resolveGuide(lang, gp.slug);
     const orig = getGuide(gp.lang, gp.slug) || resolveGuide(gp.lang, gp.slug);
@@ -449,7 +449,7 @@ export function GuidesIndexPage() {
   const { lang, t, htmlLang } = useLang();
   const [filter, setFilter] = useState('all');
   const guides = getGuides(lang);
-  if (!guides.length) return <NotFoundPage />;
+  if (!hasGuideHub(lang)) return <NotFoundPage />;
   const [featured, ...rest] = guides;
   const categories = [...new Set(guides.map(g => g.category))];
   const list = filter === 'all' ? rest : guides.filter(g => g.category === filter);
@@ -457,7 +457,7 @@ export function GuidesIndexPage() {
   const description = t('guides.indexMetaDescription');
   const url = abs(guidePath(lang));
   const og = guideOgImage(featured);
-  const alternates = alternatesFor(GUIDE_LANGS.filter(hasGuides).map(l => ({ lang: l, path: guidePath(l) })));
+  const alternates = alternatesFor(GUIDE_LANGS.filter(hasGuideHub).map(l => ({ lang: l, path: guidePath(l) })));
   const collectionSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
@@ -618,6 +618,7 @@ export function GuidePage() {
   const ctaPhoto = sections.map(s => s.blocks.map(b => (b.type === 'tourCta' ? photos.tourCta[ctaN++] : null)));
   const versions = guideVersions(guide).map(v => ({ lang: v.lang, path: guidePath(v.lang, v.guide.slug) }));
   const enVersion = lang !== 'en' ? guideInLang(guide, 'en') : null;
+  const hub = hasGuideHub(lang); // in tedesco c'è la guida ma non la pagina elenco
   const hubUrl = abs(guidePath(lang));
   const homeUrl = abs(lang === 'en' ? '/' : LANGS[lang].prefix);
   const authors = [
@@ -639,7 +640,7 @@ export function GuidePage() {
     articleSection: guide.category,
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    isPartOf: { '@type': 'CollectionPage', '@id': hubUrl, url: hubUrl },
+    ...(hub ? { isPartOf: { '@type': 'CollectionPage', '@id': hubUrl, url: hubUrl } } : {}),
     author: authors,
     publisher: publisher(),
     ...(relatedTourIds.length ? { about: tripRef(relatedTourIds[0]) } : {}),
@@ -663,7 +664,7 @@ export function GuidePage() {
         <meta property="article:section" content={guide.category} />
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
-          { name: SITE_NAME, url: homeUrl }, { name: t('guides.breadcrumb'), url: hubUrl }, { name: guide.title, url },
+          { name: SITE_NAME, url: homeUrl }, ...(hub ? [{ name: t('guides.breadcrumb'), url: hubUrl }] : []), { name: guide.title, url },
         ]))}</script>
         {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
       </Helmet>
@@ -672,7 +673,7 @@ export function GuidePage() {
       <article>
         {/* TESTATA: titolo a sinistra, foto verticale a destra (computer); su telefono la foto sotto il titolo */}
         <header className="max-w-6xl mx-auto px-4 pt-3 sm:pt-6">
-          <Breadcrumbs items={[{ label: 'Sea Runner', to: lang === 'en' ? '/' : LANGS[lang].prefix }, { label: t('guides.breadcrumb'), to: guidePath(lang) }, { label: guide.title }]} />
+          <Breadcrumbs items={[{ label: 'Sea Runner', to: lang === 'en' ? '/' : LANGS[lang].prefix }, ...(hub ? [{ label: t('guides.breadcrumb'), to: guidePath(lang) }] : []), { label: guide.title }]} />
           <div className="mt-5 sm:mt-8 grid lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] gap-7 lg:gap-14 xl:gap-20 items-center">
             <div className="sr-hero-content">
               <p className={`${KICKER} mb-4`}>{guide.category}</p>

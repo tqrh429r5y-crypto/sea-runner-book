@@ -56,7 +56,7 @@ const write = (file, text, before) => {
   const s = readFileSync(resolve(ROOT, file), 'utf8');
   const sections = llmsSections(data.byLang, data.langsWithGuides, s);
   // il file è diviso in sezioni "## ...": si tolgono quelle delle guide e si rimettono quelle nuove nello stesso punto
-  const isGuideSection = (t) => /^## (Guides \(English\)|Guide \(italiano\)|Guides \(français\))/.test(t);
+  const isGuideSection = (t) => /^## (Guides \(English\)|Guide \(italiano\)|Guides \(français\)|Reiseführer \(Deutsch\))/.test(t);
   const parts = s.split(/\n(?=## )/);
   const at = parts.findIndex(isGuideSection);
   const kept = parts.filter(t => !isGuideSection(t)).map(t => t.replace(/\n+$/, ''));

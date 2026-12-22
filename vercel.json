@@ -10,6 +10,26 @@
       ],
       "destination": "https://searunner.it/:path*",
       "permanent": true
+    },
+    {
+      "source": "/de/boat",
+      "destination": "/boat",
+      "permanent": false
+    },
+    {
+      "source": "/de/about",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/de/privacy",
+      "destination": "/privacy",
+      "permanent": false
+    },
+    {
+      "source": "/de/guides",
+      "destination": "/de",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -144,6 +164,42 @@
     {
       "source": "/fr/booking/tailored",
       "destination": "/fr/booking/tailored/index.html"
+    },
+    {
+      "source": "/de",
+      "destination": "/de/index.html"
+    },
+    {
+      "source": "/de/shore-excursion",
+      "destination": "/de/shore-excursion/index.html"
+    },
+    {
+      "source": "/de/booking",
+      "destination": "/de/booking/index.html"
+    },
+    {
+      "source": "/de/booking/cinque-terre",
+      "destination": "/de/booking/cinque-terre/index.html"
+    },
+    {
+      "source": "/de/booking/golfo-dei-poeti",
+      "destination": "/de/booking/golfo-dei-poeti/index.html"
+    },
+    {
+      "source": "/de/booking/portofino",
+      "destination": "/de/booking/portofino/index.html"
+    },
+    {
+      "source": "/de/booking/half-day",
+      "destination": "/de/booking/half-day/index.html"
+    },
+    {
+      "source": "/de/booking/sunset",
+      "destination": "/de/booking/sunset/index.html"
+    },
+    {
+      "source": "/de/booking/tailored",
+      "destination": "/de/booking/tailored/index.html"
     },
     {
       "source": "/guides",
@@ -398,6 +454,10 @@
       "destination": "/fr/guides/cinque-terre-en-octobre/index.html"
     },
     {
+      "source": "/de/guides/bootstour-la-spezia-cinque-terre",
+      "destination": "/de/guides/bootstour-la-spezia-cinque-terre/index.html"
+    },
+    {
       "source": "/booking/:path*",
       "destination": "/shell.html"
     },
@@ -418,6 +478,10 @@
       "destination": "/shell.html"
     },
     {
+      "source": "/de/booking/:path*",
+      "destination": "/shell.html"
+    },
+    {
       "source": "/fr/privacy",
       "destination": "/shell.html"
     },
@@ -431,6 +495,10 @@
     },
     {
       "source": "/fr/guides/:path*",
+      "destination": "/shell.html"
+    },
+    {
+      "source": "/de/guides/:path*",
       "destination": "/shell.html"
     }
   ],

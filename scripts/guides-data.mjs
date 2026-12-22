@@ -5,13 +5,13 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { GUIDE_LANGS, GUIDE_BASE, guidePath } from '../src/guides/paths.js';
+import { GUIDE_LANGS, GUIDE_BASE, GUIDE_NO_HUB, guidePath } from '../src/guides/paths.js';
 import { heroKeyFor, guideImage, imageAlt } from '../src/guides/images.js';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const SITE = 'https://searunner.it';
-const HREFLANG = { en: 'en', it: 'it', fr: 'fr' };
-const LLMS_TITLE = { en: 'Guides (English)', it: 'Guide (italiano)', fr: 'Guides (français)' };
+const HREFLANG = { en: 'en', it: 'it', fr: 'fr', de: 'de' };
+const LLMS_TITLE = { en: 'Guides (English)', it: 'Guide (italiano)', fr: 'Guides (français)', de: 'Reiseführer (Deutsch)' };
 
 // dir: cartella delle guide (default src/guides). Restituisce { byLang, routes, entries }
 export async function loadGuideData(dir = resolve(ROOT, 'src/guides')) {
@@ -36,11 +36,11 @@ export async function loadGuideData(dir = resolve(ROOT, 'src/guides')) {
     const en = versions.find(v => v.lang === 'en') || versions[0];
     return [...list, { hreflang: 'x-default', href: SITE + en.path }];
   };
-  const hubVersions = langsWithGuides.map(l => ({ lang: l, path: guidePath(l) }));
+  const hubVersions = langsWithGuides.filter(l => !GUIDE_NO_HUB.includes(l)).map(l => ({ lang: l, path: guidePath(l) }));
   for (const lang of langsWithGuides) {
     const list = byLang[lang];
     const lastmod = list.map(g => g.updated).filter(Boolean).sort().pop();
-    entries.push({ path: guidePath(lang), lang, hub: true, alternates: altList(hubVersions), lastmod });
+    if (!GUIDE_NO_HUB.includes(lang)) entries.push({ path: guidePath(lang), lang, hub: true, alternates: altList(hubVersions), lastmod });
     for (const g of list) {
       const versions = langsWithGuides.map(l => byLang[l].find(x => x.key === g.key)).filter(Boolean);
       const hk = heroKeyFor(g.key, g.heroImage);
@@ -98,11 +98,12 @@ export function llmsSections(byLang, langsWithGuides, oldText = '') {
     en: 'Practical local guides by Captain Marco and Paola',
     it: 'Guide locali pratiche di Capitan Marco e Paola',
     fr: 'Guides locaux pratiques du capitaine Marco et de Paola',
+    de: 'Lokale Tipps von Kapitän Marco und Paola',
   };
   const all = { en: 'all guides', it: 'tutte le guide', fr: 'tous les guides' };
   return langsWithGuides.map(lang => [
     `## ${LLMS_TITLE[lang]}`,
-    `${intro[lang]}: [${all[lang]}](${SITE}${guidePath(lang)})`,
+    GUIDE_NO_HUB.includes(lang) ? intro[lang] : `${intro[lang]}: [${all[lang]}](${SITE}${guidePath(lang)})`,
     ...byLang[lang].map(g => old[SITE + g.path] || `- [${g.title}](${SITE}${g.path}): ${g.metaDescription}`),
   ].join('\n')).join('\n\n');
 }

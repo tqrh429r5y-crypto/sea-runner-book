@@ -371,7 +371,7 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
 
 /* menu del telefono: tre pulsanti affiancati come i controlli di iOS */
 .sr-lang-seg {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
   padding: 4px; border-radius: 999px;
   background: rgba(255, 255, 255, 0.06);
   border: 0.5px solid rgba(255, 255, 255, 0.1);

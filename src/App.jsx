@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { BrowserRouter, Routes, Route, Link, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { HelmetProvider, Helmet } from 'react-helmet-async';
 import { createClient } from '@supabase/supabase-js';
-import { GUIDE_BASE, guidePath, parseGuidePath, getGuide, guideInLang, hasGuides } from './guides/catalog.js';
+import { GUIDE_BASE, guidePath, parseGuidePath, getGuide, guideInLang, hasGuideHub } from './guides/catalog.js';
 import './guides/guides.css'; // stile delle guide: piccolo, sta con il resto dello stile del sito
 
 // ============ PAGINE DELLE GUIDE: SCARICATE SOLO QUANDO SERVONO ============
@@ -30,7 +30,7 @@ function LazyGuidePage({ which }) {
 }
 const GuidesIndexPage = () => <LazyGuidePage which="GuidesIndexPage" />;
 const GuidePage = () => <LazyGuidePage which="GuidePage" />;
-import { useLang, LANGS, LANG_CODES, stripLang, localizePath, switchLangPath, translate } from './i18n/index.js';
+import { useLang, LANGS, LANG_CODES, stripLang, localizePath, switchLangPath, translate, langHasPage } from './i18n/index.js';
 import { Calendar, Clock, Users, MapPin, Check, Wine, Utensils, Lock, LogOut, X, CheckCircle, XCircle, Globe, Sparkles, Info, Edit2, Save, Euro, Sunset, Sun, AlertCircle, Accessibility, RefreshCw, Menu, Anchor, Phone, Mail, Star, Droplets, Umbrella, ChevronLeft, ChevronRight, ChevronDown } from 'lucide-react';
 
 // ============ SUPABASE CLIENT ============
@@ -76,7 +76,7 @@ function SEOMetadata({ title, description, image, imageWidth = 1877, imageHeight
   const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
   const fullUrl = canonical || absUrl(path, lang);
   const altLinks = alternates || [
-    ...langs.map(code => ({ hrefLang: LANGS[code].htmlLang, href: absUrl(path, code) })),
+    ...langs.filter(code => langHasPage(code, path)).map(code => ({ hrefLang: LANGS[code].htmlLang, href: absUrl(path, code) })),
     { hrefLang: 'x-default', href: absUrl(path, 'en') },
   ];
   const ogImage = image || SITE_OG_IMAGE;
@@ -2781,7 +2781,7 @@ function useLangTargets() {
   const guideTarget = (code) => {
     const same = gp.slug ? guideInLang(getGuide(gp.lang, gp.slug), code) : null;
     if (same) return guidePath(code, same.slug);
-    return hasGuides(code) ? guidePath(code) : localizePath('/', code);
+    return hasGuideHub(code) ? guidePath(code) : localizePath('/', code);
   };
   return (code) => (gp ? guideTarget(code) : switchLangPath(base, search, hash, code));
 }
@@ -3319,7 +3319,7 @@ function HomePage() {
           <div className="grid sm:grid-cols-2 gap-4 mb-10 max-w-3xl mx-auto">
             {[
               { name: 'Google', url: 'https://share.google/6jVbuTak13P75aq2Y', cta: t('home.readOnGoogle') },
-              { name: 'TripAdvisor', url: `https://www.tripadvisor.${{ it: 'it', fr: 'fr' }[lang] || 'com'}/Attraction_Review-g187824-d23569863-Reviews-Sea_Runner_5_Terre_Boat_Tours-La_Spezia_Province_of_La_Spezia_Liguria.html`, cta: t('home.readOnTripadvisor') }
+              { name: 'TripAdvisor', url: `https://www.tripadvisor.${{ it: 'it', fr: 'fr', de: 'de' }[lang] || 'com'}/Attraction_Review-g187824-d23569863-Reviews-Sea_Runner_5_Terre_Boat_Tours-La_Spezia_Province_of_La_Spezia_Liguria.html`, cta: t('home.readOnTripadvisor') }
             ].map(p => (
               <a key={p.name} href={p.url} target="_blank" rel="noopener noreferrer"
                 className="bg-slate-900 border border-slate-800 p-6 text-center hover:border-amber-400 transition block group">
@@ -3921,7 +3921,7 @@ function FooterLinks() {
         <Link to={p('/shore-excursion')} className={cls}>{t('footer.cruise')}</Link>
         <Link to={p('/about')} className={cls}>{t('about.footer')}</Link>
         {/* guide: link solo nelle lingue che hanno almeno una guida (src/guides/<lingua>/index.js) */}
-        {hasGuides(lang) && <Link to={guidePath(lang)} className={cls}>{t('guides.footer')}</Link>}
+        {hasGuideHub(lang) && <Link to={guidePath(lang)} className={cls}>{t('guides.footer')}</Link>}
         <Link to={p('/#faq')} className={cls}>{t('footer.faq')}</Link>
         <a href="mailto:searunnerprenotazioni@gmail.com" className={cls}>EMAIL</a>
         <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className={cls}>WHATSAPP</a>
@@ -4393,13 +4393,13 @@ function AppRoutes({ helmetContext } = {}) {
           return (
             <React.Fragment key={code}>
               <Route path={pre || '/'} element={<HomePage />} />
-              <Route path={`${pre}/boat`} element={<BoatPage />} />
-              <Route path={`${pre}/about`} element={<AboutPage />} />
+              {langHasPage(code, '/boat') && <Route path={`${pre}/boat`} element={<BoatPage />} />}
+              {langHasPage(code, '/about') && <Route path={`${pre}/about`} element={<AboutPage />} />}
               <Route path={`${pre}/shore-excursion`} element={<CruisePage />} />
               <Route path={`${pre}/booking`} element={<BookingApp />} />
               <Route path={`${pre}/booking/thank-you`} element={<BookingApp />} />
               <Route path={`${pre}/booking/:slug`} element={<BookingApp />} />
-              <Route path={`${pre}/privacy`} element={<PrivacyPage />} />
+              {langHasPage(code, '/privacy') && <Route path={`${pre}/privacy`} element={<PrivacyPage />} />}
             </React.Fragment>
           );
         })}
