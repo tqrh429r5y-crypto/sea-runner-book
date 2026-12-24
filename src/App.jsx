@@ -431,6 +431,8 @@ const initialTours = [
     cardImage: '/cinque-terre.webp',
     // versione piccola per le card + testo scritto dentro l'immagine (usato per alt e H1 invisibile, SEO)
     cardImageSmall: '/cinque-terre-1000.webp', imageTitle: 'Full Day Tour Cinque Terre',
+    // h1 = titolo invisibile della pagina inglese, per Google e lettori di schermo (IT/FR/DE hanno il loro in src/i18n)
+    h1: 'Private boat tour of the Cinque Terre from La Spezia (full day)',
     itineraryAccent: '#d4a355',
     shortDesc: 'All five villages by sea. Swim, snorkel, Italian lunch on board.',
     longDesc: 'Cruise the entire UNESCO coastline past Riomaggiore, Manarola, Corniglia, Vernazza and Monterosso. Swim in hidden coves, snorkel the marine reserve, and enjoy an Italian lunch on board in front of the iconic Cinque Terre.',
@@ -455,6 +457,8 @@ const initialTours = [
     cardImage: '/golfo-poeti-v2.webp',
     // versione piccola per le card + testo scritto dentro l'immagine (usato per alt e H1 invisibile, SEO)
     cardImageSmall: '/golfo-poeti-v2-1000.webp', imageTitle: 'Full Day Tour Golfo dei Poeti',
+    // h1 = titolo invisibile della pagina inglese, per Google e lettori di schermo (IT/FR/DE hanno il loro in src/i18n)
+    h1: 'Private boat tour of Portovenere and the Gulf of Poets (full day)',
     itineraryAccent: '#d4a355',
     shortDesc: "Byron's gulf. Portovenere, Palmaria island, Lerici and hidden Tellaro.",
     longDesc: 'Explore the gulf that enchanted Byron and Shelley. Medieval Portovenere, the wild islands of Palmaria and Tino, elegant Lerici and the hidden gem of Tellaro, with swim stops and lunch on board.',
@@ -479,6 +483,8 @@ const initialTours = [
     cardImage: '/portofino-v2.webp',
     // versione piccola per le card + testo scritto dentro l'immagine (usato per alt e H1 invisibile, SEO)
     cardImageSmall: '/portofino-v2-1000.webp', imageTitle: 'Full Day Tour Portofino',
+    // h1 = titolo invisibile della pagina inglese, per Google e lettori di schermo (IT/FR/DE hanno il loro in src/i18n)
+    h1: 'Private boat tour to Portofino from La Spezia (full day)',
     itineraryAccent: '#2dd4bf',
     shortDesc: 'The full Riviera. Portofino, San Fruttuoso abbey, Cinque Terre on the way back.',
     longDesc: "A long day along the Riviera di Levante to Italy's most iconic harbour. Stop at the medieval abbey of San Fruttuoso, dock in Portofino for free time ashore, snorkel the Marine Protected Area, then cruise past the Cinque Terre on the way back.",
@@ -501,6 +507,8 @@ const initialTours = [
     cardImage: '/half-day-v2.webp',
     // versione piccola per le card + testo scritto dentro l'immagine (usato per alt e H1 invisibile, SEO)
     cardImageSmall: '/half-day-v2-1000.webp', imageTitle: 'Half Day Tour Cinque Terre / Golfo dei Poeti',
+    // h1 = titolo invisibile della pagina inglese, per Google e lettori di schermo (IT/FR/DE hanno il loro in src/i18n)
+    h1: 'Half-day private boat tour: Cinque Terre or Gulf of Poets',
     itineraryAccent: '#d4a355',
     shortDesc: 'Pick your coastline, pick your moment. Morning, afternoon or evening.',
     longDesc: 'A shorter escape with the same magic. Choose between the Cinque Terre route or the Golfo dei Poeti, then pick the light you prefer: fresh morning, sunny afternoon, or evening golden hour.',
@@ -541,6 +549,8 @@ const initialTours = [
     cardImage: '/sunset.webp',
     // versione piccola per le card + testo scritto dentro l'immagine (usato per alt e H1 invisibile, SEO)
     cardImageSmall: '/sunset-1000.webp', imageTitle: 'Sunset Tour',
+    // h1 = titolo invisibile della pagina inglese, per Google e lettori di schermo (IT/FR/DE hanno il loro in src/i18n)
+    h1: 'Private sunset boat tour from La Spezia',
     itineraryAccent: '#fdba74',
     shortDesc: 'Aperitivo at sea while the coast turns amber and rose.',
     longDesc: 'The most romantic way to end the day. Choose the Cinque Terre or the Golfo dei Poeti, sip a Ligurian aperitivo with local wines as the sun goes down over the sea, and let the colors do the rest.',
@@ -575,6 +585,8 @@ const initialTours = [
     cardImage: '/tailored-tour.webp',
     // versione piccola per le card + testo scritto dentro l'immagine (usato per alt e H1 invisibile, SEO)
     cardImageSmall: '/tailored-tour-1000.webp', imageTitle: 'Full Day Tour Tailored Tour',
+    // h1 = titolo invisibile della pagina inglese, per Google e lettori di schermo (IT/FR/DE hanno il loro in src/i18n)
+    h1: 'Tailored private boat tour from La Spezia',
     shortDesc: 'Your own itinerary. Marco and Paola craft the perfect day at sea.',
     longDesc: 'Choose destinations, duration and activities. Captain Marco and Paola will craft the perfect day based on your preferences.',
     includes: ['Everything tailored to you'], isCustom: true
