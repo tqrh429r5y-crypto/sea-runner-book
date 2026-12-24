@@ -4,6 +4,7 @@ import { HelmetProvider, Helmet } from 'react-helmet-async';
 import { createClient } from '@supabase/supabase-js';
 import { GUIDE_BASE, guidePath, parseGuidePath, getGuide, guideInLang, hasGuideHub } from './guides/catalog.js';
 import { CRUISE_MONTHS, CRUISE_CALLS_YEAR, clock } from './cruise-calls-2027.js';
+import { captureReferral, getReferral, REFERRAL_DAYS } from './referral.js';
 import './guides/guides.css'; // stile delle guide: piccolo, sta con il resto dello stile del sito
 
 // ============ PAGINE DELLE GUIDE: SCARICATE SOLO QUANDO SERVONO ============
@@ -1031,7 +1032,8 @@ function BookingApp() {
           addOns: [],
           basePrice: r.base_price,
           finalPrice: r.final_price,
-          status: r.status || 'pending'
+          status: r.status || 'pending',
+          referral: r.referral || null
         }));
         setBookings(mapped);
       }
@@ -1277,6 +1279,10 @@ function BookingApp() {
       ? `€${effectivePrice.toLocaleString()} (custom price for this date, base was €${selectedTour.basePrice.toLocaleString()})`
       : `€${selectedTour.basePrice.toLocaleString()}`;
 
+    // link affiliati: codice del blog da cui è arrivato il cliente (ultimi 30 giorni), '' se nessuno.
+    // la riga "Referral" sta in fondo all'email, dopo le note, per non disturbare l'importazione nel gestionale.
+    const referralCode = getReferral();
+
     const emailBody = `NEW BOOKING REQUEST - ${selectedTour.name}
 
 ${dateFormatted}
@@ -1302,7 +1308,10 @@ Allergies: ${allergiesText}
 Mobility: ${mobilityText}
 
 NOTES
-${customerData.notes || 'No special requests'}
+${customerData.notes || 'No special requests'}${referralCode ? `
+
+PARTNER
+Referral: ${referralCode}` : ''}
 `.trim();
 
     let emailDelivered = false;
@@ -1358,7 +1367,8 @@ ${customerData.notes || 'No special requests'}
       date: selectedDate, timeSlot: getFinalTimeSlot(), slotType: selectedTour.slotType,
       people: numPeople, notes: customerData.notes, addOns: selectedAddOns,
       meetingPoint: getFinalMeetingPoint(), status: 'pending', basePrice: selectedTour.basePrice,
-      finalPrice: null, language: customerData.language, allergies: allergiesText, mobility: mobilityText
+      finalPrice: null, language: customerData.language, allergies: allergiesText, mobility: mobilityText,
+      referral: referralCode || null
     };
     setBookings([newBooking, ...bookings]);
     // salviamo la prenotazione anche su supabase.
@@ -1366,7 +1376,7 @@ ${customerData.notes || 'No special requests'}
     // la prenotazione è comunque arrivata — il salvataggio su db è un "nice to have" per la dashboard.
     // quindi non blocchiamo il submit se il db fallisce: logghiamo soltanto.
     try {
-      const { error: dbError } = await supabase.from('bookings').insert({
+      const bookingRow = {
         // 'custom' (su misura) non esiste nella tabella tours: con quell'id il salvataggio falliva sempre
         tour_id: selectedTour.isCustom ? null : selectedTour.id,
         tour_name: selectedTour.name,
@@ -1385,7 +1395,16 @@ ${customerData.notes || 'No special requests'}
         mobility: customerData.reducedMobility ? (customerData.mobilityDetails || 'Yes') : null,
         base_price: effectivePrice,
         status: 'pending'
-      });
+      };
+      // colonna `referral` solo se c'è un codice: le richieste normali restano identiche a prima
+      if (referralCode) bookingRow.referral = referralCode;
+      let { error: dbError } = await supabase.from('bookings').insert(bookingRow);
+      if (dbError && referralCode) {
+        // riserva: se la colonna referral non ci fosse, salva la richiesta senza (il codice resta nell'email)
+        console.error('[sea-runner] booking DB save with referral failed, retrying without:', dbError);
+        delete bookingRow.referral;
+        ({ error: dbError } = await supabase.from('bookings').insert(bookingRow));
+      }
       if (dbError) console.error('[sea-runner] booking DB save error:', dbError);
     } catch (e) {
       console.error('[sea-runner] booking DB save exception:', e);
@@ -1766,6 +1785,9 @@ ${customerData.notes || 'No special requests'}
                                     <div className="min-w-0 flex-1">
                                       <p className="text-slate-900 truncate">{b.customerName}</p>
                                       <p className="text-xs text-slate-500 truncate">{b.tourName} • {b.people} guests • {b.timeSlot}</p>
+                                      {b.referral && (
+                                        <p className="text-[10px] text-sky-700 mt-0.5 truncate">Partner: {b.referral}</p>
+                                      )}
                                       {(b.email || b.phone) && (
                                         <p className="text-[10px] text-slate-400 mt-0.5 truncate">
                                           {b.phone && <a href={`tel:${b.phone}`} className="hover:text-slate-700">{b.phone}</a>}
@@ -4064,7 +4086,7 @@ function SharedFooter() {
 // informativa ex artt. 13-14 GDPR in inglese, italiano e francese: la lingua segue l'indirizzo (/it, /fr).
 // se cambia qualcosa nel modo in cui il sito tratta i dati (nuovi fornitori, nuovi campi del modulo),
 // aggiornare TUTTE E TRE le lingue e la data PRIVACY_LAST_UPDATED.
-const PRIVACY_LAST_UPDATED = { en: 'October 2026', it: 'ottobre 2026', fr: 'octobre 2026' };
+const PRIVACY_LAST_UPDATED = { en: 'December 2026', it: 'dicembre 2026', fr: 'décembre 2026' };
 
 function PrivacyPage() {
   const { lang, t } = useLang();
@@ -4225,6 +4247,10 @@ function PrivacyPage() {
                 'your cookie choice, saved in your browser storage (key "sr-cookie-consent"); for staff logging in to the reserved area only, the login token.',
                 'la tua scelta sui cookie, salvata nella memoria del browser (chiave "sr-cookie-consent"); per il solo personale che entra nell\'Area riservata, il codice di accesso.',
                 'votre choix concernant les cookies, enregistré dans le stockage du navigateur (clé « sr-cookie-consent ») ; pour le seul personnel qui se connecte à l\'espace réservé, le jeton de connexion.')}</li>
+              <li><B>{L('Partner link (technical, no personal data)', 'Link dei partner (tecnico, nessun dato personale)', 'Lien partenaire (technique, aucune donnée personnelle)')}</B>{C} {L(
+                `if you reach us through a link from a partner site (a travel blog or guide), we save only that partner's code in your browser storage (key "sr-ref", for ${REFERRAL_DAYS} days) and add it to your request, so we know who recommended us.`,
+                `se arrivi da un link di un sito partner (un blog o una guida di viaggio), salviamo nella memoria del browser solo il codice di quel partner (chiave "sr-ref", per ${REFERRAL_DAYS} giorni) e lo aggiungiamo alla tua richiesta, così sappiamo chi ci ha consigliato.`,
+                `si vous arrivez par le lien d'un site partenaire (blog ou guide de voyage), nous enregistrons seulement le code de ce partenaire dans le stockage du navigateur (clé « sr-ref », pendant ${REFERRAL_DAYS} jours) et l'ajoutons à votre demande, pour savoir qui nous a recommandés.`)}</li>
               <li><B>{L('Analytics (only with your consent)', 'Analitici (solo con il tuo consenso)', 'Analytiques (uniquement avec votre consentement)')}</B>{C} {L(
                 `Google Analytics cookies (_ga, _ga_*). They are not loaded until you click "${accept}" on the banner, and never if you click "${decline}".`,
                 `cookie di Google Analytics (_ga, _ga_*). Non vengono caricati finché non clicchi "${accept}" nel banner e non vengono mai caricati se clicchi "${decline}".`,
@@ -4444,6 +4470,14 @@ function ScrollToTop() {
   return null;
 }
 
+// link affiliati: se l'indirizzo ha ?ref=<codice> (link da un blog partner) lo salva nel browser.
+// gira su ogni pagina; vedi src/referral.js
+function ReferralCapture() {
+  const { search } = useLocation();
+  useEffect(() => { captureReferral(search); }, [search]);
+  return null;
+}
+
 // imposta <html lang="…"> su ogni pagina in base alla lingua dell'indirizzo
 function HtmlLang() {
   const { htmlLang } = useLang();
@@ -4463,6 +4497,7 @@ function AppRoutes({ helmetContext } = {}) {
         <meta name="google-site-verification" content="zpjKX-1DmcXTbp_XSXR0ilbmUl4t5G3SIlHYlPLoONQ" />
       </Helmet>
       <ScrollToTop />
+      <ReferralCapture />
       <HtmlLang />
       {/* <main>: contenitore principale della pagina (accessibilità / struttura HTML), non cambia la grafica */}
       <main>
