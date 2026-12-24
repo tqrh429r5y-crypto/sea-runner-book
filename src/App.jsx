@@ -452,9 +452,9 @@ const initialTours = [
     id: 'golfo-poeti', slug: 'golfo-dei-poeti', name: 'Golfo dei poeti', subtitle: 'Full day Tour',
     duration: '7 hours', fixedTime: '10:00 – 17:00', slotType: 'full-day',
     basePrice: 1650, maxPeople: 8, brandColor: '#0e5d63', accent: '#fbbf24',
-    cardImage: '/golfo-poeti.webp',
+    cardImage: '/golfo-poeti-v2.webp',
     // versione piccola per le card + testo scritto dentro l'immagine (usato per alt e H1 invisibile, SEO)
-    cardImageSmall: '/golfo-poeti-1000.webp', imageTitle: 'Full Day Tour Golfo dei Poeti',
+    cardImageSmall: '/golfo-poeti-v2-1000.webp', imageTitle: 'Full Day Tour Golfo dei Poeti',
     itineraryAccent: '#d4a355',
     shortDesc: "Byron's gulf. Portovenere, Palmaria island, Lerici and hidden Tellaro.",
     longDesc: 'Explore the gulf that enchanted Byron and Shelley. Medieval Portovenere, the wild islands of Palmaria and Tino, elegant Lerici and the hidden gem of Tellaro, with swim stops and lunch on board.',
