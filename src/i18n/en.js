@@ -129,7 +129,6 @@ const en = {
 
   // --- avvisi, punto d'incontro crociere, prezzo per barca intera (dic 2026) ---
   'card.requestQuote': "REQUEST A QUOTE →",
-  'price.wholeBoat': "For the whole boat, up to 8 guests",
   'step2.prevMonth': "Previous month",
   'step2.nextMonth': "Next month",
   'step2.months': "Season months",

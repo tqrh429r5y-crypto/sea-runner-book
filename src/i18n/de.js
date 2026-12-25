@@ -60,7 +60,6 @@ const de = {
   'card.privateFlexible': 'Privat · Flexible Route',
   'card.checkPrice': 'PREIS ANSEHEN →',
   'card.requestQuote': 'ANGEBOT ANFRAGEN →',
-  'price.wholeBoat': 'Für das ganze Boot, bis zu 8 Gäste',
   'step1.faqQuestion': 'Fragen vor der Buchung?',
   'step1.faqLink': 'HÄUFIGE FRAGEN LESEN →',
 

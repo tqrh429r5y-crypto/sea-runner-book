@@ -130,7 +130,6 @@ const it = {
 
   // --- avvisi, punto d'incontro crociere, prezzo per barca intera (dic 2026) ---
   'card.requestQuote': "CHIEDI UN PREVENTIVO →",
-  'price.wholeBoat': "Per la barca intera, fino a 8 ospiti",
   'step2.prevMonth': "Mese precedente",
   'step2.nextMonth': "Mese successivo",
   'step2.months': "Mesi della stagione",

@@ -128,7 +128,6 @@ const fr = {
 
   // --- avvisi, punto d'incontro crociere, prezzo per barca intera (dic 2026) ---
   'card.requestQuote': "DEMANDER UN DEVIS →",
-  'price.wholeBoat': "Pour le bateau entier, jusqu’à 8 personnes",
   'step2.prevMonth': "Mois précédent",
   'step2.nextMonth': "Mois suivant",
   'step2.months': "Mois de la saison",
