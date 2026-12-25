@@ -3682,12 +3682,10 @@ function PricesPage() {
           })}
         </ul>
         <p className="text-slate-400 text-xs sm:text-sm mt-4 mb-10">{s.pricesNote}</p>
-        {s.sections.map(([title, lines]) => (
+        {s.sections.map(([title, text]) => (
           <div key={title} className="mb-8">
             <h2 className="text-xl sm:text-2xl mb-3">{title}</h2>
-            <ul className="list-disc pl-5 space-y-2 text-slate-300 text-sm sm:text-base leading-relaxed">
-              {lines.map(l => <li key={l}>{l}</li>)}
-            </ul>
+            <p className="text-slate-300 text-sm sm:text-base leading-relaxed">{text}</p>
           </div>
         ))}
         <div className="text-center mt-10">
