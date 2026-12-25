@@ -390,7 +390,7 @@ const en = {
   'boat.layoutAwningHide': "Hide the bimini",
   'boat.layoutAltDeck': "Deck plan of Sea Runner: sun pads, helm, stern sofa and table",
   'boat.layoutAltBelow': "Interior plan of Sea Runner: lounge, bathroom with shower and small sofa",
-  'boat.layoutLegend': ["Bow sun pads", "Helm", "Hardtop with solar panels", "Bimini, extends to the stern cushions", "Stern sofa and table", "Swim platform", "Indoor lounge", "Bathroom with shower", "Small sofa"],
+  'boat.layoutLegend': ["Bow sun pads", "Helm", "T-top with solar panels", "Bimini, extends to the stern cushions", "Stern sofa and table", "Swim platform", "Indoor lounge", "Bathroom with shower", "Small sofa"],
   'boat.layoutCredit': "Drawing for guidance only",
   'boat.ctaText': 'Would you like to know prices and availability?',
   'boat.ctaButton': 'REQUEST A QUOTE →',

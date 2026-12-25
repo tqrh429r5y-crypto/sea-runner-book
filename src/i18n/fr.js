@@ -389,7 +389,7 @@ const fr = {
   'boat.layoutAwningHide': "Masquer le bimini",
   'boat.layoutAltDeck': "Plan du pont du Sea Runner : bain de soleil, poste de pilotage, banquette et table arrière",
   'boat.layoutAltBelow': "Plan intérieur du Sea Runner : salon, toilettes avec douche et petite banquette",
-  'boat.layoutLegend': ["Bain de soleil avant", "Poste de pilotage", "Toit rigide avec panneaux solaires", "Bimini extensible jusqu’aux coussins arrière", "Banquette et table arrière", "Plage de bain", "Salon intérieur", "Toilettes avec douche", "Petite banquette"],
+  'boat.layoutLegend': ["Bain de soleil avant", "Poste de pilotage", "T-top avec panneaux solaires", "Bimini extensible jusqu’aux coussins arrière", "Banquette et table arrière", "Plage de bain", "Salon intérieur", "Toilettes avec douche", "Petite banquette"],
   'boat.layoutCredit': "Dessin indicatif",
   'boat.ctaText': 'Envie de connaître les prix et les disponibilités ?',
   'boat.ctaButton': 'DEMANDER UN DEVIS →',

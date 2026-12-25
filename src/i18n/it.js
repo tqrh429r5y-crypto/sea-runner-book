@@ -391,7 +391,7 @@ const it = {
   'boat.layoutAwningHide': "Nascondi il tendalino",
   'boat.layoutAltDeck': "Pianta della coperta della Sea Runner: prendisole, posto di guida, divano e tavolo di poppa",
   'boat.layoutAltBelow': "Pianta degli interni della Sea Runner: salottino, bagno con doccia e divanetto",
-  'boat.layoutLegend': ["Prendisole di prua", "Posto di guida", "Tettuccio con pannelli solari", "Tendalino estendibile fino ai cuscini di poppa", "Divano e tavolo di poppa", "Plancia da bagno", "Salottino interno", "Bagno con doccia", "Divanetto"],
+  'boat.layoutLegend': ["Prendisole di prua", "Posto di guida", "Tettuccio T-top con pannelli solari", "Tendalino estendibile fino ai cuscini di poppa", "Divano e tavolo di poppa", "Plancia da bagno", "Salottino interno", "Bagno con doccia", "Divanetto"],
   'boat.layoutCredit': "Disegno indicativo",
   'boat.ctaText': 'Vuoi conoscere prezzi e disponibilità?',
   'boat.ctaButton': 'RICHIEDI UN PREVENTIVO →',

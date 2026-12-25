@@ -437,6 +437,9 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
 .sr-plan-dash { fill: none; stroke: #0b3353; stroke-width: 1.7; stroke-dasharray: 9 6; }
 .sr-plan-awning .sr-plan-halo { fill: #8fc1dc; fill-opacity: .38; }
 .sr-plan-awning .sr-plan-dash { stroke: #257194; }
+/* col tasto si colora tutta la zona coperta: prima il T-top (fisso), poi il tendalino */
+.sr-plan-roof .sr-plan-halo { fill: #8fc1dc; fill-opacity: 0; transition: fill-opacity .3s linear; }
+.is-open .sr-plan-roof .sr-plan-halo { fill-opacity: .38; }
 /* il tendalino esce dal tettuccio verso poppa */
 .sr-plan-awning { opacity: 0; clip-path: inset(0 0 0 31.2%); transition: clip-path .45s var(--sr-ease-out), opacity .15s linear .3s; }
 .is-open .sr-plan-awning { opacity: 1; clip-path: inset(0); transition: clip-path .55s var(--sr-ease-out), opacity .1s linear; }
@@ -462,4 +465,4 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
   .sr-plan-pos { left: var(--tx); top: var(--ty); width: 20px; height: 20px; line-height: 20px; font-size: 11px; }
   .sr-plan-legend { grid-template-columns: 1fr; margin: 20px 8px 0; padding-top: 18px; }
 }
-@media (prefers-reduced-motion: reduce) { .sr-plan-awning, .is-open .sr-plan-awning, .sr-plan-dot-4 { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .sr-plan-awning, .is-open .sr-plan-awning, .sr-plan-dot-4, .sr-plan-roof .sr-plan-halo { transition: none; } }
