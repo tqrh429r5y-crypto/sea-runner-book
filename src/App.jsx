@@ -2351,7 +2351,8 @@ ${customerData.notes || 'No special requests'}
                 const isSurcharge = eff > base;
                 return (
                   <div className="mt-3 p-3 bg-slate-800/50 border border-slate-700" aria-live="polite">
-                  <div className="flex items-center justify-between gap-3">
+                  {/* su telefono il prezzo sta a sinistra: a destra lo copriva il pulsante WhatsApp */}
+                  <div className="flex items-center justify-start sm:justify-between gap-4">
                     <div className="text-[11px] text-slate-400 tracking-wider">
                       {selectedDate.toLocaleDateString(locale, { weekday: 'short', day: 'numeric', month: 'short' }).toUpperCase()}
                     </div>
@@ -2369,7 +2370,7 @@ ${customerData.notes || 'No special requests'}
                     </div>
                   </div>
                   {/* chi legge un prezzo pensa "a persona": qui si dice subito che è la barca intera */}
-                  <p className="mt-1 text-xs text-slate-300 text-right">{t('price.wholeBoat')}</p>
+                  <p className="mt-1 text-xs text-slate-300 sm:text-right pr-12 sm:pr-0">{t('price.wholeBoat')}</p>
                   </div>
                 );
               })()}
@@ -2821,7 +2822,7 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
       </footer>
 
       {/* bottone whatsapp floating visibile in tutte le pagine cliente */}
-      <WhatsAppFloatingButton message={
+      <WhatsAppFloatingButton compact message={
         currentStep === 1
           ? t('wa.tours')
           : selectedTour
