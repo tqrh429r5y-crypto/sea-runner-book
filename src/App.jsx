@@ -2321,8 +2321,6 @@ ${customerData.notes || 'No special requests'}
                       )}
                     </div>
                   </div>
-                  {/* chi legge un prezzo pensa "a persona": qui si dice subito che è la barca intera */}
-                  <p className="mt-1 text-xs text-slate-300 text-right">{t('price.wholeBoat')}</p>
                   </div>
                 );
               })()}
@@ -2644,7 +2642,6 @@ ${customerData.notes || 'No special requests'}
                       <span className="text-slate-300">{t('recap.indicative')}</span>
                       <span className="text-white text-xl">≈ {formatPrice(effectivePrice, locale)}</span>
                     </div>
-                    <p className="text-xs text-slate-300 text-right">{t('price.wholeBoat')}</p>
                     {lt.includes?.length > 0 && (
                       <p className="text-xs text-slate-400 leading-relaxed">{t('recap.includes')} {lt.includes.join(', ')}.</p>
                     )}
