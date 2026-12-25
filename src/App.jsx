@@ -328,6 +328,16 @@ function WhatsAppFloatingButton({ message, compact = false }) {
   );
 }
 
+// card dei tour: il pulsante "vedi il prezzo" apre il tour direttamente su itinerario e calendario
+// (il prezzo compare quando si sceglie la data); il resto della card apre il tour dall'inizio.
+// Resta un link vero: Google lo segue e "apri in un'altra scheda" funziona come sempre.
+function openTourOnDates(e, navigate, url) {
+  if (!e.target.closest?.('[data-to-dates]')) return;
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  navigate(url, { state: { to: 'dates' } });
+}
+
 // ============ ITINERARY TIMELINE ============
 // replica lo stile della brochure ufficiale: timeline verticale tratteggiata
 // con pallini colorati, nome tappa in serif, sottotitolo piccolo in grigio
@@ -608,6 +618,15 @@ const formatPrice = (n, locale) => new Intl.NumberFormat(locale, { style: 'curre
 
 // ============ AVVISI DEL MODULO ============
 // riga rossa sotto un campo da completare
+// numero senza prefisso del Paese: da un cellulare straniero non si capisce dove richiamare.
+// Restano fuori i cellulari italiani (3xx…), quelli con 39 davanti e gli americani scritti con l'1.
+function phoneLacksPrefix(phone) {
+  const raw = phone.trim();
+  const d = raw.replace(/\D/g, '');
+  if (d.length < 8 || /^(\+|00)/.test(raw)) return false;
+  return !(/^3\d{8,9}$/.test(d) || (/^39/.test(d) && d.length >= 11) || /^1\d{10}$/.test(d));
+}
+
 function FieldError({ id, text }) {
   if (!text) return null;
   return <p id={id} className="mt-2 text-xs text-red-300 first-letter:uppercase">{text}</p>;
@@ -703,6 +722,7 @@ function BookingApp() {
     d.setDate(1); d.setHours(0, 0, 0, 0);
     return d < CUSTOMER_SEASON_START ? new Date(CUSTOMER_SEASON_START) : d;
   };
+  const [phoneLeft, setPhoneLeft] = useState(false); // uscito dal campo telefono: ora si può suggerire il prefisso
   const [customerCalendarMonth, setCustomerCalendarMonth] = useState(customerFirstMonth);
 
   // calendario skipper — date bloccate e moltiplicatori prezzo
@@ -905,6 +925,18 @@ function BookingApp() {
   }, [tours]);
   // scroll in cima ogni volta che cambia lo step (l'animazione smooth parte dopo il render)
   useEffect(() => { window.scrollTo({ top: 0, behavior: 'smooth' }); }, [currentStep]);
+
+  // arrivo dal pulsante "vedi il prezzo": subito sull'itinerario (se c'è da sceglierlo) o sul calendario.
+  // Una volta sola per arrivo, così tornando indietro dal passo 3 non si salta di nuovo.
+  const datesArrival = useRef(null);
+  useEffect(() => {
+    if (bookingLocation.state?.to !== 'dates' || currentStep !== 2 || !selectedTour) return;
+    if (datesArrival.current === bookingLocation.key) return;
+    datesArrival.current = bookingLocation.key;
+    const id = selectedTour.itineraryOptions?.length ? 'sr-itinerary' : 'sr-date';
+    // dopo gli altri spostamenti in cima alla pagina
+    setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'instant', block: 'start' }), 80);
+  }, [bookingLocation.key, bookingLocation.state, currentStep, selectedTour]);
 
   // routing del tour:
   //  - /booking/:slug  → pre-seleziona il tour corrispondente e va allo step 2
@@ -2102,7 +2134,7 @@ ${customerData.notes || 'No special requests'}
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {tours.map(tr).map((tour) => (
-              <Link key={tour.id} to={p(`/booking/${tour.slug}`)} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+              <Link key={tour.id} to={p(`/booking/${tour.slug}`)} onClick={(e) => openTourOnDates(e, navigate, p(`/booking/${tour.slug}`))}
                 className="group block cursor-pointer bg-slate-900 hover:shadow-2xl hover:shadow-amber-400/10 transition overflow-hidden border border-slate-800 hover:border-amber-400">
                 <TourCardImage tour={tour} />
                 <div className="p-6">
@@ -2120,7 +2152,7 @@ ${customerData.notes || 'No special requests'}
                     ) : (
                       <span className="text-[10px] text-slate-500 tracking-widest">{t('card.privateFlexible')}</span>
                     )}
-                    <div className="border border-amber-400 text-amber-400 px-3 sm:px-4 py-2 text-[10px] sm:text-xs tracking-widest group-hover:bg-amber-400 group-hover:text-slate-950 transition whitespace-nowrap">
+                    <div data-to-dates={tour.isCustom ? undefined : ''} className="border border-amber-400 text-amber-400 px-3 sm:px-4 py-2 text-[10px] sm:text-xs tracking-widest group-hover:bg-amber-400 group-hover:text-slate-950 transition whitespace-nowrap">
                       {t(tour.isCustom ? 'card.requestQuote' : 'card.checkPrice')}
                     </div>
                   </div>
@@ -2246,6 +2278,21 @@ ${customerData.notes || 'No special requests'}
               <p className="text-center text-white text-base mb-3">
                 {customerCalendarMonth.toLocaleDateString(locale, { month: 'long', year: 'numeric' })}
               </p>
+              {/* mesi della stagione: un tocco solo invece di 5 o 6 sulla freccia per arrivare all'estate */}
+              <div className="sr-months mb-3" role="group" aria-label={t('step2.months')}>
+                {[2, 3, 4, 5, 6, 7, 8, 9, 10].map(m => {
+                  const d = new Date(customerCalendarMonth.getFullYear(), m, 1);
+                  const active = customerCalendarMonth.getMonth() === m;
+                  return (
+                    <button key={m} type="button" aria-pressed={active} disabled={d < customerFirstMonth()}
+                      aria-label={d.toLocaleDateString(locale, { month: 'long', year: 'numeric' })}
+                      onClick={() => setCustomerCalendarMonth(d)}
+                      className={active ? 'is-active' : ''}>
+                      {d.toLocaleDateString(locale, { month: 'short' }).replace('.', '').slice(0, 4)}
+                    </button>
+                  );
+                })}
+              </div>
               {/* striscia di stato caricamento: visibile solo finché gcal non ha finito.
                   se 'synced' o 'error' (in error usiamo dati locali) la nascondiamo */}
               {(gcalStatus === 'idle' || gcalStatus === 'syncing') && (
@@ -2536,9 +2583,13 @@ ${customerData.notes || 'No special requests'}
               </div>
               <div>
                 <label htmlFor="sr-phone" className="block text-[10px] text-amber-400 tracking-widest mb-2">{t('step3.phone')}</label>
-                <input id="sr-phone" name="phone" type="tel" autoComplete="tel" inputMode="tel" aria-invalid={!!fieldError('sr-phone') || undefined} aria-describedby={fieldError('sr-phone') ? 'sr-phone-err' : undefined} value={customerData.phone} onChange={(e) => setCustomerData({ ...customerData, phone: e.target.value })}
+                <input id="sr-phone" name="phone" type="tel" onBlur={() => setPhoneLeft(true)} autoComplete="tel" inputMode="tel" aria-invalid={!!fieldError('sr-phone') || undefined} aria-describedby={fieldError('sr-phone') ? 'sr-phone-err' : undefined} value={customerData.phone} onChange={(e) => setCustomerData({ ...customerData, phone: e.target.value })}
                   className="w-full px-4 py-3 bg-slate-800 border border-slate-700 text-white focus:border-amber-400 focus:outline-none" placeholder={t('step3.phonePlaceholder')} />
                 <FieldError id="sr-phone-err" text={fieldError('sr-phone')} />
+                {/* solo un consiglio: non blocca l'invio */}
+                <p id="sr-phone-hint" aria-live="polite" className={phoneLeft && phoneLacksPrefix(customerData.phone) ? 'mt-2 text-xs text-amber-400 leading-relaxed' : 'sr-only'}>
+                  {phoneLeft && phoneLacksPrefix(customerData.phone) ? t('step3.phonePrefix') : ''}
+                </p>
               </div>
             </div>
             <div>
@@ -2747,6 +2798,9 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
               {t('step3.disclaimer')}
             </p>
             <p className="text-[10px] text-slate-500 tracking-widest">{t('step3.signature')}</p>
+            <p className="pt-3 text-sm text-slate-300 flex items-center justify-center gap-2">
+              <Star className="w-4 h-4 text-amber-400 fill-amber-400" aria-hidden="true" /> {t('home.reviewsTitle')}
+            </p>
           </div>
         </div>
       )}
@@ -2771,7 +2825,9 @@ ${submitError.rawResponse ? `Response: ${JSON.stringify(submitError.rawResponse,
         currentStep === 1
           ? t('wa.tours')
           : selectedTour
-            ? t('wa.tourQuestion', lt.name)
+            ? (selectedDate
+              ? t('wa.tourDate', lt.name, selectedDate.toLocaleDateString(lang === 'de' ? 'en-GB' : locale, { day: 'numeric', month: 'long', year: 'numeric' }), numPeople)
+              : t('wa.tourQuestion', lt.name))
             : t('wa.tours')
       } />
     </div>
@@ -3134,6 +3190,7 @@ function HomeVideoSection() {
 }
 // ============ HOMEPAGE (route /) ============
 function HomePage() {
+  const navigate = useNavigate();
   const { t, p, tr, lang, htmlLang } = useLang();
   // dati strutturati JSON-LD per Google: dichiarano "questa è un'attività turistica nautica
   // con sede in italia, ecco prezzi/contatti/zona/recensioni". questi dati permettono a google
@@ -3361,7 +3418,7 @@ function HomePage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {initialTours.map(tr).map(tour => (
-              <Link key={tour.id} to={p(`/booking/${tour.slug}`)}
+              <Link key={tour.id} to={p(`/booking/${tour.slug}`)} onClick={(e) => openTourOnDates(e, navigate, p(`/booking/${tour.slug}`))}
                 className="group block bg-slate-900 hover:shadow-2xl hover:shadow-amber-400/10 transition overflow-hidden border border-slate-800 hover:border-amber-400">
                 <TourCardImage tour={tour} />
                 <div className="p-5 sm:p-6">
@@ -3372,7 +3429,7 @@ function HomePage() {
                       <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {tour.duration.toUpperCase()}</span>
                       <span className="flex items-center gap-1"><Users className="w-3 h-3" /> 1-{tour.maxPeople}</span>
                     </div>
-                    <div className="border border-amber-400 text-amber-400 px-3 sm:px-4 py-2 text-[10px] sm:text-xs tracking-widest group-hover:bg-amber-400 group-hover:text-slate-950 transition whitespace-nowrap">
+                    <div data-to-dates={tour.isCustom ? undefined : ''} className="border border-amber-400 text-amber-400 px-3 sm:px-4 py-2 text-[10px] sm:text-xs tracking-widest group-hover:bg-amber-400 group-hover:text-slate-950 transition whitespace-nowrap">
                       {t(tour.isCustom ? 'card.requestQuote' : 'card.checkPrice')}
                     </div>
                   </div>
@@ -4020,12 +4077,9 @@ function FooterLinks() {
         <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className={cls}>WHATSAPP</a>
         <a href="https://share.google/6jVbuTak13P75aq2Y" target="_blank" rel="noopener noreferrer" className={cls}>{t('footer.reviews')}</a>
       </p>
-      <p>
-        {guideLinks(FOOTER_GUIDES, lang, t).map((g, i) => (
-          <React.Fragment key={g.to}>
-            {i > 0 && <span aria-hidden="true"> · </span>}
-            <Link to={g.to} className={cls}>{g.label.toUpperCase()}</Link>
-          </React.Fragment>
+      <p className="sr-footer-row">
+        {guideLinks(FOOTER_GUIDES, lang, t).map(g => (
+          <Link key={g.to} to={g.to} className={cls}>{g.label.toUpperCase()}</Link>
         ))}
       </p>
     </nav>
@@ -4362,6 +4416,20 @@ function CookieBanner() {
       setVisible(true);
     }
     // se 'declined' → non carichiamo nulla e non mostriamo il banner
+  }, []);
+
+  // quante persone scelgono WhatsApp, telefono o email invece del modulo (solo con cookie accettati).
+  // Si manda solo il canale e la pagina, mai il testo del messaggio.
+  useEffect(() => {
+    const onClick = (e) => {
+      const href = e.target.closest?.('a[href]')?.getAttribute('href') || '';
+      const method = href.startsWith(`https://wa.me/${WHATSAPP_NUMBER}`) ? 'whatsapp'
+        : href === `tel:+${WHATSAPP_NUMBER}` ? 'phone'
+        : href.startsWith('mailto:searunnerprenotazioni@') ? 'email' : null;
+      if (method && window.gtag && window.__gaLoaded) window.gtag('event', 'contact_click', { method, page: window.location.pathname });
+    };
+    document.addEventListener('click', onClick);
+    return () => document.removeEventListener('click', onClick);
   }, []);
 
   const save = (value) => {
