@@ -1,4 +1,9 @@
 {
+  "functions": {
+    "api/prices.js": {
+      "includeFiles": "prerendered/**"
+    }
+  },
   "redirects": [
     {
       "source": "/:path*",
@@ -19,6 +24,11 @@
     {
       "source": "/de/about",
       "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/de/prices",
+      "destination": "/prices",
       "permanent": false
     },
     {
@@ -44,6 +54,10 @@
     {
       "source": "/about",
       "destination": "/about/index.html"
+    },
+    {
+      "source": "/prices",
+      "destination": "/api/prices?lang=en"
     },
     {
       "source": "/shore-excursion",
@@ -90,6 +104,10 @@
       "destination": "/it/about/index.html"
     },
     {
+      "source": "/it/prices",
+      "destination": "/api/prices?lang=it"
+    },
+    {
       "source": "/it/shore-excursion",
       "destination": "/it/shore-excursion/index.html"
     },
@@ -132,6 +150,10 @@
     {
       "source": "/fr/about",
       "destination": "/fr/about/index.html"
+    },
+    {
+      "source": "/fr/prices",
+      "destination": "/api/prices?lang=fr"
     },
     {
       "source": "/fr/shore-excursion",

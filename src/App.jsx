@@ -3619,6 +3619,91 @@ function AboutPage() {
   );
 }
 
+// ============ PRICESPAGE (route /prices) — dic 2026 ============
+// "Prezzi e informazioni": pagina normale, uguale per tutti, NON messa nei menu (scelta di Luca, 25/12/2026).
+// Serve a chi cerca il prezzo e alle IA, che leggono solo il testo scritto nella pagina.
+// I prezzi sono quelli base della dashboard (Supabase). Per chi non usa JavaScript (le IA) li aggiorna
+// api/prices.js: cerca i <span data-price="id del tour">, quindi non cambiare quell'attributo.
+function PricesPage() {
+  const { t, p, tr, lang, locale } = useLang();
+  const s = t('prices');
+  const [prices, setPrices] = useState(() => Object.fromEntries(initialTours.map(x => [x.id, x.basePrice])));
+  useEffect(() => {
+    let alive = true;
+    supabase.from('tours').select('id, base_price').then(({ data }) => {
+      if (alive && data?.length) setPrices(cur => ({ ...cur, ...Object.fromEntries(data.filter(r => r.base_price != null).map(r => [r.id, r.base_price])) }));
+    }, () => {}); // database non raggiungibile: restano i prezzi già scritti
+    return () => { alive = false; };
+  }, []);
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Sea Runner", "item": lang === 'en' ? SITE_URL : absUrl('/', lang) },
+      { "@type": "ListItem", "position": 2, "name": s.breadcrumb, "item": absUrl('/prices', lang) }
+    ]
+  };
+  const pageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": absUrl('/prices', lang),
+    "name": s.seoTitle,
+    "about": { "@id": BUSINESS_ID },
+    "isPartOf": { "@id": WEBSITE_ID }
+  };
+  return (
+    <div className="min-h-screen bg-slate-950 text-white" style={{ fontFamily: 'Georgia, serif' }}>
+      <SEOMetadata title={s.seoTitle} description={s.seoDescription} path="/prices" />
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(pageSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
+      </Helmet>
+      <SharedNav />
+      <section className="max-w-3xl mx-auto px-4 pt-10 sm:pt-16 pb-12 sm:pb-16">
+        <div className="text-center mb-8 sm:mb-10">
+          <p className="text-amber-400 text-[10px] sm:text-xs tracking-[0.4em] mb-3 sm:mb-4">{s.kicker}</p>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl mb-5">{s.h1}</h1>
+          <div className="w-20 sm:w-24 h-px bg-amber-400 mx-auto mb-6"></div>
+          <p className="text-slate-300 text-sm sm:text-base leading-relaxed">{s.intro}</p>
+        </div>
+        <h2 className="text-xl sm:text-2xl mb-4">{s.pricesTitle}</h2>
+        <ul className="border-t border-slate-800">
+          {initialTours.map(tour => {
+            const x = tr(tour);
+            const name = tour.id === 'golfo-poeti' && lang === 'en' ? 'Golfo dei Poeti' : x.name;
+            return (
+              <li key={tour.id} className="border-b border-slate-800 py-4 flex items-baseline justify-between gap-4">
+                <span>
+                  <Link to={p(`/booking/${tour.slug}`)} className="text-base sm:text-lg text-white underline decoration-amber-400/50 underline-offset-4">{name}</Link>
+                  <span className="block text-slate-400 text-xs sm:text-sm mt-1">{x.duration}{x.fixedTime ? ` · ${x.fixedTime}` : ''}</span>
+                </span>
+                <span className="text-right text-base sm:text-lg text-amber-400 whitespace-nowrap">
+                  {tour.isCustom ? s.onRequest : <>{s.from} <span data-price={tour.id}>{formatPrice(prices[tour.id], locale)}</span></>}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+        <p className="text-slate-400 text-xs sm:text-sm mt-4 mb-10">{s.pricesNote}</p>
+        {s.sections.map(([title, lines]) => (
+          <div key={title} className="mb-8">
+            <h2 className="text-xl sm:text-2xl mb-3">{title}</h2>
+            <ul className="list-disc pl-5 space-y-2 text-slate-300 text-sm sm:text-base leading-relaxed">
+              {lines.map(l => <li key={l}>{l}</li>)}
+            </ul>
+          </div>
+        ))}
+        <div className="text-center mt-10">
+          <Link to={p('/booking')} className="inline-block border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-slate-950 px-8 py-3 text-xs tracking-[0.3em] transition">
+            {s.cta}
+          </Link>
+        </div>
+      </section>
+      <SharedFooter />
+    </div>
+  );
+}
+
 // ============ BOATPAGE (route /boat) ============
 function BoatPage() {
   const { t, p, lang } = useLang();
@@ -4488,6 +4573,7 @@ function AppRoutes({ helmetContext } = {}) {
               <Route path={pre || '/'} element={<HomePage />} />
               {langHasPage(code, '/boat') && <Route path={`${pre}/boat`} element={<BoatPage />} />}
               {langHasPage(code, '/about') && <Route path={`${pre}/about`} element={<AboutPage />} />}
+              {langHasPage(code, '/prices') && <Route path={`${pre}/prices`} element={<PricesPage />} />}
               <Route path={`${pre}/shore-excursion`} element={<CruisePage />} />
               <Route path={`${pre}/booking`} element={<BookingApp />} />
               <Route path={`${pre}/booking/thank-you`} element={<BookingApp />} />

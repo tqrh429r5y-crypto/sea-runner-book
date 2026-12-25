@@ -1,0 +1,62 @@
+// Testi della pagina "Prezzi e informazioni" (/prices, /it/prices, /fr/prices).
+// I PREZZI NON SONO QUI: arrivano dai prezzi base dei tour (dashboard → Supabase).
+// Pagina normale e uguale per tutti, ma non messa nei menu (scelta di Luca, 25/12/2026).
+export default {
+  en: {
+    seoTitle: 'Private Boat Tour Prices from La Spezia, Cinque Terre',
+    seoDescription: 'Starting prices for private boat tours from La Spezia to the Cinque Terre, Portovenere and Portofino: whole boat, up to 8 guests, skipper and fuel included.',
+    breadcrumb: 'Prices and information',
+    kicker: 'PRIVATE BOAT TOURS FROM LA SPEZIA',
+    h1: 'Prices and information',
+    intro: 'All Sea Runner tours are private. The price is for the whole boat, not per person, for up to 8 guests, with skipper and fuel included.',
+    from: 'from',
+    onRequest: 'on request',
+    pricesTitle: 'Starting prices for the whole boat',
+    pricesNote: 'The exact price depends on the date and is confirmed in the free quote.',
+    sections: [
+      ['What is included', ['Skipper, hostess and fuel.', 'Italian lunch on board on the full-day tours, Italian aperitivo on the half-day and sunset tours.', 'Open bar with water, soft drinks, beer, local wines and Prosecco.', 'Towels, snorkeling gear and free private parking for 2 cars at Porto Mirabello.']],
+      ['Where we meet', ['Porto Mirabello in La Spezia, where parking is next to the boat.', 'La Spezia cruise terminal, 5 minutes on foot. Cruise guests are back in port well before departure.', 'Portovenere or Lerici, on request.']],
+      ['How to book', ['Send a free request from the website with the tour, date and number of guests. No payment is needed.', 'Captain Marco or Paola reply within 24 hours with availability and the final price.', 'Payment is agreed after the quote: cash, card or bank transfer.']],
+      ['Good to know', ['If the sea is not safe, the tour is rescheduled or fully refunded.', 'Season: March to November. Times are flexible and agreed with you.', 'On board we speak English, Italian and French.', 'Children of any age are welcome. Dogs are welcome too: tell us their size.', 'The boat is not wheelchair accessible from the pier.', 'The boat is Sea Runner II, a 9-metre Jeanneau Cap Camarat 9.0 WA with a bathroom on board.']],
+    ],
+    cta: 'REQUEST A FREE QUOTE',
+  },
+  it: {
+    seoTitle: 'Prezzi dei tour privati in barca da La Spezia',
+    seoDescription: 'Prezzi a partire da per i tour privati in barca da La Spezia a Cinque Terre, Portovenere e Portofino: barca intera, fino a 8 ospiti, skipper e carburante inclusi.',
+    breadcrumb: 'Prezzi e informazioni',
+    kicker: 'TOUR PRIVATI IN BARCA DA LA SPEZIA',
+    h1: 'Prezzi e informazioni',
+    intro: 'Tutti i tour Sea Runner sono privati. Il prezzo è per la barca intera, non a persona, fino a 8 ospiti, con skipper e carburante inclusi.',
+    from: 'da',
+    onRequest: 'su richiesta',
+    pricesTitle: 'Prezzi di partenza per la barca intera',
+    pricesNote: 'Il prezzo esatto dipende dalla data ed è confermato nel preventivo gratuito.',
+    sections: [
+      ['Che cosa è incluso', ['Skipper, hostess e carburante.', 'Pranzo italiano a bordo nei tour di una giornata intera, aperitivo italiano nella mezza giornata e al tramonto.', 'Open bar con acqua, bibite, birra, vini locali e Prosecco.', 'Teli, attrezzatura per lo snorkeling e parcheggio privato gratuito per 2 auto a Porto Mirabello.']],
+      ['Dove ci incontriamo', ['Porto Mirabello a La Spezia, con il parcheggio accanto alla barca.', 'Terminal crociere di La Spezia, a 5 minuti a piedi. I crocieristi tornano in porto con largo anticipo sulla partenza.', 'Portovenere o Lerici, su richiesta.']],
+      ['Come si prenota', ['Inviate una richiesta gratuita dal sito con tour, data e numero di ospiti. Non serve nessun pagamento.', 'Il capitano Marco o Paola rispondono entro 24 ore con la disponibilità e il prezzo finale.', 'Il pagamento si concorda dopo il preventivo: contanti, carta o bonifico.']],
+      ['Buono a sapersi', ['Se il mare non è sicuro, il tour si riprogramma o si rimborsa per intero.', 'Stagione: da marzo a novembre. Gli orari sono flessibili e si concordano insieme.', 'A bordo parliamo italiano, inglese e francese.', 'I bambini sono benvenuti a ogni età. Anche i cani: diteci la taglia.', 'La barca non è accessibile in sedia a rotelle dal molo.', 'La barca è Sea Runner II, una Jeanneau Cap Camarat 9.0 WA di 9 metri con bagno a bordo.']],
+    ],
+    cta: 'RICHIEDI UN PREVENTIVO GRATUITO',
+  },
+  fr: {
+    seoTitle: 'Prix des excursions privées en bateau, La Spezia',
+    seoDescription: 'Prix de départ des excursions privées en bateau de La Spezia aux Cinque Terre, à Portovenere et Portofino\u00a0: bateau entier, 8 personnes maximum, skipper et carburant inclus.',
+    breadcrumb: 'Prix et informations',
+    kicker: 'EXCURSIONS PRIVÉES EN BATEAU DEPUIS LA SPEZIA',
+    h1: 'Prix et informations',
+    intro: 'Toutes les excursions Sea Runner sont privées. Le prix est pour le bateau entier, et non par personne, jusqu’à 8 personnes, avec skipper et carburant inclus.',
+    from: 'à partir de',
+    onRequest: 'sur demande',
+    pricesTitle: 'Prix de départ pour le bateau entier',
+    pricesNote: 'Le prix exact dépend de la date et vous est confirmé dans le devis gratuit.',
+    sections: [
+      ['Ce qui est inclus', ['Skipper, hôtesse et carburant.', 'Déjeuner italien à bord pour les journées entières, apéritif italien pour la demi-journée et le coucher de soleil.', 'Open bar avec eau, boissons fraîches, bière, vins locaux et Prosecco.', 'Serviettes, matériel de snorkeling et parking privé gratuit pour 2 voitures à Porto Mirabello.']],
+      ['Où nous retrouver', ['Porto Mirabello à La Spezia, avec le parking à côté du bateau.', 'Terminal de croisière de La Spezia, à 5 minutes à pied. Les croisiéristes sont de retour au port bien avant le départ.', 'Portovenere ou Lerici, sur demande.']],
+      ['Comment réserver', ['Envoyez une demande gratuite depuis le site avec l’excursion, la date et le nombre de personnes. Aucun paiement n’est demandé.', 'Le capitaine Marco ou Paola répondent sous 24 heures avec la disponibilité et le prix final.', 'Le paiement est convenu après le devis\u00a0: espèces, carte ou virement.']],
+      ['Bon à savoir', ['Si la mer n’est pas sûre, l’excursion est reportée ou entièrement remboursée.', 'Saison\u00a0: de mars à novembre. Les horaires sont flexibles et convenus avec vous.', 'À bord, nous parlons français, italien et anglais.', 'Les enfants sont les bienvenus à tout âge. Les chiens aussi\u00a0: indiquez-nous leur taille.', 'Le bateau n’est pas accessible en fauteuil roulant depuis le quai.', 'Le bateau est Sea Runner II, un Jeanneau Cap Camarat 9.0 WA de 9 mètres avec toilettes à bord.']],
+    ],
+    cta: 'DEMANDER UN DEVIS GRATUIT',
+  },
+};

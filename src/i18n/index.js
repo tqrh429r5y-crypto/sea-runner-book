@@ -16,6 +16,7 @@ import en from './en.js';
 import it from './it.js';
 import fr from './fr.js';
 import de from './de.js';
+import prices from './prices.js';
 
 export const LANGS = {
   en: { prefix: '', label: 'EN', name: 'English', htmlLang: 'en', locale: 'en-GB', ogLocale: 'en_US', formLang: 'EN' },
@@ -23,10 +24,11 @@ export const LANGS = {
   fr: { prefix: '/fr', label: 'FR', name: 'Français', htmlLang: 'fr', locale: 'fr-FR', ogLocale: 'fr_FR', formLang: 'FR' },
   // tedesco: missing = pagine che non esistono in tedesco (i link portano alla versione inglese).
   // formLang EN: a bordo si parla inglese, italiano e francese, quindi il modulo parte dall'inglese.
-  de: { prefix: '/de', label: 'DE', name: 'Deutsch', htmlLang: 'de', locale: 'de-DE', ogLocale: 'de_DE', formLang: 'EN', missing: ['/boat', '/about', '/privacy'] },
+  de: { prefix: '/de', label: 'DE', name: 'Deutsch', htmlLang: 'de', locale: 'de-DE', ogLocale: 'de_DE', formLang: 'EN', missing: ['/boat', '/about', '/prices', '/privacy'] },
 };
 
-const DICTS = { en, it, fr, de };
+// prices: testi della pagina "Prezzi e informazioni" (in tedesco la pagina non c'è: rimanda all'inglese)
+const DICTS = { en: { ...en, prices: prices.en }, it: { ...it, prices: prices.it }, fr: { ...fr, prices: prices.fr }, de };
 
 export const DEFAULT_LANG = 'en';
 export const LANG_CODES = Object.keys(LANGS);
