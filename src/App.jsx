@@ -3681,10 +3681,11 @@ function PricesPage() {
             );
           })}
         </ul>
-        <p className="text-slate-400 text-xs sm:text-sm mt-4 mb-10">{s.pricesNote}</p>
-        <div className="text-center mt-10">
-          <Link to={p('/booking')} className="inline-block border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-slate-950 px-8 py-3 text-xs tracking-[0.3em] transition">
-            {s.cta}
+        <div className="mt-10 sm:mt-12 rounded-3xl border border-amber-400/40 bg-slate-900/60 px-5 py-8 sm:px-10 sm:py-10 text-center">
+          <h2 className="text-2xl sm:text-3xl mb-3">{s.ctaTitle}</h2>
+          <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">{s.pricesNote}</p>
+          <Link to={p('/booking')} className="w-full sm:w-auto bg-amber-400 text-slate-950 hover:bg-amber-300 px-6 sm:px-10 py-4 text-sm sm:text-base tracking-wide font-semibold transition">
+            {s.cta}<ChevronRight className="w-5 h-5 ml-1 flex-shrink-0" aria-hidden="true" />
           </Link>
         </div>
       </section>
