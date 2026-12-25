@@ -4380,20 +4380,20 @@ function CookieBanner() {
   return (
     <div className="sr-cookie fixed bottom-0 left-0 right-0 z-50 bg-slate-950/95 border-t border-slate-800 backdrop-blur"
       style={{ fontFamily: 'Georgia, serif' }}>
-      {/* su telefono: testo breve e spazio a destra (pr-24) per lasciare visibile il pulsante WhatsApp */}
-      <div className="max-w-6xl mx-auto pl-4 pr-24 sm:px-4 py-3 sm:py-4 flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-6">
-        <p className="text-slate-300 text-xs sm:text-sm leading-relaxed flex-1">
+      {/* su telefono: testo breve centrato e pulsanti uguali; il pulsante WhatsApp sale sopra l'avviso (apple.css) */}
+      <div className="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center gap-3 sm:gap-6">
+        <p className="text-slate-300 text-xs sm:text-sm leading-relaxed flex-1 text-center sm:text-left">
           <span className="sm:hidden">{t('cookie.short')}<Link to={p('/privacy')} className="text-amber-400 hover:underline">{t('cookie.privacyLink')}</Link></span>
           <span className="hidden sm:inline">{t('cookie.long1')}<Link to={p('/privacy')} className="text-amber-400 hover:underline">{t('cookie.privacyLink')}</Link>{t('cookie.long2')}</span>
         </p>
         {/* i due pulsanti hanno lo stesso aspetto: rifiutare deve essere facile e visibile quanto accettare (Garante 2021) */}
         <div className="flex gap-2 flex-shrink-0 w-full sm:w-auto">
           <button onClick={() => save('declined')}
-            className="flex-1 sm:flex-initial px-5 py-2 text-xs tracking-widest text-white border border-slate-400 hover:border-amber-400 hover:text-amber-400 transition">
+            className="flex-1 basis-0 sm:basis-auto sm:flex-initial px-3 sm:px-5 py-2 text-xs tracking-widest text-white border border-slate-400 hover:border-amber-400 hover:text-amber-400 transition">
             {t('cookie.decline')}
           </button>
           <button onClick={() => save('accepted')}
-            className="flex-1 sm:flex-initial px-5 py-2 text-xs tracking-widest text-white border border-slate-400 hover:border-amber-400 hover:text-amber-400 transition">
+            className="flex-1 basis-0 sm:basis-auto sm:flex-initial px-3 sm:px-5 py-2 text-xs tracking-widest text-white border border-slate-400 hover:border-amber-400 hover:text-amber-400 transition">
             {t('cookie.accept')}
           </button>
         </div>
