@@ -23,7 +23,7 @@ export default {
   },
   it: {
     seoTitle: 'Prezzi dei tour privati in barca da La Spezia',
-    seoDescription: 'Prezzi a partire da per i tour privati in barca da La Spezia a Cinque Terre, Portovenere e Portofino: barca intera, fino a 8 ospiti, skipper e carburante inclusi.',
+    seoDescription: 'Prezzi di partenza dei tour privati in barca da La Spezia a Cinque Terre, Portovenere e Portofino: barca intera, fino a 8 ospiti, skipper e carburante inclusi.',
     breadcrumb: 'Prezzi e informazioni',
     kicker: 'TOUR PRIVATI IN BARCA DA LA SPEZIA',
     h1: 'Prezzi e informazioni',
