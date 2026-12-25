@@ -419,3 +419,8 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
 .sr-cal details[open] summary .lucide { transform: rotate(180deg); }
 @media (hover: hover) and (pointer: fine) { .sr-cal-link:hover { color: #fcd34d; } }
 @media (prefers-reduced-motion: reduce) { .sr-cal summary .lucide { transition: none; } }
+
+/* avviso cookie sul telefono: e' largo quanto lo schermo, quindi WhatsApp sale sopra finche' non si sceglie */
+@media (max-width: 639.98px) {
+  body:has(.sr-cookie) .sr-wa { bottom: calc(176px + env(safe-area-inset-bottom)); }
+}
