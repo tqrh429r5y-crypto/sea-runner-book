@@ -1,4 +1,4 @@
-// /api/prices.js — serve la pagina "Prezzi e informazioni" (/prices, /it/prices, /fr/prices)
+// /api/prices.js — serve la pagina "Prezzi dei tour" (/prices, /it/prices, /fr/prices)
 // La pagina è quella già pronta (prerendered/prices-<lingua>.html, creata da scripts/prerender.mjs): qui si aggiornano solo i prezzi,
 // letti dai prezzi base della dashboard (tabella tours di Supabase). Così sono giusti anche per chi
 // non usa JavaScript, come Google e le IA. Tutti ricevono la stessa pagina.

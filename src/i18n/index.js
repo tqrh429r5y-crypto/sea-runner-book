@@ -27,7 +27,7 @@ export const LANGS = {
   de: { prefix: '/de', label: 'DE', name: 'Deutsch', htmlLang: 'de', locale: 'de-DE', ogLocale: 'de_DE', formLang: 'EN', missing: ['/boat', '/about', '/prices', '/privacy'] },
 };
 
-// prices: testi della pagina "Prezzi e informazioni" (in tedesco la pagina non c'è: rimanda all'inglese)
+// prices: testi della pagina "Prezzi dei tour" (in tedesco la pagina non c'è: rimanda all'inglese)
 const DICTS = { en: { ...en, prices: prices.en }, it: { ...it, prices: prices.it }, fr: { ...fr, prices: prices.fr }, de };
 
 export const DEFAULT_LANG = 'en';

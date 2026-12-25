@@ -3617,7 +3617,7 @@ function AboutPage() {
 }
 
 // ============ PRICESPAGE (route /prices) — dic 2026 ============
-// "Prezzi e informazioni": pagina normale, uguale per tutti, NON messa nei menu (scelta di Luca, 25/12/2026).
+// "Prezzi dei tour": pagina normale, uguale per tutti, NON messa nei menu (scelta di Luca, 25/12/2026).
 // Serve a chi cerca il prezzo e alle IA, che leggono solo il testo scritto nella pagina.
 // I prezzi sono quelli base della dashboard (Supabase). Per chi non usa JavaScript (le IA) li aggiorna
 // api/prices.js: cerca i <span data-price="id del tour">, quindi non cambiare quell'attributo.
@@ -3682,12 +3682,6 @@ function PricesPage() {
           })}
         </ul>
         <p className="text-slate-400 text-xs sm:text-sm mt-4 mb-10">{s.pricesNote}</p>
-        {s.sections.map(([title, text]) => (
-          <div key={title} className="mb-8">
-            <h2 className="text-xl sm:text-2xl mb-3">{title}</h2>
-            <p className="text-slate-300 text-sm sm:text-base leading-relaxed">{text}</p>
-          </div>
-        ))}
         <div className="text-center mt-10">
           <Link to={p('/booking')} className="inline-block border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-slate-950 px-8 py-3 text-xs tracking-[0.3em] transition">
             {s.cta}

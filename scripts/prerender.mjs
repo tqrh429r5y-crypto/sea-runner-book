@@ -64,7 +64,7 @@ for (const url of ROUTES) {
     .replace('<html lang="en">', `<html lang="${lang}">`)
     .replace('</head>', `    ${head}\n  </head>`)
     .replace('<div id="root"></div>', `<div id="root">${html}</div>`);
-  // "Prezzi e informazioni" non va in dist: la serve api/prices.js, che aggiorna i prezzi a ogni lettura
+  // "Prezzi dei tour" non va in dist: la serve api/prices.js, che aggiorna i prezzi a ogni lettura
   // (un file in dist/prices avrebbe la precedenza e mostrerebbe i prezzi vecchi)
   if (/^(\/\w\w)?\/prices$/.test(url)) {
     mkdirSync(resolve(root, 'prerendered'), { recursive: true });
