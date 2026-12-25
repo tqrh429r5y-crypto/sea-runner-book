@@ -11,7 +11,7 @@ export default {
     intro: 'All Sea Runner tours are private. The price is for the whole boat, not per person, for up to 8 guests, with skipper and fuel included.',
     from: 'from',
     onRequest: 'on request',
-    pricesTitle: 'Starting prices for the whole boat',
+    pricesTitle: 'Starting prices',
     pricesNote: 'The exact price depends on the date and is confirmed in the free quote.',
     sections: [
       ['What is included', ['Skipper, hostess and fuel.', 'Italian lunch on board on the full-day tours, Italian aperitivo on the half-day and sunset tours.', 'Open bar with water, soft drinks, beer, local wines and Prosecco.', 'Towels, snorkeling gear and free private parking for 2 cars at Porto Mirabello.']],
@@ -30,7 +30,7 @@ export default {
     intro: 'Tutti i tour Sea Runner sono privati. Il prezzo è per la barca intera, non a persona, fino a 8 ospiti, con skipper e carburante inclusi.',
     from: 'da',
     onRequest: 'su richiesta',
-    pricesTitle: 'Prezzi di partenza per la barca intera',
+    pricesTitle: 'Prezzi di partenza',
     pricesNote: 'Il prezzo esatto dipende dalla data ed è confermato nel preventivo gratuito.',
     sections: [
       ['Che cosa è incluso', ['Skipper, hostess e carburante.', 'Pranzo italiano a bordo nei tour di una giornata intera, aperitivo italiano nella mezza giornata e al tramonto.', 'Open bar con acqua, bibite, birra, vini locali e Prosecco.', 'Teli, attrezzatura per lo snorkeling e parcheggio privato gratuito per 2 auto a Porto Mirabello.']],
@@ -49,7 +49,7 @@ export default {
     intro: 'Toutes les excursions Sea Runner sont privées. Le prix est pour le bateau entier, et non par personne, jusqu’à 8 personnes, avec skipper et carburant inclus.',
     from: 'à partir de',
     onRequest: 'sur demande',
-    pricesTitle: 'Prix de départ pour le bateau entier',
+    pricesTitle: 'Prix de départ',
     pricesNote: 'Le prix exact dépend de la date et vous est confirmé dans le devis gratuit.',
     sections: [
       ['Ce qui est inclus', ['Skipper, hôtesse et carburant.', 'Déjeuner italien à bord pour les journées entières, apéritif italien pour la demi-journée et le coucher de soleil.', 'Open bar avec eau, boissons fraîches, bière, vins locaux et Prosecco.', 'Serviettes, matériel de snorkeling et parking privé gratuit pour 2 voitures à Porto Mirabello.']],
