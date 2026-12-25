@@ -424,3 +424,42 @@ footer :is(a, button) { display: inline-flex; align-items: center; min-height: 4
 @media (max-width: 639.98px) {
   body:has(.sr-cookie) .sr-wa { bottom: calc(176px + env(safe-area-inset-bottom)); }
 }
+
+/* ---------- Pianta della barca (25/12/2026) ---------- */
+.sr-plan { position: relative; background: #fff; color: #1e293b; padding: 34px 26px 36px; }
+.sr-plan-label { font-size: 12px; letter-spacing: .2em; color: #475569; text-align: center; margin: 0 0 10px; }
+.sr-plan-views { display: grid; gap: 26px; }
+.sr-plan-boat { position: relative; }
+.sr-plan-boat img { display: block; width: 100%; height: auto; }
+.sr-plan-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.sr-plan-tall { display: none; }
+.sr-plan-halo { fill: none; stroke: #fff; stroke-opacity: .75; stroke-width: 3.6; }
+.sr-plan-dash { fill: none; stroke: #0b3353; stroke-width: 1.7; stroke-dasharray: 9 6; }
+.sr-plan-awning .sr-plan-halo { fill: #8fc1dc; fill-opacity: .38; }
+.sr-plan-awning .sr-plan-dash { stroke: #257194; }
+/* il tendalino esce dal tettuccio verso poppa */
+.sr-plan-awning { opacity: 0; clip-path: inset(0 0 0 31.2%); transition: clip-path .45s var(--sr-ease-out), opacity .15s linear .3s; }
+.is-open .sr-plan-awning { opacity: 1; clip-path: inset(0); transition: clip-path .55s var(--sr-ease-out), opacity .1s linear; }
+.sr-plan-dot { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #fbbf24; color: #020617; font-size: 13px; font-weight: 700; line-height: 24px; text-align: center; }
+.sr-plan-pos { position: absolute; left: var(--wx); top: var(--wy); transform: translate(-50%, -50%); box-shadow: 0 1px 4px rgba(2, 6, 23, .45), 0 0 0 1.5px #fff; }
+.sr-plan-dot-4 { opacity: 0; transition: opacity .2s linear; }
+.is-open .sr-plan-dot-4 { opacity: 1; }
+.sr-plan-toggle { position: absolute; z-index: 1; top: 18px; right: 22px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #0b3353; color: #fff; font-size: 14px; font-weight: 500; }
+.sr-plan-toggle:focus-visible { outline: 2px solid #257194; outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) { .sr-plan-toggle:hover { background: #164a73; } }
+.sr-plan-legend { display: grid; grid-template-columns: 1.35fr 1fr; gap: 0 36px; margin: 26px 14px 0; padding-top: 24px; border-top: 1px solid #e2e8f0; font-size: 15px; line-height: 1.5; }
+.sr-plan-legend li { display: flex; gap: 11px; margin-bottom: 9px; }
+@media (max-width: 767px) {
+  .sr-plan { padding: 18px 12px 20px; }
+  .sr-plan-toggle { position: static; display: flex; margin: 0 auto 18px; }
+  .sr-plan-views { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .sr-plan-label { font-size: 11px; letter-spacing: .08em; }
+  .sr-plan-wide { display: none; }
+  .sr-plan-tall { display: block; }
+  .sr-plan-halo { stroke-width: 6; }
+  .sr-plan-dash { stroke-width: 3; stroke-dasharray: 12 9; }
+  .sr-plan-awning { clip-path: inset(0 0 31.2% 0); }
+  .sr-plan-pos { left: var(--tx); top: var(--ty); width: 20px; height: 20px; line-height: 20px; font-size: 11px; }
+  .sr-plan-legend { grid-template-columns: 1fr; margin: 20px 8px 0; padding-top: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .sr-plan-awning, .is-open .sr-plan-awning, .sr-plan-dot-4 { transition: none; } }

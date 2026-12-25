@@ -3533,12 +3533,60 @@ function BoatPhotoGallery() {
 }
 
 
-// ============ PLANIMETRIA SECTION ============
-// componente separato perché gestisce lo stato di errore in caricamento immagine
-// (quando /plani.webp manca, mostriamo un placeholder pulito senza crash)
+// ============ PIANTA DELLA BARCA ============
+// Disegno nostro (25/12/2026): coperta misurata sul video dal drone, interni confermati da Luca.
+// Coordinate in cm sulla barca: x = 0 a poppa, verso prua; y = 0 al centro, negativo a sinistra.
+// Il disegno copre x da -22 a 990 e y da -168 a 168. Sul telefono è girato con la prua in alto.
+const PLAN_DECK = [[1, 752, 0], [2, 410, 63], [3, 540, -83], [4, 258, -84], [5, 200, 73], [6, 36, 117]];
+const PLAN_BELOW = [[7, 797, 0], [8, 582, 60], [9, 404, 49]];
+const PLAN_ROOF = 'M296 -112Q290 0 296 112Q298 118 306 118L540 112Q566 110 572 92Q580 0 572 -92Q566 -110 540 -112L306 -118Q298 -118 296 -112Z';
+const PLAN_AWNING = 'M293 -106L170 -104Q160 -104 159 -94Q154 0 159 94Q160 104 170 104L293 106Q288 0 293 -106Z';
+
+function PlanOutline({ d, className }) {
+  // la stessa sagoma due volte: orizzontale (computer) e con la prua in alto (telefono)
+  return (
+    <>
+      <svg className={`sr-plan-svg sr-plan-wide ${className}`} viewBox="-22 -168 1012 336" aria-hidden="true">
+        <path d={d} className="sr-plan-halo" /><path d={d} className="sr-plan-dash" />
+      </svg>
+      <svg className={`sr-plan-svg sr-plan-tall ${className}`} viewBox="-168 -990 336 1012" aria-hidden="true">
+        <g transform="rotate(-90)"><path d={d} className="sr-plan-halo" /><path d={d} className="sr-plan-dash" /></g>
+      </svg>
+    </>
+  );
+}
+
+function PlanBoat({ name, alt, dots, children }) {
+  return (
+    <div className="sr-plan-boat">
+      <picture>
+        <source media="(max-width: 767px)" srcSet={`/${name}-telefono.webp`} width="560" height="1687" />
+        <img src={`/${name}.webp`} alt={alt} width="2024" height="672" loading="lazy" />
+      </picture>
+      {children}
+      {dots.map(([n, x, y]) => {
+        const along = (x + 22) / 10.12;
+        const across = (y + 168) / 3.36;
+        return (
+          <span key={n} aria-hidden="true" className={`sr-plan-dot sr-plan-pos sr-plan-dot-${n}`}
+            style={{ '--wx': `${along}%`, '--wy': `${across}%`, '--tx': `${across}%`, '--ty': `${100 - along}%` }}>{n}</span>
+        );
+      })}
+    </div>
+  );
+}
+
 function BoatLayoutSection() {
-  const [imgError, setImgError] = useState(false);
+  const [awning, setAwning] = useState(false);
   const { t } = useLang();
+  const legend = t('boat.layoutLegend');
+  const list = (dots) => (
+    <ul>
+      {dots.map(([n]) => (
+        <li key={n}><span className="sr-plan-dot" aria-hidden="true">{n}</span><span>{legend[n - 1]}</span></li>
+      ))}
+    </ul>
+  );
   return (
     <section className="max-w-4xl mx-auto px-4 mb-16">
       <div className="text-center mb-8">
@@ -3546,17 +3594,25 @@ function BoatLayoutSection() {
         <h2 className="text-2xl mb-2">{t('boat.layoutTitle')}</h2>
         <div className="w-16 h-px bg-amber-400/50 mx-auto"></div>
       </div>
-      <div className="sr-media bg-white p-6 md:p-10">
-        {imgError ? (
-          <div style={{ aspectRatio: '16/9' }} className="flex items-center justify-center bg-slate-100 text-slate-500 text-xs tracking-widest">
-            {t('boat.layoutComingSoon')}
+      <div className={`sr-media sr-plan${awning ? ' is-open' : ''}`}>
+        <button type="button" className="sr-plan-toggle" onClick={() => setAwning((v) => !v)}>
+          <Umbrella size={17} strokeWidth={1.75} aria-hidden="true" />
+          {t(awning ? 'boat.layoutAwningHide' : 'boat.layoutAwningShow')}
+        </button>
+        <div className="sr-plan-views">
+          <div>
+            <p className="sr-plan-label">{t('boat.layoutDeck')}</p>
+            <PlanBoat name="pianta-coperta" alt={t('boat.layoutAltDeck')} dots={PLAN_DECK}>
+              <PlanOutline d={PLAN_AWNING} className="sr-plan-awning" />
+              <PlanOutline d={PLAN_ROOF} className="sr-plan-roof" />
+            </PlanBoat>
           </div>
-        ) : (
-          <img src="/plani.webp" alt={t('boat.layoutAlt')}
-            width="1414" height="970" loading="lazy"
-            className="w-full h-auto"
-            onError={() => setImgError(true)} />
-        )}
+          <div>
+            <p className="sr-plan-label">{t('boat.layoutBelow')}</p>
+            <PlanBoat name="pianta-sottocoperta" alt={t('boat.layoutAltBelow')} dots={PLAN_BELOW} />
+          </div>
+        </div>
+        <div className="sr-plan-legend">{list(PLAN_DECK)}{list(PLAN_BELOW)}</div>
       </div>
       <p className="text-center text-[10px] text-slate-500 italic mt-3 tracking-wider">{t('boat.layoutCredit')}</p>
     </section>
@@ -3811,7 +3867,7 @@ function BoatPage() {
         </div>
       </section>
 
-      {/* PLANIMETRIA — layout della barca dal sito jeanneau */}
+      {/* PIANTA DELLA BARCA — disegno nostro, col tasto del tendalino */}
       <BoatLayoutSection />
 
       {/* CTA */}
